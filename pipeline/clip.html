@@ -5,51 +5,91 @@
 *{box-sizing:border-box;margin:0}
 html,body{width:720px;height:1280px;overflow:hidden;background:#f4f1e8;font-family:"Noto Sans Thai","Leelawadee UI",sans-serif;color:#111}
 .k{border:4px solid #111;border-radius:18px;box-shadow:6px 6px 0 #111;background:#fff}
-#tags{position:absolute;top:56px;left:40px;right:40px;display:flex;justify-content:space-between}
-.tag{font:900 18px/1 "Noto Sans Thai",sans-serif;padding:10px 14px;border:3px solid #111;border-radius:10px;background:#c8f560;letter-spacing:.5px}
+.scene{position:absolute;inset:0;display:none}
+.on{display:block}
+.tags{position:absolute;top:56px;left:40px;right:40px;display:flex;justify-content:space-between}
+.tag{font:900 18px/1 "Noto Sans Thai",sans-serif;padding:10px 14px;border:3px solid #111;border-radius:10px;background:#c8f560}
 .tag.d{background:#111;color:#f4f1e8}
-#title{position:absolute;top:124px;left:40px;right:40px;font-size:44px;line-height:1.25;font-weight:900}
-#title mark{background:#c8f560;border:3px solid #111;border-radius:10px;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-#pics{position:absolute;left:40px;right:40px;top:330px;height:520px;display:flex;gap:18px}
-.pic{flex:1;position:relative;overflow:hidden}
-.pic img{width:100%;height:100%;object-fit:cover;display:block}
-.lab{position:absolute;left:12px;bottom:12px;font:900 16px/1.2 "Noto Sans Thai",sans-serif;background:#c8f560;border:3px solid #111;border-radius:8px;padding:5px 9px}
+.brand{position:absolute;right:40px;bottom:40px;font:900 20px/1 "Noto Sans Thai",sans-serif;background:#111;color:#c8f560;padding:10px 16px;border-radius:999px}
+mark{background:#c8f560;border:3px solid #111;border-radius:10px;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* opening */
+#intro .hero{position:absolute;left:40px;right:40px;top:150px;height:560px;overflow:hidden}
+#intro .hero img{width:100%;height:100%;object-fit:cover}
+#intro h1{position:absolute;left:40px;right:40px;top:750px;font-size:54px;line-height:1.25;font-weight:900}
+#intro .kick{position:absolute;left:40px;top:108px;font:900 22px/1 "Noto Sans Thai",sans-serif}
+/* story */
+#story .title{position:absolute;top:124px;left:40px;right:40px;font-size:36px;line-height:1.25;font-weight:900}
+#story .pic{position:absolute;left:40px;right:40px;top:290px;height:600px;overflow:hidden}
+#story .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lab{position:absolute;left:12px;bottom:12px;font:900 17px/1.2 "Noto Sans Thai",sans-serif;background:#c8f560;border:3px solid #111;border-radius:8px;padding:5px 9px}
 .lab.ai{background:#ffd54a}
-.cr{position:absolute;right:10px;top:10px;font:700 14px/1 "Noto Sans Thai",sans-serif;background:rgba(255,255,255,.92);border:2px solid #111;border-radius:6px;padding:5px 7px}
-#sub{position:absolute;left:40px;right:40px;bottom:170px;min-height:150px;padding:22px 26px;font-size:40px;line-height:1.35;font-weight:900;display:flex;align-items:center}
+.cr{position:absolute;right:10px;top:10px;font:700 15px/1 "Noto Sans Thai",sans-serif;background:rgba(255,255,255,.92);border:2px solid #111;border-radius:6px;padding:5px 7px}
+.count{position:absolute;left:10px;top:10px;font:900 15px/1 "Noto Sans Thai",sans-serif;background:#111;color:#fff;border-radius:6px;padding:6px 8px}
+#sub{position:absolute;left:40px;right:40px;bottom:150px;min-height:150px;padding:22px 26px;font-size:40px;line-height:1.35;font-weight:900;display:flex;align-items:center}
 #sub b{background:#c8f560;padding:0 8px;border-radius:6px}
-#src{position:absolute;left:40px;right:40px;bottom:100px;font:700 20px/1.3 "Noto Sans Thai",sans-serif;color:#444}
-#brand{position:absolute;right:40px;bottom:40px;font:900 20px/1 "Noto Sans Thai",sans-serif;background:#111;color:#c8f560;padding:10px 16px;border-radius:999px}
-#bar{position:absolute;left:0;bottom:0;height:10px;background:#111}
+/* closing */
+#outro h2{position:absolute;left:40px;right:40px;top:170px;font-size:52px;font-weight:900}
+#outro ul{position:absolute;left:40px;right:40px;top:290px;list-style:none;padding:26px}
+#outro li{font:700 30px/1.6 "Noto Sans Thai",sans-serif}
+#outro .note{position:absolute;left:40px;right:40px;top:860px;font:700 24px/1.5 "Noto Sans Thai",sans-serif;color:#444}
+#bar{position:absolute;left:0;bottom:0;height:10px;background:#111;z-index:9}
 </style></head><body>
-<div id="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date"></span></div>
-<div id="title"></div>
-<div id="pics"></div>
-<div id="sub" class="k"></div>
-<div id="src"></div>
-<div id="brand">AI สัปดาห์นี้</div>
+<section id="intro" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date1"></span></div>
+  <div class="kick" id="kick"></div>
+  <div class="hero k" id="hero"></div>
+  <h1 id="bigtitle"></h1>
+  <div class="brand">AI สัปดาห์นี้</div>
+</section>
+<section id="story" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date2"></span></div>
+  <div class="title" id="title"></div>
+  <div class="pic k" id="pic"></div>
+  <div id="sub" class="k"></div>
+  <div class="brand">AI สัปดาห์นี้</div>
+</section>
+<section id="outro" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date3"></span></div>
+  <h2><mark>ที่มา</mark></h2>
+  <ul class="k" id="srcs"></ul>
+  <div class="note">ภาพที่มีป้าย "ภาพสร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง</div>
+  <div class="brand">AI สัปดาห์นี้</div>
+</section>
 <div id="bar"></div>
 <script>
-const D = window.CLIP;
+const D = window.CLIP, T = D.timing;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const mark = s => esc(s).replace(/\*(.+?)\*/g, "<b>$1</b>");
-date.textContent = D.id.slice(0, 10);
+const day = D.id.slice(0, 10);
+kick.textContent = `สรุปข่าวใน ${Math.round(T.intro + T.story + T.outro)} วินาที`;
+date1.textContent = date2.textContent = date3.textContent = day;
 const t = D.story.title_th, cut = t.indexOf(" ");
-title.innerHTML = cut > 0 ? `<mark>${esc(t.slice(0, cut))}</mark> ${esc(t.slice(cut + 1))}` : `<mark>${esc(t)}</mark>`;
-src.textContent = "ที่มา: " + D.story.source;
-const pic = im => `<div class="pic k"><img src="${esc(im.file)}"><span class="cr">${esc(im.credit)}</span>`
-  + `<span class="lab${im.kind === "gemini" ? " ai" : ""}">${esc(im.label)}</span></div>`;
-// Two images side by side, as in the reference; with more, the pair moves on with the beats.
-const pairs = [];
-for (let i = 0; i < D.images.length; i += 2) pairs.push(D.images.slice(i, i + 2));
+const head = cut > 0 ? `<mark>${esc(t.slice(0, cut))}</mark> ${esc(t.slice(cut + 1))}` : `<mark>${esc(t)}</mark>`;
+bigtitle.innerHTML = head; title.innerHTML = head;
+hero.innerHTML = `<img src="${esc(D.images[0].file)}">`;
+const outlets = [...new Set(D.images.filter(i => i.kind !== "gemini").map(i => i.credit.replace(/^ภาพ: /, "")))];
+srcs.innerHTML = [D.story.source, ...outlets].filter((v, i, a) => a.indexOf(v) === i).map(s => `<li>• ${esc(s)}</li>`).join("")
+  + (D.images.some(i => i.kind === "gemini") ? `<li>• ภาพประกอบสร้างด้วย Gemini</li>` : "");
+const picHtml = (im, i) => `<img src="${esc(im.file)}"><span class="count">${i + 1}/${D.images.length}</span>`
+  + `<span class="cr">${esc(im.credit)}</span><span class="lab${im.kind === "gemini" ? " ai" : ""}">${esc(im.label)}</span>`;
 window.render = function (sec) {
-  const p = sec / D.duration, n = D.beats.length;
-  const k = Math.min(n - 1, Math.floor(p * n)), local = p * n - k;
-  const pi = Math.min(pairs.length - 1, Math.floor(p * pairs.length));
-  if (pics.dataset.i != pi) { pics.innerHTML = pairs[pi].map(pic).join(""); pics.dataset.i = pi; }
-  pics.querySelectorAll("img").forEach(img => img.style.transform = `scale(${1 + 0.05 * local})`);
+  const total = T.intro + T.story + T.outro;
+  bar.style.width = (sec / total * 100).toFixed(2) + "%";
+  const scene = sec < T.intro ? "intro" : sec < T.intro + T.story ? "story" : "outro";
+  for (const s of ["intro", "story", "outro"]) document.getElementById(s).classList.toggle("on", s === scene);
+  if (scene === "intro") {
+    hero.firstElementChild.style.transform = `scale(${1.02 + 0.06 * sec / T.intro})`;
+    bigtitle.style.transform = `translateY(${Math.max(0, 30 - sec * 60)}px)`;
+    return;
+  }
+  if (scene === "outro") return;
+  const s = sec - T.intro, n = D.beats.length, m = D.images.length;
+  const k = Math.min(n - 1, Math.floor(s / T.story * n)), local = s / T.story * n - k;
+  const i = Math.min(m - 1, Math.floor(s / T.story * m)), il = s / T.story * m - i;
+  const box = document.getElementById("pic");
+  if (box.dataset.i != i) { box.innerHTML = picHtml(D.images[i], i); box.dataset.i = i; }
+  box.querySelector("img").style.transform = `scale(${1.03 + 0.07 * il}) translateX(${(i % 2 ? -1 : 1) * 12 * il}px)`;
   sub.innerHTML = mark(D.beats[k]);
   sub.style.transform = `translateY(${Math.max(0, 14 - local * 120)}px)`;
-  bar.style.width = (p * 100).toFixed(2) + "%";
 };
 </script></body></html>

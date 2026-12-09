@@ -116,3 +116,19 @@ def test_add_image_refuses_a_file_that_is_not_a_picture(tmp_path):
     txt.write_text("hello", encoding="utf-8")
     with pytest.raises(SystemExit):
         add_image(GOOD["id"], txt, "x", specs, tmp_path / "out")
+
+
+def test_one_picture_in_two_sizes_counts_once():
+    from make_clip import picture_key
+    assert picture_key("https://x/i/1920x1080_Sweaters.max-1440x810.png") == picture_key("https://x/i/1920x1080_Sweaters.width-1200.format-webp.webp")
+    assert picture_key("https://t/u/image-01.jpeg?resize=1200,680") == picture_key("https://t/u/image-01.jpeg?w=1024")
+    assert picture_key("https://t/u/image-01.jpeg") != picture_key("https://t/u/image-02.jpeg")
+
+
+def test_article_images_skip_avatars_icons_and_anything_outside_the_article():
+    from make_clip import article_images
+    html = ('<img src="https://v/menu-logo.png"><article>'
+            '<img alt="author" sizes="125px" src="https://v/author.jpg">'
+            '<img sizes="(max-width: 1200px) 100vw" src="https://v/big.jpg">'
+            '<img width="96" src="https://v/icon.png"><img src="https://v/plain.jpg"></article>')
+    assert article_images(html) == ["https://v/big.jpg", "https://v/plain.jpg"]

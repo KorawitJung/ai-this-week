@@ -7,7 +7,8 @@
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
 the public only through a merged pull request, like a Top 5. Images come from two sources:
-  og_image  the preview image the news page sets for sharing, shown with the outlet's credit
+  og_image    the preview image the news page sets for sharing, shown with the outlet's credit
+  page_image  up to three large images from inside the same article, with the same credit
   gemini    an illustration drawn by Gemini, always labelled as AI: through the API when GEMINI_API_KEY
             is set, or drawn by hand in the Gemini app and added with add-image
 Every image carries a fixed on-screen label by kind, so no image can pass as a photo of the event.
@@ -39,11 +40,14 @@ TEMPLATE = Path(__file__).with_name("clip.html")
 # The on-screen label and the licence are fixed per kind. The draft can't choose softer wording.
 KINDS = {
     "og_image": {"label": "ภาพจากแหล่งข่าว", "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."},
+    "page_image": {"label": "ภาพจากแหล่งข่าว", "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."},
     "gemini": {"label": "ภาพสร้างด้วย AI", "license": "Generated with Gemini for this clip. Not a photo of the event."},
 }
 BEAT_MAX = 45
 BEATS = (2, 6)
-SECONDS_PER_BEAT = 3
+SECONDS_PER_BEAT = 4
+INTRO_SECONDS = 3
+OUTRO_SECONDS = 3
 FPS = 24
 def load_dotenv(path: Path = ROOT / ".env") -> None:
     """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
@@ -76,14 +80,42 @@ def image_ext(data: bytes) -> str | None:
     return None
 
 
-def og_image(page: str) -> str | None:
-    html = fetch(page, 500_000).decode("utf-8", "ignore")
+PAGE_IMAGES = 3            # images taken from inside one article, besides its share image
+MIN_IMAGE_BYTES = 40_000   # smaller files are icons and related-post thumbnails
+
+
+def og_image(html: str) -> str | None:
     for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
                 r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']'):
         m = re.search(pat, html)
         if m:
             return m.group(1).replace("&amp;", "&")
     return None
+
+
+def picture_key(url: str) -> str:
+    """The file name in an image link without its size variant, so one picture in two sizes counts once.
+    Google: 1920x1080_Sweaters.max-1440x810.png and 1920x1080_Sweaters.width-1200.format-webp.webp."""
+    name = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1].lower()
+    name = re.sub(r"\.(?:max|width|height|fill|format)-[^.]+", "", name)
+    return name.rsplit(".", 1)[0]
+
+
+def article_images(html: str) -> list[str]:
+    """Large image links inside the page's <article>, or the whole page when it has none, in page order.
+    A tag that says it is shown under 300px wide (sizes="125px", width="96") is an avatar or icon."""
+    m = re.search(r"<article\b.*?</article>", html, re.S)
+    body = m.group(0) if m else html
+    out = []
+    for tag in re.findall(r"<img\b[^>]*>", body):
+        src = re.search(r"""\ssrc=["'](https://[^"']+)["']""", tag)
+        shown = re.search(r"""\s(?:sizes|width)=["']?(\d+)(?:px)?["'\s>]""", tag)
+        if not src or (shown and int(shown.group(1)) < 300):
+            continue
+        url = src.group(1).replace("&amp;", "&")
+        if url not in out:
+            out.append(url)
+    return out
 
 
 def gemini_image(prompt: str, key: str) -> bytes:
@@ -124,18 +156,38 @@ def draft(item_no: int, also: list[str]) -> Path:
 
     images, skipped = [], {}
     pages = [(story["url"], story["source"])] + [(u, urllib.parse.urlsplit(u).hostname.removeprefix("www.")) for u in also]
+    seen: set[bytes] = set()
+    keys: set[str] = set()
     for n, (page, outlet) in enumerate(pages, 1):
         try:
-            url = og_image(page)
-            data = fetch(url) if url else b""
+            html = fetch(page, 2_000_000).decode("utf-8", "ignore")
+        except Exception as e:  # an outlet may block robots; the clip goes on without its images
+            skipped[page] = str(e)[:160]
+            continue
+        share = og_image(html)
+        found = ([("og_image", share)] if share else []) + [("page_image", u) for u in article_images(html) if u != share]
+        taken = 0
+        for kind, url in found:
+            if kind == "page_image" and taken >= PAGE_IMAGES:
+                break
+            if picture_key(url) in keys:
+                continue
+            try:
+                data = fetch(url)
+            except Exception as e:
+                skipped[url[:120]] = str(e)[:160]
+                continue
             ext = image_ext(data)
-            if not ext:
-                raise ValueError("no og:image" if not url else "not a png, jpeg or webp")
-            (img_dir / f"og-{n}{ext}").write_bytes(data)
-            images.append({"kind": "og_image", "file": f"img/og-{n}{ext}", "credit": f"ภาพ: {outlet}",
-                           "source_page": page, "image_url": url})
-        except Exception as e:  # an outlet may block robots; the clip goes on without that image
-            skipped[f"og_image {page}"] = str(e)[:160]
+            if not ext or len(data) < MIN_IMAGE_BYTES or data in seen:
+                continue
+            seen.add(data)
+            keys.add(picture_key(url))
+            taken += kind == "page_image"
+            name = f"img/{n}-{len(seen)}{ext}"
+            (img_dir.parent / name).write_bytes(data)
+            images.append({"kind": kind, "file": name, "credit": f"ภาพ: {outlet}", "source_page": page, "image_url": url})
+        if not any(im["source_page"] == page for im in images):
+            skipped[page] = "no usable image on the page"
 
     key = os.environ.get("GEMINI_API_KEY")
     if key:
@@ -232,7 +284,7 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
                 out.append(f"{where}: {field} must be exactly {kind[field]!r} for {im['kind']}")
         if not str(im.get("credit", "")).strip():
             out.append(f"{where}: credit is missing")
-        if im["kind"] == "og_image" and not str(im.get("source_page", "")).startswith("https://"):
+        if im["kind"] in ("og_image", "page_image") and not str(im.get("source_page", "")).startswith("https://"):
             out.append(f"{where}: an og_image needs the https source_page it came from")
         if not (root / str(spec.get("id")) / str(im.get("file"))).is_file():
             out.append(f"{where}: file {im.get('file')} is missing")
@@ -245,12 +297,13 @@ def render(spec: dict) -> Path:
     folder = OUT / spec["id"]
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
-    seconds = len(spec["beats"]) * SECONDS_PER_BEAT
+    timing = {"intro": INTRO_SECONDS, "story": len(spec["beats"]) * SECONDS_PER_BEAT, "outro": OUTRO_SECONDS}
+    seconds = sum(timing.values())
     try:
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page(viewport={"width": 720, "height": 1280})
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "duration": seconds}, ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "timing": timing}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
