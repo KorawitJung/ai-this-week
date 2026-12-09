@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI สัปดาห์นี้ · 5 เรื่อง AI ที่ควรรู้ แบบเข้าใจง่าย</title>
+<meta name="description" content="สรุป 5 เรื่อง AI ประจำสัปดาห์ แบบภาษาคนทั่วไป พร้อมตัวเลขข่าวและเทรนด์การค้นหาของคนไทย อัปเดตอัตโนมัติทุกวัน ตรวจโดยคนก่อนเผยแพร่">
+<meta property="og:title" content="AI สัปดาห์นี้">
+<meta property="og:description" content="5 เรื่อง AI ที่ควรรู้ประจำสัปดาห์ เข้าใจง่าย ภาษาไทยและอังกฤษ">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#top5" data-i18n="skip">ข้ามไปที่ Top 5</a>
+
+<header class="masthead">
+  <div class="wrap masthead__row">
+    <a class="brand" href="./" aria-label="AI สัปดาห์นี้">
+      <span class="brand__mark" aria-hidden="true">AI</span>
+      <span class="brand__name" data-i18n="brand">สัปดาห์นี้</span>
+    </a>
+    <div class="controls">
+      <label class="week-pick">
+        <span class="sr" data-i18n="pickWeek">เลือกสัปดาห์</span>
+        <select id="week"></select>
+      </label>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="th" aria-pressed="true">ไทย</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="live" class="live wrap" hidden></div>
+
+  <section class="hero wrap" aria-labelledby="cover">
+    <p class="hero__kicker"><span id="range"></span><span id="status" class="pill" hidden></span></p>
+    <h1 id="cover" class="hero__title"></h1>
+    <p id="intro" class="hero__intro"></p>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <section id="top5" class="block wrap" aria-labelledby="top5-h">
+    <div class="block__head">
+      <h2 id="top5-h"><span class="num-badge">5</span> <span data-i18n="top5">เรื่อง AI ที่ควรรู้</span></h2>
+      <p class="block__sub" data-i18n="top5Sub">คัดจากข่าวทั้งสัปดาห์ เขียนให้เข้าใจง่าย และตรวจโดยคนก่อนเผยแพร่</p>
+    </div>
+    <ol id="top5-list" class="top5"></ol>
+  </section>
+
+  <section class="block wrap" aria-labelledby="players-h">
+    <div class="block__head">
+      <h2 id="players-h" data-i18n="players">ใครเป็นข่าวมากที่สุด</h2>
+      <p class="block__sub" data-i18n="playersSub">จำนวนพาดหัวข่าวที่เอ่ยชื่อ เทียบกับสัปดาห์ก่อน</p>
+    </div>
+    <div class="card"><div id="players" class="bars"></div></div>
+  </section>
+
+  <section class="block wrap" aria-labelledby="days-h">
+    <div class="block__head">
+      <h2 id="days-h" data-i18n="days">ข่าว AI แต่ละวัน แยกตามหมวด</h2>
+      <p class="block__sub" data-i18n="daysSub">นับทุกพาดหัวจากสื่อราว 12 แหล่ง</p>
+    </div>
+    <div class="card">
+      <div class="chart-tools">
+        <div id="legend" class="legend"></div>
+        <button type="button" class="ghost" id="table-toggle" aria-expanded="false" data-i18n="showTable">ดูเป็นตาราง</button>
+      </div>
+      <div id="days" class="stack"></div>
+      <div id="days-table" class="table-wrap" hidden></div>
+    </div>
+  </section>
+
+  <div class="duo wrap">
+    <section class="block" aria-labelledby="rising-h">
+      <div class="block__head">
+        <h2 id="rising-h" data-i18n="rising">คำที่มาแรงในพาดหัว</h2>
+        <p class="block__sub" data-i18n="risingSub">คำภาษาอังกฤษที่โผล่บ่อยขึ้นจากสัปดาห์ก่อน</p>
+      </div>
+      <ul id="rising" class="chips"></ul>
+    </section>
+
+    <section class="block" aria-labelledby="trends-h">
+      <div class="block__head">
+        <h2 id="trends-h" data-i18n="trends">AI ในเทรนด์ค้นหาของคนไทย</h2>
+        <p class="block__sub" data-i18n="trendsSub">คำค้นยอดนิยมใน Google ประเทศไทย ที่ข่าวประกอบเกี่ยวกับ AI</p>
+      </div>
+      <div id="trends" class="trends"></div>
+    </section>
+  </div>
+
+  <section class="block wrap" aria-labelledby="covered-h">
+    <div class="block__head">
+      <h2 id="covered-h" data-i18n="covered">ข่าวที่สื่อพูดถึงมากที่สุด</h2>
+      <p class="block__sub" data-i18n="coveredSub">เรียงตามจำนวนสื่อที่รายงานเรื่องเดียวกัน</p>
+    </div>
+    <ol id="covered" class="covered"></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <p data-i18n="footAbout">AI สัปดาห์นี้ อัปเดตตัวเลขทุกวันโดยอัตโนมัติ ส่วน Top 5 เขียนโดย AI และตรวจโดยคนก่อนเผยแพร่ทุกครั้ง ตัวเลขทุกตัวนับจากพาดหัวข่าวจริง ไม่ได้ให้ AI เดา</p>
+    <p data-i18n="footMoney">เนื้อหาที่เกี่ยวกับหุ้นหรือคริปโตเป็นข่าว ไม่ใช่คำแนะนำการลงทุน</p>
+    <p class="foot__src"><span data-i18n="footSrc">แหล่งข้อมูล:</span>
+      <a href="https://korawitjung.github.io/ai-news-dashboard/">AI Daily</a> ·
+      <a href="https://korawitjung.github.io/ai-news-archive-site/">AI News Archive</a> ·
+      Google Trends (TH) ·
+      <a href="data/headlines.json">headlines.json</a> ·
+      <a href="data/thai-trends.json">thai-trends.json</a></p>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

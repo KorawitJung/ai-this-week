@@ -1,0 +1,46 @@
+name: Review a Top 5 draft
+# Every Top 5 arrives as a pull request. This job checks it and renders the slides so the owner
+# can read the text and see the carousel before merging. Merging is the approval to publish.
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Bangkok
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with: {python-version: "3.13", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: pytest -q tests
+      - name: Fresh headlines for the link check
+        run: python pipeline/collect.py && python pipeline/weekly.py
+      - name: Check the Top 5 files this pull request changes
+        id: files
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE" HEAD -- 'content/top5/*.json' || true)
+          if [ -z "$files" ]; then git fetch -q --depth=50 origin main && files=$(git diff --name-only origin/main HEAD -- 'content/top5/*.json'); fi
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
+          python pipeline/check_top5.py $files
+      - name: Build and render a preview
+        run: |
+          python pipeline/build_site.py
+          python -m playwright install --with-deps chromium
+          python pipeline/render_carousel.py
+      - name: Put the draft text in the job summary
+        if: steps.files.outputs.files != ''
+        env:
+          FILES: ${{ steps.files.outputs.files }}
+        run: python pipeline/summary.py $FILES >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-site-and-slides
+          path: site
+          retention-days: 14

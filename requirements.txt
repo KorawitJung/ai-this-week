@@ -1,0 +1,4 @@
+# The data pipeline uses only the Python standard library.
+# Carousel rendering and tests need these:
+playwright==1.65.3
+pytest==9.1.1

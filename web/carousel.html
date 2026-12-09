@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Carousel slide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* One 1080x1350 (4:5) slide for Instagram and TikTok photo mode. ?week=YYYY-MM-DD&slide=0..6&lang=th|en */
+  :root { --ink: #16151b; --paper: #f6f4ef; --acc: #d7ff3c; --dim: #a9a7b3; --line: #33323b; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--ink); color: var(--paper); font-family: "IBM Plex Sans Thai", system-ui, sans-serif; }
+  .slide { position: relative; width: 1080px; height: 1350px; padding: 88px 84px 0; display: flex; flex-direction: column; }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 28px; color: var(--dim); font-weight: 500; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--paper); font-weight: 700; font-size: 32px; }
+  .mark { background: var(--acc); color: var(--ink); border-radius: 12px; padding: 0 12px 2px; }
+  .foot { position: absolute; left: 84px; right: 84px; bottom: 64px; display: flex; justify-content: space-between; align-items: center;
+          font-size: 26px; color: var(--dim); border-top: 2px solid var(--line); padding-top: 24px; }
+  .dots { display: flex; gap: 10px; }
+  .dots i { width: 12px; height: 12px; border-radius: 50%; background: var(--line); }
+  .dots i.on { background: var(--acc); width: 36px; border-radius: 6px; }
+
+  /* cover */
+  .cover h1 { font-size: 92px; line-height: 1.16; font-weight: 700; margin-top: 120px; letter-spacing: -0.01em; text-wrap: balance; }
+  .cover h1 em { font-style: normal; text-decoration: underline; text-decoration-color: var(--acc); text-decoration-thickness: 10px; text-underline-offset: 26px; text-decoration-skip-ink: none; }
+  .cover h1 { line-height: 1.4; }
+  .cover .five { margin-top: 64px; display: flex; align-items: center; gap: 24px; font-size: 40px; font-weight: 600; }
+  .cover .five b { display: grid; place-items: center; width: 104px; height: 104px; border-radius: 24px; background: var(--acc); color: var(--ink); font-size: 68px; }
+  .cover .swipe { margin-top: auto; margin-bottom: 190px; font-size: 32px; color: var(--dim); }
+
+  /* story */
+  .num { font-size: 200px; font-weight: 700; line-height: .9; color: var(--acc); margin-top: 56px; letter-spacing: -0.04em; }
+  .story h2 { font-size: 66px; line-height: 1.22; font-weight: 700; margin-top: 28px; text-wrap: balance; }
+  .what { font-size: 38px; line-height: 1.55; color: #dcdae2; margin-top: 30px; }
+  .why { margin-top: 34px; background: #222129; border-left: 8px solid var(--acc); border-radius: 0 20px 20px 0; padding: 26px 32px; }
+  .why small { display: block; font-size: 24px; color: var(--acc); font-weight: 600; letter-spacing: .04em; margin-bottom: 6px; }
+  .why p { font-size: 36px; line-height: 1.5; }
+  .warn { margin-top: 24px; font-size: 27px; line-height: 1.4; color: #f6d27a; display: flex; gap: 14px; align-items: flex-start; }
+  .warn b { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #fbb315; color: #0b0b0b; display: grid; place-items: center; font-size: 22px; }
+
+  /* outro */
+  .outro h2 { font-size: 80px; line-height: 1.2; margin-top: 160px; text-wrap: balance; }
+  .outro p { font-size: 36px; color: #dcdae2; margin-top: 36px; line-height: 1.5; }
+  .outro .url { margin-top: 56px; display: inline-block; background: var(--acc); color: var(--ink); font-weight: 700; font-size: 38px; border-radius: 18px; padding: 18px 30px; }
+  .outro .note { font-size: 24px; color: var(--dim); margin-top: 40px; }
+</style>
+</head>
+<body>
+<div id="root" class="slide"></div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const week = q.get("week"), n = Number(q.get("slide") || 0), lang = q.get("lang") === "en" ? "en" : "th";
+  document.documentElement.lang = lang;
+  const T = {
+    th: { five: "เรื่อง AI ที่ควรรู้", swipe: "ปัดดูทีละเรื่อง →", why: "เกี่ยวกับเรายังไง",
+          money: "ข่าวนี้พูดถึงหุ้นหรือการลงทุน ไม่ใช่คำแนะนำให้ซื้อขาย",
+          outroH: "อยากรู้เรื่อง AI ทุกสัปดาห์ แบบไม่ต้องเป็นสายเทค?", outroP: "กดติดตามไว้ สรุปใหม่ทุกวันอาทิตย์ ดูตัวเลขและข่าวทั้งหมดได้ที่เว็บ",
+          note: "ตัวเลขนับจากพาดหัวข่าวจริง · เนื้อหาตรวจโดยคนก่อนเผยแพร่", src: "ที่มา" },
+    en: { five: "AI stories worth knowing", swipe: "Swipe for each story →", why: "Why it matters to you",
+          money: "Mentions stocks or investing. News, not advice to buy or sell.",
+          outroH: "Want AI news every week, no tech background needed?", outroP: "Follow for a new recap every Sunday. All the numbers and stories are on the site.",
+          note: "Numbers counted from real headlines · checked by a person before publishing", src: "Source" },
+  }[lang];
+  const d = await (await fetch(`data/weeks/${week}.json`)).json();
+  const top = d.top5, total = 7, root = document.getElementById("root");
+  const fmt = (iso, o) => new Date(`${iso}T12:00:00+07:00`).toLocaleDateString(lang === "th" ? "th-TH" : "en-GB", { timeZone: "Asia/Bangkok", ...o });
+  const range = `${fmt(d.week_start, { day: "numeric", month: "short" })} – ${fmt(d.week_end, { day: "numeric", month: "short", year: "numeric" })}`;
+  const pick = (o, k) => o[`${k}_${lang}`];
+  const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+  const header = h("div", "top"); const brand = h("span", "brand");
+  brand.append(h("span", "mark", "AI"), lang === "th" ? "สัปดาห์นี้" : "This Week"); header.append(brand, h("span", "", range));
+  const foot = h("div", "foot"); const dots = h("div", "dots");
+  for (let i = 0; i < total; i++) dots.append(h("i", i === n ? "on" : ""));
+  root.append(header);
+
+  if (n === 0) {
+    root.classList.add("cover");
+    const h1 = h("h1"); h1.append(h("em", "", pick(top, "cover"))); root.append(h1);
+    const five = h("div", "five"); five.append(h("b", "", "5"), T.five); root.append(five, h("p", "swipe", T.swipe));
+    foot.append(h("span", "", "korawitjung.github.io/ai-this-week"), dots);
+  } else if (n <= 5) {
+    const it = top.items[n - 1]; root.classList.add("story");
+    root.append(h("div", "num", String(n).padStart(2, "0")), h("h2", "", pick(it, "title")), h("p", "what", pick(it, "what")));
+    const why = h("div", "why"); why.append(h("small", "", T.why), h("p", "", pick(it, "why"))); root.append(why);
+    if (it.money) { const w = h("p", "warn"); w.append(h("b", "", "!"), T.money); root.append(w); }
+    const src = [...d.briefed, ...d.top_stories].find((x) => x.url === it.links[0]);
+    foot.append(h("span", "", `${T.src}: ${src ? src.source : new URL(it.links[0]).hostname}`), dots);
+  } else {
+    root.classList.add("outro");
+    root.append(h("h2", "", T.outroH), h("p", "", T.outroP), h("span", "url", "korawitjung.github.io/ai-this-week"), h("p", "note", T.note));
+    foot.append(h("span", "", range), dots);
+  }
+  root.append(foot);
+  await document.fonts.ready;
+  // Shrink all text together until the slide fits above the footer. The checker's length limits keep this rare.
+  const limit = 1350 - 150;
+  const els = [...root.querySelectorAll(".what, .why p, .why small, h2, h1, .warn")];
+  const base = els.map((e) => parseFloat(getComputedStyle(e).fontSize));
+  const fits = () => [...root.children].every((c) => c === foot || c.getBoundingClientRect().bottom <= limit);
+  for (let f = 1; !fits() && f > 0.6; f -= 0.02) els.forEach((e, i) => { e.style.fontSize = `${base[i] * f}px`; });
+  document.body.dataset.ready = "1";
+})();
+</script>
+</body>
+</html>
