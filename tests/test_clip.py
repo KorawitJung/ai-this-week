@@ -82,3 +82,37 @@ def test_dotenv_fills_only_missing_non_empty_keys(tmp_path, monkeypatch):
     assert os.environ["GEMINI_API_KEY"] == "from-file"
     assert "EMPTY_ONE" not in os.environ
     assert os.environ["ALREADY"] == "from-shell"
+
+
+def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp_path):
+    import json
+    from make_clip import add_image
+    specs, out = tmp_path / "specs", setup(tmp_path / "out")
+    specs.mkdir()
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:1]
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(spec), encoding="utf-8")
+    pic = tmp_path / "from-app.png"
+    pic.write_bytes(b"\x89PNG fake picture")
+
+    add_image(GOOD["id"], pic, "flat illustration of layers", specs, out)
+    add_image(GOOD["id"], pic, "flat illustration of layers", specs, out)
+
+    saved = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))
+    ai = [im for im in saved["images"] if im["kind"] == "gemini"]
+    assert len(ai) == 1
+    assert ai[0]["label"] == "ภาพสร้างด้วย AI" and ai[0]["prompt"] == "flat illustration of layers"
+    assert problems(saved, "clip", out) == []
+
+
+def test_add_image_refuses_a_file_that_is_not_a_picture(tmp_path):
+    import json
+    import pytest
+    from make_clip import add_image
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    txt = tmp_path / "note.txt"
+    txt.write_text("hello", encoding="utf-8")
+    with pytest.raises(SystemExit):
+        add_image(GOOD["id"], txt, "x", specs, tmp_path / "out")

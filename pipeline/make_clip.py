@@ -3,11 +3,13 @@
     python pipeline/make_clip.py draft [--item 1] [--also URL]   write content/clips/<id>.json and fetch its images
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
     python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4 and clips/<id>/sources.json
+    python pipeline/make_clip.py add-image <id> <image> --prompt "..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
 the public only through a merged pull request, like a Top 5. Images come from two sources:
   og_image  the preview image the news page sets for sharing, shown with the outlet's credit
-  gemini    an illustration drawn by Gemini, only when GEMINI_API_KEY is set, always labelled as AI
+  gemini    an illustration drawn by Gemini, always labelled as AI: through the API when GEMINI_API_KEY
+            is set, or drawn by hand in the Gemini app and added with add-image
 Every image carries a fixed on-screen label by kind, so no image can pass as a photo of the event.
 """
 
@@ -167,6 +169,34 @@ def draft(item_no: int, also: list[str]) -> Path:
     return path
 
 
+def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a picture made in the Gemini app to a drafted clip. Adding the same picture twice changes nothing."""
+    spec_path = specs / f"{clip_id}.json"
+    spec = read_json(spec_path)
+    if spec is None:
+        raise SystemExit(f"{spec_path} not found: run draft first")
+    if not prompt.strip():
+        raise SystemExit("--prompt is required: write what you asked Gemini for")
+    data = image.read_bytes()
+    ext = image_ext(data)
+    if not ext:
+        raise SystemExit(f"{image} is not a png, jpeg or webp")
+    img_dir = out / clip_id / "img"
+    for im in spec["images"]:
+        old = out / clip_id / im["file"]
+        if old.is_file() and old.read_bytes() == data:
+            return old
+    n = 1 + sum(1 for im in spec["images"] if im["kind"] == "gemini")
+    while any((img_dir / f"gemini-{n}{e}").exists() for e in (".png", ".jpg", ".webp")):
+        n += 1
+    img_dir.mkdir(parents=True, exist_ok=True)
+    (img_dir / f"gemini-{n}{ext}").write_bytes(data)
+    spec["images"].append({"kind": "gemini", "file": f"img/gemini-{n}{ext}", "credit": "สร้างด้วย Gemini",
+                           "prompt": prompt.strip(), "made_in": "Gemini app, added by hand", **KINDS["gemini"]})
+    write_json(spec_path, spec)
+    return img_dir / f"gemini-{n}{ext}"
+
+
 def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     out = []
     beats = spec.get("beats")
@@ -239,6 +269,14 @@ def render(spec: dict) -> Path:
 
 
 def main(argv: list[str]) -> int:
+    if argv[:1] == ["add-image"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-image")
+        ap.add_argument("clip_id")
+        ap.add_argument("image", type=Path)
+        ap.add_argument("--prompt", required=True, help="what you asked Gemini to draw")
+        a = ap.parse_args(argv[1:])
+        print(add_image(a.clip_id, a.image, a.prompt))
+        return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=("draft", "check", "render"))
     ap.add_argument("files", nargs="*", type=Path)

@@ -32,9 +32,12 @@ A 9:16 Thai clip of one story from the [AI Daily](https://github.com/KorawitJung
 ```bash
 python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>
 # edit content/clips/<id>.json: the beats are the on-screen lines, *word* highlights a word
+python pipeline/make_clip.py add-image <id> picture.png --prompt "what you asked Gemini for"   # optional
 python pipeline/make_clip.py check
 python pipeline/make_clip.py render      # clips/<id>/clip.mp4 and clips/<id>/sources.json
 ```
+
+`add-image` takes a picture you made in the Gemini app (a Gemini Pro plan covers that; the API needs its own billing). It is labelled `ภาพสร้างด้วย AI` like every Gemini image, and your prompt is kept in `sources.json`. Adding the same picture twice changes nothing.
 
 Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Put the key in `.env` at the repository root, which git ignores, or in the environment. Rendering needs Playwright's Chromium and `ffmpeg`.
 
