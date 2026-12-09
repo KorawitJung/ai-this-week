@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-09-1",
+ "story": {
+  "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรองรับความโปร่งใส",
+  "summary_th": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้ รองรับการแก้ไขต่อเนื่องหลายรอบ และปรับให้เข้ากับสไตล์ของผู้ใช้ ทำให้เข้าใกล้งานแก้ภาพระดับมืออาชีพมากขึ้น",
+  "title_en": "Google unveils Nano Banana 3 image model with layers and transparency",
+  "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source": "TechCrunch"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-09T21:08:35+07:00",
+ "beats": [
+  "Google เปิดตัวโมเดลสร้างภาพ *Nano Banana 3*",
+  "ในระบบ Gemini",
+  "แยกวัตถุในภาพและแบ่งภาพเป็น *เลเยอร์* ได้",
+  "แก้ต่อได้ *หลายรอบ*",
+  "และปรับให้เข้ากับสไตล์ของผู้ใช้",
+  "ทำให้เข้าใกล้งานแก้ภาพระดับมืออาชีพมากขึ้น"
+ ],
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/og-1.webp",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
+  },
+  {
+   "kind": "og_image",
+   "file": "img/og-2.png",
+   "credit": "ภาพ: theverge.com",
+   "source_page": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
+  }
+ ],
+ "skipped": {
+  "og_image https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/": "HTTP Error 405: Not Allowed",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-09T22:16:12+07:00"
+}

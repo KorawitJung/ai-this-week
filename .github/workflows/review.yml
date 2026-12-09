@@ -29,6 +29,8 @@ jobs:
           if [ -z "$files" ]; then git fetch -q --depth=50 origin main && files=$(git diff --name-only origin/main HEAD -- 'content/top5/*.json'); fi
           echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
           python pipeline/check_top5.py $files
+      - name: Check every news clip
+        run: python pipeline/make_clip.py check
       - name: Build and render a preview
         run: |
           python pipeline/build_site.py

@@ -1,0 +1,70 @@
+"""The clip check refuses anything that could mislead a viewer. No network, no rendering."""
+
+from __future__ import annotations
+
+import copy
+import sys
+from pathlib import Path
+
+CODE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(CODE / "pipeline"))
+
+from make_clip import KINDS, problems, split_beats  # noqa: E402
+
+GOOD = {
+    "id": "2026-12-09-1",
+    "story": {"title_th": "Google เปิดตัว Nano Banana 3", "summary_th": "x", "title_en": "x",
+              "url": "https://example.com/a", "source": "Example"},
+    "from": "test",
+    "beats": ["Google เปิดตัว *Nano Banana 3*", "แก้ภาพเป็นเลเยอร์ได้"],
+    "images": [
+        {"kind": "og_image", "file": "img/og-1.png", "credit": "ภาพ: Example",
+         "source_page": "https://example.com/a", **KINDS["og_image"]},
+        {"kind": "gemini", "file": "img/gemini-1.png", "credit": "สร้างด้วย Gemini", **KINDS["gemini"]},
+    ],
+}
+
+
+def setup(tmp_path: Path) -> Path:
+    img = tmp_path / GOOD["id"] / "img"
+    img.mkdir(parents=True)
+    for im in GOOD["images"]:
+        (tmp_path / GOOD["id"] / im["file"]).write_bytes(b"\x89PNG")
+    return tmp_path
+
+
+def test_a_good_clip_passes(tmp_path):
+    assert problems(GOOD, "clip", setup(tmp_path)) == []
+
+
+def test_an_ai_image_cannot_carry_a_softer_label(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][1]["label"] = "ภาพประกอบ"
+    assert any("label must be exactly" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_an_unknown_image_kind_is_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0]["kind"] = "google_search"
+    assert any("kind must be one of" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_a_news_image_needs_its_source_page_and_file(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0]["source_page"] = ""
+    bad["images"][0]["file"] = "img/missing.png"
+    found = problems(bad, "clip", setup(tmp_path))
+    assert any("source_page" in p for p in found) and any("missing" in p for p in found)
+
+
+def test_long_lines_money_and_blocked_topics_are_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["beats"] = ["ก" * 46, "หุ้น AI ร่วง", "ข่าวเลือกตั้ง"]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "the limit is 45" in found and "money" in found and "kept off the site" in found
+
+
+def test_beats_split_at_spaces_within_the_limit():
+    beats = split_beats("Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้")
+    assert beats and all(len(b) <= 45 for b in beats)
+    assert " ".join(beats).split() == "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้".split()

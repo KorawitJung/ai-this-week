@@ -25,6 +25,19 @@ Sunday routine opens a draft PR ── owner reads, edits, merges = approval
 | Sunday 10:00 | Claude routine | Writes the Top 5 for the week that just ended, checks it with `check_top5.py`, and opens a pull request `top5/<sunday>`. The prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md). |
 | Sunday, whenever you like | You | Open the pull request. The **Review a Top 5 draft** check shows the text in its summary and attaches the slides (artifact *preview-site-and-slides*). Edit the file on GitHub if needed, then **Merge**. The site and slides go live within minutes. Not merging means nothing is published. |
 
+### News clips
+
+A 9:16 Thai clip of one story from the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) brief, for Reels and TikTok:
+
+```bash
+python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>
+# edit content/clips/<id>.json: the beats are the on-screen lines, *word* highlights a word
+python pipeline/make_clip.py check
+python pipeline/make_clip.py render      # clips/<id>/clip.mp4 and clips/<id>/sources.json
+```
+
+Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Rendering needs Playwright's Chromium and `ffmpeg`.
+
 ### What keeps it honest
 
 - Every number on the site is counted by code from real headlines. The AI only writes the Top 5 text.
