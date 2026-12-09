@@ -1,0 +1,29 @@
+{
+ "2026-11-29": {
+  "captions": {
+   "en": "caption-en.txt",
+   "th": "caption-th.txt"
+  },
+  "digest": "81b52fc2458e",
+  "slides": {
+   "en": [
+    "en-01.png",
+    "en-02.png",
+    "en-03.png",
+    "en-04.png",
+    "en-05.png",
+    "en-06.png",
+    "en-07.png"
+   ],
+   "th": [
+    "th-01.png",
+    "th-02.png",
+    "th-03.png",
+    "th-04.png",
+    "th-05.png",
+    "th-06.png",
+    "th-07.png"
+   ]
+  }
+ }
+}
