@@ -1,0 +1,6 @@
+site/
+__pycache__/
+.pytest_cache/
+# Rebuilt from the sources on every run, so they are not committed (they are published on the site).
+data/headlines.json
+data/thai-trends.json
