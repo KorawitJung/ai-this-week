@@ -36,7 +36,7 @@ python pipeline/make_clip.py check
 python pipeline/make_clip.py render      # clips/<id>/clip.mp4 and clips/<id>/sources.json
 ```
 
-Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Rendering needs Playwright's Chromium and `ffmpeg`.
+Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Put the key in `.env` at the repository root, which git ignores, or in the environment. Rendering needs Playwright's Chromium and `ffmpeg`.
 
 ### What keeps it honest
 

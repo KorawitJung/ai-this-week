@@ -68,3 +68,17 @@ def test_beats_split_at_spaces_within_the_limit():
     beats = split_beats("Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้")
     assert beats and all(len(b) <= 45 for b in beats)
     assert " ".join(beats).split() == "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้".split()
+
+
+def test_dotenv_fills_only_missing_non_empty_keys(tmp_path, monkeypatch):
+    from make_clip import load_dotenv
+    env = tmp_path / ".env"
+    env.write_text("# GEMINI_API_KEY=commented\nGEMINI_API_KEY=from-file\nEMPTY_ONE=\nALREADY=from-file\n", encoding="utf-8")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("EMPTY_ONE", raising=False)
+    monkeypatch.setenv("ALREADY", "from-shell")
+    load_dotenv(env)
+    import os
+    assert os.environ["GEMINI_API_KEY"] == "from-file"
+    assert "EMPTY_ONE" not in os.environ
+    assert os.environ["ALREADY"] == "from-shell"

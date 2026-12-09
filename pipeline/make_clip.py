@@ -43,6 +43,17 @@ BEAT_MAX = 45
 BEATS = (2, 6)
 SECONDS_PER_BEAT = 3
 FPS = 24
+def load_dotenv(path: Path = ROOT / ".env") -> None:
+    """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        key, sep, value = line.partition("=")
+        key, value = key.strip(), value.strip().strip('"').strip("'")
+        if sep and key and not key.startswith("#") and value:
+            os.environ.setdefault(key, value)
+
+
 BLOCKED_RE = compile_words(BLOCKED_WORDS)
 MONEY_RE = compile_words(MONEY_WORDS)
 
@@ -235,6 +246,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
     a = ap.parse_args(argv)
     if a.command == "draft":
+        load_dotenv()
         print(draft(a.item, a.also))
         return 0
     paths = a.files or sorted(SPECS.glob("*.json"))
