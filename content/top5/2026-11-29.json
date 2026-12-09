@@ -1,0 +1,87 @@
+{
+ "week_start": "2026-11-29",
+ "cover_th": "สัปดาห์ที่เงินไหลเข้า AI แต่ทุกคนเริ่มถามว่า 'แน่ใจนะ?'",
+ "cover_en": "The week money poured into AI, and everyone started asking: are we sure?",
+ "intro_th": "บริษัท AI เข้าตลาดหุ้นครั้งใหญ่ที่สุดในประวัติศาสตร์ ขณะที่ชิป AI ถูกจำกัดไม่ให้มาไทย และ Instagram เริ่มคัดภาพ AI ที่ไม่ติดป้ายออกจากฟีด นี่คือ 5 เรื่องที่ควรรู้แบบไม่ต้องเป็นสายเทค",
+ "intro_en": "An AI company made the biggest stock market debut ever, AI chips got harder to bring into Thailand, and Instagram started pushing unlabeled AI images out of feeds. Here are five things worth knowing, no tech background needed.",
+ "items": [
+  {
+   "title_th": "Anthropic เข้าตลาดหุ้น ใหญ่ที่สุดเท่าที่เคยมี แต่ขอชะลอโมเดลใหม่",
+   "title_en": "Anthropic makes the biggest IPO ever, then slows its next model",
+   "what_th": "Anthropic บริษัทผู้สร้าง Claude เริ่มขายหุ้นให้คนทั่วไปซื้อ (IPO) เป็นครั้งแรก และถูกรายงานว่าใหญ่ที่สุดในประวัติศาสตร์ ช่วงเดียวกันบริษัทประกาศหยุดปล่อยโมเดลรุ่นแรงที่สุดไว้ก่อน และขอให้รัฐออกกฎดูแล AI",
+   "what_en": "Anthropic, the maker of Claude, sold shares to the public for the first time in what was reported as the biggest IPO on record. Around the same time it said it would hold back its most powerful models and asked governments to regulate AI.",
+   "why_th": "แปลว่านักลงทุนยังเชื่อใน AI มาก แต่คนที่สร้างเองก็กังวลว่ามันไปเร็วเกินไป ถ้าบริษัทใหญ่เริ่มชะลอ ของใหม่ที่เราได้ใช้ก็อาจมาช้าลงแต่ปลอดภัยขึ้น",
+   "why_en": "Investors still believe in AI, yet the people building it worry it is moving too fast. If big labs slow down, new features may reach us later but safer.",
+   "term": {
+    "word": "IPO",
+    "th": "การที่บริษัทเปิดขายหุ้นให้คนทั่วไปซื้อได้เป็นครั้งแรก",
+    "en": "When a company first sells its shares to the public."
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hic2xXa1NraldtT19JdGlVTVRGWFZLZjFBWUtqOFpyWHRaUmZxaDYyeUU4dW1hMWppU1VDZE9xamU0QmUxMWFJVWdUX1dVOFU3dzVhcF8wYU9mek5nRG13RFhRb0QtNVp0TllSODlNejVjNkNTdllsejFrM19DVzU4V040RkpfeWRjUUNmZTdyaTZpdndFSzdLMUpNOUYweG5jN2JFVnVidjM0N3U3Ug?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5"
+   ],
+   "money": true
+  },
+  {
+   "title_th": "ชิป AI ของ Nvidia ส่งมาไทยยากขึ้น หลังสหรัฐฯ คุมเข้ม",
+   "title_en": "US limits on Nvidia AI servers now reach Thailand",
+   "what_th": "สหรัฐฯ คุมการส่งออกเซิร์ฟเวอร์ AI ของ Nvidia ไปไทยและอีก 3 ประเทศอาเซียน เพราะกังวลว่าชิปจะถูกส่งต่อไปจีน มีความกังวลว่าผู้ให้บริการในไทยอาจหันไปใช้ของ Huawei แทน",
+   "what_en": "The US tightened exports of Nvidia AI servers to Thailand and three other ASEAN countries over fears the chips end up in China. There is concern that Thai providers may turn to Huawei instead.",
+   "why_th": "ไทยกำลังชวนบริษัทต่างชาติมาสร้างศูนย์ข้อมูล (Data Center) ถ้าชิปเข้ามาไม่ได้ แผนพวกนี้อาจสะดุด และบริการ AI ที่รันในไทยก็อาจช้าหรือแพงขึ้น",
+   "why_en": "Thailand is courting data center investment. If the chips can't come in, those plans may stall, and AI services hosted in Thailand could get slower or pricier.",
+   "term": {
+    "word": "Data Center",
+    "th": "อาคารที่รวมคอมพิวเตอร์จำนวนมาก ใช้รันเว็บและ AI ตลอด 24 ชั่วโมง",
+    "en": "A building full of computers that run websites and AI around the clock."
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRU9BME5mdFF2UkltbnUxMmJqY2JQQmJMV0xPdXJ5NUhGeWZ0RXZGV2EtLUI2TnE4ZUw0ckl1cE1XM3MyWld0TTNlRTlmSmZoX2pQdw?oc=5"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "Instagram ไม่ดันภาพ AI ที่ไม่ติดป้ายขึ้นฟีดอีกต่อไป",
+   "title_en": "Instagram stops recommending unlabeled realistic AI posts",
+   "what_th": "Meta ออกกฎใหม่บน Instagram และ Facebook ภาพหรือคลิป AI ที่ดูเหมือนของจริงต้องบอกว่าสร้างด้วย AI ถ้าไม่บอก ระบบจะไม่แนะนำโพสต์นั้นให้คนที่ไม่ได้ติดตาม",
+   "what_en": "Meta set new rules on Instagram and Facebook: realistic AI images or videos must be labeled as AI. Unlabeled ones won't be recommended to people who don't follow the account.",
+   "why_th": "ใครทำคอนเทนต์ด้วย AI ต้องติดป้ายไม่งั้นยอดวิวหาย ส่วนคนดูจะเจอภาพปลอมน้อยลง แต่ยังควรสงสัยภาพที่ดูดีเกินจริงไว้ก่อน",
+   "why_en": "Creators using AI must label posts or lose reach. Viewers should see fewer fakes, but it still pays to doubt images that look too perfect.",
+   "links": [
+    "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "Google เปิดตัว Gemini 4 Live คุยด้วยเสียงได้เร็วขึ้น 3 เท่า",
+   "title_en": "Google's Gemini 4 Live talks back three times faster",
+   "what_th": "Google เปิดตัว Gemini 4 Live ผู้ช่วย AI ที่คุยด้วยเสียง ตอบเร็วกว่ารุ่นก่อนราว 3 เท่า และมีรุ่นแปลภาษาสด (Live Translate) ที่แปลระหว่างที่อีกฝ่ายกำลังพูด",
+   "what_en": "Google launched Gemini 4 Live, a voice AI assistant it says replies about three times faster than before, plus Live Translate, which translates while the other person is still speaking.",
+   "why_th": "การคุยกับ AI จะลื่นเหมือนคุยกับคนมากขึ้น ใช้ถามทางหรือสั่งอาหารตอนเที่ยวต่างประเทศได้สะดวก ลองได้ในแอป Gemini บนมือถือ",
+   "why_en": "Talking to AI gets closer to talking to a person. Handy for asking directions or ordering food abroad. Try it in the Gemini phone app.",
+   "links": [
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "รายงานชี้รายได้ OpenAI ต่ำกว่าเป้าเกือบ 20% หุ้น AI ร่วงตาม",
+   "title_en": "Report: OpenAI revenue nearly 20% under target, AI stocks slide",
+   "what_th": "มีรายงานว่ารายได้ของ OpenAI ผู้สร้าง ChatGPT ต่ำกว่าเป้าภายในเกือบ 20% หุ้นบริษัทที่เกี่ยวกับ AI ปรับลงทั้งกลุ่ม โดย Oracle ลดลงกว่า 6%",
+   "what_en": "A report said revenue at OpenAI, the maker of ChatGPT, came in nearly 20% under its internal target. AI-related stocks fell across the board, with Oracle down more than 6%.",
+   "why_th": "แม้คนใช้ AI กันเยอะ แต่การทำเงินจาก AI ยังไม่ง่าย ข่าวแบบนี้ทำให้คนถามว่า AI เป็นฟองสบู่หรือเปล่า ซึ่งกระทบเศรษฐกิจไทยที่หวังพึ่งการลงทุน AI ด้วย",
+   "why_en": "Lots of people use AI, but making money from it is still hard. News like this fuels 'AI bubble' talk, which matters for Thailand's hopes of AI investment too.",
+   "term": {
+    "word": "ฟองสบู่ (Bubble)",
+    "th": "ช่วงที่ราคาหรือความคาดหวังพุ่งสูงเกินมูลค่าจริง แล้วอาจแตกลงแรง",
+    "en": "When prices or hopes run far above real value and may suddenly fall."
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRExGc1V3ZjFOaTVraVBzcTBRcFd5czVlSTZyOEd6eUk1RW51VEZwM0N4dGJtUFJ5WjlSVXREZkhsbGF5cTRBNFkzcHM4WmZrMndZbzFvTGxTcXVnOWs1SkY1c2NzczBtQUNPU3ZBSkxfSHF3eEFLeldrV3A5R01SSDh5ajI?oc=5"
+   ],
+   "money": true
+  }
+ ],
+ "written_by": "Claude (first draft, for Kwit's review)",
+ "written_at": "2026-12-09T13:30:00+07:00"
+}

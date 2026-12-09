@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio · AI สัปดาห์นี้</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+  .grid a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+  .grid img { display: block; width: 100%; height: auto; }
+  textarea { width: 100%; min-height: 220px; font: inherit; font-size: 14px; border-radius: 10px; border: 1px solid var(--line); padding: 12px; background: var(--card); color: var(--ink); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+  .wk { margin-top: 40px; }
+</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap masthead__row">
+  <a class="brand" href="./"><span class="brand__mark">AI</span><span class="brand__name">Studio</span></a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1 class="hero__title" style="font-size:clamp(28px,4vw,44px)">รูป carousel และแคปชันสำหรับ IG / TikTok</h1>
+    <p class="hero__intro">สร้างอัตโนมัติจาก Top 5 ที่อนุมัติแล้ว กดรูปเพื่อดาวน์โหลด แล้วคัดลอกแคปชันไปโพสต์ (หน้านี้ไม่ลิงก์จากหน้าหลัก และไม่ให้ Google เก็บ)</p>
+  </section>
+  <div id="weeks"></div>
+</main>
+<script>
+(async () => {
+  const box = document.getElementById("weeks");
+  let idx;
+  try { idx = await (await fetch("carousel/index.json")).json(); }
+  catch { box.textContent = "ยังไม่มี carousel"; return; }
+  for (const week of Object.keys(idx).sort().reverse()) {
+    const sec = document.createElement("section"); sec.className = "wk";
+    const h = document.createElement("h2"); h.textContent = `สัปดาห์ ${week}`; sec.append(h);
+    for (const lang of ["th", "en"]) {
+      const sub = document.createElement("h3"); sub.textContent = lang === "th" ? "ภาษาไทย" : "English"; sub.style.marginTop = "18px"; sec.append(sub);
+      const grid = document.createElement("div"); grid.className = "grid";
+      for (const f of idx[week].slides[lang]) {
+        const a = document.createElement("a"); a.href = `carousel/${week}/${f}`; a.download = `ai-this-week-${week}-${f}`;
+        const img = document.createElement("img"); img.src = a.href; img.alt = f; img.loading = "lazy"; a.append(img); grid.append(a);
+      }
+      sec.append(grid);
+      const ta = document.createElement("textarea"); ta.readOnly = true;
+      ta.value = await (await fetch(`carousel/${week}/${idx[week].captions[lang]}`)).text();
+      const row = document.createElement("div"); row.className = "row";
+      const btn = document.createElement("button"); btn.className = "ghost"; btn.type = "button"; btn.textContent = "คัดลอกแคปชัน";
+      btn.onclick = async () => { await navigator.clipboard.writeText(ta.value); btn.textContent = "คัดลอกแล้ว"; setTimeout(() => btn.textContent = "คัดลอกแคปชัน", 1500); };
+      row.append(btn); sec.append(ta, row);
+    }
+    box.append(sec);
+  }
+})();
+</script>
+</body>
+</html>

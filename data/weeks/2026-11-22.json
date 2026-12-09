@@ -1,0 +1,790 @@
+{
+ "week_start": "2026-11-22",
+ "week_end": "2026-11-28",
+ "complete": true,
+ "computed": "2026-12-09",
+ "days_with_headlines": 7,
+ "total": 848,
+ "total_last": 240,
+ "sources": 342,
+ "by_day": [
+  {
+   "date": "2026-11-22",
+   "total": 87,
+   "counts": {
+    "Business": 5,
+    "Models & Research": 4,
+    "Policy & Society": 4,
+    "Products": 5,
+    "Health & Science": 1,
+    "Chips & Hardware": 5,
+    "Thailand": 46,
+    "General": 17
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "total": 122,
+   "counts": {
+    "Business": 16,
+    "Models & Research": 10,
+    "Policy & Society": 14,
+    "Products": 4,
+    "Health & Science": 6,
+    "Chips & Hardware": 4,
+    "Thailand": 40,
+    "General": 28
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "total": 162,
+   "counts": {
+    "Business": 28,
+    "Models & Research": 18,
+    "Policy & Society": 15,
+    "Products": 15,
+    "Health & Science": 8,
+    "Chips & Hardware": 5,
+    "Thailand": 39,
+    "General": 34
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "total": 136,
+   "counts": {
+    "Business": 17,
+    "Models & Research": 11,
+    "Policy & Society": 19,
+    "Products": 13,
+    "Health & Science": 7,
+    "Chips & Hardware": 9,
+    "Thailand": 37,
+    "General": 23
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "total": 133,
+   "counts": {
+    "Business": 8,
+    "Models & Research": 13,
+    "Policy & Society": 14,
+    "Products": 10,
+    "Health & Science": 11,
+    "Chips & Hardware": 4,
+    "Thailand": 30,
+    "General": 43
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "total": 113,
+   "counts": {
+    "Business": 8,
+    "Models & Research": 8,
+    "Policy & Society": 8,
+    "Products": 8,
+    "Health & Science": 4,
+    "Chips & Hardware": 2,
+    "Thailand": 33,
+    "General": 42
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "total": 95,
+   "counts": {
+    "Business": 5,
+    "Models & Research": 3,
+    "Policy & Society": 8,
+    "Products": 6,
+    "Health & Science": 4,
+    "Chips & Hardware": 1,
+    "Thailand": 41,
+    "General": 27
+   }
+  }
+ ],
+ "by_category": [
+  {
+   "name": "Business",
+   "this": 87,
+   "last": 31
+  },
+  {
+   "name": "Models & Research",
+   "this": 67,
+   "last": 23
+  },
+  {
+   "name": "Policy & Society",
+   "this": 82,
+   "last": 23
+  },
+  {
+   "name": "Products",
+   "this": 61,
+   "last": 18
+  },
+  {
+   "name": "Health & Science",
+   "this": 41,
+   "last": 12
+  },
+  {
+   "name": "Chips & Hardware",
+   "this": 30,
+   "last": 10
+  },
+  {
+   "name": "Thailand",
+   "this": 266,
+   "last": 63
+  },
+  {
+   "name": "General",
+   "this": 214,
+   "last": 60
+  }
+ ],
+ "players": [
+  {
+   "name": "Nvidia",
+   "this": 65,
+   "last": 8,
+   "top": {
+    "date": "2026-11-23",
+    "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
+    "source": "Ars Technica",
+    "category": "Policy & Society",
+    "coverage": 5,
+    "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+    "title_th": "เอ็นวิเดียแต่งตั้ง Jensen Huang กลับเป็น CEO และประธานบอร์ด"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "this": 18,
+   "last": 19,
+   "top": {
+    "date": "2026-11-24",
+    "title": "Anthropic เปิดตัว Claude Ship ให้ AI รีวิว แก้ และ กดอนุมัติโค้ดเอง เฉพาะงานที่นโยบายของทีมอนุญาต งานเสี่ยงยังต้องผ่านคนเซ็นรับรองตามเดิม",
+    "source": "Techsauce",
+    "category": "Thailand",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHVMcVFtLTZGQjRGVEhUU1RMeGZNRVEwMkZVMFFvZUpLcEd6T0pzY29yZkdrbEt6VHc3UDFaRnU5VW4zN0h6VUxhcnJrclh6NzZkQzVHeFB4d3VxZy1qbDlCaFlxeU5tZE9oRXpzczFQcFFrRmR2b19UUGViclhKNE5jSDk?oc=5",
+    "title_th": "Anthropic เปิดตัว Claude Ship ให้ AI รีวิว แก้ และอนุมัติโค้ดได้เอง"
+   }
+  },
+  {
+   "name": "Google",
+   "this": 18,
+   "last": 11,
+   "top": {
+    "date": "2026-11-28",
+    "title": "แก้เกมภัยไซเบอร์ Google ชี้แนวทางใช้ AI ชิงความได้เปรียบแฮกเกอร์",
+    "source": "posttoday",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXdGRBZmFadVhwYnE0ODlVMFo3Y2NJWl9GOVF5bFo1YU9vV0Vmejd0Zk41VHZGZnpXUkVMUV8taGgzT0llS1dMcFM3djRRdG9oVUZz?oc=5"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 14,
+   "last": 1,
+   "top": {
+    "date": "2026-11-27",
+    "title": "Pentagon Hand Caroline Zier Now Leads OpenAI's Limits on Military Artificial Intelligence",
+    "source": "Broadband Breakfast",
+    "category": "General",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHNyTTBaZE5ydGtvODFGS0Jra2F2Rl9lSUlnZVAzTWJfZndkWklTTFJ3UlQ5ckk4dnhyUzBUd3d4Q3JoWDI5M2M5dEs3VzdwLWk4cnBmVjBGby1WVnVoYmpsTnozaXJyWEVjRGEtcFRMSUVKRG1vUWpmNVh0RWNMR2M5RHZJNzd6VnU3TVV6V3oxMV9FZDVZOTNkbUNzSmtENWlPdXJERXpndEM3M1JaUlozNlF4b05faC0xSg?oc=5",
+    "title_th": "Caroline Zier อดีตเจ้าหน้าที่เพนตากอน นำทีมกำหนดขอบเขตการใช้ AI ทางทหารของ OpenAI"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 9,
+   "last": 5,
+   "top": {
+    "date": "2026-11-25",
+    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+    "source": "TechCrunch",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+    "title_th": "Amazon และ Meta เจรจาปลดบล็อก AI เอเจนต์ Muse บนมาร์เก็ตเพลส"
+   }
+  },
+  {
+   "name": "xAI / Grok",
+   "this": 9,
+   "last": 1,
+   "top": {
+    "date": "2026-11-23",
+    "title": "States Sue SpaceX Over Grok Deepfakes",
+    "source": "Wired",
+    "category": "Policy & Society",
+    "coverage": 3,
+    "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 8,
+   "last": 7,
+   "top": {
+    "date": "2026-11-25",
+    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+    "source": "TechCrunch",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+    "title_th": "Amazon และ Meta เจรจาปลดบล็อก AI เอเจนต์ Muse บนมาร์เก็ตเพลส"
+   }
+  },
+  {
+   "name": "Apple",
+   "this": 4,
+   "last": 4,
+   "top": {
+    "date": "2026-11-28",
+    "title": "OpenAI countersues Apple in dispute over trade secret thefts",
+    "source": "Le Monde.fr",
+    "category": "General",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVktsdndiX2Z2ZnJRcVJWQVAtN3RSQzdMc3V5WUJjRUt4WVd2MkNoY2Zid1V3WkE3OVFVcnVqSUNSTGNzLTR6U1dYcnhSeGlOV19MMmh4cTlDQmZDeVdIYjRLdUdLNV90QUJfNUlfcmlvZGMxRDZveGpfQzBHbWFtWmFyeGdfc0QtZ2xWMlZBWllObEVXbEI0aEs0dnJOWkEya2s5aHZLaE5BZmdzMmVmbmJ4NHB6WmJ3ZWx3aGFCemRfVXo4YW9Z?oc=5"
+   }
+  },
+  {
+   "name": "Huawei",
+   "this": 2,
+   "last": 0,
+   "top": {
+    "date": "2026-11-25",
+    "title": "HUAWEI เร่งพัฒนา AI เฉพาะอุตสาหกรรม มุ่งสร้างผลลัพธ์ธุรกิจที่วัดผลได้",
+    "source": "มิติหุ้น",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WdnZVMFpfbnhhYmNqMUhua3lURlV6Y29NQXlVLUQ5azdWSW1rNDdWak04R2ljMWs4ckxVdjJOY0pHMmVsbGRzb0IwMGVIdkxNaFo0akxR?oc=5"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "this": 1,
+   "last": 2,
+   "top": {
+    "date": "2026-11-22",
+    "title": "Microsoft ชูอนาคต AI ใหม่ องค์กรต้องเป็นเจ้าของเทคโนโลยี",
+    "source": "posttoday",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kZFprWm9SQVVFRDFfYmpFZjlhc2xfalVnOEI2TDFQQlBRUkhBX3R2TzE3TzFDRkxfM1g1VkZma1NxNmpPV212THFiWnBfRE5La0dr?oc=5"
+   }
+  }
+ ],
+ "rising_words": [
+  {
+   "word": "generative",
+   "this": 89,
+   "last": 18
+  },
+  {
+   "word": "jensen",
+   "this": 32,
+   "last": 5
+  },
+  {
+   "word": "data",
+   "this": 35,
+   "last": 9
+  },
+  {
+   "word": "huang",
+   "this": 30,
+   "last": 5
+  },
+  {
+   "word": "review",
+   "this": 26,
+   "last": 7
+  },
+  {
+   "word": "ubisoft",
+   "this": 20,
+   "last": 3
+  },
+  {
+   "word": "agents",
+   "this": 16,
+   "last": 2
+  },
+  {
+   "word": "buy",
+   "this": 15,
+   "last": 1
+  },
+  {
+   "word": "human",
+   "this": 15,
+   "last": 1
+  },
+  {
+   "word": "across",
+   "this": 15,
+   "last": 2
+  }
+ ],
+ "top_stories": [
+  {
+   "date": "2026-11-23",
+   "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
+   "source": "Ars Technica",
+   "category": "Policy & Society",
+   "coverage": 5,
+   "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+   "title_th": "เอ็นวิเดียแต่งตั้ง Jensen Huang กลับเป็น CEO และประธานบอร์ด"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Jensen Huang Is Back as Nvidia CEO",
+   "source": "Wired",
+   "category": "Business",
+   "coverage": 5,
+   "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "ตลาดหุ้นเอเชีย ปิดบวกเกือบทั้งภูมิภาค! เกาหลีใต้พุ่งกว่า 6% รับกระแส AI ฟื้น หลัง Jensen Huang กลับ Nvidia ขณะที่ฮ่องกงสวนทาง | การเงินธนาคาร",
+   "source": "LINE TODAY",
+   "category": "Thailand",
+   "coverage": 5,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VbWdYWkdkRUFWMXp0dEtFOW9uQ3Y1WTNySEJKc3NWOVdUeVpDVkRmdHFWTU9JYWh0Z2Y1VXdTU1dTYjJrOEV6QVhDUU0wNmVDd2lpMjdR?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
+   "source": "Wired",
+   "category": "Business",
+   "coverage": 5,
+   "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 4,
+   "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Nvidia reinstates Jensen Huang after Trump speaks ‘directly’ to board",
+   "source": "The Washington Post",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNHaTN2YnhWcEZ0QVVkbkdNamZzRU5VWFRYd0JhaDVpaEpveDRzc2F6X21RS1lqZjIxbVZUaXhsYllvelpqQjdfYWtuYm0yVUV4eEdoT00xNV9aalVLSm9SNFVReTZQVXpqU2Z5WXBwNHo0RDBfY2FuaENWUy16UHNPU1E0eV9pUGN5VlByS0RzM09BS1NVQ3FlbENIMjB6WkcyQ2lOb3BRUldJZHJBdW1Ebm8yZVk?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+   "source": "The Verge",
+   "category": "Business",
+   "coverage": 4,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 4,
+   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "How Jensen Huang ended up as Nvidia CEO again",
+   "source": "The Verge",
+   "category": "Business",
+   "coverage": 4,
+   "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "บ้านปู เน็กซ์ ชู 5-Layer AI Stack เสริมแกร่งโครงสร้างพื้นฐาน Data Center",
+   "source": "ไทยโพสต์",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KSTBub3lYZDJqMVFzaWF0SEpmdzVrYUZMdlBDSkc1OWxnaXNOZHUtQkRYOUlqOWlqRTlMbUtXbzFqTzZsN2tqQUFsR1plaXU3andyaC1pYkswdw?oc=5",
+   "title_th": "บ้านปู เน็กซ์ ชู 5-Layer AI Stack หนุนโครงสร้างพื้นฐาน Data Center"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+   "source": "Ars Technica",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
+   "title_th": "เจนเซน หวงกลับมานั่งเก้าอี้ผู้นำ Nvidia หลังแรงกดดันจากทำเนียบขาวและวงการเทคโนโลยี"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "source": "Ars Technica",
+   "category": "Business",
+   "coverage": 3,
+   "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+   "title_th": "Tidal แบนเพลงที่สร้างด้วย AI ทั้งหมด ลบราว 27 ล้านแทร็ก"
+  }
+ ],
+ "briefed": [
+  {
+   "date": "2026-11-28",
+   "title": "โฆษก ตร.เตือน Gen Z รู้ทันมิจฉาชีพยุค AI-Deepfake เปิด 4 วิธีจับโป๊ะกลลวง ย้ำถูกขู่ห้ามโอน รีบแจ้ง 1441",
+   "source": "ผู้จัดการออนไลน์",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5MHljOWdBOGJndXNlc2lBQjhfTUlDRE9qYWdRVUVESUJ5U3dSZ2k5N1lfWVBHdkhoZXZIZUx2dUdUb2VYSS0xMnRMS2Zzb0QtZGkzTm9FZXpsems4?oc=5",
+   "title_th": "เตือน Gen Z ระวังกลโกง AI Deepfake แนะ 4 วิธีตรวจสอบ"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "ttb ชี้ AI ซัพพลายเชนพยุงเศรษฐกิจไทย หากฟองสบู่แตก หุ้นไทยจ่อดิ่งหนัก ฉุด GDP โตต่ำกว่า 2%",
+   "source": "thestandard.co",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUmtxU1JPb2UxWkpfWGNxcmMtck1wUk9td1JuejFDajVyN2hRZUdkdHdVRWZmWWhVaG02c285YlZIZmNxRjk0aVZWT2dfVm1iRlBOQWota1hOdm1fN0RfZUlLLVdqWjdnWERBeA?oc=5",
+   "title_th": "ttb ชี้ซัพพลายเชน AI พยุงเศรษฐกิจไทย แต่หากฟองสบู่แตกอาจฉุด GDP ต่ำกว่า 2%"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "AI พลิกตลาดแรงงาน 'การ์ทเนอร์' คาดอีก 4 ปี สร้างงาน 10 ล้านตำแหน่ง",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FCQlRVSjRnbTRPcXRxa2ttV2F4VHpZUmlOQ1BQckZpM1p6M1ZrQnVkLUFUZVdBcHZBQjA4ekJHa2NEYVpvVGJPcFIyMUpKek5aLVJvZmtIZw?oc=5",
+   "title_th": "การ์ทเนอร์คาด AI สร้างงาน 10 ล้านตำแหน่งในอีก 4 ปี"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "AI Data Center 1 GW ต้องใช้ SMR กี่เครื่อง? เปิดโจทย์พลังงานยุค AI",
+   "source": "Thansettakij",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFMnB4M2tjNEJ2ZXZULWpBMkhoZ2UzRC00cjhoR3VNT2lKNXpVeFNrLU5TZ2MxNGs3V0JBU2g2VTY1MVV1clhjTmdSdnNvZmJkQUR5XzVORWNWMXg2NEJFcFhBT3AwaG9uWWZZeThMSmwxbEhB?oc=5",
+   "title_th": "AI Data Center ขนาด 1 GW ต้องใช้ SMR กี่เครื่อง"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "AFL-CIO Calls for Worker Protections as Retail AI Shapes Hiring and Scheduling",
+   "source": "Bitcoin Foundation",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWdnVHJ6OVJpSVFORUM3NlFWbDludFA1UG5ua3JwYVh6S01KeHNPa25BeldoWUk1bmxPZ0stc3NZSHp4cGctUndrb2lKS1hQaVhBRDZlWHg5ODJNU2RlV0tsc2pqd1ZYTTAtNTRiQWtiXzRDZ3pSamh2ZkR0WjBSQWNYNjZycGg5M2Q3OGRqYnBpUzA2T2QweHEtbGxtY0MyRXhEM2dFVmN5LXFKUVR3Q01takRqYXUz?oc=5",
+   "title_th": "AFL-CIO เรียกร้องคุ้มครองแรงงานเมื่อ AI กำหนดการจ้างงานและตารางเวรในธุรกิจค้าปลีก"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "กรุงเทพธุรกิจ. . Live ❗️Nvidia ระงับส่งออก ‘เซิร์ฟเวอร์ AI’ สะเทือนหุ้น Data Center ไทย? อัปเดตตลาดหุ้น-ข่าวร้อน ทันทุกกระแสช่วงบ่าย ดำเนินรายการโดย : อาชวินท์ สุกสี กับ ณัฐพล คำถาเครือ ผู้ช่วยกรรมการผู้จัดการ ฝ่ายวิเคราะห์หลักทรัพย์ บริษัทหลักทรัพย์ หยวนต้า (ประเทศไทย) จำกั",
+   "source": "Facebook",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPc1NBTGxOb24xWGdhNXJsdWJFX1Y4M3gxdjU0UzFVNF9vc2hSVVlyNUxrRW9CWUxrNFFWMDFWeGR1OXM5dWxjWnQycjNwQ1dKd3JUWm5Sd3o4QUxBX2hDU3pWSE9CanB2MU5yMWRjM3MtSnVpdGp3NF9KcDVGY1A4V3BRRmZlNDNBSGxZN285d1ROUV9uYnlrLWtBMXgtZlM0UUR0SF9PU1NtUVc1NVl6ZDRGZ3dUcGlhNFpjMWd0U05PbzdERnRhZTlRZjNmOHFWVnYwOUVZWlo4aXA0WHEtTzZvN2dWaTBVMFplNnZ3ajBDRlJqWS1MY18tM1dmR1dPT2hNaFdXNVdDYXVnaUUtamktRzZxQXc4clNGNjFGZ2tEX1ZfcE15bWpRejNfTjl2ZVdvaUdxVktnMGtxamI1YnZLS1dfZDBmemRKY0tsNTRUalFmVWh2cG85dVJkWU5LMS11VzVFTGdkcVA4NVpmMVlkczhZNE1ULUJTNmp4Sjc4UkZtclRIbUo2NFJFa0R5TkJIQXZJSHJXaFZtYU1icE15eGRwZ2dvNjYyc01tck1Pc1lCbFBHNlFYY0h2bmZqaElmdVp6Nk1uYWYzUEdCZU1OaGdLeF9lcmdzeklKSHUzMV9rV1dNVi1IRlhPOG5rSUQ4Z1FKbnZrOWEwLXI5TXVPSzJMSHFnTzFSUmoxTDJGdHY3N1FkX3hrWGFoNDBhU0FGWjhFRFVFWGZHblNqbTBuY0ZTQU9wdzVHYThBVUdmVlpKczdjc2ptTXV3WU8yeTEwckdB?oc=5",
+   "title_th": "Nvidia ระงับส่งออก 'เซิร์ฟเวอร์ AI' จับตาผลต่อหุ้น Data Center ไทย"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Ubisoft developers reportedly have to justify not using generative AI when pitching new games",
+   "source": "TweakTown",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZy1tTmloQWNNS3Btdm5mMmNhdzNlb0Z1VUo3REs1SzVoMFpINTJHeTlpLUVSVVpuSWF3NldQU2YtN2QwUF82eWVMYlJXRHpBS3pGSkhNbFpnb0t3bTE1T3g5S291SlNsZzVaQTg2MmlUR1hJWmIzdUQ4OWZvejd2ZEF1LWpQRVlfUHIwcmtQV3UwNHF2WWppajN0UGRJOXBFbjB3dVNESXdmcWQ3QTE4V05vaGo4LXcxUEdLelUzYS1QVndFbVdvQkpfbENiakdNTjNoTFpjb24wZw?oc=5",
+   "title_th": "Ubisoft ถูกรายงานว่าให้ทีมพัฒนาเกมต้องชี้แจงเหตุผลหากไม่ใช้ generative AI"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Pentagon Hand Caroline Zier Now Leads OpenAI's Limits on Military Artificial Intelligence",
+   "source": "Broadband Breakfast",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHNyTTBaZE5ydGtvODFGS0Jra2F2Rl9lSUlnZVAzTWJfZndkWklTTFJ3UlQ5ckk4dnhyUzBUd3d4Q3JoWDI5M2M5dEs3VzdwLWk4cnBmVjBGby1WVnVoYmpsTnozaXJyWEVjRGEtcFRMSUVKRG1vUWpmNVh0RWNMR2M5RHZJNzd6VnU3TVV6V3oxMV9FZDVZOTNkbUNzSmtENWlPdXJERXpndEM3M1JaUlozNlF4b05faC0xSg?oc=5",
+   "title_th": "Caroline Zier อดีตเจ้าหน้าที่เพนตากอน นำทีมกำหนดขอบเขตการใช้ AI ทางทหารของ OpenAI"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+   "source": "TechCrunch",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "title_th": "Nvidia ระงับส่งเซิร์ฟเวอร์ AI ไปมาเลเซีย สิงคโปร์ ไทย และอินโดนีเซีย"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "New Steam festival demands proof that games were made without generative AI",
+   "source": "Notebookcheck",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTZobThwYV8wR0hHSVZVYXBhQ3FZSDVCa0xHRTR5bVpkNXZNUkdrWTlHdkh0WFV0bHpVY0VnRkpMbldfTmxWSW5HSm5fcjlUa3p3ZFA0TGt4aXoyS3k5VlJGNHE2cXcwSmZGNzJkN3R5aVJfU1daVUF4OFlsWWxhcEZoSDh3dVFvd2U0dGhtZUtUSmw5QVNGbE84djFWWTdfMXQxUVQyeENCbnc3UDRZdjdwbFZCWnU2S09WZA?oc=5",
+   "title_th": "Steam จัดเทศกาลเกมที่ต้องพิสูจน์ว่าไม่ได้ใช้ generative AI"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "CCS เตือน! AI อาจทำให้ธุรกิจฮั้วราคาและหลอกผู้บริโภค",
+   "source": "TheReporterAsia",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BVXpTOGxfQktuVUh1ejlxMkZiZTNIRllmNi14WjV0cFVIQ0lId05yWm1JcE4tZ09FdHdQS21BbExQclppQm5HOVlUd0JSbGFIWGpncjJDS1RGUkJER1BXSlVMNk84WkFQ?oc=5",
+   "title_th": "CCS เตือน AI อาจทำให้ธุรกิจฮั้วราคาและหลอกผู้บริโภค"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+   "title_th": "S&P พิจารณาลดเครดิตเรตติ้ง Nvidia ชี้ความเสี่ยงด้านธรรมาภิบาลและการพึ่งพาผู้นำ"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "title_th": "OpenAI รวม Chat และ Work ใน ChatGPT ผู้ใช้หนักอาจชนลิมิตเร็วขึ้น"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+   "title_th": "Anthropic เข้าตลาดหลักทรัพย์ในวันเดียวกับที่ GTA VI เปิดตัว"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "EU วางแผนลงทุน 5 หมื่นล้านยูโร ใน AI-ควอนตัม หวังลดพึ่งพาต่างชาติ",
+   "source": "thairath.co.th",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Rc1ktRjZOaHd6ZDhHbXJBN0U4djcycS1mZ1VPdVBvWUd0Y2N1cmdPaVNhUjB6Nk5IZ01KRGNzcGhlSVVlcVpnV1pybDRFU1NXVjVyenJWVjVHQ2s?oc=5",
+   "title_th": "EU วางแผนลงทุน 5 หมื่นล้านยูโรใน AI และควอนตัม หวังลดการพึ่งพาต่างชาติ"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+   "title_th": "Dario Amodei ของ Anthropic ปัดข้อกล่าวหาว่าสนับสนุนการยอมให้ AI ควบคุมแทนมนุษย์"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "source": "Ars Technica",
+   "category": "Business",
+   "coverage": 3,
+   "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+   "title_th": "Tidal แบนเพลงที่สร้างด้วย AI ทั้งหมด ลบราว 27 ล้านแทร็ก"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Even the best AI agents struggle with everyday life",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+   "title_th": "เบนช์มาร์กใหม่ชี้ AI เอเจนต์ระดับแนวหน้ายังทำงานในชีวิตประจำวันได้ไม่น่าเชื่อถือ"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "title_th": "Amazon และ Meta เจรจาปลดบล็อก AI เอเจนต์ Muse บนมาร์เก็ตเพลส"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "บ้านปู เน็กซ์ ชู 5-Layer AI Stack เสริมแกร่งโครงสร้างพื้นฐาน Data Center",
+   "source": "ไทยโพสต์",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KSTBub3lYZDJqMVFzaWF0SEpmdzVrYUZMdlBDSkc1OWxnaXNOZHUtQkRYOUlqOWlqRTlMbUtXbzFqTzZsN2tqQUFsR1plaXU3andyaC1pYkswdw?oc=5",
+   "title_th": "บ้านปู เน็กซ์ ชู 5-Layer AI Stack หนุนโครงสร้างพื้นฐาน Data Center"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+   "title_th": "รัฐออริกอนและเวอร์จิเนียฟ้อง SpaceX กรณี Grok สร้างภาพดีปเฟกต์ลามก"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+   "source": "Ars Technica",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
+   "title_th": "เจนเซน หวงกลับมานั่งเก้าอี้ผู้นำ Nvidia หลังแรงกดดันจากทำเนียบขาวและวงการเทคโนโลยี"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Anthropic เปิดตัว Claude Ship ให้ AI รีวิว แก้ และ กดอนุมัติโค้ดเอง เฉพาะงานที่นโยบายของทีมอนุญาต งานเสี่ยงยังต้องผ่านคนเซ็นรับรองตามเดิม",
+   "source": "Techsauce",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHVMcVFtLTZGQjRGVEhUU1RMeGZNRVEwMkZVMFFvZUpLcEd6T0pzY29yZkdrbEt6VHc3UDFaRnU5VW4zN0h6VUxhcnJrclh6NzZkQzVHeFB4d3VxZy1qbDlCaFlxeU5tZE9oRXpzczFQcFFrRmR2b19UUGViclhKNE5jSDk?oc=5",
+   "title_th": "Anthropic เปิดตัว Claude Ship ให้ AI รีวิว แก้ และอนุมัติโค้ดได้เอง"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+   "title_th": "Anthropic เปิดตัว Claude Ship ให้เอเจนต์ AI ตรวจ แก้ และอนุมัติโค้ด"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "เอชเอสบีซี เปิดตัว “HSBCnio” ใช้ AI เชื่อมข้อมูลการเงิน ยกระดับบริหารสภาพคล่องธุรกิจ | Khaosod",
+   "source": "LINE TODAY",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nTHBBbkVrWmZYRk1pd1lfYUd3Y1BCQkszbUhaQlRSMTZ6WmxqZ0lLX1JrNnBrYUtYRmlWSzVQcEFBdGt3d0pVazV3ckM4aTJsRUNMVGVn?oc=5",
+   "title_th": "เอชเอสบีซีเปิดตัว “HSBCnio” ใช้ AI เชื่อมข้อมูลการเงิน บริหารสภาพคล่องธุรกิจ"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "วิเคราะห์แนวโน้มดาวโจนส์ก่อนเปิดตลาด 23/11/69 วิกฤตหุ้น AI ฉุดวอลล์สตรีทร่วงหนัก ดาวโจนส์- S&P500 เข้าสู่ภาวะปรับฐาน",
+   "source": "สยามรัฐ",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iV0ctbjc4Y3Q0SDAxaEYzNnFXZW5QM1cwVzBlQ0oya2Y5cVhDNzVtdkV5eHRGa3laTlpqVi1ia1pNQzNKdTFoWmFWczJwUQ?oc=5",
+   "title_th": "วิกฤตหุ้น AI ฉุดวอลล์สตรีทร่วง ดาวโจนส์-S&P500 เข้าสู่ภาวะปรับฐาน"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "title_th": "หัวหน้านักวิทยาศาสตร์ OpenAI เสนอแนวคิดจำกัดการพัฒนา AI"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Meta rethinks its 2030 climate goal as AI emissions soar",
+   "source": "Scripps News",
+   "category": "Health & Science",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONkd0bTIwYkRKTzR6MkhPMWFuaXNCOTkzZ3NRN3RpZ1NCNDJKVU9jSnFyVUd3RGFOQ0g0R2tzc2VQLThSblREX0szeEZKMGkzaTVQQTNFVlpzVEdtT3FfVUJmdkdMMDF4SnBYMWl1Y3o4b2tnZUNha2gtclo2b01HWEYwUW8wODVwNzBTVnhUdGZOV0g4OEZDTEdSZjFtZldWVEZral9zM3F4RmRQcG45encyN1oySS1SS3AxQncyZEJuMkE?oc=5",
+   "title_th": "Meta ทบทวนเป้าหมายด้านภูมิอากาศปี 2030 หลังการปล่อยคาร์บอนจาก AI พุ่ง"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "LINE ร่วมมือภาครัฐ ขับเคลื่อน SME ไทยด้วยดิจิทัลและ AI ตั้งเป้าเข้าถึง 300,000 ราย มุ่งช่วยธุรกิจรายย่อยลดต้นทุน เพิ่มประสิทธิภาพการดำเนินงาน และพัฒนาทักษะดิจิทัลและ AI",
+   "source": "Positioningmag",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vZFAtcnpPNmZTa2hZRUNrUkFva3pVN01SZlQtZVl6RERJaDlPbUZ4VGpBVWpEZzlGeUhWRFZCT0xkNGdMdnhFUzNsRktMMGxpNjdF?oc=5",
+   "title_th": "LINE จับมือกระทรวงการคลัง หนุน SME ไทยใช้ดิจิทัลและ AI ตั้งเป้า 3 แสนราย"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
+   "source": "Ars Technica",
+   "category": "Policy & Society",
+   "coverage": 5,
+   "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+   "title_th": "เอ็นวิเดียแต่งตั้ง Jensen Huang กลับเป็น CEO และประธานบอร์ด"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Australia to treat AI as key foreign policy challenge",
+   "source": "Reuters",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmdWRGZRVWl0NVIxT2w5WmpBdjJWM1kyanhqd3hNdGRuME9SWTgwQU5ZTHVVaVdOdm5LTGdtanlicWpzREgyTjRmYzUtOEcyNl9CTWpGNTdiUHJIYjRmT1F0RUEtZ1RoNHRHeVAxZVpadGpOYjBmOHctMUhQWDZWT0ZWWHZLeHFfblhYZHVIdkczZjZpYmNCeFlGS3dtbnpVQVpjRg?oc=5",
+   "title_th": "ออสเตรเลียจะถือ AI เป็นประเด็นนโยบายต่างประเทศสำคัญ เตือนความเสี่ยงต่อประชาธิปไตย"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "FSSIA ชี้ “ทรัมป์” คุมชิป AI-ขู่เก็บภาษี Data Center ต่างแดน เสี่ยงกดดันหุ้นไทย",
+   "source": "ข่าวหุ้นธุรกิจออนไลน์",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjNkNMZHE5LThCeGNNcUFocm96NWRnMVVTTHhSZ2FyZFRISjk1YXQ5VnFKd3BDdnFxbHd6cmozTkFIbkxFOFhpY1praw?oc=5",
+   "title_th": "FSSIA ชี้ทรัมป์คุมชิป AI-ขู่เก็บภาษี Data Center ต่างแดน เสี่ยงกดดันหุ้นไทย"
+  }
+ ],
+ "thai_trends": {
+  "days_with_data": 7,
+  "searches": 75,
+  "ai_touched": [],
+  "top": [
+   {
+    "date": "2026-11-23",
+    "term": "ราคาทองคําวันนี้",
+    "traffic": 20000
+   },
+   {
+    "date": "2026-11-25",
+    "term": "บาท",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-11-24",
+    "term": "เงินเดือนข้าราชการ",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-11-22",
+    "term": "ยูเวนตุส พบ เวเนเซีย",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-11-27",
+    "term": "วันหยุดเดือนธันวาคม 2569",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-24",
+    "term": "ราคาน้ำมันวันนี้",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-23",
+    "term": "อาฒยา ฐิติกุล",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-22",
+    "term": "เบิร์นลีย์ พบ แบล็กเบิร์น",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-22",
+    "term": "สิงห์ เชียงราย พบ ลำพูน",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-22",
+    "term": "แบงค็อก ยูไนเต็ด พบ อยุธยา",
+    "traffic": 1000
+   }
+  ]
+ }
+}

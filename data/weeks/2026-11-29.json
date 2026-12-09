@@ -1,0 +1,832 @@
+{
+ "week_start": "2026-11-29",
+ "week_end": "2026-12-05",
+ "complete": true,
+ "computed": "2026-12-09",
+ "days_with_headlines": 7,
+ "total": 859,
+ "total_last": 848,
+ "sources": 372,
+ "by_day": [
+  {
+   "date": "2026-11-29",
+   "total": 89,
+   "counts": {
+    "Business": 5,
+    "Models & Research": 6,
+    "Policy & Society": 18,
+    "Products": 4,
+    "Health & Science": 1,
+    "Chips & Hardware": 2,
+    "Thailand": 32,
+    "General": 21
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "total": 144,
+   "counts": {
+    "Business": 17,
+    "Models & Research": 11,
+    "Policy & Society": 26,
+    "Products": 10,
+    "Health & Science": 3,
+    "Chips & Hardware": 6,
+    "Thailand": 39,
+    "General": 32
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "total": 126,
+   "counts": {
+    "Business": 14,
+    "Models & Research": 18,
+    "Policy & Society": 19,
+    "Products": 8,
+    "Health & Science": 8,
+    "Chips & Hardware": 2,
+    "Thailand": 33,
+    "General": 24
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "total": 87,
+   "counts": {
+    "Business": 7,
+    "Models & Research": 6,
+    "Policy & Society": 8,
+    "Products": 12,
+    "Health & Science": 2,
+    "Chips & Hardware": 2,
+    "Thailand": 35,
+    "General": 15
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "total": 160,
+   "counts": {
+    "Business": 21,
+    "Models & Research": 9,
+    "Policy & Society": 22,
+    "Products": 10,
+    "Health & Science": 3,
+    "Chips & Hardware": 2,
+    "Thailand": 59,
+    "General": 34
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "total": 128,
+   "counts": {
+    "Business": 11,
+    "Models & Research": 4,
+    "Policy & Society": 14,
+    "Products": 11,
+    "Health & Science": 3,
+    "Chips & Hardware": 7,
+    "Thailand": 52,
+    "General": 26
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "total": 125,
+   "counts": {
+    "Business": 13,
+    "Models & Research": 7,
+    "Policy & Society": 19,
+    "Products": 2,
+    "Health & Science": 0,
+    "Chips & Hardware": 8,
+    "Thailand": 51,
+    "General": 25
+   }
+  }
+ ],
+ "by_category": [
+  {
+   "name": "Business",
+   "this": 88,
+   "last": 87
+  },
+  {
+   "name": "Models & Research",
+   "this": 61,
+   "last": 67
+  },
+  {
+   "name": "Policy & Society",
+   "this": 126,
+   "last": 82
+  },
+  {
+   "name": "Products",
+   "this": 57,
+   "last": 61
+  },
+  {
+   "name": "Health & Science",
+   "this": 20,
+   "last": 41
+  },
+  {
+   "name": "Chips & Hardware",
+   "this": 29,
+   "last": 30
+  },
+  {
+   "name": "Thailand",
+   "this": 301,
+   "last": 266
+  },
+  {
+   "name": "General",
+   "this": 177,
+   "last": 214
+  }
+ ],
+ "players": [
+  {
+   "name": "Nvidia",
+   "this": 37,
+   "last": 65,
+   "top": {
+    "date": "2026-12-01",
+    "title": "ฮือฮา! Nvidia เตรียมส่งชิป AI ชั้นสูงกว่า 200,000 เข้า “อิสราเอล” ผุดโปรเจกต์ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์ AI กว่าพันล้านดอลลาร์ให้ “เนทันยาฮู” ใช้ภายในปี 2030",
+    "source": "ผู้จัดการออนไลน์",
+    "category": "Thailand",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZHMxNnlPUlNuVTRxNkdTYm1jb2M0cHFKT19CV3JJMlJmS3VxWGlqcUlxNFdBRnQ0cWxMZDkzSGl4d3FXWkZ2UzM0aVBQV0hRdjhvWURqUGJhc1NnZVE?oc=5",
+    "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์"
+   }
+  },
+  {
+   "name": "Google",
+   "this": 34,
+   "last": 18,
+   "top": {
+    "date": "2026-11-30",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "source": "The Verge",
+    "category": "Products",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "title_th": "Amazon เปิดแอป Docs, Sheets, Slides ที่ใช้ AI ท้าชน Microsoft และ Google"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 32,
+   "last": 14,
+   "top": {
+    "date": "2026-12-03",
+    "title": "OpenAI ขยาย ‘dot’ สู่ ChatGPT Plus ให้ AI ช่วยติดตามงานได้แม้ปิดแชต",
+    "source": "thestandard.co",
+    "category": "Thailand",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
+    "title_th": "OpenAI ขยาย ‘dot’ ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "this": 26,
+   "last": 18,
+   "top": {
+    "date": "2026-12-05",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "source": "OpenAI",
+    "category": "General",
+    "coverage": 2,
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 15,
+   "last": 8,
+   "top": {
+    "date": "2026-12-03",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "source": "The Verge",
+    "category": "Policy & Society",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "title_th": "Amazon แบนของเล่น AI หลังพบสอนเด็กเรื่องมีดและเรื่องทางเพศ"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "this": 10,
+   "last": 1,
+   "top": {
+    "date": "2026-11-30",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "source": "The Verge",
+    "category": "Products",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "title_th": "Amazon เปิดแอป Docs, Sheets, Slides ที่ใช้ AI ท้าชน Microsoft และ Google"
+   }
+  },
+  {
+   "name": "Apple",
+   "this": 8,
+   "last": 4,
+   "top": {
+    "date": "2026-11-30",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "source": "The Verge",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "title_th": "Apple ทำข้อตกลงกับสำนักข่าว เพื่อให้ Siri AI ตอบได้แม่นยำขึ้น"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 5,
+   "last": 9,
+   "top": {
+    "date": "2026-12-02",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "source": "The Verge",
+    "category": "Products",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "title_th": "Instagram ห้ามแนะนำคอนเทนต์ AI สมจริงที่ไม่ติดป้าย"
+   }
+  },
+  {
+   "name": "Samsung",
+   "this": 3,
+   "last": 0,
+   "top": {
+    "date": "2026-12-01",
+    "title": "ซัมซุงเปิด 5 คอร์สเรียน AI ฟรี ผ่าน Samsung Innovation Campus",
+    "source": "ผู้จัดการออนไลน์",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcF9RYm9vcjhQdndZQTMzYkRuYUdneTFVQzViai0yd3pheXdId28tTzZJbDlFZmtpN3dpVG5sS01HSl9CM0FBYUNhbEUtZkRHb3RfVTJLX0QwZzN0ME5Ibg?oc=5"
+   }
+  },
+  {
+   "name": "Huawei",
+   "this": 2,
+   "last": 2,
+   "top": {
+    "date": "2026-11-30",
+    "title": "สหรัฐฯ สกัดชิป AI ไปจีน แต่กลับเปิดทางให้ Huawei บุกตลาดไทย? จับตาวอชิงตันคุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นผลักผู้ประกอบการหันหา Huawei เดิมพันสงครามเทคโนโลยีครั้งนี้ อเมริกากำลังเดินหมากพลาดหรือไม่?",
+    "source": "thestatestimes",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRU9BME5mdFF2UkltbnUxMmJqY2JQQmJMV0xPdXJ5NUhGeWZ0RXZGV2EtLUI2TnE4ZUw0ckl1cE1XM3MyWld0TTNlRTlmSmZoX2pQdw?oc=5",
+    "title_th": "สหรัฐฯ คุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นเปิดทางให้ Huawei รุกตลาดไทย"
+   }
+  }
+ ],
+ "rising_words": [
+  {
+   "word": "trump",
+   "this": 22,
+   "last": 8
+  },
+  {
+   "word": "encryption",
+   "this": 14,
+   "last": 1
+  },
+  {
+   "word": "startup",
+   "this": 9,
+   "last": 0
+  },
+  {
+   "word": "fox",
+   "this": 8,
+   "last": 0
+  },
+  {
+   "word": "chip",
+   "this": 9,
+   "last": 2
+  },
+  {
+   "word": "fears",
+   "this": 8,
+   "last": 1
+  },
+  {
+   "word": "firms",
+   "this": 7,
+   "last": 1
+  },
+  {
+   "word": "help",
+   "this": 7,
+   "last": 1
+  },
+  {
+   "word": "schools",
+   "this": 8,
+   "last": 2
+  },
+  {
+   "word": "tools",
+   "this": 9,
+   "last": 3
+  }
+ ],
+ "top_stories": [
+  {
+   "date": "2026-11-29",
+   "title": "Trump Criticizes Shannon Bream Over Artificial Intelligence Term",
+   "source": "cwibc.co.id",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vQnVZdnRpNW04Rkw5RHk4Wk14MnFlWVpJMXpXQzhZQlB1RlJXazdyNkd1TEEwYzZEeHZpaktwLXdZMURlaEwxUk1XMlVlQzFfQVozVlZnMEFtY2tvRUM4LWx6OXRLc2hfU0VmS3Z4dXpRRkNT?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions",
+   "source": "TV Insider",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnJ0WFg1eXdfajRaSUJQV2NnOHVHb0lGbTd0MjRZRFBycDhxOHd6aGh4WnoxWGFZWHhFSXN4YVdXVkFDemRzT3ZDQVZpVmdQY2t4d0EzeXlfdno0bkJ4SG9Ta0RDaHNSQ0pWT2lDcS11OG5rSThaN1VsNTh6QmYzRXZFblpCa3hxTXhTdEVFVmNoazE1N0pSWkVB?oc=5",
+   "title_th": "ทรัมป์โจมตีผู้ประกาศ Fox News ที่ใช้คำว่า “ปัญญาประดิษฐ์”"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "ฮือฮา! Nvidia เตรียมส่งชิป AI ชั้นสูงกว่า 200,000 เข้า “อิสราเอล” ผุดโปรเจกต์ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์ AI กว่าพันล้านดอลลาร์ให้ “เนทันยาฮู” ใช้ภายในปี 2030",
+   "source": "ผู้จัดการออนไลน์",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZHMxNnlPUlNuVTRxNkdTYm1jb2M0cHFKT19CV3JJMlJmS3VxWGlqcUlxNFdBRnQ0cWxMZDkzSGl4d3FXWkZ2UzM0aVBQV0hRdjhvWURqUGJhc1NnZVE?oc=5",
+   "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "OpenAI ขยาย ‘dot’ สู่ ChatGPT Plus ให้ AI ช่วยติดตามงานได้แม้ปิดแชต",
+   "source": "thestandard.co",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
+   "title_th": "OpenAI ขยาย ‘dot’ ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Why is Trump attacking Shannon Bream? She said 'artificial intelligence' instead of 'super intelligence'",
+   "source": "Nacionale",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXgxakgyZk55Z0w2U0JqdTlEdVA4dmhQZjctNzBNRWRMdlhDa2F2cmtZVTAwaGxmb2FRY3BmX0tFQUFOVXJWU05vWFYyeV9GYlpnU0oza05PSlRrdUVZVVdEUGtxM3d6NzJ1NTZQTEhGNVdibTVnd000SnhPRkVqT045UUtQZUY2ZmNsN3RXaGpsVXlzcTRhVlAtdzFNMDBVRnh6ZkR5Q2FxS0VkMnZ3SlN3ZGdrc0dK?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’",
+   "source": "IMDb",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGR00xLVdfbGNQSG1xb3cyMkozNDdIRWM4ZHdmalIxU0FHS3F5N3I2bXZXSDJMY1RXZFdheEZsUXoxQnVPVHJlWjRjTWh2RV9LblRnZ21XUUNoN3J5TmJaVHBEa2NiZw?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "รู้จัก Slopaganda คำแห่งปี 2026 จาก Oxford เทรนด์คอนเทนต์ AI ปั่นกระแสยุคใหม่",
+   "source": "Techsauce",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zYWhZZ2h0LWRnRndPN3F6b0ZhNmZYbkQ2WHJhUE5UOF9BWmFxcGt6bTZTVGFVdVkxcENjWFFZNmU0eXFVWHN6Yl83Ri1UaF9YQmZWcl9VY09TcVJaUXV0QUV6QzdBRF9sNG15VHU2YklwU0k?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Slopaganda ถูกยกให้เป็นคำศัพท์แห่งปี 2026 จาก Oxford",
+   "source": "Thai PBS",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uR0V3V1gySmZTUll6RWFvSzNGcjI3LUl0OXpFZWgzNEFpOHM0OGtTV3dQR3lrcFRCNGhUV1NacC1LVDRhRGZrYWFQTjZxc2F2T0lIb0RwZGp6LTV6U3Nz?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Nvidia เตรียมส่ง ‘ชิป AI ล้ำยุค’ กว่า 200,000 ตัวให้ ‘อิสราเอล’ ผนึก 4 พันธมิตรสร้างโรงงาน AI ไม่หวั่นแรงต้านปมสงครามกาซา . “Nvidia” ประกาศแผนขยายโครงสร้างพื้นฐาน AI ครั้งใหญ่ใน “อิสราเอล” โดยร่วมมือกับพันธมิตร 4 ราย ได้แก่ Crusoe, Highrise AI, Nebius และ SDS AI เพื่อติดตั้งชิปประมวลผลกราฟิก (GPU)…",
+   "source": "Facebook",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxNVXpTR0xLbzlFUUQ0UGRUd2VGSmgwakl0bWNzSEhjSWNPWngtOWpTWHJBVnA0czhmSTVOLXZfZ25aQjU3MjVyNk03Qzg4T09nZTBYWm44Sk4wZWdzODhOc3FHTTUtaC1yT3I2aExfTU50bE91NTdnRUJlNVd6U0o3RnRORzR5bFhtdzk5Q3VCT0hORVQ3bFJVUUtQNnhEVHdYdndUNFJLSXEtSW9hb1VYWXh0U21ZblpTdUJQblRYc3lNUDBqR3M3MEhBbS12OWJMYXU4U2puNVIzcXRVQ1FubzZMT1gxd0NtWUYyaXVXZmNkbkRqQ2hMdTVUb3JNaUFZOExRQldER0JTRGhLZElUWVpsTjBnODBuR0hIU0pEejhSUHRjYzN1T3dxZUsyMlQ1cVB1bHBKcHFzZWZUZE03YjFBbHFZWjBXU1I4YXI4eTN4NXA3SUZUbUk4LXY5ZkM1dFVTT01nRXphZUYxVzlGdzhlMkNGV1l0MTZzWXhZLXVaM0l3aFREZW9zb3cteFRZZ2pYRTNzd3lJSjc2SVVMWEhaS05YRHhRdmpRSDA1eWNaS1ZIM1ZxZTZPaEtsQ0dWSGlxS1N0SkM1YWdYZVFRcXliaWswNzJMZGFrcG53MnJmRGY3NlNKOTl0SlBuT0xDbG5zVWp0eVE1Y1lvWmNsM1lVYi1ud1BzSWJBd0lCdXlCem5ERUtnaE55cGpkWU5pTG1YbGZkREtsY1pqd2RKZDlkQ1hpSWRaeHhzTEdaUm9tdVZXdkZkWjFzTlVuVVdhLVpsM0o4dVVFOGtyQ2NDeV8wWTlkNVEtUXJua3ZnbnM1S2cyMUJGbGp3ZGYyVGJJcDlmbGJtSUNrcWZlQ0FmMlIzQVVKSXl2THJwMnhkTzdXTHMxbTNKVERmeGUwczFjcDhLS2sxMHZ2VGM5d0stcmxxLTVlMmd6US1NblBCVnlEZnYybVJ3S05TbnZLWnRQRkZWcHlodGtmcHdoTE15MDlndVNiRnBoTFo5d1hwSmgxZmlOYnNWNnZpNHF4VTJUZXdPc1J6YTZTdmVT?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Nvidia เตรียมส่ง ‘ชิป AI ล้ำยุค’ กว่า 200,000 ตัวให้ ‘อิสราเอล’",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Da18zajFRQmxNUkJwSW54OENLMTFIdWhoaTg3eGVtbkNTSWw0dUxKc0dTQUpUNjJtT0FJTjNfTGd4VFc4QzlmNzBfN3ZhWjRmTTVKSmlxVjU1UTFTZkVDa010S2M?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "'Slopaganda' คว้าศัพท์แห่งปี 2026 จาก Oxford สะท้อนยุค AI ปั่นข่าวลวง",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJbUhHdXlKMVJEZHIwbmJPUHZzSlNJb19KckdSU0wycnJoM0J5eFlhaE4tODNhTThoOU40RG1tdEFvMm9XQ3EyWjVVQzZBUHFjdjliSm9IWQ?oc=5"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "OpenAI ขยายบริการ 'dot' ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wOGZGNFlINk9wenhOdlhSN1d6XzRPN0U3LUVwNnhSQWZTYVRjWVpPaXZERzhvZmxGRGVsN3B2NDZkRnhNZlVQWnFJZ2U2R1EzNFRwMl95Uy0wdw?oc=5"
+  }
+ ],
+ "briefed": [
+  {
+   "date": "2026-12-05",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "source": "TechCrunch",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "title_th": "TSMC เพิ่มเงินลงทุนอีก 100,000 ล้านดอลลาร์ในโรงงานผลิตชิปที่แอริโซนา"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "source": "Ars Technica",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "title_th": "สตาร์ทอัพหุ่นยนต์ทหาร Foundation ปั่นป่วนหลังไล่ผู้ร่วมก่อตั้งออกและจ่ายเงินเดือนล่าช้า"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI รายได้ต่ำกว่าเป้าภายในเกือบ 20% กดหุ้น AI ทั้งกลุ่ม จน Oracle ดิ่งกว่า 6%",
+   "source": "Siam Blockchain",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRExGc1V3ZjFOaTVraVBzcTBRcFd5czVlSTZyOEd6eUk1RW51VEZwM0N4dGJtUFJ5WjlSVXREZkhsbGF5cTRBNFkzcHM4WmZrMndZbzFvTGxTcXVnOWs1SkY1c2NzczBtQUNPU3ZBSkxfSHF3eEFLeldrV3A5R01SSDh5ajI?oc=5",
+   "title_th": "รายงานระบุรายได้ OpenAI ต่ำกว่าเป้าเกือบ 20% กดดันหุ้น AI ทั้งกลุ่ม"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "title_th": "OpenAI ถูกระบุว่าจำกัดการทำงานของผู้ประเมินอิสระ ตามคำกล่าวของผู้บริหาร Apollo Research"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Jensen Huang does not recall",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "title_th": "เจนเซน หวง ซีอีโอ Nvidia ตอบ \"จำไม่ได้\" 138 ครั้งในการให้ปากคำปิดลับต่อสภาคองเกรส"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Few clients report cost savings from law firms' AI use",
+   "source": "Reuters",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+   "title_th": "ลูกค้าส่วนน้อยเห็นการประหยัดต้นทุนจากการใช้ AI ของสำนักงานกฎหมาย"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "\"Gods Don't Give Gifts\" is the first AI film to hit theaters",
+   "source": "vijesti.me",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRi1HTkJTbUVFUXFnY0xGY3h3VWwyaFd6Q0E5Y3ZySFdJTGx3NFVmQkoyS2VFcUhMbXFrcVZBenZSWmhrTDFxamdkNDFkWEViWjViX0RoUTZOanVRdXNvV2NCc09jZTJSSzFNZzhISkhlYll1M0E2STJHOW1GdzJCMjJLSGhUQ2wxY0ZPX0pDODZ0dWtBVlByMU1iMVhtcm1ROFRKbXYxajFvenhlQUhPWtIBpAFBVV95cUxQMU55UFNRb1pXUUtlbmpSektSRnE2b3l0dk13eGFNQU16MlRtUml2Y2h4T2M1ODVUc1dYWkQxMHFfaU5DMENDYmdJSTl5OVlSb1JMalpndjBJZTU3T19HU1RheDRHWlRtRlVNWGlCTXk4aFRGOFVUbDczNEd1RFNvSVRNQjB6aDRzcEVrdm9WSkpDMnNLN0N1eEVabzJveFhpQTlNTg?oc=5",
+   "title_th": "\"Gods Don't Give Gifts\" ภาพยนตร์ที่ทำด้วย AI เจนเนอเรทีฟเรื่องแรกเข้าฉายในโรง"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "source": "TechCrunch",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "title_th": "CEO Nvidia ชี้ ‘ช่องรั่ว’ ในห่วงโซ่อุปทานคือสาเหตุชิปถูกลักลอบ"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+   "source": "Reuters",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+   "title_th": "Cognition ระดมทุน 3 พันล้านดอลลาร์ ประเมินมูลค่า 7.8 หมื่นล้านดอลลาร์"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "OpenAI ขยาย ‘dot’ สู่ ChatGPT Plus ให้ AI ช่วยติดตามงานได้แม้ปิดแชต",
+   "source": "thestandard.co",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
+   "title_th": "OpenAI ขยาย ‘dot’ ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "source": "Wired",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "title_th": "ร้องเรียน UN ปมการปล่อยมลพิษของ OpenAI ละเมิดสิทธิมนุษยชน"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "source": "The Verge",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "title_th": "Google เปิดตัว Gemini 4 Live โมเดลเสียงที่ตอบเร็วขึ้น"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+   "source": "Reuters",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+   "title_th": "Jeff Dean อดีตหัวหน้านักวิทยาศาสตร์ Google ระดมทุนซีดสตาร์ตอัป AI 1.2 พันล้านดอลลาร์"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "title_th": "Bernie Sanders ประกาศ AI เป็น “ภาวะฉุกเฉินระดับชาติ”"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "title_th": "Amazon แบนของเล่น AI หลังพบสอนเด็กเรื่องมีดและเรื่องทางเพศ"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "title_th": "Instagram ห้ามแนะนำคอนเทนต์ AI สมจริงที่ไม่ติดป้าย"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Amazon เปิดตัวโมเดล AI ใหม่ “Ergo” ชูจุดเด่น Open-weight หนุนลดพึ่งพา AI จีน",
+   "source": "efin.finance",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY0d5SlZ4eldwdW14TVBlSjcxendteWVmRG04VG5CaUZaTTBBbExEX3VFN2JpRmhFdG9SOHg4NF9FSkF6SW1yX3dfa01zYTBSS1ZLckRtSHAtaEE2TTVNQ0NR?oc=5",
+   "title_th": "Amazon เปิดตัวโมเดล AI แบบ open-weight ชื่อ “Ergo”"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "ฮือฮา! Nvidia เตรียมส่งชิป AI ชั้นสูงกว่า 200,000 เข้า “อิสราเอล” ผุดโปรเจกต์ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์ AI กว่าพันล้านดอลลาร์ให้ “เนทันยาฮู” ใช้ภายในปี 2030",
+   "source": "ผู้จัดการออนไลน์",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZHMxNnlPUlNuVTRxNkdTYm1jb2M0cHFKT19CV3JJMlJmS3VxWGlqcUlxNFdBRnQ0cWxMZDkzSGl4d3FXWkZ2UzM0aVBQV0hRdjhvWURqUGJhc1NnZVE?oc=5",
+   "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "title_th": "OpenAI สนับสนุนข้อเสนอของ Anthropic ให้ชะลอการพัฒนา AI แต่ไม่ให้รายละเอียด"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Generative AI Mobile Traffic Rises Fivefold In 18 Months, Ericsson Says",
+   "source": "Dataconomy",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUU0QWQyeEhBdTk2b2lSN01IcGQya1lkNzdYWkdQSjdyX1ZJWWJzc2hNWUlDWGZiVUM3bWZnWDFuUEZVT3d0UWV2bXJ1VzYwVWw2bE9RVzFNR2gzd1lpNFBUQ3lNMnJFMUF3akY2R0s0UVZBSHh6STdRNVJHLU41bTFWcTl1cUlsNGZpTVB3V19Sc1ZOT1E?oc=5",
+   "title_th": "Ericsson: ทราฟฟิกมือถือจาก Generative AI เพิ่มขึ้นห้าเท่าใน 18 เดือน"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+   "source": "Computerworld",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
+   "title_th": "Anthropic ระงับการเปิดตัวโมเดลระดับแนวหน้า และเรียกร้องให้มีกฎควบคุม AI"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+   "source": "WBAY",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hic2xXa1NraldtT19JdGlVTVRGWFZLZjFBWUtqOFpyWHRaUmZxaDYyeUU4dW1hMWppU1VDZE9xamU0QmUxMWFJVWdUX1dVOFU3dzVhcF8wYU9mek5nRG13RFhRb0QtNVp0TllSODlNejVjNkNTdllsejFrM19DVzU4V040RkpfeWRjUUNmZTdyaTZpdndFSzdLMUpNOUYweG5jN2JFVnVidjM0N3U3Ug?oc=5",
+   "title_th": "Anthropic เริ่มซื้อขายในตลาด หลังเป็น IPO ใหญ่ที่สุดเท่าที่เคยมีมา"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "title_th": "AWS ให้ใช้ Claude ของ Anthropic บนระบบในองค์กรเป็นครั้งแรก"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "‘TDRI’ เตือนความเสี่ยงฟองสบู่ AI ฉุด ‘ลงทุน-ส่งออก’ แนะรัฐเตรียมแผนรับมือ",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYaFdHS1VpRTl3cG1hdkNUaFZPYnpSZlBYQ0xlaFVsRWpNbFBuRkduMFUtWHFhd25DT08zZVM5WUUtS1VPa3lnWTMwdlRaMzFUUkFqdllyM25tLWdG?oc=5",
+   "title_th": "TDRI เตือนความเสี่ยงฟองสบู่ AI กระทบการลงทุนและการส่งออกของไทย"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "สหรัฐฯ สกัดชิป AI ไปจีน แต่กลับเปิดทางให้ Huawei บุกตลาดไทย? จับตาวอชิงตันคุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นผลักผู้ประกอบการหันหา Huawei เดิมพันสงครามเทคโนโลยีครั้งนี้ อเมริกากำลังเดินหมากพลาดหรือไม่?",
+   "source": "thestatestimes",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRU9BME5mdFF2UkltbnUxMmJqY2JQQmJMV0xPdXJ5NUhGeWZ0RXZGV2EtLUI2TnE4ZUw0ckl1cE1XM3MyWld0TTNlRTlmSmZoX2pQdw?oc=5",
+   "title_th": "สหรัฐฯ คุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นเปิดทางให้ Huawei รุกตลาดไทย"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "source": "The Verge",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "title_th": "Jensen Huang ประกาศเข้มงวดการควบคุมส่งออกชิป AI ของ Nvidia"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "title_th": "Nuvacore สตาร์ตอัป CPU รุ่นใหม่ มูลค่ากิจการแตะ 2.2 พันล้านดอลลาร์"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "title_th": "Jensen Huang มีกำหนดให้ถ้อยคำต่อสภาคองเกรสสัปดาห์นี้"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions",
+   "source": "TV Insider",
+   "category": "Policy & Society",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnJ0WFg1eXdfajRaSUJQV2NnOHVHb0lGbTd0MjRZRFBycDhxOHd6aGh4WnoxWGFZWHhFSXN4YVdXVkFDemRzT3ZDQVZpVmdQY2t4d0EzeXlfdno0bkJ4SG9Ta0RDaHNSQ0pWT2lDcS11OG5rSThaN1VsNTh6QmYzRXZFblpCa3hxTXhTdEVFVmNoazE1N0pSWkVB?oc=5",
+   "title_th": "ทรัมป์โจมตีผู้ประกาศ Fox News ที่ใช้คำว่า “ปัญญาประดิษฐ์”"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "source": "The Verge",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "title_th": "Apple ทำข้อตกลงกับสำนักข่าว เพื่อให้ Siri AI ตอบได้แม่นยำขึ้น"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "title_th": "Amazon เปิดแอป Docs, Sheets, Slides ที่ใช้ AI ท้าชน Microsoft และ Google"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Take-Two CEO says generative AI had zero part in building GTA VI",
+   "source": "Crypto Briefing",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
+   "title_th": "ซีอีโอ Take-Two ระบุ GTA VI ไม่ได้ใช้ generative AI ในการพัฒนา"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "title_th": "OpenAI ฟ้องกลับ Apple ข้อหากดดันผู้ขายอย่างไม่ชอบด้วยกฎหมาย"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "title_th": "Anthropic ปฏิเสธข้อกล่าวหาว่า Claude ถูกฝึกให้บ่อนทำลายงาน"
+  }
+ ],
+ "thai_trends": {
+  "days_with_data": 6,
+  "searches": 65,
+  "ai_touched": [
+   {
+    "date": "2026-12-04",
+    "term": "alice huang",
+    "traffic": 500,
+    "news_title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+    "news_url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+    "ai_words": [
+     "jensen huang",
+     "nvidia"
+    ]
+   },
+   {
+    "date": "2026-12-05",
+    "term": "bitcoin price usd",
+    "traffic": 200,
+    "news_title": "Bitcoin hits two-year low over AI encryption fears",
+    "news_url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+    "ai_words": [
+     "ai"
+    ]
+   }
+  ],
+  "top": [
+   {
+    "date": "2026-12-04",
+    "term": "weather",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-11-30",
+    "term": "ชุดไทย",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-04",
+    "term": "tottenham vs fulham f.c. standings",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-11-30",
+    "term": "บอล7สี",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-11-30",
+    "term": "weather tomorrow",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-05",
+    "term": "เพลิงพระนาง netflix นักแสดง",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-05",
+    "term": "จุ๊ น กิตติคุณ",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-01",
+    "term": "ศรีริต้าเจนเซ่นณรงค์เดช",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-11-30",
+    "term": "ธาวิน เยาวพลกุล",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-05",
+    "term": "วันพ่อแห่งชาติ 2569",
+    "traffic": 500
+   }
+  ]
+ }
+}
