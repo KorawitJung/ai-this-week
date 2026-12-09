@@ -25,6 +25,15 @@
    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
    "label": "ภาพจากแหล่งข่าว",
    "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
+  },
+  {
+   "kind": "gemini",
+   "file": "img/gemini-1.webp",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Flat abstract illustration of semi-transparent image layers stacked like playing cards, vertical 9:16, bright colours on a cream background, no people, no text, no logos",
+   "made_in": "Gemini app, added by hand",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event."
   }
  ]
 }
