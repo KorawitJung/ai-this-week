@@ -3,10 +3,10 @@
  "week_end": "2026-12-12",
  "complete": false,
  "computed": "2026-12-10",
- "days_with_headlines": 4,
- "total": 504,
+ "days_with_headlines": 5,
+ "total": 582,
  "total_last": 859,
- "sources": 266,
+ "sources": 293,
  "by_day": [
   {
    "date": "2026-12-06",
@@ -52,30 +52,30 @@
   },
   {
    "date": "2026-12-09",
-   "total": 143,
+   "total": 176,
    "counts": {
-    "Business": 10,
-    "Models & Research": 15,
-    "Policy & Society": 18,
-    "Products": 9,
-    "Health & Science": 1,
-    "Chips & Hardware": 7,
-    "Thailand": 49,
-    "General": 34
+    "Business": 11,
+    "Models & Research": 20,
+    "Policy & Society": 22,
+    "Products": 14,
+    "Health & Science": 2,
+    "Chips & Hardware": 10,
+    "Thailand": 57,
+    "General": 40
    }
   },
   {
    "date": "2026-12-10",
-   "total": 0,
+   "total": 45,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 6,
+    "Models & Research": 5,
+    "Policy & Society": 9,
+    "Products": 7,
+    "Health & Science": 1,
+    "Chips & Hardware": 3,
+    "Thailand": 5,
+    "General": 9
    }
   },
   {
@@ -110,76 +110,49 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 41,
+   "this": 48,
    "last": 88
   },
   {
    "name": "Models & Research",
-   "this": 38,
+   "this": 48,
    "last": 61
   },
   {
    "name": "Policy & Society",
-   "this": 63,
+   "this": 76,
    "last": 126
   },
   {
    "name": "Products",
-   "this": 31,
+   "this": 43,
    "last": 57
   },
   {
    "name": "Health & Science",
-   "this": 6,
+   "this": 8,
    "last": 20
   },
   {
    "name": "Chips & Hardware",
-   "this": 15,
+   "this": 21,
    "last": 29
   },
   {
    "name": "Thailand",
-   "this": 185,
+   "this": 198,
    "last": 301
   },
   {
    "name": "General",
-   "this": 125,
+   "this": 140,
    "last": 177
   }
  ],
  "players": [
   {
-   "name": "Nvidia",
-   "this": 19,
-   "last": 37,
-   "top": {
-    "date": "2026-12-08",
-    "title": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน",
-    "source": "ข่าวหุ้นธุรกิจออนไลน์",
-    "category": "Thailand",
-    "coverage": 2,
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5",
-    "title_th": "ดีอีจับมือ Google–NVIDIA ดัน TH-AI Passport ให้คนไทยใช้ AI ฟรี สมัครแล้ว 2.28 ล้านคน"
-   }
-  },
-  {
-   "name": "OpenAI",
-   "this": 19,
-   "last": 32,
-   "top": {
-    "date": "2026-12-06",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "source": "The Verge",
-    "category": "Business",
-    "coverage": 3,
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-   }
-  },
-  {
    "name": "Google",
-   "this": 17,
+   "this": 25,
    "last": 34,
    "top": {
     "date": "2026-12-09",
@@ -192,8 +165,35 @@
    }
   },
   {
+   "name": "OpenAI",
+   "this": 24,
+   "last": 32,
+   "top": {
+    "date": "2026-12-06",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "source": "The Verge",
+    "category": "Business",
+    "coverage": 3,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "this": 23,
+   "last": 37,
+   "top": {
+    "date": "2026-12-08",
+    "title": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน",
+    "source": "ข่าวหุ้นธุรกิจออนไลน์",
+    "category": "Thailand",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5",
+    "title_th": "ดีอีจับมือ Google–NVIDIA ดัน TH-AI Passport ให้คนไทยใช้ AI ฟรี สมัครแล้ว 2.28 ล้านคน"
+   }
+  },
+  {
    "name": "Anthropic",
-   "this": 16,
+   "this": 18,
    "last": 26,
    "top": {
     "date": "2026-12-06",
@@ -220,16 +220,15 @@
   },
   {
    "name": "Amazon",
-   "this": 10,
+   "this": 12,
    "last": 15,
    "top": {
-    "date": "2026-12-09",
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "date": "2026-12-10",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
     "source": "TechCrunch",
-    "category": "Policy & Society",
+    "category": "Business",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว"
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
    }
   },
   {
@@ -247,21 +246,8 @@
    }
   },
   {
-   "name": "Meta",
-   "this": 3,
-   "last": 5,
-   "top": {
-    "date": "2026-12-09",
-    "title": "แยกง่ายขึ้น Facebook ขึ้นป้ายเตือน เนื้อหาที่สร้างด้วย AI",
-    "source": "www.techhub.in.th",
-    "category": "Thailand",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NrUW5GaGlQU0w2c3VUZDQzczhFZFFFM0tjOS1VLW9peS1IdXJsX1BFbDFwNXhOZWJ5UWNFdmNhR3JYd1ZUTE85TVlhN3AxX3cwcGwtZGdmbTVfUnB5UnNFSENUZmN2Vk1xVmVOcTZlZTRjb0pQT2dQdmdVbVVBNThzWXlQTUUyM1UxS1BQd0hZUFh1OFk2Sg?oc=5"
-   }
-  },
-  {
    "name": "Apple",
-   "this": 2,
+   "this": 4,
    "last": 8,
    "top": {
     "date": "2026-12-07",
@@ -271,6 +257,19 @@
     "coverage": 1,
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
     "title_th": "Apple อาจเปิด App Store สำหรับ AI agent"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 4,
+   "last": 5,
+   "top": {
+    "date": "2026-12-10",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "source": "TechCrunch",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
    }
   },
   {
@@ -290,18 +289,23 @@
  "rising_words": [
   {
    "word": "passport",
-   "this": 21,
+   "this": 22,
    "last": 1
   },
   {
    "word": "th-ai",
-   "this": 19,
+   "this": 20,
    "last": 1
   },
   {
    "word": "canva",
    "this": 7,
    "last": 0
+  },
+  {
+   "word": "lawmakers",
+   "this": 10,
+   "last": 3
   },
   {
    "word": "used",
@@ -331,11 +335,6 @@
   {
    "word": "nano",
    "this": 5,
-   "last": 0
-  },
-  {
-   "word": "banana",
-   "this": 4,
    "last": 0
   }
  ],
@@ -443,22 +442,49 @@
  ],
  "briefed": [
   {
-   "date": "2026-12-09",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "date": "2026-12-10",
+   "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "source": "Reuters",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+   "title_th": "ทรัมป์ประชุมที่ปรึกษาด้าน AI และผู้บริหาร หารือการโจมตีทางไซเบอร์ที่ใช้ AI"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
    "source": "TechCrunch",
    "category": "Policy & Society",
    "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว"
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "title_th": "วุฒิสมาชิก Hawley เสนอร่างกฎหมายระงับการสร้างดาต้าเซ็นเตอร์ ครั้งแรกจากพรรครีพับลิกัน"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "title_th": "OpenAI เพิ่มมาตรการใน ChatGPT รับมือบทสนทนาที่เสี่ยงนำไปสู่ความรุนแรง"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "source": "Wired",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "title_th": "Nvidia เตือนนักลงทุนถึงผลกระทบทางการเงินจากเรื่องอื้อฉาวของ Jensen Huang"
   },
   {
    "date": "2026-12-09",
-   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-   "source": "Wired",
-   "category": "Policy & Society",
-   "coverage": 1,
-   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-   "title_th": "Dragos พบมัลแวร์ Turntag ที่อิหร่านใช้โจมตีระบบน้ำสหรัฐฯ คาดว่าใช้ AI เขียนโค้ด"
+   "title": "Reid Hoffman Floats ‘AI New Deal’ as Artificial Intelligence Threatens Widespread Job Displacement: ‘Help",
+   "source": "Benzinga",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm4zTzVXLU5qcTk4ZENKaEQ1ZjVQR0QtRE42WkxmMVRRcFpzZ1VzN2MwQVJwb0w1RFFWUFFTekYwTmZ1RmJRTnhNRGhqLW41OUJYdjdhX0tZcXhYNFgtTDJVQnZZbF9uR1dyTTdEdDdFQkh0Y1BURHpVVzZ2ZkRyN2VpQ3Y1c1NqV2xJYkxncUI1bUNFSTdsNmR3?oc=5",
+   "title_th": "Reid Hoffman เสนอ ‘AI New Deal’ รับมือการเลิกจ้างจาก AI"
   },
   {
    "date": "2026-12-09",
@@ -477,15 +503,6 @@
    "coverage": 3,
    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
    "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่รองรับเลเยอร์และพื้นหลังโปร่งใส"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "source": "TechCrunch",
-   "category": "Products",
-   "coverage": 2,
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI ตัวใหม่ หลังปลดพนักงานและการเติบโตชะลอ"
   },
   {
    "date": "2026-12-09",
@@ -531,15 +548,6 @@
    "coverage": 1,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "title_th": "Nvidia, Microsoft, OpenAI และ Notion หนุนมาตรฐานเชื่อมต่อ AI เอเจนต์ข้ามแพลตฟอร์ม"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "source": "The Verge",
-   "category": "General",
-   "coverage": 2,
-   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-   "title_th": "Nothing เปิดตัว Ear (note) หูฟังที่บันทึกประชุมได้"
   },
   {
    "date": "2026-12-08",
@@ -634,13 +642,18 @@
  ],
  "thai_trends": {
   "days_with_data": 4,
-  "searches": 44,
+  "searches": 57,
   "ai_touched": [],
   "top": [
    {
     "date": "2026-12-06",
     "term": "บอล7สี",
     "traffic": 20000
+   },
+   {
+    "date": "2026-12-10",
+    "term": "วันหยุดพิเศษ 16 ธันวาคม 2569",
+    "traffic": 2000
    },
    {
     "date": "2026-12-10",
@@ -681,11 +694,6 @@
     "date": "2026-12-06",
     "term": "ญี่ปุ่น",
     "traffic": 1000
-   },
-   {
-    "date": "2026-12-10",
-    "term": "погода",
-    "traffic": 500
    }
   ]
  }
