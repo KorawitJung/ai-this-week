@@ -2,11 +2,11 @@
  "week_start": "2026-12-06",
  "week_end": "2026-12-12",
  "complete": false,
- "computed": "2026-12-09",
+ "computed": "2026-12-10",
  "days_with_headlines": 4,
- "total": 417,
+ "total": 504,
  "total_last": 859,
- "sources": 227,
+ "sources": 266,
  "by_day": [
   {
    "date": "2026-12-06",
@@ -52,16 +52,16 @@
   },
   {
    "date": "2026-12-09",
-   "total": 56,
+   "total": 143,
    "counts": {
-    "Business": 4,
-    "Models & Research": 10,
-    "Policy & Society": 8,
-    "Products": 8,
+    "Business": 10,
+    "Models & Research": 15,
+    "Policy & Society": 18,
+    "Products": 9,
     "Health & Science": 1,
-    "Chips & Hardware": 6,
-    "Thailand": 5,
-    "General": 14
+    "Chips & Hardware": 7,
+    "Thailand": 49,
+    "General": 34
    }
   },
   {
@@ -110,22 +110,22 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 35,
+   "this": 41,
    "last": 88
   },
   {
    "name": "Models & Research",
-   "this": 33,
+   "this": 38,
    "last": 61
   },
   {
    "name": "Policy & Society",
-   "this": 53,
+   "this": 63,
    "last": 126
   },
   {
    "name": "Products",
-   "this": 30,
+   "this": 31,
    "last": 57
   },
   {
@@ -135,17 +135,17 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 14,
+   "this": 15,
    "last": 29
   },
   {
    "name": "Thailand",
-   "this": 141,
+   "this": 185,
    "last": 301
   },
   {
    "name": "General",
-   "this": 105,
+   "this": 125,
    "last": 177
   }
  ],
@@ -166,7 +166,7 @@
   },
   {
    "name": "OpenAI",
-   "this": 16,
+   "this": 19,
    "last": 32,
    "top": {
     "date": "2026-12-06",
@@ -178,21 +178,8 @@
    }
   },
   {
-   "name": "Anthropic",
-   "this": 15,
-   "last": 26,
-   "top": {
-    "date": "2026-12-06",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "source": "The Verge",
-    "category": "Business",
-    "coverage": 3,
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-   }
-  },
-  {
    "name": "Google",
-   "this": 15,
+   "this": 17,
    "last": 34,
    "top": {
     "date": "2026-12-09",
@@ -205,8 +192,21 @@
    }
   },
   {
+   "name": "Anthropic",
+   "this": 16,
+   "last": 26,
+   "top": {
+    "date": "2026-12-06",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "source": "The Verge",
+    "category": "Business",
+    "coverage": 3,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   }
+  },
+  {
    "name": "Microsoft",
-   "this": 9,
+   "this": 13,
    "last": 10,
    "top": {
     "date": "2026-12-09",
@@ -220,20 +220,21 @@
   },
   {
    "name": "Amazon",
-   "this": 8,
+   "this": 10,
    "last": 15,
    "top": {
     "date": "2026-12-09",
-    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-    "source": "Ars Technica",
-    "category": "Chips & Hardware",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "source": "TechCrunch",
+    "category": "Policy & Society",
     "coverage": 1,
-    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว"
    }
   },
   {
    "name": "xAI / Grok",
-   "this": 3,
+   "this": 5,
    "last": 2,
    "top": {
     "date": "2026-12-08",
@@ -243,6 +244,19 @@
     "coverage": 3,
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
     "title_th": "NYT ฟ้อง SpaceX ละเมิดลิขสิทธิ์ ปมใช้ข่าวฝึกและใช้งาน Grok"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 3,
+   "last": 5,
+   "top": {
+    "date": "2026-12-09",
+    "title": "แยกง่ายขึ้น Facebook ขึ้นป้ายเตือน เนื้อหาที่สร้างด้วย AI",
+    "source": "www.techhub.in.th",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NrUW5GaGlQU0w2c3VUZDQzczhFZFFFM0tjOS1VLW9peS1IdXJsX1BFbDFwNXhOZWJ5UWNFdmNhR3JYd1ZUTE85TVlhN3AxX3cwcGwtZGdmbTVfUnB5UnNFSENUZmN2Vk1xVmVOcTZlZTRjb0pQT2dQdmdVbVVBNThzWXlQTUUyM1UxS1BQd0hZUFh1OFk2Sg?oc=5"
    }
   },
   {
@@ -260,52 +274,54 @@
    }
   },
   {
-   "name": "Meta",
+   "name": "Perplexity",
    "this": 2,
-   "last": 5,
+   "last": 1,
    "top": {
-    "date": "2026-12-08",
-    "title": "Instagram AI Label คืออะไร อัปเดตใหม่จาก Meta ที่นักการตลาดต้องรู้ ก่อนภาพ AI ของแบรนด์หลุดจาก Recommendation",
-    "source": "การตลาดวันละตอน",
+    "date": "2026-12-09",
+    "title": "Perplexity สร้างระบบค้นหา AI ที่ปลอดภัยด้วย Codex และ Daybreak",
+    "source": "OpenAI",
     "category": "Thailand",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0p2bkJocE41Z3VoM0p1LWdvWkYxSGdKbThxWDA1b2VPRlAtaFEyQjJySHVpNXB1SnNfSDNOblhqNWxCeXhHd09tTkRLd3RyZnlDMnY1TWthN2RkV2wtb3ZOVTJhTXBSNG5OeEpyRGM3a0ZFc2wwRmhpdzl0b0ljbGMzM2duZw?oc=5"
-   }
-  },
-  {
-   "name": "Alibaba / Qwen",
-   "this": 1,
-   "last": 0,
-   "top": {
-    "date": "2026-12-07",
-    "title": "OpenAI and Google dominate artificial intelligence in the United States, while Alibaba and DeepSeek drive China’s progress with new models",
-    "source": "Revista Merca2.0",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ0JtazdDNFF0em03TTBmLUtVVmZqd3UyUlpIdkNrbGF6SlNzSVNOWVZvOXNuVTFhRUhFUHZtVVViMkFlQWxvdm1mRVNXZEhQTGlEekdOU1lLQ0VSWTdnOTloTEdPUTZfT3oxUjJRWHd1Ymh2Rm9KcnZid0lTclBfTUc1MWpucFVHaGpYQnhSVHFIcUhYb0lOUGVzNDZzTXZ3UGc3RGNBbFVTQjBWeEl6LUZKOXA0NFVtSi00amg0VDlnQzNqa0hqOEdBc3prQzhvTU15TnVRTG9sd09KU3VIZHYyVU54RUJLbmsxNlNJZHo5Nms?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZyTHpBLWdiQnc2cEgxeW42TkY4bC1MVHdQUjdubFdJMm9CMW9reFJKTVVfWUdTWFBaeEFuR0lnbTBQUHJ4VGw5eW9tMjU4XzNVeXJvOWlYY0hyR2ZUd0Z3aTZYQWNHUWNhNVBfWjVrbWhVaXpwNXFaeG5WZzZrQzZIc1g3QU14S20xdVlXZHE?oc=5"
    }
   }
  ],
  "rising_words": [
   {
    "word": "passport",
-   "this": 20,
+   "this": 21,
    "last": 1
   },
   {
    "word": "th-ai",
-   "this": 18,
+   "this": 19,
    "last": 1
+  },
+  {
+   "word": "canva",
+   "this": 7,
+   "last": 0
+  },
+  {
+   "word": "used",
+   "this": 9,
+   "last": 2
+  },
+  {
+   "word": "youtube",
+   "this": 9,
+   "last": 2
+  },
+  {
+   "word": "cora",
+   "this": 6,
+   "last": 0
   },
   {
    "word": "iron",
    "this": 6,
    "last": 0
-  },
-  {
-   "word": "used",
-   "this": 8,
-   "last": 2
   },
   {
    "word": "development",
@@ -318,22 +334,7 @@
    "last": 0
   },
   {
-   "word": "youtube",
-   "this": 7,
-   "last": 2
-  },
-  {
    "word": "banana",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "bank",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "canva",
    "this": 4,
    "last": 0
   }
@@ -443,6 +444,24 @@
  "briefed": [
   {
    "date": "2026-12-09",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "source": "Wired",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "title_th": "Dragos พบมัลแวร์ Turntag ที่อิหร่านใช้โจมตีระบบน้ำสหรัฐฯ คาดว่าใช้ AI เขียนโค้ด"
+  },
+  {
+   "date": "2026-12-09",
    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
    "source": "TechCrunch",
    "category": "Policy & Society",
@@ -458,6 +477,15 @@
    "coverage": 3,
    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
    "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่รองรับเลเยอร์และพื้นหลังโปร่งใส"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI ตัวใหม่ หลังปลดพนักงานและการเติบโตชะลอ"
   },
   {
    "date": "2026-12-09",
@@ -503,6 +531,15 @@
    "coverage": 1,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "title_th": "Nvidia, Microsoft, OpenAI และ Notion หนุนมาตรฐานเชื่อมต่อ AI เอเจนต์ข้ามแพลตฟอร์ม"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "source": "The Verge",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "title_th": "Nothing เปิดตัว Ear (note) หูฟังที่บันทึกประชุมได้"
   },
   {
    "date": "2026-12-08",
@@ -596,8 +633,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 3,
-  "searches": 34,
+  "days_with_data": 4,
+  "searches": 44,
   "ai_touched": [],
   "top": [
    {
@@ -606,9 +643,34 @@
     "traffic": 20000
    },
    {
+    "date": "2026-12-10",
+    "term": "10 ธันวาคม",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-10",
+    "term": "วันรัฐธรรมนูญธนาคารหยุดไหม",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-09",
     "term": "16 ธันวาคม 2569 หยุดไหม",
     "traffic": 2000
+   },
+   {
+    "date": "2026-12-10",
+    "term": "วันนี้ทางด่วนฟรีไหม",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-10",
+    "term": "wetter",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-10",
+    "term": "climate",
+    "traffic": 1000
    },
    {
     "date": "2026-12-08",
@@ -621,33 +683,8 @@
     "traffic": 1000
    },
    {
-    "date": "2026-12-09",
-    "term": "รัฐธรรมนูญ",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-09",
-    "term": "grizzlies vs spurs",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-08",
-    "term": "pelicans vs warriors",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-08",
-    "term": "seahawks vs cowboys",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-08",
-    "term": "เอฟเอคัพ",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-06",
-    "term": "ราชมังคลากีฬาสถาน",
+    "date": "2026-12-10",
+    "term": "погода",
     "traffic": 500
    }
   ]
