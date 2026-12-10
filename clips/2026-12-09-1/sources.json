@@ -54,6 +54,22 @@
    "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
   },
   {
+   "kind": "gemini_video",
+   "label": "วิดีโอสร้างด้วย AI",
+   "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Abstract motion graphic, vertical 9:16, 6 seconds: flat colourful semi-transparent layers slowly separate and float apart over a cream background, like a picture splitting into editable layers. No people, no faces, no text, no logos, nothing photorealistic.",
+   "seconds": 10.08,
+   "made_in": "Gemini app, added by hand",
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "note": "The Gemini app makes landscape video only (640x360 via the share link); the clip crops it to its slot, muted."
+  },
+  {
    "kind": "page_image",
    "file": "img/4-6.webp",
    "credit": "ภาพ: blog.google",
