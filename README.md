@@ -84,3 +84,7 @@ Offline, point the sources at local copies: `AITW_ARCHIVE_API=../ai-news-archive
 - Word lists (companies counted, AI words, blocked topics, money words): `pipeline/config.py`.
 - Slide design: `web/carousel.html`. Text limits that keep slides readable: `pipeline/check_top5.py`.
 - Site text in both languages: `web/i18n.js`.
+
+### Remotion version of the clip
+
+`remotion/` draws the same clip (hook, three cards, beats, takeaway) from the same `content/clips/<id>.json`, with pictures read from `clips/<id>/img`. Open it with `cd remotion && npm i && npx remotion studio`. Edit the spec JSON, not the props in Studio: the JSON is what `make_clip.py check` reads and what the pull request approves.
