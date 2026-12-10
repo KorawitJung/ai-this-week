@@ -1,0 +1,1391 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bar-wrap\"> is a timeline element that contains nested <div id=\"bar\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bar-wrap",
+        "dataAttributes": {},
+        "sourceFile": "D:\\ai-this-week\\hyperframes\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bar-wrap\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\ai-this-week\\hyperframes\\compositions\\cards.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 17 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\ai-this-week\\hyperframes\\compositions\\story.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 22,
+    "infoCount": 8,
+    "findings": [
+      {
+        "selector": "#hook-pic1 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 658.95,
+          "y": 326,
+          "width": 236.05,
+          "height": 43
+        },
+        "time": 2.722,
+        "rect": {
+          "left": 658.95,
+          "top": 326,
+          "right": 895,
+          "bottom": 369,
+          "width": 236.05,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: TechCrunch",
+        "message": "<span> \"ภาพ: TechCrunch\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.722,
+        "lastSeen": 2.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.722
+        ]
+      },
+      {
+        "selector": "#hook-text-in",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 110,
+          "y": 947,
+          "width": 663.02,
+          "height": 229.47
+        },
+        "time": 2.722,
+        "rect": {
+          "left": 110,
+          "top": 947,
+          "right": 773.02,
+          "bottom": 1176.47,
+          "width": 663.02,
+          "height": 229.47
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "AI แต่งภาพแบบมี มาแล้ว เลเยอร์",
+        "message": "<div> \"AI แต่งภาพแบบมี มาแล้ว เลเยอร์\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.722,
+        "lastSeen": 2.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.722
+        ]
+      },
+      {
+        "selector": "#chrome > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132,
+          "y": 238,
+          "width": 84.94,
+          "height": 43
+        },
+        "time": 2.722,
+        "rect": {
+          "left": 132,
+          "top": 238,
+          "right": 216.94,
+          "bottom": 281,
+          "width": 84.94,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ข่าว AI",
+        "message": "<span> \"ข่าว AI\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.722,
+        "lastSeen": 46.278,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.722,
+          8.167,
+          13.611,
+          19.056,
+          24.5,
+          29.944,
+          35.389,
+          40.833,
+          46.278
+        ]
+      },
+      {
+        "selector": "#chrome > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 416.39,
+          "y": 238,
+          "width": 143.09,
+          "height": 43
+        },
+        "time": 2.722,
+        "rect": {
+          "left": 416.39,
+          "top": 238,
+          "right": 559.48,
+          "bottom": 281,
+          "width": 143.09,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "AI สัปดาห์นี้",
+        "message": "<span> \"AI สัปดาห์นี้\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.722,
+        "lastSeen": 46.278,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.722,
+          8.167,
+          13.611,
+          19.056,
+          24.5,
+          29.944,
+          35.389,
+          40.833,
+          46.278
+        ]
+      },
+      {
+        "selector": "#chrome > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 758.92,
+          "y": 238,
+          "width": 149.08,
+          "height": 43
+        },
+        "time": 2.722,
+        "rect": {
+          "left": 758.92,
+          "top": 238,
+          "right": 908,
+          "bottom": 281,
+          "width": 149.08,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2026-12-09",
+        "message": "<span> \"2026-12-09\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.722,
+        "lastSeen": 46.278,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.722,
+          8.167,
+          13.611,
+          19.056,
+          24.5,
+          29.944,
+          35.389,
+          40.833,
+          46.278
+        ]
+      },
+      {
+        "selector": "#cards-title",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9",
+          "data-track-index": "2"
+        },
+        "sourceFile": "compositions/cards.html",
+        "bbox": {
+          "x": 110,
+          "y": 314,
+          "width": 813.47,
+          "height": 122
+        },
+        "time": 8.167,
+        "rect": {
+          "left": 110,
+          "top": 314,
+          "right": 923.47,
+          "bottom": 436,
+          "width": 813.47,
+          "height": 122
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรอ",
+        "message": "<div> \"เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรอ\" is outside the safe area: TikTok (left edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.167,
+        "lastSeen": 8.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.167
+        ]
+      },
+      {
+        "selector": "#cards-pic3 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards.html",
+        "bbox": {
+          "x": 658.95,
+          "y": 496,
+          "width": 236.05,
+          "height": 43
+        },
+        "time": 8.167,
+        "rect": {
+          "left": 658.95,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 236.05,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: TechCrunch",
+        "message": "<span> \"ภาพ: TechCrunch\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.167,
+        "lastSeen": 8.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.167
+        ]
+      },
+      {
+        "selector": "#cards-c3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards.html",
+        "bbox": {
+          "x": 699.33,
+          "y": 907,
+          "width": 174.75,
+          "height": 43
+        },
+        "time": 8.167,
+        "rect": {
+          "left": 699.33,
+          "top": 907,
+          "right": 874.08,
+          "bottom": 950,
+          "width": 174.75,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ทำไมต้องสนใจ",
+        "message": "<div> \"ทำไมต้องสนใจ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.167,
+        "lastSeen": 8.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.167
+        ]
+      },
+      {
+        "selector": "#cards-c3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards.html",
+        "bbox": {
+          "x": 687.33,
+          "y": 964.59,
+          "width": 213.42,
+          "height": 167.5
+        },
+        "time": 8.167,
+        "rect": {
+          "left": 687.33,
+          "top": 964.59,
+          "right": 900.75,
+          "bottom": 1132.09,
+          "width": 213.42,
+          "height": 167.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "แต่งภาพเองง่ายขึ้น แต่ภาพ AI ที่เหมือนจริงก็มากข",
+        "message": "<div> \"แต่งภาพเองง่ายขึ้น แต่ภาพ AI ที่เหมือนจริงก็มากข\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.167,
+        "lastSeen": 8.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.167
+        ]
+      },
+      {
+        "selector": "#story-title",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "33",
+          "data-track-index": "2"
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 110,
+          "y": 314,
+          "width": 813.47,
+          "height": 122
+        },
+        "time": 13.611,
+        "rect": {
+          "left": 110,
+          "top": 314,
+          "right": 923.47,
+          "bottom": 436,
+          "width": 813.47,
+          "height": 122
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรอ",
+        "message": "<div> \"เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรอ\" is outside the safe area: TikTok (left edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.611,
+        "lastSeen": 40.833,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          13.611,
+          19.056,
+          24.5,
+          29.944,
+          35.389,
+          40.833
+        ]
+      },
+      {
+        "selector": "#story-pic4 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 627.39,
+          "y": 496,
+          "width": 267.61,
+          "height": 43
+        },
+        "time": 13.611,
+        "rect": {
+          "left": 627.39,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 267.61,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: theverge.com",
+        "message": "<span> \"ภาพ: theverge.com\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.611,
+        "lastSeen": 13.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.611
+        ]
+      },
+      {
+        "selector": "#story-b1-in > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 146,
+          "y": 1086.64,
+          "width": 644.22,
+          "height": 136.36
+        },
+        "time": 13.611,
+        "rect": {
+          "left": 146,
+          "top": 1086.64,
+          "right": 790.22,
+          "bottom": 1223,
+          "width": 644.22,
+          "height": 136.36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3",
+        "message": "<span> \"Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.611,
+        "lastSeen": 13.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.611
+        ]
+      },
+      {
+        "selector": "#story-pic5 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 658.36,
+          "y": 496,
+          "width": 236.64,
+          "height": 43
+        },
+        "time": 19.056,
+        "rect": {
+          "left": 658.36,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 236.64,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: blog.google",
+        "message": "<span> \"ภาพ: blog.google\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.056,
+        "lastSeen": 19.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.056
+        ]
+      },
+      {
+        "selector": "#story-b3-in > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 146,
+          "y": 1086.64,
+          "width": 664.77,
+          "height": 136.36
+        },
+        "time": 19.056,
+        "rect": {
+          "left": 146,
+          "top": 1086.64,
+          "right": 810.77,
+          "bottom": 1223,
+          "width": 664.77,
+          "height": 136.36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "แยกวัตถุในภาพและแบ่งภาพเป็น ได้ เลเยอร์",
+        "message": "<span> \"แยกวัตถุในภาพและแบ่งภาพเป็น ได้ เลเยอร์\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.056,
+        "lastSeen": 19.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.056
+        ]
+      },
+      {
+        "selector": "#story-pic6 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 658.36,
+          "y": 496,
+          "width": 236.64,
+          "height": 43
+        },
+        "time": 24.5,
+        "rect": {
+          "left": 658.36,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 236.64,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: blog.google",
+        "message": "<span> \"ภาพ: blog.google\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.5,
+        "lastSeen": 24.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.5
+        ]
+      },
+      {
+        "selector": "#story-pic7 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 658.36,
+          "y": 496,
+          "width": 236.64,
+          "height": 43
+        },
+        "time": 29.944,
+        "rect": {
+          "left": 658.36,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 236.64,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพ: blog.google",
+        "message": "<span> \"ภาพ: blog.google\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.944,
+        "lastSeen": 29.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.944
+        ]
+      },
+      {
+        "selector": "#story-b6-in > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 146,
+          "y": 1086.64,
+          "width": 674.89,
+          "height": 136.36
+        },
+        "time": 29.944,
+        "rect": {
+          "left": 146,
+          "top": 1086.64,
+          "right": 820.89,
+          "bottom": 1223,
+          "width": 674.89,
+          "height": 136.36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ปรับภาพให้ออกมา ตามสไตล์ของเรา",
+        "message": "<span> \"ปรับภาพให้ออกมา ตามสไตล์ของเรา\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.944,
+        "lastSeen": 29.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.944
+        ]
+      },
+      {
+        "selector": "#story-pic8 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 672.42,
+          "y": 496,
+          "width": 222.58,
+          "height": 43
+        },
+        "time": 35.389,
+        "rect": {
+          "left": 672.42,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 222.58,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "สร้างด้วย Gemini",
+        "message": "<span> \"สร้างด้วย Gemini\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.389,
+        "lastSeen": 35.389,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.389
+        ]
+      },
+      {
+        "selector": "#story-b8-in > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 146,
+          "y": 1118.31,
+          "width": 690.59,
+          "height": 73
+        },
+        "time": 35.389,
+        "rect": {
+          "left": 146,
+          "top": 1118.31,
+          "right": 836.59,
+          "bottom": 1191.31,
+          "width": 690.59,
+          "height": 73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "เข้าใกล้งานแก้ภาพระดับ มืออาชีพ",
+        "message": "<span> \"เข้าใกล้งานแก้ภาพระดับ มืออาชีพ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.389,
+        "lastSeen": 35.389,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.389
+        ]
+      },
+      {
+        "selector": "#story-pic9 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 672.42,
+          "y": 496,
+          "width": 222.58,
+          "height": 43
+        },
+        "time": 40.833,
+        "rect": {
+          "left": 672.42,
+          "top": 496,
+          "right": 895,
+          "bottom": 539,
+          "width": 222.58,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "สร้างด้วย Gemini",
+        "message": "<span> \"สร้างด้วย Gemini\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.833,
+        "lastSeen": 40.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.833
+        ]
+      },
+      {
+        "selector": "#story-b9-in > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 146,
+          "y": 1086.64,
+          "width": 720.06,
+          "height": 136.36
+        },
+        "time": 40.833,
+        "rect": {
+          "left": 146,
+          "top": 1086.64,
+          "right": 866.06,
+          "bottom": 1223,
+          "width": 720.06,
+          "height": 136.36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น",
+        "message": "<span> \"คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.833,
+        "lastSeen": 40.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.833
+        ]
+      },
+      {
+        "selector": "#close-note-in",
+        "dataAttributes": {},
+        "sourceFile": "compositions/close.html",
+        "bbox": {
+          "x": 110,
+          "y": 1000,
+          "width": 802.08,
+          "height": 114
+        },
+        "time": 46.278,
+        "rect": {
+          "left": 110,
+          "top": 1000,
+          "right": 912.08,
+          "bottom": 1114,
+          "width": 802.08,
+          "height": 114
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ",
+        "message": "<div> \"ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.278,
+        "lastSeen": 46.278,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.278
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.722,
+        "selector": "#hook-pic1-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 90.99,
+          "top": 274.99,
+          "right": 981.41,
+          "bottom": 945.01,
+          "width": 890.42,
+          "height": 670.02
+        },
+        "containerSelector": "#hook-pic1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 300,
+          "right": 930,
+          "bottom": 920,
+          "width": 820,
+          "height": 620
+        },
+        "overflow": {
+          "left": 19.01,
+          "right": 51.41,
+          "top": 25.01,
+          "bottom": 25.01
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hook-pic1-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 90.99,
+          "y": 274.99,
+          "width": 890.42,
+          "height": 670.02
+        },
+        "firstSeen": 2.722,
+        "lastSeen": 2.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.722
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.167,
+        "selector": "#cards-pic3-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 101.74,
+          "top": 468.29,
+          "right": 943.59,
+          "bottom": 851.71,
+          "width": 841.86,
+          "height": 383.42
+        },
+        "containerSelector": "#cards-pic3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 850,
+          "width": 820,
+          "height": 380
+        },
+        "overflow": {
+          "left": 8.26,
+          "right": 13.59
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "cards-pic3-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards.html",
+        "bbox": {
+          "x": 101.74,
+          "y": 468.29,
+          "width": 841.86,
+          "height": 383.42
+        },
+        "firstSeen": 8.167,
+        "lastSeen": 8.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.167
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.611,
+        "selector": "#story-pic4-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 89.23,
+          "top": 462.46,
+          "right": 940.3,
+          "bottom": 997.54,
+          "width": 851.07,
+          "height": 535.08
+        },
+        "containerSelector": "#story-pic4",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 20.77,
+          "right": 10.3,
+          "top": 7.54,
+          "bottom": 7.54
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic4-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 89.23,
+          "y": 462.46,
+          "width": 851.07,
+          "height": 535.08
+        },
+        "firstSeen": 13.611,
+        "lastSeen": 13.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.611
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 19.056,
+        "selector": "#story-pic5-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 99.89,
+          "top": 462.72,
+          "right": 950.15,
+          "bottom": 997.28,
+          "width": 850.26,
+          "height": 534.57
+        },
+        "containerSelector": "#story-pic5",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 10.11,
+          "right": 20.15,
+          "top": 7.28,
+          "bottom": 7.28
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic5-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 99.89,
+          "y": 462.72,
+          "width": 850.26,
+          "height": 534.57
+        },
+        "firstSeen": 19.056,
+        "lastSeen": 19.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.056
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.5,
+        "selector": "#story-pic6-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 90.16,
+          "top": 462.84,
+          "right": 940.02,
+          "bottom": 997.16,
+          "width": 849.85,
+          "height": 534.31
+        },
+        "containerSelector": "#story-pic6",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 19.84,
+          "right": 10.02,
+          "top": 7.16,
+          "bottom": 7.16
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic6-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 90.16,
+          "y": 462.84,
+          "width": 849.85,
+          "height": 534.31
+        },
+        "firstSeen": 24.5,
+        "lastSeen": 24.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 29.944,
+        "selector": "#story-pic7-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 100.17,
+          "top": 463.1,
+          "right": 949.21,
+          "bottom": 996.9,
+          "width": 849.05,
+          "height": 533.81
+        },
+        "containerSelector": "#story-pic7",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 9.83,
+          "right": 19.21,
+          "top": 6.9,
+          "bottom": 6.9
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic7-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 100.17,
+          "y": 463.1,
+          "width": 849.05,
+          "height": 533.81
+        },
+        "firstSeen": 29.944,
+        "lastSeen": 29.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.944
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.389,
+        "selector": "#story-pic8-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 91.37,
+          "top": 463.33,
+          "right": 939.69,
+          "bottom": 996.67,
+          "width": 848.32,
+          "height": 533.35
+        },
+        "containerSelector": "#story-pic8",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 18.63,
+          "right": 9.69,
+          "top": 6.67,
+          "bottom": 6.67
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic8-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 91.37,
+          "y": 463.33,
+          "width": 848.32,
+          "height": 533.35
+        },
+        "firstSeen": 35.389,
+        "lastSeen": 35.389,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.389
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 40.833,
+        "selector": "#story-pic9-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 100.5,
+          "top": 463.58,
+          "right": 948.01,
+          "bottom": 996.42,
+          "width": 847.51,
+          "height": 532.84
+        },
+        "containerSelector": "#story-pic9",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 470,
+          "right": 930,
+          "bottom": 990,
+          "width": 820,
+          "height": 520
+        },
+        "overflow": {
+          "left": 9.5,
+          "right": 18.01,
+          "top": 6.42,
+          "bottom": 6.42
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "story-pic9-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 100.5,
+          "y": 463.58,
+          "width": 847.51,
+          "height": 532.84
+        },
+        "firstSeen": 40.833,
+        "lastSeen": 40.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.833
+        ]
+      }
+    ],
+    "duration": 49,
+    "samples": [
+      2.722,
+      8.167,
+      13.611,
+      19.056,
+      24.5,
+      29.944,
+      35.389,
+      40.833,
+      46.278
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 30,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.722,
+      13.611,
+      24.5,
+      35.389,
+      46.278
+    ],
+    "checked": 44,
+    "passed": 44
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 49 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง · ท...\" (21 words) is on screen 3.57 s (±0.01 s), under the 5.10 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง · ที่มาของข่าวและภาพอยู่ในแคปชัน",
+        "selector": "#close-note-in",
+        "dataAttributes": {},
+        "sourceFile": "compositions/close.html",
+        "bbox": {
+          "x": 110,
+          "y": 1003.05,
+          "width": 802.08,
+          "height": 114
+        },
+        "time": 45.438,
+        "words": 21,
+        "seconds": 3.566,
+        "floorSeconds": 5.1,
+        "measured": [
+          {
+            "time": 45.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.375,
+            "opacity": 0.16,
+            "heightPx": 114
+          },
+          {
+            "time": 45.5,
+            "opacity": 0.85,
+            "heightPx": 114
+          },
+          {
+            "time": 45.625,
+            "opacity": 0.98,
+            "heightPx": 114
+          },
+          {
+            "time": 45.75,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 45.875,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 48.5,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 48.625,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 48.75,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 48.875,
+            "opacity": 1,
+            "heightPx": 114
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 392
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

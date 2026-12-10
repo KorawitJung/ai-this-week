@@ -88,3 +88,7 @@ Offline, point the sources at local copies: `AITW_ARCHIVE_API=../ai-news-archive
 ### Remotion version of the clip
 
 `remotion/` draws the same clip (hook, three cards, beats, takeaway) from the same `content/clips/<id>.json`, with pictures read from `clips/<id>/img`. Open it with `cd remotion && npm i && npx remotion studio`. Edit the spec JSON, not the props in Studio: the JSON is what `make_clip.py check` reads and what the pull request approves.
+
+### HyperFrames version of the clip
+
+`python pipeline/make_hyperframes.py <id>` writes `hyperframes/` from the same spec: four scenes (hook, cards, story, close), pictures copied into `hyperframes/assets/img`, Noto Sans Thai (OFL) in `assets/fonts`. Words stay inside the 168-1330 px band and clear of TikTok's right-hand rail. Preview with `cd hyperframes && npm run dev`, check with `npm run check`. Rerun the script after editing the spec; don't edit the generated HTML by hand.
