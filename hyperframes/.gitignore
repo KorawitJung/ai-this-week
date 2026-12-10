@@ -2,3 +2,4 @@ renders/
 .thumbnails/
 node_modules/
 .hyperframes/artifacts/
+.hyperframes/preview/

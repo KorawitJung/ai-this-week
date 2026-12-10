@@ -4,7 +4,10 @@
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
     python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
     python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
-    python pipeline/make_clip.py add-image <id> <image> --prompt "..."   add a picture you drew in the Gemini app
+    python pipeline/make_clip.py add-image <id> <image> --prompt "..."
+    python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
+    python pipeline/make_clip.py add-infographic <id> <png> --about "..."
+    python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
 the public only through a merged pull request, like a Top 5. Images come from two sources:
@@ -19,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import html
 import json
 import os
 import re
@@ -38,12 +42,27 @@ SPECS = ROOT / "content" / "clips"
 OUT = ROOT / "clips"
 TEMPLATE = Path(__file__).with_name("clip.html")
 
-# The on-screen label and the licence are fixed per kind. The draft can't choose softer wording.
+# The on-screen label is fixed per kind, and so is the licence, except a Commons file's, which must be
+# one of the open licences below. `needs` lists the fields check requires; `video` marks a moving clip.
+NEWS_LICENSE = "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
 KINDS = {
-    "og_image": {"label": "ภาพจากแหล่งข่าว", "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."},
-    "page_image": {"label": "ภาพจากแหล่งข่าว", "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."},
-    "gemini": {"label": "ภาพสร้างด้วย AI", "license": "Generated with Gemini for this clip. Not a photo of the event."},
+    "og_image": {"label": "ภาพจากแหล่งข่าว", "license": NEWS_LICENSE, "needs": ("source_page",)},
+    "page_image": {"label": "ภาพจากแหล่งข่าว", "license": NEWS_LICENSE, "needs": ("source_page",)},
+    "gemini": {"label": "ภาพสร้างด้วย AI", "license": "Generated with Gemini for this clip. Not a photo of the event.",
+               "needs": ("prompt",)},
+    "commons": {"label": "ภาพจาก Wikimedia Commons", "license": None,
+                "needs": ("source_page", "author", "license_url")},
+    "infographic": {"label": "อินโฟกราฟิกสร้างด้วย AI",
+                    "license": "Drawn by Claude for this clip from the facts in the spec. Not a photo.",
+                    "needs": ("about",)},
+    "gemini_video": {"label": "วิดีโอสร้างด้วย AI",
+                     "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
+                     "needs": ("prompt", "review_frames"), "video": True},
 }
+OPEN_LICENSE_RE = re.compile(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0)$")
+# A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
+NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
 LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45}
@@ -245,14 +264,29 @@ def image_width(path: Path) -> int:
     return int(out.stdout.strip().splitlines()[0])
 
 
-def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
-    """Add a picture made in the Gemini app to a drafted clip. Adding the same picture twice changes nothing."""
+def _store(clip_id: str, data: bytes, ext: str, prefix: str, entry: dict, specs: Path, out: Path) -> Path:
+    """Save a file into clips/<id>/img and add its entry to the spec. The same bytes twice change nothing."""
     spec_path = specs / f"{clip_id}.json"
     spec = read_json(spec_path)
     if spec is None:
         raise SystemExit(f"{spec_path} not found: run draft first")
-    if not prompt.strip():
-        raise SystemExit("--prompt is required: write what you asked Gemini for")
+    img_dir = out / clip_id / "img"
+    for im in spec["images"]:
+        old = out / clip_id / im["file"]
+        if old.is_file() and old.read_bytes() == data:
+            return old
+    n = 1
+    while any(f.stem == f"{prefix}-{n}" for f in img_dir.glob(f"{prefix}-*")):
+        n += 1
+    img_dir.mkdir(parents=True, exist_ok=True)
+    path = img_dir / f"{prefix}-{n}{ext}"
+    path.write_bytes(data)
+    spec["images"].append({**entry, "file": f"img/{path.name}"})
+    write_json(spec_path, spec)
+    return path
+
+
+def _still(image: Path) -> tuple[bytes, str]:
     data = image.read_bytes()
     ext = image_ext(data)
     if not ext:
@@ -260,20 +294,97 @@ def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: 
     width = image_width(image)
     if width < MIN_WIDTH:
         raise SystemExit(f"{image} is {width}px wide, a thumbnail; download the full picture (at least {MIN_WIDTH}px)")
-    img_dir = out / clip_id / "img"
+    return data, ext
+
+
+def _fixed(kind: str) -> dict:
+    return {"kind": kind, "label": KINDS[kind]["label"], "license": KINDS[kind]["license"]}
+
+
+def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a picture made in the Gemini app."""
+    if not prompt.strip():
+        raise SystemExit("--prompt is required: write what you asked Gemini for")
+    data, ext = _still(image)
+    return _store(clip_id, data, ext, "gemini", {**_fixed("gemini"), "credit": "สร้างด้วย Gemini",
+                  "prompt": prompt.strip(), "made_in": "Gemini app, added by hand"}, specs, out)
+
+
+def add_infographic(clip_id: str, image: Path, about: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a diagram Claude drew from the spec's facts."""
+    if not about.strip():
+        raise SystemExit("--about is required: say which fact the diagram shows")
+    data, ext = _still(image)
+    return _store(clip_id, data, ext, "info", {**_fixed("infographic"), "credit": "ทำโดย Claude",
+                  "about": about.strip()}, specs, out)
+
+
+def strip_tags(text: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+
+
+def commons_file(title: str) -> dict:
+    """URL, author and licence of one Commons file, from the Commons API."""
+    q = urllib.parse.urlencode({"action": "query", "titles": title, "prop": "imageinfo", "format": "json",
+                                "iiprop": "url|extmetadata", "iiurlwidth": 1600})
+    page = next(iter(json.loads(fetch(f"{COMMONS_API}?{q}"))["query"]["pages"].values()))
+    if "imageinfo" not in page:
+        raise SystemExit(f"{title}: no such file on Wikimedia Commons")
+    info = page["imageinfo"][0]
+    meta = {k: strip_tags(str(v.get("value", ""))) for k, v in info.get("extmetadata", {}).items()}
+    return {"url": info.get("thumburl") or info["url"], "source_page": info["descriptionurl"],
+            "author": meta.get("Artist", ""), "license": meta.get("LicenseShortName", ""),
+            "license_url": meta.get("LicenseUrl", "")}
+
+
+def add_commons(clip_id: str, title: str, specs: Path = SPECS, out: Path = OUT, lookup=commons_file) -> Path:
+    """Add a Wikimedia Commons file under an open licence, with its author and licence kept."""
+    title = title if title.startswith("File:") else f"File:{title}"
+    f = lookup(title)
+    if not OPEN_LICENSE_RE.match(f["license"]):
+        raise SystemExit(f"{title}: licence {f['license']!r} is not CC0, public domain, CC BY or CC BY-SA")
+    if not f["author"]:
+        raise SystemExit(f"{title}: Commons gives no author; pick another file")
+    data = fetch(f["url"])
+    ext = image_ext(data)
+    if not ext:
+        raise SystemExit(f"{title}: not a png, jpeg or webp")
+    return _store(clip_id, data, ext, "commons", {
+        "kind": "commons", "label": KINDS["commons"]["label"], "license": f["license"],
+        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page "source_page": f["source_page"],
+        "commons_title": title, "credit": f"ภาพ: {f['author'][:40]} / Wikimedia Commons ({f['license']})"}, specs, out)
+
+
+def add_video(clip_id: str, video: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a video made in the Gemini app. Saves 3 review frames beside it, kept for the PR reviewer."""
+    if not NOT_REAL_RE.search(prompt):
+        raise SystemExit("--prompt must ask for an abstract, not photorealistic video (say 'abstract' or 'no people')")
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                            "stream=width:format=duration", "-of", "json", str(video)], capture_output=True, text=True)
+    info = json.loads(probe.stdout or "{}")
+    if probe.returncode or not info.get("streams"):
+        raise SystemExit(f"{video} is not a video")
+    seconds = float(info["format"]["duration"])
+    path = _store(clip_id, video.read_bytes(), video.suffix.lower() or ".mp4", "video", {
+        **_fixed("gemini_video"), "credit": "สร้างด้วย Gemini", "prompt": prompt.strip(),
+        "seconds": round(seconds, 2), "made_in": "Gemini app, added by hand"}, specs, out)
+    frames = []
+    for k, at in enumerate((0.1, 0.5, 0.9), 1):
+        frame = path.with_name(f"{path.stem}-review-{k}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{seconds * at:.2f}", "-i", str(path),
+                        "-frames:v", "1", str(frame)], check=True)
+        frames.append(f"img/{frame.name}")
+    spec_path = specs / f"{clip_id}.json"
+    spec = read_json(spec_path)
     for im in spec["images"]:
-        old = out / clip_id / im["file"]
-        if old.is_file() and old.read_bytes() == data:
-            return old
-    n = 1 + sum(1 for im in spec["images"] if im["kind"] == "gemini")
-    while any((img_dir / f"gemini-{n}{e}").exists() for e in (".png", ".jpg", ".webp")):
-        n += 1
-    img_dir.mkdir(parents=True, exist_ok=True)
-    (img_dir / f"gemini-{n}{ext}").write_bytes(data)
-    spec["images"].append({"kind": "gemini", "file": f"img/gemini-{n}{ext}", "credit": "สร้างด้วย Gemini",
-                           "prompt": prompt.strip(), "made_in": "Gemini app, added by hand", **KINDS["gemini"]})
+        if im["file"] == f"img/{path.name}":
+            im["review_frames"] = frames
     write_json(spec_path, spec)
-    return img_dir / f"gemini-{n}{ext}"
+    return path
+
+
+def stills(spec: dict) -> list[dict]:
+    return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")]
 
 
 def _text(out: list[str], where: str, value: object, limit: int) -> str:
@@ -316,8 +427,8 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     images = spec.get("images")
     if not isinstance(images, list):
         return out + [f"{name}: images must be a list"]
-    if len(images) < MIN_IMAGES:
-        out.append(f"{name}: has {len(images)} images, needs at least {MIN_IMAGES}; "
+    if len(stills(spec)) < MIN_IMAGES:
+        out.append(f"{name}: has {len(stills(spec))} images, needs at least {MIN_IMAGES}; "
                    f"run make_clip.py prompts {spec.get('id')} for Gemini prompts, then add-image")
     for i, im in enumerate(images, 1):
         where = f"{name} image {i}"
@@ -325,21 +436,31 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
         if not kind:
             out.append(f"{where}: kind must be one of {', '.join(KINDS)}")
             continue
-        for field in ("label", "license"):
-            if im.get(field) != kind[field]:
-                out.append(f"{where}: {field} must be exactly {kind[field]!r} for {im['kind']}")
+        if im.get("label") != kind["label"]:
+            out.append(f"{where}: label must be exactly {kind['label']!r} for {im['kind']}")
+        if kind["license"] is None:
+            if not OPEN_LICENSE_RE.match(str(im.get("license", ""))):
+                out.append(f"{where}: license {im.get('license')!r} is not CC0, public domain, CC BY or CC BY-SA")
+        elif im.get("license") != kind["license"]:
+            out.append(f"{where}: license must be exactly {kind['license']!r} for {im['kind']}")
         if not str(im.get("credit", "")).strip():
             out.append(f"{where}: credit is missing")
-        if im["kind"] in ("og_image", "page_image") and not str(im.get("source_page", "")).startswith("https://"):
-            out.append(f"{where}: an og_image needs the https source_page it came from")
-        if not (root / str(spec.get("id")) / str(im.get("file"))).is_file():
-            out.append(f"{where}: file {im.get('file')} is missing")
+        for field in kind["needs"]:
+            if not im.get(field):
+                out.append(f"{where}: {im['kind']} needs {field}")
+        if "source_page" in kind["needs"] and im.get("source_page") and not str(im["source_page"]).startswith("https://"):
+            out.append(f"{where}: source_page must be an https link")
+        if im["kind"] == "gemini_video" and not NOT_REAL_RE.search(str(im.get("prompt", ""))):
+            out.append(f"{where}: the video prompt must ask for something abstract, not photorealistic")
+        for f in [im.get("file")] + list(im.get("review_frames") or []):
+            if not (root / str(spec.get("id")) / str(f)).is_file():
+                out.append(f"{where}: file {f} is missing")
     return out
 
 
 def gemini_prompts(spec: dict) -> list[str]:
     """One prompt per missing image, each about a different line of the story, never about a person."""
-    missing = MIN_IMAGES - len(spec.get("images", []))
+    missing = MIN_IMAGES - len(stills(spec))
     beats = [b.replace("*", "") for b in spec.get("beats", [])] or [spec["story"]["title_th"]]
     asked = {im.get("prompt") for im in spec.get("images", [])}
     out = []
@@ -359,8 +480,11 @@ def caption(spec: dict) -> str:
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
     lines += ["", spec["takeaway"].replace("*", ""), "", "ที่มา"]
     lines += [f"- {u}" for u in dict.fromkeys(pages)]
-    if any(im["kind"] == "gemini" for im in spec["images"]):
-        lines.append("ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" สร้างด้วย Gemini ไม่ใช่ภาพเหตุการณ์จริง")
+    for im in spec["images"]:
+        if im["kind"] == "commons":
+            lines.append(f"- ภาพ {im['author']} / Wikimedia Commons, {im['license']} {im['license_url']}")
+    if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
+        lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", HASHTAGS]
     return "\n".join(lines) + "\n"
 
@@ -382,7 +506,7 @@ def render(spec: dict) -> Path:
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
             for n in range(frames):
-                page.evaluate(f"render({n / FPS})")
+                page.evaluate(f"render({n / FPS})")   # returns a promise while a video seeks; evaluate waits
                 page.screenshot(path=str(Path(tmp) / f"{n:04d}.png"))
             browser.close()
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS),
@@ -405,6 +529,20 @@ def main(argv: list[str]) -> int:
         print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
         for i, prompt in enumerate(spec["image_prompts"], 1):
             print(f"\n{i}. {prompt}")
+        return 0
+    if argv[:1] in (["add-infographic"], ["add-video"], ["commons"]):
+        ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")
+        ap.add_argument("clip_id")
+        ap.add_argument("source", help="the file, or for commons the File: title")
+        ap.add_argument("--about", default="", help="add-infographic: the fact the diagram shows")
+        ap.add_argument("--prompt", default="", help="add-video: what you asked Gemini for")
+        a = ap.parse_args(argv[1:])
+        if argv[0] == "commons":
+            print(add_commons(a.clip_id, a.source))
+        elif argv[0] == "add-video":
+            print(add_video(a.clip_id, Path(a.source), a.prompt))
+        else:
+            print(add_infographic(a.clip_id, Path(a.source), a.about))
         return 0
     if argv[:1] == ["add-image"]:
         ap = argparse.ArgumentParser(prog="make_clip.py add-image")

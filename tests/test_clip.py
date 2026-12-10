@@ -171,7 +171,7 @@ def test_the_caption_carries_every_source_and_the_ai_note():
     spec["images"][1]["source_page"] = "https://example.com/b"
     text = caption(spec)
     assert "- https://example.com/a" in text and "- https://example.com/b" in text
-    assert "ภาพสร้างด้วย AI" in text and "*" not in text and text.count("https://example.com/a") == 1
+    assert "สร้างด้วย AI" in text and "*" not in text and text.count("https://example.com/a") == 1
 
 
 def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
@@ -186,3 +186,52 @@ def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
     pic.write_bytes(b"RIFF\x00\x00\x00\x00WEBP small")
     with pytest.raises(SystemExit, match="thumbnail"):
         make_clip.add_image(GOOD["id"], pic, "x", specs, tmp_path / "out")
+
+
+def test_a_commons_image_needs_an_open_licence_and_its_author(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0] = {"kind": "commons", "file": "img/1-1.png", "credit": "ภาพ: x / Wikimedia Commons",
+                        "label": KINDS["commons"]["label"], "license": "CC BY-NC 4.0",
+                        "license_url": "https://creativecommons.org/licenses/by-nc/4.0", "author": "",
+                        "source_page": "https://commons.wikimedia.org/wiki/File:X.jpg"}
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "not CC0, public domain, CC BY or CC BY-SA" in found and "commons needs author" in found
+
+
+def test_add_commons_keeps_author_and_licence_and_refuses_non_commercial(tmp_path, monkeypatch):
+    import json
+    import pytest
+    import make_clip
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    monkeypatch.setattr(make_clip, "fetch", lambda url, limit=None: b"\x89PNG\r\n\x1a\n" + b"x" * 100)
+    file = {"url": "https://upload.wikimedia.org/x.png", "source_page": "https://commons.wikimedia.org/wiki/File:X.png",
+            "author": "Jane Doe", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"}
+    make_clip.add_commons(GOOD["id"], "X.png", specs, tmp_path / "out", lookup=lambda t: file)
+    added = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))["images"][-1]
+    assert added["author"] == "Jane Doe" and added["license"] == "CC BY-SA 4.0" and added["label"] == "ภาพจาก Wikimedia Commons"
+    with pytest.raises(SystemExit, match="not CC0"):
+        make_clip.add_commons(GOOD["id"], "Y.png", specs, tmp_path / "out", lookup=lambda t: {**file, "license": "CC BY-NC 4.0"})
+
+
+def test_a_gemini_video_must_be_abstract_and_keep_review_frames(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"].append({"kind": "gemini_video", "file": "img/video-1.mp4", "credit": "สร้างด้วย Gemini",
+                          "prompt": "a realistic news anchor at Google's launch event", **{k: KINDS["gemini_video"][k] for k in ("label", "license")}})
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "abstract, not photorealistic" in found and "needs review_frames" in found
+
+
+def test_a_video_does_not_count_toward_the_ten_pictures(tmp_path):
+    from make_clip import stills
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:9] + [{"kind": "gemini_video"}]
+    assert len(stills(spec)) == 9
+
+
+def test_an_infographic_says_which_fact_it_shows(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][-1] = {"kind": "infographic", "file": "img/gemini-2.png", "credit": "ทำโดย Claude",
+                         **{k: KINDS["infographic"][k] for k in ("label", "license")}}
+    assert any("infographic needs about" in p for p in problems(bad, "clip", setup(tmp_path)))

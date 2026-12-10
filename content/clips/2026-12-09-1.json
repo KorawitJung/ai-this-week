@@ -101,6 +101,36 @@
    "made_in": "Gemini app, added by hand",
    "label": "ภาพสร้างด้วย AI",
    "license": "Generated with Gemini for this clip. Not a photo of the event."
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Google_Gemini_screenshot.png",
+   "author": "Google",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Gemini_screenshot.png",
+   "commons_title": "File:Google Gemini screenshot.png",
+   "credit": "ภาพ: Google / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Austin McKinley",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg",
+   "commons_title": "File:Google Campus, Mountain View, CA.jpg",
+   "credit": "ภาพ: Austin McKinley / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "infographic",
+   "label": "อินโฟกราฟิกสร้างด้วย AI",
+   "license": "Drawn by Claude for this clip from the facts in the spec. Not a photo.",
+   "credit": "ทำโดย Claude",
+   "about": "Nano Banana 3 splits a picture into layers (objects, transparent background) and edits in several rounds; facts from the AI Daily brief and TechCrunch headline",
+   "file": "img/info-1.png"
   }
  ],
  "skipped": {
