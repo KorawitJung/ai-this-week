@@ -78,10 +78,12 @@ hooktext.innerHTML = mark(D.hook);
 hookpic.innerHTML = `<img src="${esc(D.images[0].file)}">`;
 cardrow.innerHTML = D.cards.map(c => `<div class="card k"><h3>${esc(c.head)}</h3><p>${mark(c.text)}</p></div>`).join("");
 takeaway.innerHTML = mark(D.takeaway);
-note.textContent = (D.images.some(i => i.kind === "gemini") ? 'ภาพที่มีป้าย "ภาพสร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง · ' : "") + "ที่มาของข่าวและภาพอยู่ในแคปชัน";
+// Sources and credits live in caption.txt. On screen only the AI disclosure stays.
+const AI = new Set(["gemini", "gemini_video", "infographic"]);
+note.textContent = D.images.some(i => AI.has(i.kind)) ? 'ภาพและวิดีโอที่มีป้าย "สร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง' : "";
 const media = im => im.kind === "gemini_video" ? `<video muted preload="auto" src="${esc(im.file)}"></video>` : `<img src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f4f1e8"' : ""}>`;   // a diagram is shown whole
 const picHtml = (im, i) => `${media(im)}<span class="count">${i + 1}/${D.images.length}</span>`
-  + `<span class="cr">${esc(im.credit)}</span><span class="lab${im.kind === "gemini" ? " ai" : ""}">${esc(im.label)}</span>`;
+  + (AI.has(im.kind) ? `<span class="lab ai">${esc(im.label)}</span>` : "");
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
 function showPic(box, i, local, slotSeconds) {
   if (box.dataset.i != i) { box.innerHTML = picHtml(D.images[i], i); box.dataset.i = i; }
