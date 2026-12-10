@@ -50,6 +50,7 @@ LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 
 BEATS = (4, 10)
 CARDS = 3
 MIN_IMAGES = 10
+MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 FPS = 24
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
@@ -237,6 +238,13 @@ def draft(item_no: int, also: list[str]) -> Path:
     return path
 
 
+def image_width(path: Path) -> int:
+    """Width in pixels, read with ffprobe, which render needs anyway."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
+    return int(out.stdout.strip().splitlines()[0])
+
+
 def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
     """Add a picture made in the Gemini app to a drafted clip. Adding the same picture twice changes nothing."""
     spec_path = specs / f"{clip_id}.json"
@@ -249,6 +257,9 @@ def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: 
     ext = image_ext(data)
     if not ext:
         raise SystemExit(f"{image} is not a png, jpeg or webp")
+    width = image_width(image)
+    if width < MIN_WIDTH:
+        raise SystemExit(f"{image} is {width}px wide, a thumbnail; download the full picture (at least {MIN_WIDTH}px)")
     img_dir = out / clip_id / "img"
     for im in spec["images"]:
         old = out / clip_id / im["file"]

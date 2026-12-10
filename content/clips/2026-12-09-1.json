@@ -92,6 +92,15 @@
    "made_in": "Gemini app, added by hand",
    "label": "ภาพสร้างด้วย AI",
    "license": "Generated with Gemini for this clip. Not a photo of the event."
+  },
+  {
+   "kind": "gemini",
+   "file": "img/gemini-2.jpg",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background: a magnifying glass over a grid of glossy picture frames, one frame subtly glitching into pixels. No people, no faces, no text, no letters, no logos, nothing photorealistic.",
+   "made_in": "Gemini app, added by hand",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event."
   }
  ],
  "skipped": {

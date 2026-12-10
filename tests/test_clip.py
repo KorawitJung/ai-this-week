@@ -89,9 +89,11 @@ def test_dotenv_fills_only_missing_non_empty_keys(tmp_path, monkeypatch):
     assert os.environ["ALREADY"] == "from-shell"
 
 
-def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp_path):
+def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp_path, monkeypatch):
     import json
+    import make_clip
     from make_clip import add_image
+    monkeypatch.setattr(make_clip, "image_width", lambda path: 1530)
     specs, out = tmp_path / "specs", setup(tmp_path / "out")
     specs.mkdir()
     spec = copy.deepcopy(GOOD)
@@ -170,3 +172,17 @@ def test_the_caption_carries_every_source_and_the_ai_note():
     text = caption(spec)
     assert "- https://example.com/a" in text and "- https://example.com/b" in text
     assert "ภาพสร้างด้วย AI" in text and "*" not in text and text.count("https://example.com/a") == 1
+
+
+def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
+    import json
+    import pytest
+    import make_clip
+    monkeypatch.setattr(make_clip, "image_width", lambda path: 200)
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    pic = tmp_path / "thumb.webp"
+    pic.write_bytes(b"RIFF\x00\x00\x00\x00WEBP small")
+    with pytest.raises(SystemExit, match="thumbnail"):
+        make_clip.add_image(GOOD["id"], pic, "x", specs, tmp_path / "out")
