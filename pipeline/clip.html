@@ -12,84 +12,102 @@ html,body{width:720px;height:1280px;overflow:hidden;background:#f4f1e8;font-fami
 .tag.d{background:#111;color:#f4f1e8}
 .brand{position:absolute;right:40px;bottom:40px;font:900 20px/1 "Noto Sans Thai",sans-serif;background:#111;color:#c8f560;padding:10px 16px;border-radius:999px}
 mark{background:#c8f560;border:3px solid #111;border-radius:10px;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-/* opening */
-#intro .hero{position:absolute;left:40px;right:40px;top:150px;height:560px;overflow:hidden}
-#intro .hero img{width:100%;height:100%;object-fit:cover}
-#intro h1{position:absolute;left:40px;right:40px;top:750px;font-size:54px;line-height:1.25;font-weight:900}
-#intro .kick{position:absolute;left:40px;top:108px;font:900 22px/1 "Noto Sans Thai",sans-serif}
-/* story */
-#story .title{position:absolute;top:124px;left:40px;right:40px;font-size:36px;line-height:1.25;font-weight:900}
-#story .pic{position:absolute;left:40px;right:40px;top:290px;height:600px;overflow:hidden}
-#story .pic img{width:100%;height:100%;object-fit:cover;display:block}
-.lab{position:absolute;left:12px;bottom:12px;font:900 17px/1.2 "Noto Sans Thai",sans-serif;background:#c8f560;border:3px solid #111;border-radius:8px;padding:5px 9px}
+b{background:#c8f560;padding:0 8px;border-radius:6px}
+.pic{position:absolute;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lab{position:absolute;left:12px;bottom:12px;font:900 16px/1.2 "Noto Sans Thai",sans-serif;background:#c8f560;border:3px solid #111;border-radius:8px;padding:5px 9px}
 .lab.ai{background:#ffd54a}
-.cr{position:absolute;right:10px;top:10px;font:700 15px/1 "Noto Sans Thai",sans-serif;background:rgba(255,255,255,.92);border:2px solid #111;border-radius:6px;padding:5px 7px}
-.count{position:absolute;left:10px;top:10px;font:900 15px/1 "Noto Sans Thai",sans-serif;background:#111;color:#fff;border-radius:6px;padding:6px 8px}
-#sub{position:absolute;left:40px;right:40px;bottom:150px;min-height:150px;padding:22px 26px;font-size:40px;line-height:1.35;font-weight:900;display:flex;align-items:center}
-#sub b{background:#c8f560;padding:0 8px;border-radius:6px}
-/* closing */
-#outro h2{position:absolute;left:40px;right:40px;top:170px;font-size:52px;font-weight:900}
-#outro ul{position:absolute;left:40px;right:40px;top:290px;list-style:none;padding:26px}
-#outro li{font:700 30px/1.6 "Noto Sans Thai",sans-serif}
-#outro .note{position:absolute;left:40px;right:40px;top:860px;font:700 24px/1.5 "Noto Sans Thai",sans-serif;color:#444}
+.cr{position:absolute;right:10px;top:10px;font:700 14px/1 "Noto Sans Thai",sans-serif;background:rgba(255,255,255,.92);border:2px solid #111;border-radius:6px;padding:5px 7px}
+.count{position:absolute;left:10px;top:10px;font:900 14px/1 "Noto Sans Thai",sans-serif;background:#111;color:#fff;border-radius:6px;padding:6px 8px}
+/* hook */
+#hook .pic{left:40px;right:40px;top:130px;height:600px}
+#hook h1{position:absolute;left:40px;right:40px;top:770px;font-size:60px;line-height:1.25;font-weight:900}
+/* cards */
+#cards .title{position:absolute;top:118px;left:40px;right:40px;font-size:34px;line-height:1.25;font-weight:900}
+#cards .pic{left:40px;right:40px;top:270px;height:430px}
+#cardrow{position:absolute;left:40px;right:40px;top:740px;display:flex;gap:16px}
+.card{flex:1;padding:16px 14px;min-height:300px;opacity:.18;transition:none}
+.card.lit{opacity:1}
+.card h3{font:900 21px/1.2 "Noto Sans Thai",sans-serif;display:inline-block;background:#111;color:#c8f560;padding:6px 10px;border-radius:8px;margin-bottom:12px}
+.card p{font:900 24px/1.35 "Noto Sans Thai",sans-serif}
+/* story */
+#story .title{position:absolute;top:118px;left:40px;right:40px;font-size:34px;line-height:1.25;font-weight:900}
+#story .pic{left:40px;right:40px;top:270px;height:640px}
+#sub{position:absolute;left:40px;right:40px;bottom:130px;min-height:150px;padding:22px 26px;font-size:40px;line-height:1.35;font-weight:900;display:flex;align-items:center}
+/* close */
+#close .big{position:absolute;left:40px;right:40px;top:300px;padding:40px 34px;font-size:52px;line-height:1.3;font-weight:900}
+#close .note{position:absolute;left:40px;right:40px;top:760px;font:700 26px/1.5 "Noto Sans Thai",sans-serif;color:#333}
 #bar{position:absolute;left:0;bottom:0;height:10px;background:#111;z-index:9}
 </style></head><body>
-<section id="intro" class="scene">
-  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date1"></span></div>
-  <div class="kick" id="kick"></div>
-  <div class="hero k" id="hero"></div>
-  <h1 id="bigtitle"></h1>
+<section id="hook" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" class="day"></span></div>
+  <div class="pic k" id="hookpic"></div>
+  <h1 id="hooktext"></h1>
+  <div class="brand">AI สัปดาห์นี้</div>
+</section>
+<section id="cards" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d"></span></div>
+  <div class="title"></div>
+  <div class="pic k" data-slot></div>
+  <div id="cardrow"></div>
   <div class="brand">AI สัปดาห์นี้</div>
 </section>
 <section id="story" class="scene">
-  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date2"></span></div>
-  <div class="title" id="title"></div>
-  <div class="pic k" id="pic"></div>
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d"></span></div>
+  <div class="title"></div>
+  <div class="pic k" data-slot></div>
   <div id="sub" class="k"></div>
   <div class="brand">AI สัปดาห์นี้</div>
 </section>
-<section id="outro" class="scene">
-  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d" id="date3"></span></div>
-  <h2><mark>ที่มา</mark></h2>
-  <ul class="k" id="srcs"></ul>
-  <div class="note">ภาพที่มีป้าย "ภาพสร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง</div>
+<section id="close" class="scene">
+  <div class="tags"><span class="tag">ข่าว AI</span><span class="tag d"></span></div>
+  <div class="big k" id="takeaway"></div>
+  <div class="note" id="note"></div>
   <div class="brand">AI สัปดาห์นี้</div>
 </section>
 <div id="bar"></div>
 <script>
-const D = window.CLIP, T = D.timing;
+const D = window.CLIP, T = D.timing, TOTAL = T.hook + T.cards + T.story + T.close;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const mark = s => esc(s).replace(/\*(.+?)\*/g, "<b>$1</b>");
-const day = D.id.slice(0, 10);
-kick.textContent = `สรุปข่าวใน ${Math.round(T.intro + T.story + T.outro)} วินาที`;
-date1.textContent = date2.textContent = date3.textContent = day;
+document.querySelectorAll(".tag.d").forEach(e => e.textContent = D.id.slice(0, 10));
 const t = D.story.title_th, cut = t.indexOf(" ");
 const head = cut > 0 ? `<mark>${esc(t.slice(0, cut))}</mark> ${esc(t.slice(cut + 1))}` : `<mark>${esc(t)}</mark>`;
-bigtitle.innerHTML = head; title.innerHTML = head;
-hero.innerHTML = `<img src="${esc(D.images[0].file)}">`;
-const outlets = [...new Set(D.images.filter(i => i.kind !== "gemini").map(i => i.credit.replace(/^ภาพ: /, "")))];
-srcs.innerHTML = [D.story.source, ...outlets].filter((v, i, a) => a.indexOf(v) === i).map(s => `<li>• ${esc(s)}</li>`).join("")
-  + (D.images.some(i => i.kind === "gemini") ? `<li>• ภาพประกอบสร้างด้วย Gemini</li>` : "");
+document.querySelectorAll(".title").forEach(e => e.innerHTML = head);
+hooktext.innerHTML = mark(D.hook);
+hookpic.innerHTML = `<img src="${esc(D.images[0].file)}">`;
+cardrow.innerHTML = D.cards.map(c => `<div class="card k"><h3>${esc(c.head)}</h3><p>${mark(c.text)}</p></div>`).join("");
+takeaway.innerHTML = mark(D.takeaway);
+note.textContent = (D.images.some(i => i.kind === "gemini") ? 'ภาพที่มีป้าย "ภาพสร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง · ' : "") + "ที่มาของข่าวและภาพอยู่ในแคปชัน";
 const picHtml = (im, i) => `<img src="${esc(im.file)}"><span class="count">${i + 1}/${D.images.length}</span>`
   + `<span class="cr">${esc(im.credit)}</span><span class="lab${im.kind === "gemini" ? " ai" : ""}">${esc(im.label)}</span>`;
+function showPic(box, i, local) {
+  if (box.dataset.i != i) { box.innerHTML = picHtml(D.images[i], i); box.dataset.i = i; }
+  box.querySelector("img").style.transform = `scale(${1.03 + 0.07 * local}) translateX(${(i % 2 ? -1 : 1) * 12 * local}px)`;
+}
 window.render = function (sec) {
-  const total = T.intro + T.story + T.outro;
-  bar.style.width = (sec / total * 100).toFixed(2) + "%";
-  const scene = sec < T.intro ? "intro" : sec < T.intro + T.story ? "story" : "outro";
-  for (const s of ["intro", "story", "outro"]) document.getElementById(s).classList.toggle("on", s === scene);
-  if (scene === "intro") {
-    hero.firstElementChild.style.transform = `scale(${1.02 + 0.06 * sec / T.intro})`;
-    bigtitle.style.transform = `translateY(${Math.max(0, 30 - sec * 60)}px)`;
+  bar.style.width = (sec / TOTAL * 100).toFixed(2) + "%";
+  const a = T.hook, b = a + T.cards, c = b + T.story;
+  const scene = sec < a ? "hook" : sec < b ? "cards" : sec < c ? "story" : "close";
+  for (const s of ["hook", "cards", "story", "close"]) document.getElementById(s).classList.toggle("on", s === scene);
+  if (scene === "hook") {
+    hookpic.firstElementChild.style.transform = `scale(${1.02 + 0.06 * sec / a})`;
+    hooktext.style.transform = `translateY(${Math.max(0, 30 - sec * 60)}px)`;
     return;
   }
-  if (scene === "outro") return;
-  const s = sec - T.intro, n = D.beats.length, m = D.images.length;
+  if (scene === "close") return;
+  // Pictures run through the cards and the story, one at a time, each for the same time.
+  const p = (sec - a) / (T.cards + T.story), m = D.images.length;
+  const i = Math.min(m - 1, Math.floor(p * m)), il = p * m - i;
+  showPic(document.querySelector(`#${scene} [data-slot]`), i, il);
+  if (scene === "cards") {
+    const lit = Math.min(D.cards.length - 1, Math.floor((sec - a) / T.cards * D.cards.length));
+    cardrow.querySelectorAll(".card").forEach((e, j) => e.classList.toggle("lit", j <= lit));
+    return;
+  }
+  const s = sec - b, n = D.beats.length;
   const k = Math.min(n - 1, Math.floor(s / T.story * n)), local = s / T.story * n - k;
-  const i = Math.min(m - 1, Math.floor(s / T.story * m)), il = s / T.story * m - i;
-  const box = document.getElementById("pic");
-  if (box.dataset.i != i) { box.innerHTML = picHtml(D.images[i], i); box.dataset.i = i; }
-  box.querySelector("img").style.transform = `scale(${1.03 + 0.07 * il}) translateX(${(i % 2 ? -1 : 1) * 12 * il}px)`;
-  sub.innerHTML = mark(D.beats[k]);
+  sub.innerHTML = `<span>${mark(D.beats[k])}</span>`;
   sub.style.transform = `translateY(${Math.max(0, 14 - local * 120)}px)`;
 };
 </script></body></html>

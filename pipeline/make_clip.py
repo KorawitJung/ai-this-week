@@ -2,7 +2,8 @@
 
     python pipeline/make_clip.py draft [--item 1] [--also URL]   write content/clips/<id>.json and fetch its images
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
-    python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4 and clips/<id>/sources.json
+    python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
+    python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
     python pipeline/make_clip.py add-image <id> <image> --prompt "..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
@@ -43,12 +44,22 @@ KINDS = {
     "page_image": {"label": "ภาพจากแหล่งข่าว", "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."},
     "gemini": {"label": "ภาพสร้างด้วย AI", "license": "Generated with Gemini for this clip. Not a photo of the event."},
 }
-BEAT_MAX = 45
-BEATS = (2, 6)
-SECONDS_PER_BEAT = 4
-INTRO_SECONDS = 3
-OUTRO_SECONDS = 3
+# The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
+# matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45}
+BEATS = (4, 10)
+CARDS = 3
+MIN_IMAGES = 10
+SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 FPS = 24
+HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
+GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
+                 "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
+
+
+def timing(spec: dict) -> dict[str, float]:
+    return {"hook": SECONDS["hook"], "cards": CARDS * SECONDS["card"],
+            "story": round(len(spec["beats"]) * SECONDS["beat"], 2), "close": SECONDS["close"]}
 def load_dotenv(path: Path = ROOT / ".env") -> None:
     """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
     if not path.is_file():
@@ -136,7 +147,7 @@ def split_beats(summary: str) -> list[str]:
     """First draft of the on-screen lines: the summary cut at spaces, since the title is already on screen. Edit in the PR."""
     beats, line = [], ""
     for word in summary.split():
-        if line and len(line) + 1 + len(word) > BEAT_MAX:
+        if line and len(line) + 1 + len(word) > LIMITS["beat"]:
             beats.append(line)
             line = word
         else:
@@ -210,7 +221,12 @@ def draft(item_no: int, also: list[str]) -> Path:
         "id": clip_id,
         "story": {k: story[k] for k in ("title_th", "summary_th", "title_en", "url", "source")},
         "from": f"ai-news-dashboard brief/summary.json item {item_no}, generated {brief['generated']}",
+        "hook": story["title_th"][: LIMITS["hook"]].rsplit(" ", 1)[0],
+        "cards": [{"head": "เกิดอะไรขึ้น", "text": story["title_th"][: LIMITS["card_text"]]},
+                  {"head": "ทำอะไรได้", "text": "แก้ในไฟล์นี้ก่อน render"},
+                  {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
         "beats": split_beats(story["summary_th"]),
+        "takeaway": "แก้ในไฟล์นี้ก่อน render",
         "images": [{**im, **KINDS[im["kind"]]} for im in images],
         "skipped": skipped,
         "written_by": "make_clip.py draft",
@@ -249,30 +265,49 @@ def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: 
     return img_dir / f"gemini-{n}{ext}"
 
 
+def _text(out: list[str], where: str, value: object, limit: int) -> str:
+    text = value.replace("*", "") if isinstance(value, str) else ""
+    if not text.strip():
+        out.append(f"{where}: empty")
+    elif len(text) > limit:
+        out.append(f"{where}: {len(text)} characters, the limit is {limit}")
+    elif "แก้ในไฟล์นี้" in text:
+        out.append(f"{where}: still the draft placeholder")
+    return text
+
+
 def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
-    out = []
+    out: list[str] = []
+    texts = [_text(out, f"{name} hook", spec.get("hook"), LIMITS["hook"]),
+             _text(out, f"{name} takeaway", spec.get("takeaway"), LIMITS["takeaway"])]
+    cards = spec.get("cards")
+    if not isinstance(cards, list) or len(cards) != CARDS:
+        out.append(f"{name}: cards must be a list of exactly {CARDS}")
+        cards = []
+    for i, c in enumerate(cards, 1):
+        c = c if isinstance(c, dict) else {}
+        texts.append(_text(out, f"{name} card {i} head", c.get("head"), LIMITS["card_head"]))
+        texts.append(_text(out, f"{name} card {i} text", c.get("text"), LIMITS["card_text"]))
     beats = spec.get("beats")
     if not isinstance(beats, list) or not BEATS[0] <= len(beats) <= BEATS[1]:
         out.append(f"{name}: beats must be a list of {BEATS[0]} to {BEATS[1]} lines")
         beats = []
-    for i, b in enumerate(beats, 1):
-        text = b.replace("*", "") if isinstance(b, str) else ""
-        if not text.strip():
-            out.append(f"{name} beat {i}: empty")
-        elif len(text) > BEAT_MAX:
-            out.append(f"{name} beat {i}: {len(text)} characters, the limit is {BEAT_MAX}")
+    texts += [_text(out, f"{name} beat {i}", b, LIMITS["beat"]) for i, b in enumerate(beats, 1)]
     story = spec.get("story") or {}
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
-    texts = [b for b in beats if isinstance(b, str)] + [str(story.get("title_th", ""))]
+    texts.append(str(story.get("title_th", "")))
     if find_words(BLOCKED_RE, *texts):
         out.append(f"{name}: mentions a topic kept off the site ({', '.join(find_words(BLOCKED_RE, *texts))})")
     if find_words(MONEY_RE, *texts):
         out.append(f"{name}: talks about money ({', '.join(find_words(MONEY_RE, *texts))}); clips carry no investment warning, pick another story")
 
     images = spec.get("images")
-    if not isinstance(images, list) or not images:
-        return out + [f"{name}: needs at least one image"]
+    if not isinstance(images, list):
+        return out + [f"{name}: images must be a list"]
+    if len(images) < MIN_IMAGES:
+        out.append(f"{name}: has {len(images)} images, needs at least {MIN_IMAGES}; "
+                   f"run make_clip.py prompts {spec.get('id')} for Gemini prompts, then add-image")
     for i, im in enumerate(images, 1):
         where = f"{name} image {i}"
         kind = KINDS.get(im.get("kind"))
@@ -291,23 +326,51 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     return out
 
 
+def gemini_prompts(spec: dict) -> list[str]:
+    """One prompt per missing image, each about a different line of the story, never about a person."""
+    missing = MIN_IMAGES - len(spec.get("images", []))
+    beats = [b.replace("*", "") for b in spec.get("beats", [])] or [spec["story"]["title_th"]]
+    asked = {im.get("prompt") for im in spec.get("images", [])}
+    out = []
+    for i in range(len(beats) * 2):
+        if len(out) >= missing:
+            break
+        prompt = GEMINI_PROMPT.format(topic=beats[(len(beats) - 1 - i) % len(beats)])
+        if prompt not in asked and prompt not in out:
+            out.append(prompt)
+    return out
+
+
+def caption(spec: dict) -> str:
+    """The post caption. References live here instead of on screen, as in the reference reels."""
+    pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]
+    lines = [spec["hook"].replace("*", ""), ""]
+    lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
+    lines += ["", spec["takeaway"].replace("*", ""), "", "ที่มา"]
+    lines += [f"- {u}" for u in dict.fromkeys(pages)]
+    if any(im["kind"] == "gemini" for im in spec["images"]):
+        lines.append("ภาพที่มีป้าย \"ภาพสร้างด้วย AI\" สร้างด้วย Gemini ไม่ใช่ภาพเหตุการณ์จริง")
+    lines += ["", HASHTAGS]
+    return "\n".join(lines) + "\n"
+
+
 def render(spec: dict) -> Path:
     from playwright.sync_api import sync_playwright
 
     folder = OUT / spec["id"]
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
-    timing = {"intro": INTRO_SECONDS, "story": len(spec["beats"]) * SECONDS_PER_BEAT, "outro": OUTRO_SECONDS}
-    seconds = sum(timing.values())
+    t = timing(spec)
+    frames = round(sum(t.values()) * FPS)
     try:
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page(viewport={"width": 720, "height": 1280})
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "timing": timing}, ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "timing": t}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
-            for n in range(seconds * FPS):
+            for n in range(frames):
                 page.evaluate(f"render({n / FPS})")
                 page.screenshot(path=str(Path(tmp) / f"{n:04d}.png"))
             browser.close()
@@ -318,10 +381,20 @@ def render(spec: dict) -> Path:
     finally:
         page_file.unlink(missing_ok=True)
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
+    (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
     return folder / "clip.mp4"
 
 
 def main(argv: list[str]) -> int:
+    if argv[:1] == ["prompts"]:
+        spec_path = SPECS / f"{argv[1]}.json"
+        spec = read_json(spec_path)
+        spec["image_prompts"] = gemini_prompts(spec)
+        write_json(spec_path, spec)
+        print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
+        for i, prompt in enumerate(spec["image_prompts"], 1):
+            print(f"\n{i}. {prompt}")
+        return 0
     if argv[:1] == ["add-image"]:
         ap = argparse.ArgumentParser(prog="make_clip.py add-image")
         ap.add_argument("clip_id")

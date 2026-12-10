@@ -10,11 +10,15 @@
  "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-09T21:08:35+07:00",
  "beats": [
   "Google เปิดตัวโมเดลสร้างภาพ *Nano Banana 3*",
-  "ในระบบ Gemini",
+  "ใช้ได้ในระบบ *Gemini*",
   "แยกวัตถุในภาพและแบ่งภาพเป็น *เลเยอร์* ได้",
-  "แก้ต่อได้ *หลายรอบ*",
-  "และปรับให้เข้ากับสไตล์ของผู้ใช้",
-  "ทำให้เข้าใกล้งานแก้ภาพระดับมืออาชีพมากขึ้น"
+  "ทำพื้นหลัง *โปร่งใส* ได้",
+  "แก้ต่อได้ *หลายรอบ* ไม่ต้องเริ่มใหม่",
+  "ปรับภาพให้ออกมา *ตามสไตล์ของเรา*",
+  "Google ให้สร้างและแก้ภาพใน *Search* ได้ด้วย",
+  "เข้าใกล้งานแก้ภาพระดับ *มืออาชีพ*",
+  "คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น",
+  "แต่ภาพ AI ที่เหมือนจริงจะมีมากขึ้นด้วย"
  ],
  "images": [
   {
@@ -94,6 +98,26 @@
   "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/": "HTTP Error 405: Not Allowed",
   "gemini": "GEMINI_API_KEY is not set"
  },
- "written_by": "make_clip.py draft",
- "written_at": "2026-12-10T00:04:51+07:00"
+ "written_by": "Claude, from the AI Daily brief and the headlines of TechCrunch, The Verge, Ars Technica and Google",
+ "written_at": "2026-12-10T00:04:51+07:00",
+ "hook": "AI แต่งภาพแบบมี *เลเยอร์* มาแล้ว",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "Google เปิดตัว *Nano Banana 3* โมเดลภาพตัวใหม่"
+  },
+  {
+   "head": "ทำอะไรได้",
+   "text": "แยกภาพเป็นเลเยอร์ ทำพื้นโปร่งใส แก้ต่อได้หลายรอบ"
+  },
+  {
+   "head": "ทำไมต้องสนใจ",
+   "text": "แต่งภาพเองง่ายขึ้น แต่ภาพ AI ที่เหมือนจริงก็มากขึ้น"
+  }
+ ],
+ "takeaway": "เห็นภาพที่สวยเกินจริง *ดูให้ดีก่อนเชื่อ*",
+ "image_prompts": [
+  "Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, about: แต่ภาพ AI ที่เหมือนจริงจะมีมากขึ้นด้วย. No people, no faces, no text, no letters, no logos, nothing photorealistic.",
+  "Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, about: คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น. No people, no faces, no text, no letters, no logos, nothing photorealistic."
+ ]
 }

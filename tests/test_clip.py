@@ -11,17 +11,22 @@ sys.path.insert(0, str(CODE / "pipeline"))
 
 from make_clip import KINDS, problems, split_beats  # noqa: E402
 
+NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png", "credit": "ภาพ: Example",
+         "source_page": "https://example.com/a", **KINDS["og_image"]} for n in range(1, 9)]
+AI = [{"kind": "gemini", "file": f"img/gemini-{n}.png", "credit": "สร้างด้วย Gemini", "prompt": f"p{n}",
+       **KINDS["gemini"]} for n in (1, 2)]
 GOOD = {
     "id": "2026-12-09-1",
     "story": {"title_th": "Google เปิดตัว Nano Banana 3", "summary_th": "x", "title_en": "x",
               "url": "https://example.com/a", "source": "Example"},
     "from": "test",
-    "beats": ["Google เปิดตัว *Nano Banana 3*", "แก้ภาพเป็นเลเยอร์ได้"],
-    "images": [
-        {"kind": "og_image", "file": "img/og-1.png", "credit": "ภาพ: Example",
-         "source_page": "https://example.com/a", **KINDS["og_image"]},
-        {"kind": "gemini", "file": "img/gemini-1.png", "credit": "สร้างด้วย Gemini", **KINDS["gemini"]},
-    ],
+    "hook": "AI แต่งภาพแบบมี *เลเยอร์* มาแล้ว",
+    "cards": [{"head": "เกิดอะไรขึ้น", "text": "Google เปิดตัว Nano Banana 3"},
+              {"head": "ทำอะไรได้", "text": "แยกภาพเป็นเลเยอร์"},
+              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
+    "beats": ["Google เปิดตัว *Nano Banana 3*", "แก้ภาพเป็นเลเยอร์ได้", "ทำพื้นโปร่งใสได้", "แก้ได้หลายรอบ"],
+    "takeaway": "ดูให้ดีก่อนเชื่อ",
+    "images": NEWS + AI,
 }
 
 
@@ -39,7 +44,7 @@ def test_a_good_clip_passes(tmp_path):
 
 def test_an_ai_image_cannot_carry_a_softer_label(tmp_path):
     bad = copy.deepcopy(GOOD)
-    bad["images"][1]["label"] = "ภาพประกอบ"
+    bad["images"][-1]["label"] = "ภาพประกอบ"
     assert any("label must be exactly" in p for p in problems(bad, "clip", setup(tmp_path)))
 
 
@@ -59,7 +64,7 @@ def test_a_news_image_needs_its_source_page_and_file(tmp_path):
 
 def test_long_lines_money_and_blocked_topics_are_refused(tmp_path):
     bad = copy.deepcopy(GOOD)
-    bad["beats"] = ["ก" * 46, "หุ้น AI ร่วง", "ข่าวเลือกตั้ง"]
+    bad["beats"] = ["ก" * 46, "หุ้น AI ร่วง", "ข่าวเลือกตั้ง", "บรรทัดที่สี่"]
     found = " ".join(problems(bad, "clip", setup(tmp_path)))
     assert "the limit is 45" in found and "money" in found and "kept off the site" in found
 
@@ -90,7 +95,7 @@ def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp
     specs, out = tmp_path / "specs", setup(tmp_path / "out")
     specs.mkdir()
     spec = copy.deepcopy(GOOD)
-    spec["images"] = spec["images"][:1]
+    spec["images"] = spec["images"][:-1]
     (specs / f"{GOOD['id']}.json").write_text(json.dumps(spec), encoding="utf-8")
     pic = tmp_path / "from-app.png"
     pic.write_bytes(b"\x89PNG fake picture")
@@ -99,9 +104,9 @@ def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp
     add_image(GOOD["id"], pic, "flat illustration of layers", specs, out)
 
     saved = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))
-    ai = [im for im in saved["images"] if im["kind"] == "gemini"]
-    assert len(ai) == 1
-    assert ai[0]["label"] == "ภาพสร้างด้วย AI" and ai[0]["prompt"] == "flat illustration of layers"
+    added = [im for im in saved["images"] if im.get("prompt") == "flat illustration of layers"]
+    assert len(added) == 1 and len(saved["images"]) == 10
+    assert added[0]["kind"] == "gemini" and added[0]["label"] == "ภาพสร้างด้วย AI"
     assert problems(saved, "clip", out) == []
 
 
@@ -132,3 +137,36 @@ def test_article_images_skip_avatars_icons_and_anything_outside_the_article():
             '<img sizes="(max-width: 1200px) 100vw" src="https://v/big.jpg">'
             '<img width="96" src="https://v/icon.png"><img src="https://v/plain.jpg"></article>')
     assert article_images(html) == ["https://v/big.jpg", "https://v/plain.jpg"]
+
+
+def test_fewer_than_ten_images_is_refused_and_points_to_prompts(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"] = bad["images"][:7]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "needs at least 10" in found and "make_clip.py prompts 2026-12-09-1" in found
+
+
+def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["takeaway"] = "แก้ในไฟล์นี้ก่อน render"
+    bad["cards"] = bad["cards"][:2]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "takeaway: still the draft placeholder" in found and "exactly 3" in found
+
+
+def test_prompts_cover_only_the_missing_images_and_never_ask_for_people():
+    from make_clip import gemini_prompts
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:7]
+    prompts = gemini_prompts(spec)
+    assert len(prompts) == 3 and len(set(prompts)) == 3
+    assert all("No people" in p for p in prompts)
+
+
+def test_the_caption_carries_every_source_and_the_ai_note():
+    from make_clip import caption
+    spec = copy.deepcopy(GOOD)
+    spec["images"][1]["source_page"] = "https://example.com/b"
+    text = caption(spec)
+    assert "- https://example.com/a" in text and "- https://example.com/b" in text
+    assert "ภาพสร้างด้วย AI" in text and "*" not in text and text.count("https://example.com/a") == 1
