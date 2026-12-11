@@ -54,6 +54,19 @@ Open a pull request with both folders. Merging is the approval. The text is the 
 - If the news archive can't be read, the run stops and nothing changes. If the trending feed fails, the run warns and keeps the days it already has. Nothing is ever filled in with made-up data.
 - Thai trending searches on a blocked topic stay in the repository and never reach the site.
 
+## News clips (Instagram reels)
+
+![From the Morning brief to an Instagram reel](docs/clip-workflow.svg)
+
+Each news story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a 9:16 Thai reel. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
+
+- **Claude Sonnet** writes each script, using only facts from the brief.
+- **Claude Opus** finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
+- **`pipeline/make_clip.py`** voices each line with ElevenLabs and renders the clip, cover, caption and first comment into `clips/<id>/`.
+- **The owner** watches the clips and types `ผ่าน`. That merges the pull request. Then the owner posts to Instagram.
+
+A Thai politics story is skipped, because `make_clip.py check` refuses it. Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
+
 ## Turn on the site (once)
 
 1. **Settings → General → Danger zone → Change visibility → Public.** GitHub Pages is free only for public repositories.
