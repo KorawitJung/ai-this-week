@@ -38,3 +38,7 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 
 - KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).
 - Photos of real people stay news photos with a source. Never generate one.
+
+## Order
+
+Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. The recap lines play at 1.25x (`RECAP_TEMPO`) so it lands as a fast run-through just before the question.

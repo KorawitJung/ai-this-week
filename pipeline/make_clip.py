@@ -216,6 +216,9 @@ def elevenlabs_tts(voice_id: str):
     return tts
 
 
+RECAP_TEMPO = 1.25
+
+
 def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
     """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
     import hashlib
@@ -229,9 +232,15 @@ def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
         voice = str(spec.get("voice"))
         engine = (f"{voice}{EL_MODEL}{EL_TAGS[feel]}" if voice.startswith("elevenlabs:")
                   else f"trim2{VOICE}{MOODS[feel]}")
-        dest = folder / "voice" / (hashlib.sha1(f"{engine}{text}".encode()).hexdigest()[:12] + ".mp3")
+        tempo = RECAP_TEMPO if key.startswith("card") else 1.0   # the recap cards are read quickly
+        dest = folder / "voice" / (hashlib.sha1(f"{engine}{tempo}{text}".encode()).hexdigest()[:12] + ".mp3")
         if not dest.is_file():
             tts(text, dest, feel)
+            if tempo != 1.0:
+                fast = dest.with_suffix(".fast.mp3")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dest), "-af", f"atempo={tempo}",
+                                "-c:a", "libmp3lame", "-q:a", "2", str(fast)], check=True)
+                fast.replace(dest)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(dest)], capture_output=True, text=True, check=True)
         out.append((key, dest, float(probe.stdout.strip())))
@@ -240,11 +249,11 @@ def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
 
 def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
     starts = {"hook": 0.0, "close": round(t["hook"] + t["cards"] + t["story"], 2)}
-    at = t["hook"]
-    for i, d in enumerate(t["card_each"]):
-        starts[f"card{i}"], at = round(at, 2), at + d
+    at = t["hook"]   # the story comes first, then the cards recap it just before the close
     for i, d in enumerate(t["beat_each"]):
         starts[f"beat{i}"], at = round(at, 2), at + d
+    for i, d in enumerate(t["card_each"]):
+        starts[f"card{i}"], at = round(at, 2), at + d
     return starts
 def load_dotenv(path: Path = ROOT / ".env") -> None:
     """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""

@@ -309,7 +309,7 @@ def test_a_voiceover_gives_each_line_its_own_slot_and_starts_it_there():
     t = timing(GOOD, {"hook": 4.0, "card1": 5.0, "beat0": 2.0, "close": 9.0})
     assert t["hook"] == 4.4 and t["card_each"] == [3, 5.3, 3] and t["beat_each"][:2] == [2.3, 3.3] and t["close"] == 9.8
     s = voice_starts(GOOD, t)
-    assert s["card1"] == 7.4 and s["beat1"] == round(4.4 + 11.3 + 2.3, 2)
+    assert s["beat1"] == round(4.4 + 2.3, 2) and s["card1"] == round(4.4 + t["story"] + 3, 2)
     assert s["close"] == round(t["hook"] + t["cards"] + t["story"], 2)
     assert timing(GOOD) == timing(GOOD, {})
 

@@ -64,7 +64,7 @@ b{background:#c8f560;padding:0 8px;border-radius:6px}
   <div class="brand">AI สัปดาห์นี้</div>
 </section>
 <section id="cards" class="scene">
-  <div class="tags"><span class="tag">ข่าว AI</span></div>
+  <div class="tags"><span class="tag">สรุปประเด็น</span></div>
   <div class="title"></div>
   <div class="pic k" data-slot></div>
   <div id="cardrow"></div>
@@ -136,8 +136,9 @@ function slot(each, s) {
 }
 window.render = function (sec) {
   bar.style.width = (sec / TOTAL * 100).toFixed(2) + "%";
-  const a = T.hook, b = a + T.cards, c = b + T.story;
-  const scene = sec < a ? "hook" : sec < b ? "cards" : sec < c ? "story" : "close";
+  // hook, then the story, then the cards recap it, then the close
+  const a = T.hook, b = a + T.story, c = b + T.cards;
+  const scene = sec < a ? "hook" : sec < b ? "story" : sec < c ? "cards" : "close";
   for (const s of ["hook", "cards", "story", "close"]) document.getElementById(s).classList.toggle("on", s === scene);
   if (scene === "hook") {
     if (!D.images[0].wide) hookpic.lastElementChild.style.transform = `scale(${1.02 + 0.06 * sec / a})`;
@@ -145,16 +146,16 @@ window.render = function (sec) {
     return;
   }
   if (scene === "close") return;
-  // Pictures run through the cards and the story, one at a time, each for the same time.
+  // Pictures run through the story and the cards, one at a time, each for the same time.
   const p = (sec - a) / (T.cards + T.story), m = D.images.length;
   const i = Math.min(m - 1, Math.floor(p * m)), il = p * m - i;
   const seeking = showPic(document.querySelector(`#${scene} [data-slot]`), i, il, (T.cards + T.story) / m);
   if (scene === "cards") {
-    const lit = slot(T.card_each, sec - a)[0];
+    const lit = slot(T.card_each, sec - b)[0];
     cardrow.querySelectorAll(".card").forEach((e, j) => e.classList.toggle("lit", j <= lit));
     return seeking;
   }
-  const s = sec - b, n = D.beats.length;
+  const s = sec - a, n = D.beats.length;
   const [k, local] = slot(T.beat_each, s);
   const fig = D.beats[k].match(/#(.+?)#/);
   sub.innerHTML = fig ? `<span class="num">${esc(fig[1])}</span><span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `<span>${mark(D.beats[k])}</span>`;
