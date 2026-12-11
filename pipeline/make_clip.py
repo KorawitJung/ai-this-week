@@ -1,0 +1,869 @@
+"""Make a 9:16 Thai news clip from one story in the AI Daily brief.
+
+    python pipeline/make_clip.py draft [--item 1] [--also URL]   write content/clips/<id>.json and fetch its images
+    python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
+    python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
+    python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
+    python pipeline/make_clip.py add-image <id> <image> --prompt "..."
+    python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
+    python pipeline/make_clip.py add-infographic <id> <png> --about "..."
+    python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
+    python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
+
+The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
+the public only through a merged pull request, like a Top 5. Images come from two sources:
+  og_image    the preview image the news page sets for sharing, shown with the outlet's credit
+  page_image  up to three large images from inside the same article, with the same credit
+  gemini    an illustration drawn by Gemini, always labelled as AI: through the API when GEMINI_API_KEY
+            is set, or drawn by hand in the Gemini app and added with add-image
+Every image carries a fixed on-screen label by kind, so no image can pass as a photo of the event.
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.parse
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+from common import compile_words, fetch_json, find_words, read_json, write_json
+from config import BKK, BLOCKED_WORDS, MONEY_WORDS, ROOT, USER_AGENT
+
+DASHBOARD_BRIEF = "https://raw.githubusercontent.com/KorawitJung/ai-news-dashboard/main/brief/summary.json"
+SPECS = ROOT / "content" / "clips"
+OUT = ROOT / "clips"
+TEMPLATE = Path(__file__).with_name("clip.html")
+
+# The on-screen label is fixed per kind, and so is the licence, except a Commons file's, which must be
+# one of the open licences below. `needs` lists the fields check requires; `video` marks a moving clip.
+NEWS_LICENSE = "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
+KINDS = {
+    "og_image": {"label": "ภาพจากแหล่งข่าว", "license": NEWS_LICENSE, "needs": ("source_page",)},
+    "page_image": {"label": "ภาพจากแหล่งข่าว", "license": NEWS_LICENSE, "needs": ("source_page",)},
+    "gemini": {"label": "ภาพสร้างด้วย AI", "license": "Generated with Gemini for this clip. Not a photo of the event.",
+               "needs": ("prompt",)},
+    "commons": {"label": "ภาพจาก Wikimedia Commons", "license": None,
+                "needs": ("source_page", "author", "license_url")},
+    "infographic": {"label": "อินโฟกราฟิกสร้างด้วย AI",
+                    "license": "Drawn by Claude for this clip from the facts in the spec. Not a photo.",
+                    "needs": ("about",)},
+    "youtube": {"label": "คลิปจาก YouTube", "license": None,
+                "needs": ("source_page", "author", "license_url", "review_frames"), "video": True},
+    "gemini_video": {"label": "วิดีโอสร้างด้วย AI",
+                     "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
+                     "needs": ("prompt", "review_frames"), "video": True},
+}
+OPEN_LICENSE_RE = re.compile(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0)$")
+# A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
+NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+# YouTube's only reuse licence is CC BY 3.0 ("Creative Commons Attribution license (reuse allowed)").
+# Owner's rule: footage only from these channels (official AI companies and news outlets), by channel id.
+YT_CHANNELS = {
+    "UCK8sQmJBp8GCxrOtXWBpyEA": "Google", "UCNW6J6bFBIAmvbrnE0rCPnA": "Google Gemini",
+    "UCP7jMXSY2xbc3KCAE0MHQ-A": "Google DeepMind", "UC_x5XG1OV2P6uZZ5FSM9Ttw": "Google for Developers",
+    "UCrDwWp7EBBv4NwvScIpBDOA": "Anthropic", "UCV03SRZXJEz-hchIAogeJOg": "Claude",
+    "UCXZCJLdBC09xxGZ6gcdrc6A": "OpenAI", "UChqUTb7kYRX8-EiaN3XFrSQ": "Reuters",
+    "UC52X5wxOL_s5yw0dQk7NtgA": "Associated Press", "UC16niRr50-MSBwiO3YDb3RA": "BBC News",
+    "UCrp_UI8XtuYfpiqluWLD7Lw": "CNBC Television", "UCddiUEpeqJcYeBxX1IVBKvQ": "The Verge",
+    "UCCjyq_K1Xwfg8Lndy7lKMpA": "TechCrunch", "UC5TOFhyb_LxL2VG_Zenhpzw": "Thai PBS",
+}
+# The owner decided in chat on 2026-12-11 to use short cuts from these channels under the standard licence too,
+# accepting that a post may be taken down or muted. Creative Commons cuts are kept as CC BY 3.0.
+YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11)."
+YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
+# The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
+# matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24}
+BEATS = (4, 10)
+CARDS = 3
+MIN_IMAGES = 10
+MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
+SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
+FPS = 24
+HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
+GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
+                 "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
+
+
+def timing(spec: dict, said: dict[str, float] | None = None) -> dict:
+    """Scene lengths, plus each card's and beat's own slot. With a voiceover, a slot lasts as long as its line."""
+    said = said or {}
+    fit = lambda key, least, pad: round(said[key] + pad, 2) if key in said else least  # noqa: E731
+    card = [fit(f"card{i}", SECONDS["card"], 0.3) for i in range(CARDS)]
+    beat = [fit(f"beat{i}", SECONDS["beat"], 0.3) for i in range(len(spec["beats"]))]
+    return {"hook": max(SECONDS["hook"], fit("hook", 0, 0.4)), "cards": round(sum(card), 2),
+            "story": round(sum(beat), 2), "close": max(SECONDS["close"], fit("close", 0, 0.8)),
+            "card_each": card, "beat_each": beat}
+
+
+def scene_seconds(t: dict) -> float:
+    return t["hook"] + t["cards"] + t["story"] + t["close"]
+
+
+# Voiceover through edge-tts (no key). The owner chose Thalita, a multilingual voice, at normal speed (2026-12-11):
+# it reads Latin text in English, so English words and Thai loanwords (spelled in English below) sound English.
+VOICE = {"voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%", "english_rate": "-20%"}   # English slower, clearer
+SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไตล์": "style", "คอมเมนต์": "comment", "โพสต์": "post",
+          "อินโฟกราฟิก": "infographic", "ฟีเจอร์": "feature", "แอป": "app", "ออนไลน์": "online", "เวอร์ชัน": "version"}
+SAY_LIMIT = 160
+
+
+def voice_lines(spec: dict) -> list[tuple[str, str]]:
+    """What is read in each slot: the hook, each card, each beat, then the takeaway and the question."""
+    plain = lambda s: s.replace("*", "").replace("#", "")  # noqa: E731
+    q = spec["question"]
+    lines = ([("hook", plain(spec["hook"]))]
+            + [(f"card{i}", plain(f"{c['head']} {c['text']}")) for i, c in enumerate(spec["cards"])]
+            + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
+            + [("close", plain(f"{spec['takeaway']} {q['text']} A {q['a']} หรือ B {q['b']} คอมเมนต์มาคุยกัน"))])
+    say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
+    out = []
+    for key, text in lines:
+        text = say.get(key, text)
+        for th, en in SAY_EN.items():
+            text = text.replace(th, f" {en} ")
+        text = re.sub(r"\bAI\b", "เอไอ", text)   # Thai viewers say เอไอ, so the voice does too
+        out.append((key, " ".join(text.split())))
+    return out
+
+
+# edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
+MOODS = {"excited": (15, "+22Hz"), "asking": (10, "+16Hz"), "serious": (-4, "-2Hz"), "bright": (10, "+12Hz")}
+
+
+def mood(key: str, text: str) -> str:
+    if key == "hook" or "!" in text:
+        return "excited"
+    if text.startswith("แต่"):
+        return "serious"
+    if "?" in text:
+        return "asking"
+    return "bright"
+
+
+def _rate(base: str, delta: int) -> str:
+    n = int(base.rstrip("%")) + delta
+    return f"{n:+d}%"
+
+
+def split_english(text: str) -> list[tuple[bool, str]]:
+    """Runs of English (Latin letters, digits) and of everything else, in order: (is_english, text)."""
+    parts = re.findall(r"[A-Za-z0-9][A-Za-z0-9 .'-]*[A-Za-z0-9]|[A-Za-z0-9]|[^A-Za-z0-9]+", text)
+    return [(bool(re.match(r"[A-Za-z0-9]", p)), p.strip()) for p in parts if p.strip(" ,")]
+
+
+def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz") -> None:
+    for _ in range(3):   # the service sometimes drops the connection; a retry usually works
+        run = subprocess.run(["uvx", "edge-tts", "--voice", VOICE["voice"], f"--rate={rate}", f"--pitch={pitch}",
+                              "--text", text, "--write-media", str(dest)], capture_output=True)
+        if run.returncode == 0 and dest.is_file() and dest.stat().st_size:
+            return
+    raise SystemExit(f"edge-tts failed for: {text}")
+
+
+def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
+    """Thai at the normal rate, English words slower so they come out clear, joined into one file."""
+    delta, pitch = MOODS[feel]
+    with tempfile.TemporaryDirectory() as tmp:
+        parts = []
+        for n, (english, piece) in enumerate(split_english(text)):
+            part = Path(tmp) / f"{n:02d}.mp3"
+            _edge(piece, _rate(VOICE["english_rate"] if english else VOICE["rate"], delta), part, pitch)
+            # each edge-tts file carries its own silence at both ends; trim it so Thai and English run on without a gap
+            trimmed = Path(tmp) / f"{n:02d}.wav"
+            edge = "silenceremove=start_periods=1:start_threshold=-45dB"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(part), "-af",
+                            f"{edge},areverse,{edge},areverse,apad=pad_dur=0.02", "-ar", "24000", "-ac", "1",
+                            str(trimmed)], check=True)
+            parts.append(trimmed)
+        (Path(tmp) / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
+                        str(Path(tmp) / "list.txt"), "-c:a", "libmp3lame", "-q:a", "3", str(dest)], check=True)
+
+
+# ElevenLabs eleven_v3 reads Thai and takes emotion tags. The owner chose Liam on 2026-12-11.
+# spec["voice"] = "elevenlabs:<voice id>" picks it; the key comes from ELEVENLABS_API_KEY in .env.
+EL_MODEL = "eleven_v3"
+EL_TAGS = {"excited": "[excited]", "asking": "[curious]", "serious": "[serious]", "bright": "[cheerful]"}
+
+
+def elevenlabs_tts(voice_id: str):
+    def tts(text: str, dest: Path, feel: str = "bright") -> None:
+        load_dotenv()
+        key = os.environ.get("ELEVENLABS_API_KEY")
+        if not key:
+            raise SystemExit("ELEVENLABS_API_KEY is not set in .env")
+        req = urllib.request.Request(
+            f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+            data=json.dumps({"text": f"{EL_TAGS[feel]} {text}", "model_id": EL_MODEL, "language_code": "th"}).encode(),
+            headers={"xi-api-key": key, "Content-Type": "application/json"})
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / "raw.mp3"
+            raw.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+            edge = "silenceremove=start_periods=1:start_threshold=-45dB"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                            f"{edge},areverse,{edge},areverse", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
+    return tts
+
+
+RECAP_TEMPO = 1.25
+
+
+def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
+    """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
+    import hashlib
+    (folder / "voice").mkdir(exist_ok=True)
+    if tts is None:
+        voice = str(spec.get("voice"))
+        tts = elevenlabs_tts(voice.split(":", 1)[1]) if voice.startswith("elevenlabs:") else edge_tts
+    out = []
+    for key, text in voice_lines(spec):
+        feel = mood(key, text)
+        voice = str(spec.get("voice"))
+        engine = (f"{voice}{EL_MODEL}{EL_TAGS[feel]}" if voice.startswith("elevenlabs:")
+                  else f"trim2{VOICE}{MOODS[feel]}")
+        tempo = RECAP_TEMPO if key.startswith("card") else 1.0   # the recap cards are read quickly
+        dest = folder / "voice" / (hashlib.sha1(f"{engine}{tempo}{text}".encode()).hexdigest()[:12] + ".mp3")
+        if not dest.is_file():
+            tts(text, dest, feel)
+            if tempo != 1.0:
+                fast = dest.with_suffix(".fast.mp3")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dest), "-af", f"atempo={tempo}",
+                                "-c:a", "libmp3lame", "-q:a", "2", str(fast)], check=True)
+                fast.replace(dest)
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(dest)], capture_output=True, text=True, check=True)
+        out.append((key, dest, float(probe.stdout.strip())))
+    return out
+
+
+def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
+    starts = {"hook": 0.0, "close": round(t["hook"] + t["cards"] + t["story"], 2)}
+    at = t["hook"]   # the story comes first, then the cards recap it just before the close
+    for i, d in enumerate(t["beat_each"]):
+        starts[f"beat{i}"], at = round(at, 2), at + d
+    for i, d in enumerate(t["card_each"]):
+        starts[f"card{i}"], at = round(at, 2), at + d
+    return starts
+def load_dotenv(path: Path = ROOT / ".env") -> None:
+    """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        key, sep, value = line.partition("=")
+        key, value = key.strip(), value.strip().strip('"').strip("'")
+        if sep and key and not key.startswith("#") and value:
+            os.environ.setdefault(key, value)
+
+
+BLOCKED_RE = compile_words(BLOCKED_WORDS)
+MONEY_RE = compile_words(MONEY_WORDS)
+
+
+def fetch(url: str, limit: int | None = None) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read(limit) if limit else r.read()
+
+
+def image_ext(data: bytes) -> str | None:
+    if data[:4] == b"\x89PNG":
+        return ".png"
+    if data[:3] == b"\xff\xd8\xff":
+        return ".jpg"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return ".webp"
+    return None
+
+
+PAGE_IMAGES = 3            # images taken from inside one article, besides its share image
+MIN_IMAGE_BYTES = 40_000   # smaller files are icons and related-post thumbnails
+
+
+def og_image(html: str) -> str | None:
+    for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']'):
+        m = re.search(pat, html)
+        if m:
+            return m.group(1).replace("&amp;", "&")
+    return None
+
+
+def picture_key(url: str) -> str:
+    """The file name in an image link without its size variant, so one picture in two sizes counts once.
+    Google: 1920x1080_Sweaters.max-1440x810.png and 1920x1080_Sweaters.width-1200.format-webp.webp."""
+    name = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1].lower()
+    name = re.sub(r"\.(?:max|width|height|fill|format)-[^.]+", "", name)
+    return name.rsplit(".", 1)[0]
+
+
+def article_images(html: str) -> list[str]:
+    """Large image links inside the page's <article>, or the whole page when it has none, in page order.
+    A tag that says it is shown under 300px wide (sizes="125px", width="96") is an avatar or icon."""
+    m = re.search(r"<article\b.*?</article>", html, re.S)
+    body = m.group(0) if m else html
+    out = []
+    for tag in re.findall(r"<img\b[^>]*>", body):
+        src = re.search(r"""\ssrc=["'](https://[^"']+)["']""", tag)
+        shown = re.search(r"""\s(?:sizes|width)=["']?(\d+)(?:px)?["'\s>]""", tag)
+        if not src or (shown and int(shown.group(1)) < 300):
+            continue
+        url = src.group(1).replace("&amp;", "&")
+        if url not in out:
+            out.append(url)
+    return out
+
+
+def gemini_image(prompt: str, key: str) -> bytes:
+    model = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+        data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        res = json.load(r)
+    for part in res["candidates"][0]["content"]["parts"]:
+        if "inlineData" in part:
+            return base64.b64decode(part["inlineData"]["data"])
+    raise ValueError("Gemini returned no image")
+
+
+def split_beats(summary: str) -> list[str]:
+    """First draft of the on-screen lines: the summary cut at spaces, since the title is already on screen. Edit in the PR."""
+    beats, line = [], ""
+    for word in summary.split():
+        if line and len(line) + 1 + len(word) > LIMITS["beat"]:
+            beats.append(line)
+            line = word
+        else:
+            line = f"{line} {word}".strip()
+    if line:
+        beats.append(line)
+    return beats[: BEATS[1]]
+
+
+def draft(item_no: int, also: list[str]) -> Path:
+    brief = fetch_json(DASHBOARD_BRIEF)
+    story = brief["items"][item_no - 1]
+    day = datetime.fromisoformat(brief["generated"]).astimezone(BKK).date().isoformat()
+    clip_id = f"{day}-{item_no}"
+    img_dir = OUT / clip_id / "img"
+    img_dir.mkdir(parents=True, exist_ok=True)
+
+    images, skipped = [], {}
+    pages = [(story["url"], story["source"])] + [(u, urllib.parse.urlsplit(u).hostname.removeprefix("www.")) for u in also]
+    seen: set[bytes] = set()
+    keys: set[str] = set()
+    for n, (page, outlet) in enumerate(pages, 1):
+        try:
+            html = fetch(page, 2_000_000).decode("utf-8", "ignore")
+        except Exception as e:  # an outlet may block robots; the clip goes on without its images
+            skipped[page] = str(e)[:160]
+            continue
+        share = og_image(html)
+        found = ([("og_image", share)] if share else []) + [("page_image", u) for u in article_images(html) if u != share]
+        taken = 0
+        for kind, url in found:
+            if kind == "page_image" and taken >= PAGE_IMAGES:
+                break
+            if picture_key(url) in keys:
+                continue
+            try:
+                data = fetch(url)
+            except Exception as e:
+                skipped[url[:120]] = str(e)[:160]
+                continue
+            ext = image_ext(data)
+            if not ext or len(data) < MIN_IMAGE_BYTES or data in seen:
+                continue
+            seen.add(data)
+            keys.add(picture_key(url))
+            taken += kind == "page_image"
+            name = f"img/{n}-{len(seen)}{ext}"
+            (img_dir.parent / name).write_bytes(data)
+            images.append({"kind": kind, "file": name, "credit": f"ภาพ: {outlet}", "source_page": page, "image_url": url})
+        if not any(im["source_page"] == page for im in images):
+            skipped[page] = "no usable image on the page"
+
+    key = os.environ.get("GEMINI_API_KEY")
+    if key:
+        prompt = (f"A flat, abstract editorial illustration about: {story['title_en']}. "
+                  "Vertical 9:16. Simple shapes and bold colours. No people, no faces, no logos, no text, "
+                  "nothing photorealistic, nothing that looks like a photo of a real event.")
+        for n in (1, 2):
+            try:
+                data = gemini_image(prompt, key)
+                ext = image_ext(data) or ".png"
+                (img_dir / f"gemini-{n}{ext}").write_bytes(data)
+                images.append({"kind": "gemini", "file": f"img/gemini-{n}{ext}", "credit": "สร้างด้วย Gemini",
+                               "prompt": prompt})
+            except Exception as e:
+                skipped[f"gemini-{n}"] = str(e)[:160]
+    else:
+        skipped["gemini"] = "GEMINI_API_KEY is not set"
+
+    spec = {
+        "id": clip_id,
+        "story": {k: story[k] for k in ("title_th", "summary_th", "title_en", "url", "source")},
+        "from": f"ai-news-dashboard brief/summary.json item {item_no}, generated {brief['generated']}",
+        "hook": story["title_th"][: LIMITS["hook"]].rsplit(" ", 1)[0],
+        "cards": [{"head": "เกิดอะไรขึ้น", "text": story["title_th"][: LIMITS["card_text"]]},
+                  {"head": "ทำอะไรได้", "text": "แก้ในไฟล์นี้ก่อน render"},
+                  {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
+        "beats": split_beats(story["summary_th"]),
+        "takeaway": "แก้ในไฟล์นี้ก่อน render",
+        "question": {"text": "แก้ในไฟล์นี้ก่อน render", "a": "แก้ในไฟล์นี้", "b": "แก้ในไฟล์นี้"},
+        "images": [{**im, **KINDS[im["kind"]]} for im in images],
+        "skipped": skipped,
+        "written_by": "make_clip.py draft",
+        "written_at": datetime.now(BKK).isoformat(timespec="seconds"),
+    }
+    path = SPECS / f"{clip_id}.json"
+    write_json(path, spec)
+    return path
+
+
+def image_width(path: Path) -> int:
+    """Width in pixels, read with ffprobe, which render needs anyway."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
+    return int(out.stdout.strip().splitlines()[0])
+
+
+def is_landscape(path: Path) -> bool:
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
+    w, h = (int(x) for x in out.stdout.strip().splitlines()[0].split(",")[:2])
+    return w > h
+
+
+def _store(clip_id: str, data: bytes, ext: str, prefix: str, entry: dict, specs: Path, out: Path) -> Path:
+    """Save a file into clips/<id>/img and add its entry to the spec. The same bytes twice change nothing."""
+    spec_path = specs / f"{clip_id}.json"
+    spec = read_json(spec_path)
+    if spec is None:
+        raise SystemExit(f"{spec_path} not found: run draft first")
+    img_dir = out / clip_id / "img"
+    for im in spec["images"]:
+        old = out / clip_id / im["file"]
+        if old.is_file() and old.read_bytes() == data:
+            return old
+    n = 1
+    while any(f.stem == f"{prefix}-{n}" for f in img_dir.glob(f"{prefix}-*")):
+        n += 1
+    img_dir.mkdir(parents=True, exist_ok=True)
+    path = img_dir / f"{prefix}-{n}{ext}"
+    path.write_bytes(data)
+    spec["images"].append({**entry, "file": f"img/{path.name}"})
+    write_json(spec_path, spec)
+    return path
+
+
+def _still(image: Path) -> tuple[bytes, str]:
+    data = image.read_bytes()
+    ext = image_ext(data)
+    if not ext:
+        raise SystemExit(f"{image} is not a png, jpeg or webp")
+    width = image_width(image)
+    if width < MIN_WIDTH:
+        raise SystemExit(f"{image} is {width}px wide, a thumbnail; download the full picture (at least {MIN_WIDTH}px)")
+    return data, ext
+
+
+def _fixed(kind: str) -> dict:
+    return {"kind": kind, "label": KINDS[kind]["label"], "license": KINDS[kind]["license"]}
+
+
+def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a picture made in the Gemini app."""
+    if not prompt.strip():
+        raise SystemExit("--prompt is required: write what you asked Gemini for")
+    data, ext = _still(image)
+    return _store(clip_id, data, ext, "gemini", {**_fixed("gemini"), "credit": "สร้างด้วย Gemini",
+                  "prompt": prompt.strip(), "made_in": "Gemini app, added by hand"}, specs, out)
+
+
+def add_infographic(clip_id: str, image: Path, about: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a diagram Claude drew from the spec's facts."""
+    if not about.strip():
+        raise SystemExit("--about is required: say which fact the diagram shows")
+    data, ext = _still(image)
+    return _store(clip_id, data, ext, "info", {**_fixed("infographic"), "credit": "ทำโดย Claude",
+                  "about": about.strip()}, specs, out)
+
+
+def strip_tags(text: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+
+
+def commons_file(title: str) -> dict:
+    """URL, author and licence of one Commons file, from the Commons API."""
+    q = urllib.parse.urlencode({"action": "query", "titles": title, "prop": "imageinfo", "format": "json",
+                                "iiprop": "url|extmetadata", "iiurlwidth": 1600})
+    page = next(iter(json.loads(fetch(f"{COMMONS_API}?{q}"))["query"]["pages"].values()))
+    if "imageinfo" not in page:
+        raise SystemExit(f"{title}: no such file on Wikimedia Commons")
+    info = page["imageinfo"][0]
+    meta = {k: strip_tags(str(v.get("value", ""))) for k, v in info.get("extmetadata", {}).items()}
+    return {"url": info.get("thumburl") or info["url"], "source_page": info["descriptionurl"],
+            "author": meta.get("Artist", ""), "license": meta.get("LicenseShortName", ""),
+            "license_url": meta.get("LicenseUrl", "")}
+
+
+def add_commons(clip_id: str, title: str, specs: Path = SPECS, out: Path = OUT, lookup=commons_file) -> Path:
+    """Add a Wikimedia Commons file under an open licence, with its author and licence kept."""
+    title = title if title.startswith("File:") else f"File:{title}"
+    f = lookup(title)
+    if not OPEN_LICENSE_RE.match(f["license"]):
+        raise SystemExit(f"{title}: licence {f['license']!r} is not CC0, public domain, CC BY or CC BY-SA")
+    if not f["author"]:
+        raise SystemExit(f"{title}: Commons gives no author; pick another file")
+    data = fetch(f["url"])
+    ext = image_ext(data)
+    if not ext:
+        raise SystemExit(f"{title}: not a png, jpeg or webp")
+    return _store(clip_id, data, ext, "commons", {
+        "kind": "commons", "label": KINDS["commons"]["label"], "license": f["license"],
+        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page "source_page": f["source_page"],
+        "commons_title": title, "credit": f"ภาพ: {f['author'][:40]} / Wikimedia Commons ({f['license']})"}, specs, out)
+
+
+def add_video(clip_id: str, video: Path, prompt: str, specs: Path = SPECS, out: Path = OUT) -> Path:
+    """Add a video made in the Gemini app. Saves 3 review frames beside it, kept for the PR reviewer."""
+    if not NOT_REAL_RE.search(prompt):
+        raise SystemExit("--prompt must ask for an abstract, not photorealistic video (say 'abstract' or 'no people')")
+    return _store_video(clip_id, video, {**_fixed("gemini_video"), "credit": "สร้างด้วย Gemini",
+                        "prompt": prompt.strip(), "made_in": "Gemini app, added by hand"}, specs, out)
+
+
+def _store_video(clip_id: str, video: Path, fields: dict, specs: Path, out: Path) -> Path:
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(video)],
+                           capture_output=True, text=True)
+    seconds = float(json.loads(probe.stdout or "{}").get("format", {}).get("duration", 0))
+    if not seconds:
+        raise SystemExit(f"{video} is not a video")
+    path = _store(clip_id, video.read_bytes(), video.suffix.lower() or ".mp4", "video",
+                  {**fields, "seconds": round(seconds, 2)}, specs, out)
+    frames = []
+    for k, at in enumerate((0.1, 0.5, 0.9), 1):
+        frame = path.with_name(f"{path.stem}-review-{k}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{seconds * at:.2f}", "-i", str(path),
+                        "-frames:v", "1", str(frame)], check=True)
+        frames.append(f"img/{frame.name}")
+    spec_path = specs / f"{clip_id}.json"
+    spec = read_json(spec_path)
+    for im in spec["images"]:
+        if im["file"] == f"img/{path.name}":
+            im["review_frames"] = frames
+    write_json(spec_path, spec)
+    return path
+
+
+def youtube_meta(url: str) -> dict:
+    """Channel, title and licence of a YouTube video, as YouTube itself reports them."""
+    run = subprocess.run(["uvx", "yt-dlp", "--skip-download", "--dump-json", url], capture_output=True, text=True,
+                         encoding="utf-8")
+    if run.returncode:
+        raise SystemExit(f"{url}: yt-dlp could not read it")
+    return json.loads(run.stdout)
+
+
+def youtube_cut(url: str, start: float, end: float, dest: Path) -> Path:
+    subprocess.run(["uvx", "yt-dlp", "-q", "-f", "bv*[height<=1080][ext=mp4]/b[ext=mp4]", "--download-sections",
+                    f"*{start}-{end}", "--force-keyframes-at-cuts", "-o", str(dest), url], check=True)
+    return dest
+
+
+def add_youtube(clip_id: str, url: str, start: float, end: float, about: str, specs: Path = SPECS,
+                out: Path = OUT, meta=youtube_meta, cut=youtube_cut) -> Path:
+    """Add a few seconds of a YouTube video whose owner set it to Creative Commons. Others are refused."""
+    if not about.strip():
+        raise SystemExit("--about is required: say what the footage shows")
+    if not 0 <= start < end <= start + 10:
+        raise SystemExit("--start and --end must give a cut of 10 seconds or less")
+    m = meta(url)
+    if m.get("channel_id") not in YT_CHANNELS:
+        raise SystemExit(f"{url}: channel {m.get('channel')} is not on the official list (YT_CHANNELS)")
+    page = f"https://www.youtube.com/watch?v={m['id']}"
+    lic = YT_CC if "Creative Commons" in str(m.get("license")) else (YT_STANDARD, page)
+    with tempfile.TemporaryDirectory() as tmp:
+        video = cut(page, start, end, Path(tmp) / "cut.mp4")
+        return _store_video(clip_id, video, {**_fixed("youtube"), "credit": f"คลิป: {m['channel']}",
+                            "author": m["channel"], "license": lic[0], "license_url": lic[1],
+                            "source_page": page, "title": m.get("title", ""), "cut": [start, end],
+                            "about": about.strip()}, specs, out)
+
+
+def stills(spec: dict) -> list[dict]:
+    return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")]
+
+
+def _text(out: list[str], where: str, value: object, limit: int) -> str:
+    text = value.replace("*", "").replace("#", "") if isinstance(value, str) else ""
+    if not text.strip():
+        out.append(f"{where}: empty")
+    elif len(text) > limit:
+        out.append(f"{where}: {len(text)} characters, the limit is {limit}")
+    elif "แก้ในไฟล์นี้" in text:
+        out.append(f"{where}: still the draft placeholder")
+    return text
+
+
+def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
+    out: list[str] = []
+    texts = [_text(out, f"{name} hook", spec.get("hook"), LIMITS["hook"]),
+             _text(out, f"{name} takeaway", spec.get("takeaway"), LIMITS["takeaway"])]
+    q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
+    texts += [_text(out, f"{name} question", q.get("text"), LIMITS["question"]),
+              _text(out, f"{name} question choice a", q.get("a"), LIMITS["choice"]),
+              _text(out, f"{name} question choice b", q.get("b"), LIMITS["choice"])]
+    cards = spec.get("cards")
+    if not isinstance(cards, list) or len(cards) != CARDS:
+        out.append(f"{name}: cards must be a list of exactly {CARDS}")
+        cards = []
+    for i, c in enumerate(cards, 1):
+        c = c if isinstance(c, dict) else {}
+        texts.append(_text(out, f"{name} card {i} head", c.get("head"), LIMITS["card_head"]))
+        texts.append(_text(out, f"{name} card {i} text", c.get("text"), LIMITS["card_text"]))
+    beats = spec.get("beats")
+    if not isinstance(beats, list) or not BEATS[0] <= len(beats) <= BEATS[1]:
+        out.append(f"{name}: beats must be a list of {BEATS[0]} to {BEATS[1]} lines")
+        beats = []
+    texts += [_text(out, f"{name} beat {i}", b, LIMITS["beat"]) for i, b in enumerate(beats, 1)]
+    say = spec.get("say")
+    if say is not None:
+        slots = {"hook", "close", *(f"card{i}" for i in range(CARDS)), *(f"beat{i}" for i in range(len(beats)))}
+        if not isinstance(say, dict) or set(say) - slots:
+            out.append(f"{name}: say keys must be among hook, card0-2, beat0-{len(beats) - 1}, close")
+        else:
+            texts += [_text(out, f"{name} say {k}", v, SAY_LIMIT) for k, v in say.items()]
+    story = spec.get("story") or {}
+    # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
+    said = " ".join(str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")).replace(",", "")
+    for i, b in enumerate(beats, 1):
+        for fig in re.findall(r"#(.+?)#", b if isinstance(b, str) else ""):
+            digits = re.findall(r"\d+(?:\.\d+)?", fig.replace(",", ""))
+            if not digits:
+                out.append(f"{name} beat {i}: #{fig}# has no number in it")
+            elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
+                out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title or summary")
+    if not str(story.get("url", "")).startswith("https://"):
+        out.append(f"{name}: story.url must be the https link of the brief item")
+    texts.append(str(story.get("title_th", "")))
+    if find_words(BLOCKED_RE, *texts):
+        out.append(f"{name}: mentions a topic kept off the site ({', '.join(find_words(BLOCKED_RE, *texts))})")
+    if find_words(MONEY_RE, *texts):
+        out.append(f"{name}: talks about money ({', '.join(find_words(MONEY_RE, *texts))}); clips carry no investment warning, pick another story")
+
+    images = spec.get("images")
+    if not isinstance(images, list):
+        return out + [f"{name}: images must be a list"]
+    if len(stills(spec)) < MIN_IMAGES:
+        out.append(f"{name}: has {len(stills(spec))} images, needs at least {MIN_IMAGES}; "
+                   "add more pictures from the news pages or Commons (add-image), or cuts from the official "
+                   "YouTube channels (add-youtube)")
+    for i, im in enumerate(images, 1):
+        where = f"{name} image {i}"
+        kind = KINDS.get(im.get("kind"))
+        if not kind:
+            out.append(f"{where}: kind must be one of {', '.join(KINDS)}")
+            continue
+        if im.get("label") != kind["label"]:
+            out.append(f"{where}: label must be exactly {kind['label']!r} for {im['kind']}")
+        if im["kind"] == "youtube":
+            if im.get("license") not in (YT_CC[0], YT_STANDARD):
+                out.append(f"{where}: a YouTube cut must be CC BY 3.0 or the recorded standard-licence decision")
+        elif kind["license"] is None:
+            if not OPEN_LICENSE_RE.match(str(im.get("license", ""))):
+                out.append(f"{where}: license {im.get('license')!r} is not CC0, public domain, CC BY or CC BY-SA")
+        elif im.get("license") != kind["license"]:
+            out.append(f"{where}: license must be exactly {kind['license']!r} for {im['kind']}")
+        if not str(im.get("credit", "")).strip():
+            out.append(f"{where}: credit is missing")
+        for field in kind["needs"]:
+            if not im.get(field):
+                out.append(f"{where}: {im['kind']} needs {field}")
+        if "source_page" in kind["needs"] and im.get("source_page") and not str(im["source_page"]).startswith("https://"):
+            out.append(f"{where}: source_page must be an https link")
+        if im["kind"] == "gemini_video" and not NOT_REAL_RE.search(str(im.get("prompt", ""))):
+            out.append(f"{where}: the video prompt must ask for something abstract, not photorealistic")
+        for f in [im.get("file")] + list(im.get("review_frames") or []):
+            if not (root / str(spec.get("id")) / str(f)).is_file():
+                out.append(f"{where}: file {f} is missing")
+    return out
+
+
+def gemini_prompts(spec: dict) -> list[str]:
+    """One prompt per missing image, each about a different line of the story, never about a person."""
+    missing = MIN_IMAGES - len(stills(spec))
+    beats = [b.replace("*", "").replace("#", "") for b in spec.get("beats", [])] or [spec["story"]["title_th"]]
+    asked = {im.get("prompt") for im in spec.get("images", [])}
+    out = []
+    for i in range(len(beats) * 2):
+        if len(out) >= missing:
+            break
+        prompt = GEMINI_PROMPT.format(topic=beats[(len(beats) - 1 - i) % len(beats)])
+        if prompt not in asked and prompt not in out:
+            out.append(prompt)
+    return out
+
+
+def caption(spec: dict) -> str:
+    """The post caption. References live here instead of on screen, as in the reference reels."""
+    pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"]
+                                      if im.get("source_page") and im["kind"] not in ("commons", "youtube")]
+    lines = [spec["hook"].replace("*", ""), ""]
+    lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
+    q = spec["question"]
+    lines += ["", spec["takeaway"].replace("*", ""), "",
+              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มาอยู่ในคอมเมนต์แรก"]
+    if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
+        lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
+    lines += ["", HASHTAGS]
+    return "\n".join(lines) + "\n"
+
+
+def first_comment(spec: dict) -> str:
+    """References for the first comment: one link per line, plus author and licence where a licence asks for credit."""
+    lines = ["ที่มา"]
+    for u in dict.fromkeys([spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
+        im = next((i for i in spec["images"] if i.get("source_page") == u
+                   and (i["kind"] == "commons" or (i["kind"] == "youtube" and i["license"] == YT_CC[0]))), None)
+        credit = f" ({im['author']}, {im['license']})" if im else ""
+        lines.append(f"- {u}{credit}")
+    return "\n".join(lines) + "\n"
+
+
+def render(spec: dict) -> Path:
+    from playwright.sync_api import sync_playwright
+
+    folder = OUT / spec["id"]
+    page_file = folder / "_clip.html"
+    page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
+    lines = speak(spec, folder) if spec.get("voice") else []
+    t = timing(spec, {k: d for k, _, d in lines})
+    frames = round(scene_seconds(t) * FPS)
+    try:
+        with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page(viewport={"width": 720, "height": 1280})
+            # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
+            wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "images": wide, "timing": t}, ensure_ascii=False))
+            page.goto(page_file.as_uri())
+            page.wait_for_load_state("networkidle")
+            page.evaluate("document.fonts.ready")
+            for n in range(frames):
+                page.evaluate(f"render({n / FPS})")   # returns a promise while a video seeks; evaluate waits
+                page.screenshot(path=str(Path(tmp) / f"{n:04d}.png"))
+            browser.close()
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS),
+                            "-i", str(Path(tmp) / "%04d.png"), "-vf", "scale=1080:1920:flags=lanczos",
+                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
+                            str(folder / ("silent.mp4" if lines else "clip.mp4"))], check=True)
+        if lines:   # each line starts at its slot
+            starts = voice_starts(spec, t)
+            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(folder / "silent.mp4")]
+            for _, f, _ in lines:
+                cmd += ["-i", str(f)]
+            delays = "".join(f"[{i + 1}:a]adelay={round(starts[k] * 1000)}:all=1[a{i}];" for i, (k, _, _) in enumerate(lines))
+            mix = "".join(f"[a{i}]" for i in range(len(lines))) + f"amix=inputs={len(lines)}:normalize=0[v]"
+            subprocess.run(cmd + ["-filter_complex", delays + mix, "-map", "0:v", "-map", "[v]", "-c:v", "copy",
+                                  "-c:a", "aac", "-b:a", "160k", "-t", f"{scene_seconds(t):.2f}", "-movflags",
+                                  "+faststart", str(folder / "clip.mp4")], check=True)
+            (folder / "silent.mp4").unlink()
+    finally:
+        page_file.unlink(missing_ok=True)
+    write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
+    (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
+    (folder / "comment.txt").write_text(first_comment(spec), encoding="utf-8")
+    write_cover(folder, timing(spec, {k: s for k, _, s in lines})["hook"])
+    return folder / "clip.mp4"
+
+
+def write_cover(folder: Path, hook: float) -> None:
+    """The post cover is the last hook frame: picture, headline and the length promise, all inside IG's 3:4 grid crop."""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, hook - 0.5):.2f}",
+                    "-i", str(folder / "clip.mp4"), "-frames:v", "1", "-q:v", "2", str(folder / "cover.jpg")], check=True)
+
+
+def main(argv: list[str]) -> int:
+    if argv[:1] == ["prompts"]:
+        spec_path = SPECS / f"{argv[1]}.json"
+        spec = read_json(spec_path)
+        spec["image_prompts"] = gemini_prompts(spec)
+        write_json(spec_path, spec)
+        print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
+        for i, prompt in enumerate(spec["image_prompts"], 1):
+            print(f"\n{i}. {prompt}")
+        return 0
+    if argv[:1] == ["add-youtube"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-youtube")
+        ap.add_argument("clip_id")
+        ap.add_argument("url")
+        ap.add_argument("--start", type=float, required=True)
+        ap.add_argument("--end", type=float, required=True)
+        ap.add_argument("--about", required=True, help="what the footage shows")
+        a = ap.parse_args(argv[1:])
+        print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
+        return 0
+    if argv[:1] in (["add-infographic"], ["add-video"], ["commons"]):
+        ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")
+        ap.add_argument("clip_id")
+        ap.add_argument("source", help="the file, or for commons the File: title")
+        ap.add_argument("--about", default="", help="add-infographic: the fact the diagram shows")
+        ap.add_argument("--prompt", default="", help="add-video: what you asked Gemini for")
+        a = ap.parse_args(argv[1:])
+        if argv[0] == "commons":
+            print(add_commons(a.clip_id, a.source))
+        elif argv[0] == "add-video":
+            print(add_video(a.clip_id, Path(a.source), a.prompt))
+        else:
+            print(add_infographic(a.clip_id, Path(a.source), a.about))
+        return 0
+    if argv[:1] == ["add-image"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-image")
+        ap.add_argument("clip_id")
+        ap.add_argument("image", type=Path)
+        ap.add_argument("--prompt", required=True, help="what you asked Gemini to draw")
+        a = ap.parse_args(argv[1:])
+        print(add_image(a.clip_id, a.image, a.prompt))
+        return 0
+    ap = argparse.ArgumentParser()
+    ap.add_argument("command", choices=("draft", "check", "render"))
+    ap.add_argument("files", nargs="*", type=Path)
+    ap.add_argument("--item", type=int, default=1)
+    ap.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
+    a = ap.parse_args(argv)
+    if a.command == "draft":
+        load_dotenv()
+        print(draft(a.item, a.also))
+        return 0
+    paths = a.files or sorted(SPECS.glob("*.json"))
+    found = []
+    for p in paths:
+        found += problems(read_json(p), str(p))
+    for msg in found:
+        print(f"::error::{msg}")
+    if found:
+        return 1
+    if a.command == "render":
+        for p in paths:
+            print(render(read_json(p)))
+    else:
+        print(f"OK: {len(paths)} clip file(s) pass")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

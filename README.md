@@ -25,6 +25,28 @@ Sunday routine opens a draft PR ── owner reads, edits, merges = approval
 | Sunday 10:00 | Claude routine | Writes the Top 5 for the week that just ended, checks it with `check_top5.py`, and opens a pull request `top5/<sunday>`. The prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md). |
 | Sunday, whenever you like | You | Open the pull request. The **Review a Top 5 draft** check shows the text in its summary and attaches the slides (artifact *preview-site-and-slides*). Edit the file on GitHub if needed, then **Merge**. The site and slides go live within minutes. Not merging means nothing is published. |
 
+### News clips
+
+A 9:16 Thai clip of one story from the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) brief, for Reels and TikTok:
+
+```bash
+python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>
+# edit content/clips/<id>.json: hook, three cards, 4-10 beats and a takeaway; *word* highlights a word
+python pipeline/make_clip.py prompts <id>      # Gemini prompts when the news pages gave fewer than 10 images
+python pipeline/make_clip.py add-image <id> picture.png --prompt "what you asked Gemini for"
+python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
+python pipeline/make_clip.py add-infographic <id> diagram.png --about "the fact it shows"
+python pipeline/make_clip.py add-video <id> veo.mp4 --prompt "abstract ..., no people"   # made in the Gemini app; it is landscape only, so ask for 16:9 with the subject in the centre third
+python pipeline/make_clip.py check
+python pipeline/make_clip.py render      # clips/<id>/clip.mp4, sources.json and caption.txt
+```
+
+`add-image` takes a picture you made in the Gemini app (a Gemini Pro plan covers that; the API needs its own billing). It is labelled `ภาพสร้างด้วย AI` like every Gemini image, and your prompt is kept in `sources.json`. Adding the same picture twice changes nothing.
+
+The clip runs like the reference reels: a hook, three cards (what happened, what it does, why it matters), the story line by line over one picture at a time, and a takeaway. Ten lines run about 49 seconds. The sources go in `caption.txt`, ready to paste under the post.
+
+Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Put the key in `.env` at the repository root, which git ignores, or in the environment. Rendering needs Playwright's Chromium and `ffmpeg`.
+
 ### What keeps it honest
 
 - Every number on the site is counted by code from real headlines. The AI only writes the Top 5 text.

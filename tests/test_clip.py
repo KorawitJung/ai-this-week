@@ -1,0 +1,371 @@
+"""The clip check refuses anything that could mislead a viewer. No network, no rendering."""
+
+from __future__ import annotations
+
+import copy
+
+import pytest
+import sys
+from pathlib import Path
+
+CODE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(CODE / "pipeline"))
+
+from make_clip import KINDS, problems, split_beats  # noqa: E402
+
+NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png", "credit": "ภาพ: Example",
+         "source_page": "https://example.com/a", **KINDS["og_image"]} for n in range(1, 9)]
+AI = [{"kind": "gemini", "file": f"img/gemini-{n}.png", "credit": "สร้างด้วย Gemini", "prompt": f"p{n}",
+       **KINDS["gemini"]} for n in (1, 2)]
+GOOD = {
+    "id": "2026-12-09-1",
+    "story": {"title_th": "Google เปิดตัว Nano Banana 3", "summary_th": "x", "title_en": "x",
+              "url": "https://example.com/a", "source": "Example"},
+    "from": "test",
+    "hook": "AI แต่งภาพแบบมี *เลเยอร์* มาแล้ว",
+    "cards": [{"head": "เกิดอะไรขึ้น", "text": "Google เปิดตัว Nano Banana 3"},
+              {"head": "ทำอะไรได้", "text": "แยกภาพเป็นเลเยอร์"},
+              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
+    "beats": ["Google เปิดตัว *Nano Banana 3*", "แก้ภาพเป็นเลเยอร์ได้", "ทำพื้นโปร่งใสได้", "แก้ได้หลายรอบ"],
+    "takeaway": "ดูให้ดีก่อนเชื่อ",
+    "question": {"text": "คุณจะใช้ AI แต่งภาพ *ไหม*?", "a": "ใช้เลย", "b": "แต่งเอง"},
+    "images": NEWS + AI,
+}
+
+
+def setup(tmp_path: Path) -> Path:
+    img = tmp_path / GOOD["id"] / "img"
+    img.mkdir(parents=True)
+    for im in GOOD["images"]:
+        (tmp_path / GOOD["id"] / im["file"]).write_bytes(b"\x89PNG")
+    return tmp_path
+
+
+def test_a_good_clip_passes(tmp_path):
+    assert problems(GOOD, "clip", setup(tmp_path)) == []
+
+
+def test_an_ai_image_cannot_carry_a_softer_label(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][-1]["label"] = "ภาพประกอบ"
+    assert any("label must be exactly" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_an_unknown_image_kind_is_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0]["kind"] = "google_search"
+    assert any("kind must be one of" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_a_news_image_needs_its_source_page_and_file(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0]["source_page"] = ""
+    bad["images"][0]["file"] = "img/missing.png"
+    found = problems(bad, "clip", setup(tmp_path))
+    assert any("source_page" in p for p in found) and any("missing" in p for p in found)
+
+
+def test_long_lines_money_and_blocked_topics_are_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["beats"] = ["ก" * 46, "หุ้น AI ร่วง", "ข่าวเลือกตั้ง", "บรรทัดที่สี่"]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "the limit is 45" in found and "money" in found and "kept off the site" in found
+
+
+def test_beats_split_at_spaces_within_the_limit():
+    beats = split_beats("Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้")
+    assert beats and all(len(b) <= 45 for b in beats)
+    assert " ".join(beats).split() == "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้".split()
+
+
+def test_dotenv_fills_only_missing_non_empty_keys(tmp_path, monkeypatch):
+    from make_clip import load_dotenv
+    env = tmp_path / ".env"
+    env.write_text("# GEMINI_API_KEY=commented\nGEMINI_API_KEY=from-file\nEMPTY_ONE=\nALREADY=from-file\n", encoding="utf-8")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("EMPTY_ONE", raising=False)
+    monkeypatch.setenv("ALREADY", "from-shell")
+    load_dotenv(env)
+    import os
+    assert os.environ["GEMINI_API_KEY"] == "from-file"
+    assert "EMPTY_ONE" not in os.environ
+    assert os.environ["ALREADY"] == "from-shell"
+
+
+def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp_path, monkeypatch):
+    import json
+    import make_clip
+    from make_clip import add_image
+    monkeypatch.setattr(make_clip, "image_width", lambda path: 1530)
+    specs, out = tmp_path / "specs", setup(tmp_path / "out")
+    specs.mkdir()
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:-1]
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(spec), encoding="utf-8")
+    pic = tmp_path / "from-app.png"
+    pic.write_bytes(b"\x89PNG fake picture")
+
+    add_image(GOOD["id"], pic, "flat illustration of layers", specs, out)
+    add_image(GOOD["id"], pic, "flat illustration of layers", specs, out)
+
+    saved = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))
+    added = [im for im in saved["images"] if im.get("prompt") == "flat illustration of layers"]
+    assert len(added) == 1 and len(saved["images"]) == 10
+    assert added[0]["kind"] == "gemini" and added[0]["label"] == "ภาพสร้างด้วย AI"
+    assert problems(saved, "clip", out) == []
+
+
+def test_add_image_refuses_a_file_that_is_not_a_picture(tmp_path):
+    import json
+    import pytest
+    from make_clip import add_image
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    txt = tmp_path / "note.txt"
+    txt.write_text("hello", encoding="utf-8")
+    with pytest.raises(SystemExit):
+        add_image(GOOD["id"], txt, "x", specs, tmp_path / "out")
+
+
+def test_one_picture_in_two_sizes_counts_once():
+    from make_clip import picture_key
+    assert picture_key("https://x/i/1920x1080_Sweaters.max-1440x810.png") == picture_key("https://x/i/1920x1080_Sweaters.width-1200.format-webp.webp")
+    assert picture_key("https://t/u/image-01.jpeg?resize=1200,680") == picture_key("https://t/u/image-01.jpeg?w=1024")
+    assert picture_key("https://t/u/image-01.jpeg") != picture_key("https://t/u/image-02.jpeg")
+
+
+def test_article_images_skip_avatars_icons_and_anything_outside_the_article():
+    from make_clip import article_images
+    html = ('<img src="https://v/menu-logo.png"><article>'
+            '<img alt="author" sizes="125px" src="https://v/author.jpg">'
+            '<img sizes="(max-width: 1200px) 100vw" src="https://v/big.jpg">'
+            '<img width="96" src="https://v/icon.png"><img src="https://v/plain.jpg"></article>')
+    assert article_images(html) == ["https://v/big.jpg", "https://v/plain.jpg"]
+
+
+def test_fewer_than_ten_images_is_refused_and_points_to_prompts(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"] = bad["images"][:7]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "needs at least 10" in found and "add-youtube" in found and "prompts" not in found
+
+
+def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["takeaway"] = "แก้ในไฟล์นี้ก่อน render"
+    bad["cards"] = bad["cards"][:2]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "takeaway: still the draft placeholder" in found and "exactly 3" in found
+
+
+def test_prompts_cover_only_the_missing_images_and_never_ask_for_people():
+    from make_clip import gemini_prompts
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:7]
+    prompts = gemini_prompts(spec)
+    assert len(prompts) == 3 and len(set(prompts)) == 3
+    assert all("No people" in p for p in prompts)
+
+
+def test_the_caption_keeps_the_ai_note_and_the_first_comment_carries_every_source():
+    from make_clip import caption, first_comment
+    spec = copy.deepcopy(GOOD)
+    spec["images"][1]["source_page"] = "https://example.com/b"
+    text, refs = caption(spec), first_comment(spec)
+    assert "สร้างด้วย AI" in text and "*" not in text and "https://" not in text
+    assert "- https://example.com/a" in refs and "- https://example.com/b" in refs and refs.count("https://example.com/a") == 1
+
+
+def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
+    import json
+    import pytest
+    import make_clip
+    monkeypatch.setattr(make_clip, "image_width", lambda path: 200)
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    pic = tmp_path / "thumb.webp"
+    pic.write_bytes(b"RIFF\x00\x00\x00\x00WEBP small")
+    with pytest.raises(SystemExit, match="thumbnail"):
+        make_clip.add_image(GOOD["id"], pic, "x", specs, tmp_path / "out")
+
+
+def test_a_commons_image_needs_an_open_licence_and_its_author(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][0] = {"kind": "commons", "file": "img/1-1.png", "credit": "ภาพ: x / Wikimedia Commons",
+                        "label": KINDS["commons"]["label"], "license": "CC BY-NC 4.0",
+                        "license_url": "https://creativecommons.org/licenses/by-nc/4.0", "author": "",
+                        "source_page": "https://commons.wikimedia.org/wiki/File:X.jpg"}
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "not CC0, public domain, CC BY or CC BY-SA" in found and "commons needs author" in found
+
+
+def test_add_commons_keeps_author_and_licence_and_refuses_non_commercial(tmp_path, monkeypatch):
+    import json
+    import pytest
+    import make_clip
+    specs = tmp_path / "specs"
+    specs.mkdir()
+    (specs / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    monkeypatch.setattr(make_clip, "fetch", lambda url, limit=None: b"\x89PNG\r\n\x1a\n" + b"x" * 100)
+    file = {"url": "https://upload.wikimedia.org/x.png", "source_page": "https://commons.wikimedia.org/wiki/File:X.png",
+            "author": "Jane Doe", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"}
+    make_clip.add_commons(GOOD["id"], "X.png", specs, tmp_path / "out", lookup=lambda t: file)
+    added = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))["images"][-1]
+    assert added["author"] == "Jane Doe" and added["license"] == "CC BY-SA 4.0" and added["label"] == "ภาพจาก Wikimedia Commons"
+    with pytest.raises(SystemExit, match="not CC0"):
+        make_clip.add_commons(GOOD["id"], "Y.png", specs, tmp_path / "out", lookup=lambda t: {**file, "license": "CC BY-NC 4.0"})
+
+
+def test_a_gemini_video_must_be_abstract_and_keep_review_frames(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"].append({"kind": "gemini_video", "file": "img/video-1.mp4", "credit": "สร้างด้วย Gemini",
+                          "prompt": "a realistic news anchor at Google's launch event", **{k: KINDS["gemini_video"][k] for k in ("label", "license")}})
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "abstract, not photorealistic" in found and "needs review_frames" in found
+
+
+def test_a_video_does_not_count_toward_the_ten_pictures(tmp_path):
+    from make_clip import stills
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][:9] + [{"kind": "gemini_video"}]
+    assert len(stills(spec)) == 9
+
+
+def test_an_infographic_says_which_fact_it_shows(tmp_path):
+    bad = copy.deepcopy(GOOD)
+    bad["images"][-1] = {"kind": "infographic", "file": "img/gemini-2.png", "credit": "ทำโดย Claude",
+                         **{k: KINDS["infographic"][k] for k in ("label", "license")}}
+    assert any("infographic needs about" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_a_clip_ends_on_an_a_or_b_question_that_also_reaches_the_caption(tmp_path):
+    from make_clip import caption
+    bad = copy.deepcopy(GOOD)
+    del bad["question"]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "question: empty" in found and "choice a: empty" in found
+    text = caption(GOOD)
+    assert "A) ใช้เลย B) แต่งเอง" in text and "*" not in text
+
+
+def test_a_number_beat_takes_only_a_figure_from_the_story(tmp_path):
+    spec = copy.deepcopy(GOOD)
+    spec["story"]["summary_th"] = "ใช้ไฟสูงสุด 6 กิกะวัตต์ แบตเตอรี่ 24 GWh"
+    spec["beats"][1] = "ใช้ไฟสูงสุด #6 GW#"
+    root = setup(tmp_path)
+    assert problems(spec, "clip", root) == []
+    spec["beats"][1] = "ใช้ไฟสูงสุด #7 GW#"
+    spec["beats"][2] = "แยกได้ #หลายชั้น#"
+    found = " ".join(problems(spec, "clip", root))
+    assert "not a figure from the story" in found and "has no number" in found
+
+
+def _clip(tmp_path):
+    import subprocess as sp
+    v = tmp_path / "src.mp4"
+    sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=320x180:d=2", str(v)], check=True)
+    return v
+
+
+def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path):
+    import json as _json
+    from make_clip import add_youtube, caption
+    specs, out = tmp_path / "specs", setup(tmp_path)
+    specs.mkdir()
+    spec = copy.deepcopy(GOOD)
+    (specs / f"{spec['id']}.json").write_text(_json.dumps(spec, ensure_ascii=False), encoding="utf-8")
+    src = _clip(tmp_path)
+    cut = lambda url, a, b, dest: src  # noqa: E731
+    std = lambda url: {"id": "abc", "channel": "Google", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA", "license": None}  # noqa: E731
+    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=std, cut=cut)
+    first = _json.loads((specs / f"{spec['id']}.json").read_text(encoding="utf-8"))["images"][-1]
+    assert first["license"].startswith("Standard YouTube licence") and first["author"] == "Google"
+    with pytest.raises(SystemExit, match="official list"):
+        add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=lambda u: {
+            "id": "abc", "channel": "SA Tech", "license": "Creative Commons Attribution license (reuse allowed)"}, cut=cut)
+    cc = lambda url: {"id": "abc", "channel": "SA Tech", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",  # noqa: E731
+                      "license": "Creative Commons Attribution license (reuse allowed)"}
+    import subprocess as sp
+    src2 = tmp_path / "src2.mp4"
+    sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=red:s=320x180:d=2", str(src2)], check=True)
+    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=cc, cut=lambda *a: src2)
+    saved = _json.loads((specs / f"{spec['id']}.json").read_text(encoding="utf-8"))
+    im = saved["images"][-1]
+    assert im["kind"] == "youtube" and im["author"] == "SA Tech" and im["license"] == "CC BY 3.0"
+    assert len(im["review_frames"]) == 3 and problems(saved, "clip", out) == []
+    im["license"] = "anything else"
+    assert "must be CC BY 3.0" in " ".join(problems(saved, "clip", out))
+    im["license"] = "CC BY 3.0"
+    from make_clip import first_comment
+    assert "- https://www.youtube.com/watch?v=abc (SA Tech, CC BY 3.0)" in first_comment(saved)
+
+
+def test_a_voiceover_gives_each_line_its_own_slot_and_starts_it_there():
+    from make_clip import timing, voice_lines, voice_starts
+    keys = [k for k, _ in voice_lines(GOOD)]
+    assert keys[0] == "hook" and keys[-1] == "close" and len(keys) == 1 + 3 + len(GOOD["beats"]) + 1
+    assert all("*" not in text for _, text in voice_lines(GOOD))
+    t = timing(GOOD, {"hook": 4.0, "card1": 5.0, "beat0": 2.0, "close": 9.0})
+    assert t["hook"] == 4.4 and t["card_each"] == [3, 5.3, 3] and t["beat_each"][:2] == [2.3, 3.3] and t["close"] == 9.8
+    s = voice_starts(GOOD, t)
+    assert s["beat1"] == round(4.4 + 2.3, 2) and s["card1"] == round(4.4 + t["story"] + 3, 2)
+    assert s["close"] == round(t["hook"] + t["cards"] + t["story"], 2)
+    assert timing(GOOD) == timing(GOOD, {})
+
+
+def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
+    from make_clip import voice_lines
+    spec = copy.deepcopy(GOOD)
+    spec["say"] = {"hook": "เอาแล้ว! แยกภาพเป็นเลเยอร์"}
+    lines = dict(voice_lines(spec))
+    spec["say"]["card0"] = "AI แต่งภาพ"
+    lines = dict(voice_lines(spec))
+    assert lines["card0"] == "เอไอ แต่งภาพ"
+    assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "Google เปิดตัว Nano Banana 3"
+    spec["say"] = {"beat99": "x"}
+    assert "say keys" in " ".join(problems(spec, "clip", setup(tmp_path)))
+
+
+def test_english_runs_are_split_from_thai_so_they_can_be_read_slower():
+    from make_clip import split_english
+    assert split_english("เรื่องเป็นยังไง? Google เปิดตัว Nano Banana 3 model ภาพ") == [
+        (False, "เรื่องเป็นยังไง?"), (True, "Google"), (False, "เปิดตัว"), (True, "Nano Banana 3 model"), (False, "ภาพ")]
+
+
+def test_each_line_gets_a_delivery_that_rises_and_falls():
+    from make_clip import _rate, mood
+    assert mood("hook", "AI มาแล้ว") == "excited" and mood("beat2", "เอาแล้ว!") == "excited"
+    assert mood("beat9", "แต่ต้องระวังนะ...") == "serious" and mood("card0", "เรื่องเป็นยังไง?") == "asking"
+    assert mood("beat1", "ใช้ได้ในระบบ Gemini") == "bright"
+    assert _rate("-20%", 8) == "-12%" and _rate("+0%", -8) == "-8%"
+
+
+def test_an_elevenlabs_voice_is_picked_from_the_spec_and_gets_an_emotion_tag(tmp_path, monkeypatch):
+    import make_clip
+    sent = []
+
+    class Reply:
+        def read(self):
+            import subprocess as sp
+            f = tmp_path / "beep.mp3"
+            sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "sine=d=0.5", str(f)], check=True)
+            return f.read_bytes()
+
+    monkeypatch.setenv("ELEVENLABS_API_KEY", "test")
+    monkeypatch.setattr(make_clip.urllib.request, "urlopen", lambda req, timeout: sent.append(req) or Reply())
+    spec = copy.deepcopy(GOOD)
+    spec["voice"] = "elevenlabs:abc123"
+    lines = make_clip.speak(spec, tmp_path)
+    import json as _json
+    first = _json.loads(sent[0].data)
+    assert "/text-to-speech/abc123" in sent[0].full_url and first["text"].startswith("[excited] ")
+    assert len(lines) == len(sent) and all(f.is_file() for _, f, _ in lines)
+
+
+def test_the_clip_shows_no_headline_tag_brand_or_length_promise():
+    from make_clip import ROOT
+    page = (ROOT / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    for word in ("ข่าว AI", "AI สัปดาห์นี้", "สรุปจบใน"):
+        assert word not in page, f"the owner removed {word} from the clip screen"

@@ -1,0 +1,44 @@
+# Clip style guide
+
+What makes a short Thai news reel hold attention, learned from five reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
+
+## Reference reels
+
+| Reel | Format | What to take |
+|---|---|---|
+| kamegrowx DgxLR66lPec, 88 s | Thai AI news, voiceover, motion-graphic cards | The closest model for this channel. Every point below draws on it. |
+| obsidiandiffusion Dghw8jDp18B, 25 s | Before and after, 8 numbered steps | A step counter and progress bar, then a recap question. |
+| natvrk DgxW-HITBTm, 43 s | Talking head teaching an "SOP for AI" | Write the style down once so the AI edits to it every time. This file is that SOP. |
+| mint.sharesouls Dgw5etVguPj, 50 s | Talking head plus screen recording, split screen | Real screens of the product beat stock pictures. |
+| DgworcmjX4n | Not studied | Instagram served no video file. |
+
+## Lessons
+
+1. **Hook in two lines.** Name the actor and the shock. The owner removed the on-screen extras on 2026-12-11: no `ข่าว AI` tag, no `AI สัปดาห์นี้` brand and no `สรุปจบใน N วิ` promise. The only tag left is `สรุปประเด็น` on the recap cards.
+2. **One idea per screen, one keyword highlighted.** KAME highlights a single word in each title in red or purple. The spec does the same with `*word*`.
+3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and wrap the figure in `#`, as in `ใช้ไฟสูงสุด #6 GW#`. The clip shows it at 110 px on a dark card. `check` accepts the beat only when every number in it appears in the story's title or summary, so a figure can't be invented or misremembered. Write a baht conversion only when the brief gives one.
+4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.
+5. **Show progress.** Obsidian shows a segmented bar and the step number. The story scene shows one segment for each beat, filled as the clip goes.
+6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.
+7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
+8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". This is not done yet.
+9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
+
+## Voiceover
+
+The clip uses ElevenLabs (`"voice": "elevenlabs:<voice id>"`, model `eleven_v3`, Liam, chosen 2026-12-11). Each line starts with an emotion tag from its mood (`EL_TAGS`), which ElevenLabs acts out for real. The account is pay-as-you-go, and a line that hasn't changed reuses its file, so re-renders cost nothing. The edge-tts notes below apply only to edge voices.
+
+`"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot when it should differ from the screen text. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen keeps the Thai. AI is spoken เอไอ. English runs are spoken 20% slower than the Thai so they come out clear, and every part is trimmed of the silence edge-tts adds, so Thai and English run on without a gap. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and lines with `!` excited, `?` asking, a line starting with แต่ serious, the rest bright. End a `say` line with `!` to lift it.
+
+## Landscape sources
+
+A landscape picture or video (news photos, Gemini and YouTube video) is shown whole on a blurred copy of itself (a video uses its middle review frame), never cropped to fill the vertical frame, and it doesn't zoom or pan, so no edge is lost (owner's rule, 2026-12-11). `render` reads each file's size with ffprobe and sets `wide`.
+
+## Not copied, on purpose
+
+- KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).
+- Photos of real people stay news photos with a source. Never generate one.
+
+## Order
+
+Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. The recap lines play at 1.25x (`RECAP_TEMPO`) so it lands as a fast run-through just before the question.

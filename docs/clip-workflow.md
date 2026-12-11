@@ -1,0 +1,36 @@
+# Clip workflow: from news to a posted reel
+
+This is how clip 2026-12-09-1 was made, written as the steps a future skill should follow. "Ask" means the owner must answer in chat. "Auto" means the agent does it and shows the result.
+
+## Decisions made once (already settled, keep them)
+
+| Decision | Settled answer | Where it lives |
+|---|---|---|
+| Video sources allowed | Official channels only: Google, Gemini, DeepMind, Anthropic, Claude, OpenAI, and news outlets (14 channels) | `YT_CHANNELS` in `make_clip.py` |
+| Standard YouTube licence | Allowed, the owner accepted the risk on 2026-12-11 | `YT_STANDARD`, AGENTS.md |
+| Voice | ElevenLabs `eleven_v3`, Liam, with an emotion tag per line. AI is read เอไอ, Thai and English run on with no gap | `spec.voice`, `EL_TAGS`, `MOODS` |
+| Scene order | Hook, story, recap cards (`สรุปประเด็น`, read at 1.25x), close with an A/B question | `clip.html`, `voice_starts` |
+| Landscape sources | Shown whole on a blurred backdrop, never cropped | `is_landscape`, `backdrop()` |
+| On screen | Only the `สร้างด้วย AI` labels and one closing disclosure line. No ข่าว AI tag, AI สัปดาห์นี้ brand or length promise | test `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
+| References | Only in `comment.txt`, the pinned first comment. The caption points to it | `first_comment()` |
+| Publishing | Only after the owner merges the PR | AGENTS.md |
+
+## Steps for each new clip
+
+| # | Step | Ask or auto | What the owner decides |
+|---|---|---|---|
+| 1 | Pick the story from the AI Daily brief | **Ask** | Which story this clip covers |
+| 2 | Draft the spec: hook, 10 beats, 3 cards, takeaway, A/B question | Auto, from the brief and cited headlines only | (Reviewed later in the PR) |
+| 3 | Collect at least 10 images from news pages, Wikimedia Commons and YouTube cuts | Auto | Nothing. The agent never asks the owner to draw Gemini pictures |
+| 4 | Pick and add YouTube cuts from the official channels (max 10 s each) | Auto | Nothing now. The owner sees the cuts at review |
+| 5 | Write the spoken lines (`say`) in presenter style | Auto | Lines with `!` sound excited, a `แต่` line sounds serious |
+| 6 | Make the voiceover (costs ElevenLabs characters, about 1,000 a clip; unchanged lines are reused) | Auto | Only when the voice or tone should change |
+| 7 | Render clip, cover, caption, first comment | Auto | |
+| 8 | Check: `make_clip.py check`, pytest, voice starts match scene starts, look at frames | Auto | |
+| 9 | Push to the PR and send clip, cover, caption, comment | Auto | |
+| 10 | Review and approve | **Ask** | Watch and listen, then ask for changes or say "ผ่าน" in chat. That word is the go-ahead, and the agent merges the PR right away |
+| 11 | Post to IG: clip, cover, caption, then pin the first comment | Owner | The agent never posts |
+
+## What the agent cannot check
+
+The agent cannot listen to audio. Pronunciation, emotion and pacing need the owner's ears at step 10. Timing is checked by measuring silences, not by listening.
