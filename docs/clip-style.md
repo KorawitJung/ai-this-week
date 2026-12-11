@@ -14,7 +14,7 @@ What makes a short Thai news reel hold attention, learned from five reference re
 
 ## Lessons
 
-1. **Hook in two lines.** Name the actor and the shock, then promise the length ("สรุปจบใน 90 วินาที"). The template shows `สรุปจบใน N วิ` under the hook, with N computed from the clip's own timing.
+1. **Hook in two lines.** Name the actor and the shock. The owner removed the on-screen extras on 2026-12-11: no `ข่าว AI` tag, no `AI สัปดาห์นี้` brand and no `สรุปจบใน N วิ` promise. The only tag left is `สรุปประเด็น` on the recap cards.
 2. **One idea per screen, one keyword highlighted.** KAME highlights a single word in each title in red or purple. The spec does the same with `*word*`.
 3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and wrap the figure in `#`, as in `ใช้ไฟสูงสุด #6 GW#`. The clip shows it at 110 px on a dark card. `check` accepts the beat only when every number in it appears in the story's title or summary, so a figure can't be invented or misremembered. Write a baht conversion only when the brief gives one.
 4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.

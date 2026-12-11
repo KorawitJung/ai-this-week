@@ -362,3 +362,10 @@ def test_an_elevenlabs_voice_is_picked_from_the_spec_and_gets_an_emotion_tag(tmp
     first = _json.loads(sent[0].data)
     assert "/text-to-speech/abc123" in sent[0].full_url and first["text"].startswith("[excited] ")
     assert len(lines) == len(sent) and all(f.is_file() for _, f, _ in lines)
+
+
+def test_the_clip_shows_no_headline_tag_brand_or_length_promise():
+    from make_clip import ROOT
+    page = (ROOT / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    for word in ("ข่าว AI", "AI สัปดาห์นี้", "สรุปจบใน"):
+        assert word not in page, f"the owner removed {word} from the clip screen"
