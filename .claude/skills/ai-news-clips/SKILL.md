@@ -13,6 +13,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 - Images: news pages from `draft`, then Wikimedia Commons (`commons`). At least 10 stills. Never ask the owner to draw Gemini images. YouTube cuts from `YT_CHANNELS` are optional extras (max 10 s); you pick them, no approval needed. They don't count toward the 10.
 - Every image must show the story's own subject: its people, company, product or place. A person the story doesn't name gets cut (example: Demis Hassabis on a story about a Google engineer).
 - Voice: `"voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"` (Liam, eleven_v3). Costs about 1,000 characters per clip. Unchanged lines are reused.
+- Speed (`TEMPO`): hook 1x, story 1.25x, recap 1.5x, close 1.25x. Story `say` lines explain the detail the story gives, not just the on-screen beat.
 - Screen: no ข่าว AI tag, no AI สัปดาห์นี้ brand, no สรุปจบใน N วิ (a test enforces this). Order: hook, story, recap cards, close.
 - Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment).
 

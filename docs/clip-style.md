@@ -41,4 +41,4 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 
 ## Order
 
-Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. The recap lines play at 1.25x (`RECAP_TEMPO`) so it lands as a fast run-through just before the question.
+Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. Read speed per part is `TEMPO`: hook 1x, story 1.25x, recap 1.5x, close 1.25x (owner, 2026-12-11). The spoken file is cached at 1x and sped up into a second file, so changing a speed costs no ElevenLabs characters.

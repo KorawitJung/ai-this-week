@@ -160,9 +160,9 @@
  "written_at": "2026-12-11T16:41:00+07:00",
  "say": {
   "hook": "มาแล้ว! Apple HomeView คุยกับ ChatGPT ได้แล้ว!",
-  "beat0": "ฟังให้ดีนะ Apple HomeView ได้อัปเดตใหญ่ครั้งแรก!",
-  "beat1": "คือ Software Version 27.3!",
-  "beat2": "เปิดให้พูดคุยกับแชตบอต AI ได้เลย!",
+  "beat0": "ฟังให้ดีนะ Apple HomeView ได้อัปเดตใหญ่ครั้งแรกของอุปกรณ์!",
+  "beat1": "คือ HomeView Software Version 27.3!",
+  "beat2": "เปิดให้ผู้ใช้พูดคุยกับ แชตบอต AI ได้เลย!",
   "beat3": "และเป็นของบริษัทอื่นด้วยนะ!",
   "beat4": "เช่น ChatGPT",
   "beat5": "เช่น Gemini",
