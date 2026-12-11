@@ -10,10 +10,12 @@ AI แต่งภาพแบบมี เลเยอร์ มาแล้ว
 
 ที่มา
 - https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+- https://www.youtube.com/watch?v=Np09kWcQXzU
 - https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
 - https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
 - https://commons.wikimedia.org/wiki/File:Google_Gemini_screenshot.png
 - https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg
+- คลิป Google DeepMind / YouTube https://www.youtube.com/watch?v=Np09kWcQXzU
 - ภาพ Google / Wikimedia Commons, Public domain https://commons.wikimedia.org/wiki/File:Google_Gemini_screenshot.png
 - ภาพ Austin McKinley / Wikimedia Commons, CC BY 3.0 https://creativecommons.org/licenses/by/3.0
 ภาพและวิดีโอที่มีป้าย "สร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง

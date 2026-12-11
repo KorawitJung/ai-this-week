@@ -24,6 +24,10 @@ What makes a short Thai news reel hold attention, learned from five reference re
 8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". This is not done yet.
 9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
 
+## Landscape sources
+
+A landscape picture or video (news photos, Gemini and YouTube video) is shown whole on a black band, never cropped to fill the vertical frame, and it doesn't zoom or pan, so no edge is lost (owner's rule, 2026-12-11). `render` reads each file's size with ffprobe and sets `wide`.
+
 ## Not copied, on purpose
 
 - KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).

@@ -36,6 +36,28 @@
    "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge."
   },
   {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google DeepMind",
+   "author": "Google DeepMind",
+   "license_url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "source_page": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "title": "Nano Banana 3: Built for creative work",
+   "cut": [
+    7.0,
+    12.0
+   ],
+   "about": "ภาพสีน้ำแยกออกเป็นเลเยอร์หลายชั้น จากคลิปเปิดตัว Nano Banana 3 ของ Google DeepMind",
+   "seconds": 5.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  },
+  {
    "kind": "og_image",
    "file": "img/2-4.png",
    "credit": "ภาพ: theverge.com",

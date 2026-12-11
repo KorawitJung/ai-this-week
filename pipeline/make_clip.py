@@ -283,6 +283,13 @@ def image_width(path: Path) -> int:
     return int(out.stdout.strip().splitlines()[0])
 
 
+def is_landscape(path: Path) -> bool:
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
+    w, h = (int(x) for x in out.stdout.strip().splitlines()[0].split(",")[:2])
+    return w > h
+
+
 def _store(clip_id: str, data: bytes, ext: str, prefix: str, entry: dict, specs: Path, out: Path) -> Path:
     """Save a file into clips/<id>/img and add its entry to the spec. The same bytes twice change nothing."""
     spec_path = specs / f"{clip_id}.json"
@@ -579,7 +586,9 @@ def render(spec: dict) -> Path:
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page(viewport={"width": 720, "height": 1280})
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "timing": t}, ensure_ascii=False))
+            # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
+            wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "images": wide, "timing": t}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
