@@ -7,6 +7,7 @@
     python pipeline/make_clip.py add-image <id> <image> --prompt "..."
     python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
     python pipeline/make_clip.py add-infographic <id> <png> --about "..."
+    python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
     python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
@@ -55,6 +56,8 @@ KINDS = {
     "infographic": {"label": "อินโฟกราฟิกสร้างด้วย AI",
                     "license": "Drawn by Claude for this clip from the facts in the spec. Not a photo.",
                     "needs": ("about",)},
+    "youtube": {"label": "คลิปจาก YouTube", "license": None,
+                "needs": ("source_page", "author", "license_url", "review_frames"), "video": True},
     "gemini_video": {"label": "วิดีโอสร้างด้วย AI",
                      "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
                      "needs": ("prompt", "review_frames"), "video": True},
@@ -63,6 +66,18 @@ OPEN_LICENSE_RE = re.compile(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0)
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
 NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+# YouTube's only reuse licence is CC BY 3.0 ("Creative Commons Attribution license (reuse allowed)").
+# Owner's rule: footage only from these channels (official AI companies and news outlets), by channel id.
+YT_CHANNELS = {
+    "UCK8sQmJBp8GCxrOtXWBpyEA": "Google", "UCNW6J6bFBIAmvbrnE0rCPnA": "Google Gemini",
+    "UCP7jMXSY2xbc3KCAE0MHQ-A": "Google DeepMind", "UC_x5XG1OV2P6uZZ5FSM9Ttw": "Google for Developers",
+    "UCrDwWp7EBBv4NwvScIpBDOA": "Anthropic", "UCV03SRZXJEz-hchIAogeJOg": "Claude",
+    "UCXZCJLdBC09xxGZ6gcdrc6A": "OpenAI", "UChqUTb7kYRX8-EiaN3XFrSQ": "Reuters",
+    "UC52X5wxOL_s5yw0dQk7NtgA": "Associated Press", "UC16niRr50-MSBwiO3YDb3RA": "BBC News",
+    "UCrp_UI8XtuYfpiqluWLD7Lw": "CNBC Television", "UCddiUEpeqJcYeBxX1IVBKvQ": "The Verge",
+    "UCCjyq_K1Xwfg8Lndy7lKMpA": "TechCrunch", "UC5TOFhyb_LxL2VG_Zenhpzw": "Thai PBS",
+}
+YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
 LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24}
@@ -360,15 +375,18 @@ def add_video(clip_id: str, video: Path, prompt: str, specs: Path = SPECS, out: 
     """Add a video made in the Gemini app. Saves 3 review frames beside it, kept for the PR reviewer."""
     if not NOT_REAL_RE.search(prompt):
         raise SystemExit("--prompt must ask for an abstract, not photorealistic video (say 'abstract' or 'no people')")
-    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                            "stream=width:format=duration", "-of", "json", str(video)], capture_output=True, text=True)
-    info = json.loads(probe.stdout or "{}")
-    if probe.returncode or not info.get("streams"):
+    return _store_video(clip_id, video, {**_fixed("gemini_video"), "credit": "สร้างด้วย Gemini",
+                        "prompt": prompt.strip(), "made_in": "Gemini app, added by hand"}, specs, out)
+
+
+def _store_video(clip_id: str, video: Path, fields: dict, specs: Path, out: Path) -> Path:
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(video)],
+                           capture_output=True, text=True)
+    seconds = float(json.loads(probe.stdout or "{}").get("format", {}).get("duration", 0))
+    if not seconds:
         raise SystemExit(f"{video} is not a video")
-    seconds = float(info["format"]["duration"])
-    path = _store(clip_id, video.read_bytes(), video.suffix.lower() or ".mp4", "video", {
-        **_fixed("gemini_video"), "credit": "สร้างด้วย Gemini", "prompt": prompt.strip(),
-        "seconds": round(seconds, 2), "made_in": "Gemini app, added by hand"}, specs, out)
+    path = _store(clip_id, video.read_bytes(), video.suffix.lower() or ".mp4", "video",
+                  {**fields, "seconds": round(seconds, 2)}, specs, out)
     frames = []
     for k, at in enumerate((0.1, 0.5, 0.9), 1):
         frame = path.with_name(f"{path.stem}-review-{k}.jpg")
@@ -382,6 +400,43 @@ def add_video(clip_id: str, video: Path, prompt: str, specs: Path = SPECS, out: 
             im["review_frames"] = frames
     write_json(spec_path, spec)
     return path
+
+
+def youtube_meta(url: str) -> dict:
+    """Channel, title and licence of a YouTube video, as YouTube itself reports them."""
+    run = subprocess.run(["uvx", "yt-dlp", "--skip-download", "--dump-json", url], capture_output=True, text=True,
+                         encoding="utf-8")
+    if run.returncode:
+        raise SystemExit(f"{url}: yt-dlp could not read it")
+    return json.loads(run.stdout)
+
+
+def youtube_cut(url: str, start: float, end: float, dest: Path) -> Path:
+    subprocess.run(["uvx", "yt-dlp", "-q", "-f", "bv*[height<=1080][ext=mp4]/b[ext=mp4]", "--download-sections",
+                    f"*{start}-{end}", "--force-keyframes-at-cuts", "-o", str(dest), url], check=True)
+    return dest
+
+
+def add_youtube(clip_id: str, url: str, start: float, end: float, about: str, specs: Path = SPECS,
+                out: Path = OUT, meta=youtube_meta, cut=youtube_cut) -> Path:
+    """Add a few seconds of a YouTube video whose owner set it to Creative Commons. Others are refused."""
+    if not about.strip():
+        raise SystemExit("--about is required: say what the footage shows")
+    if not 0 <= start < end <= start + 10:
+        raise SystemExit("--start and --end must give a cut of 10 seconds or less")
+    m = meta(url)
+    if m.get("channel_id") not in YT_CHANNELS:
+        raise SystemExit(f"{url}: channel {m.get('channel')} is not on the official list (YT_CHANNELS)")
+    if "Creative Commons" not in str(m.get("license")):
+        raise SystemExit(f"{url}: licence is {m.get('license') or 'the standard YouTube licence'}, "
+                         "not Creative Commons, so it can't be reused")
+    page = f"https://www.youtube.com/watch?v={m['id']}"
+    with tempfile.TemporaryDirectory() as tmp:
+        video = cut(page, start, end, Path(tmp) / "cut.mp4")
+        return _store_video(clip_id, video, {**_fixed("youtube"), "credit": f"คลิป: {m['channel']}",
+                            "author": m["channel"], "license": YT_CC[0], "license_url": YT_CC[1],
+                            "source_page": page, "title": m.get("title", ""), "cut": [start, end],
+                            "about": about.strip()}, specs, out)
 
 
 def stills(spec: dict) -> list[dict]:
@@ -499,6 +554,8 @@ def caption(spec: dict) -> str:
     for im in spec["images"]:
         if im["kind"] == "commons":
             lines.append(f"- ภาพ {im['author']} / Wikimedia Commons, {im['license']} {im['license_url']}")
+        if im["kind"] == "youtube":
+            lines.append(f"- คลิป {im['author']} / YouTube {im['source_page']}, {im['license']} {im['license_url']}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", HASHTAGS]
@@ -545,6 +602,16 @@ def main(argv: list[str]) -> int:
         print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
         for i, prompt in enumerate(spec["image_prompts"], 1):
             print(f"\n{i}. {prompt}")
+        return 0
+    if argv[:1] == ["add-youtube"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-youtube")
+        ap.add_argument("clip_id")
+        ap.add_argument("url")
+        ap.add_argument("--start", type=float, required=True)
+        ap.add_argument("--end", type=float, required=True)
+        ap.add_argument("--about", required=True, help="what the footage shows")
+        a = ap.parse_args(argv[1:])
+        print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
         return 0
     if argv[:1] in (["add-infographic"], ["add-video"], ["commons"]):
         ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")

@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import copy
+
+import pytest
 import sys
 from pathlib import Path
 
@@ -258,3 +260,35 @@ def test_a_number_beat_takes_only_a_figure_from_the_story(tmp_path):
     spec["beats"][2] = "แยกได้ #หลายชั้น#"
     found = " ".join(problems(spec, "clip", root))
     assert "not a figure from the story" in found and "has no number" in found
+
+
+def _clip(tmp_path):
+    import subprocess as sp
+    v = tmp_path / "src.mp4"
+    sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=320x180:d=2", str(v)], check=True)
+    return v
+
+
+def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path):
+    import json as _json
+    from make_clip import add_youtube, caption
+    specs, out = tmp_path / "specs", setup(tmp_path)
+    specs.mkdir()
+    spec = copy.deepcopy(GOOD)
+    (specs / f"{spec['id']}.json").write_text(_json.dumps(spec, ensure_ascii=False), encoding="utf-8")
+    src = _clip(tmp_path)
+    cut = lambda url, a, b, dest: src  # noqa: E731
+    std = lambda url: {"id": "abc", "channel": "Somebody", "license": None}  # noqa: E731
+    with pytest.raises(SystemExit, match="not Creative Commons"):
+        add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=std, cut=cut)
+    with pytest.raises(SystemExit, match="official list"):
+        add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=lambda u: {
+            "id": "abc", "channel": "SA Tech", "license": "Creative Commons Attribution license (reuse allowed)"}, cut=cut)
+    cc = lambda url: {"id": "abc", "channel": "SA Tech", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",  # noqa: E731
+                      "license": "Creative Commons Attribution license (reuse allowed)"}
+    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=cc, cut=cut)
+    saved = _json.loads((specs / f"{spec['id']}.json").read_text(encoding="utf-8"))
+    im = saved["images"][-1]
+    assert im["kind"] == "youtube" and im["author"] == "SA Tech" and im["license"] == "CC BY 3.0"
+    assert len(im["review_frames"]) == 3 and problems(saved, "clip", out) == []
+    assert "- คลิป SA Tech / YouTube https://www.youtube.com/watch?v=abc, CC BY 3.0" in caption(saved)

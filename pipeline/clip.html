@@ -104,7 +104,7 @@ ask.innerHTML = `<h2>${mark(Q.text)}</h2><p><span>A</span>${esc(Q.a)}</p><p><spa
 // Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
 note.textContent = D.images.some(i => AI.has(i.kind)) ? 'ภาพและวิดีโอที่มีป้าย "สร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง' : "";
-const media = im => im.kind === "gemini_video" ? `<video muted preload="auto" src="${esc(im.file)}"></video>` : `<img src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f4f1e8"' : ""}>`;   // a diagram is shown whole
+const media = im => /\.(mp4|webm|mov)$/i.test(im.file) ? `<video muted preload="auto" src="${esc(im.file)}"></video>` : `<img src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f4f1e8"' : ""}>`;   // a diagram is shown whole
 const picHtml = (im, i) => `${media(im)}<span class="count">${i + 1}/${D.images.length}</span>`
   + (AI.has(im.kind) ? `<span class="lab ai">${esc(im.label)}</span>` : "");
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
