@@ -202,7 +202,7 @@
   "a": "ใช้เลย ประหยัดเวลา",
   "b": "ไม่ ชอบแต่งเอง"
  },
- "voice": "pt-BR-ThalitaMultilingualNeural",
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
  "say": {
   "hook": "เอาแล้ว! AI แต่งภาพแบบมี เลเยอร์ มาแล้ว",
   "card0": "เรื่องเป็นยังไง? Google เปิดตัว Nano Banana 3 โมเดลภาพตัวใหม่",

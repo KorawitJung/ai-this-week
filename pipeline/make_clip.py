@@ -191,14 +191,45 @@ def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
                         str(Path(tmp) / "list.txt"), "-c:a", "libmp3lame", "-q:a", "3", str(dest)], check=True)
 
 
-def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float]]:
+# ElevenLabs eleven_v3 reads Thai and takes emotion tags. The owner chose Liam on 2026-12-11.
+# spec["voice"] = "elevenlabs:<voice id>" picks it; the key comes from ELEVENLABS_API_KEY in .env.
+EL_MODEL = "eleven_v3"
+EL_TAGS = {"excited": "[excited]", "asking": "[curious]", "serious": "[serious]", "bright": "[cheerful]"}
+
+
+def elevenlabs_tts(voice_id: str):
+    def tts(text: str, dest: Path, feel: str = "bright") -> None:
+        load_dotenv()
+        key = os.environ.get("ELEVENLABS_API_KEY")
+        if not key:
+            raise SystemExit("ELEVENLABS_API_KEY is not set in .env")
+        req = urllib.request.Request(
+            f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+            data=json.dumps({"text": f"{EL_TAGS[feel]} {text}", "model_id": EL_MODEL, "language_code": "th"}).encode(),
+            headers={"xi-api-key": key, "Content-Type": "application/json"})
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / "raw.mp3"
+            raw.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+            edge = "silenceremove=start_periods=1:start_threshold=-45dB"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                            f"{edge},areverse,{edge},areverse", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
+    return tts
+
+
+def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
     """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
     import hashlib
     (folder / "voice").mkdir(exist_ok=True)
+    if tts is None:
+        voice = str(spec.get("voice"))
+        tts = elevenlabs_tts(voice.split(":", 1)[1]) if voice.startswith("elevenlabs:") else edge_tts
     out = []
     for key, text in voice_lines(spec):
         feel = mood(key, text)
-        dest = folder / "voice" / (hashlib.sha1(f"trim2{VOICE}{MOODS[feel]}{text}".encode()).hexdigest()[:12] + ".mp3")
+        voice = str(spec.get("voice"))
+        engine = (f"{voice}{EL_MODEL}{EL_TAGS[feel]}" if voice.startswith("elevenlabs:")
+                  else f"trim2{VOICE}{MOODS[feel]}")
+        dest = folder / "voice" / (hashlib.sha1(f"{engine}{text}".encode()).hexdigest()[:12] + ".mp3")
         if not dest.is_file():
             tts(text, dest, feel)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",

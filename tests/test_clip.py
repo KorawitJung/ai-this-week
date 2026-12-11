@@ -339,3 +339,25 @@ def test_each_line_gets_a_delivery_that_rises_and_falls():
     assert mood("beat9", "แต่ต้องระวังนะ...") == "serious" and mood("card0", "เรื่องเป็นยังไง?") == "asking"
     assert mood("beat1", "ใช้ได้ในระบบ Gemini") == "bright"
     assert _rate("-20%", 8) == "-12%" and _rate("+0%", -8) == "-8%"
+
+
+def test_an_elevenlabs_voice_is_picked_from_the_spec_and_gets_an_emotion_tag(tmp_path, monkeypatch):
+    import make_clip
+    sent = []
+
+    class Reply:
+        def read(self):
+            import subprocess as sp
+            f = tmp_path / "beep.mp3"
+            sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "sine=d=0.5", str(f)], check=True)
+            return f.read_bytes()
+
+    monkeypatch.setenv("ELEVENLABS_API_KEY", "test")
+    monkeypatch.setattr(make_clip.urllib.request, "urlopen", lambda req, timeout: sent.append(req) or Reply())
+    spec = copy.deepcopy(GOOD)
+    spec["voice"] = "elevenlabs:abc123"
+    lines = make_clip.speak(spec, tmp_path)
+    import json as _json
+    first = _json.loads(sent[0].data)
+    assert "/text-to-speech/abc123" in sent[0].full_url and first["text"].startswith("[excited] ")
+    assert len(lines) == len(sent) and all(f.is_file() for _, f, _ in lines)

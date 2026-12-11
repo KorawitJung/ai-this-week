@@ -26,6 +26,8 @@ What makes a short Thai news reel hold attention, learned from five reference re
 
 ## Voiceover
 
+The clip uses ElevenLabs (`"voice": "elevenlabs:<voice id>"`, model `eleven_v3`, Liam, chosen 2026-12-11). Each line starts with an emotion tag from its mood (`EL_TAGS`), which ElevenLabs acts out for real. The account is pay-as-you-go, and a line that hasn't changed reuses its file, so re-renders cost nothing. The edge-tts notes below apply only to edge voices.
+
 `"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot when it should differ from the screen text. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen keeps the Thai. AI is spoken เอไอ. English runs are spoken 20% slower than the Thai so they come out clear, and every part is trimmed of the silence edge-tts adds, so Thai and English run on without a gap. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and lines with `!` excited, `?` asking, a line starting with แต่ serious, the rest bright. End a `say` line with `!` to lift it.
 
 ## Landscape sources
