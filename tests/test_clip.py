@@ -148,7 +148,7 @@ def test_fewer_than_ten_images_is_refused_and_points_to_prompts(tmp_path):
     bad = copy.deepcopy(GOOD)
     bad["images"] = bad["images"][:7]
     found = " ".join(problems(bad, "clip", setup(tmp_path)))
-    assert "needs at least 10" in found and "make_clip.py prompts 2026-12-09-1" in found
+    assert "needs at least 10" in found and "add-youtube" in found and "prompts" not in found
 
 
 def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):

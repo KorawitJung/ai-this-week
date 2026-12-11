@@ -21,8 +21,8 @@ This is how clip 2026-12-09-1 was made, written as the steps a future skill shou
 |---|---|---|---|
 | 1 | Pick the story from the AI Daily brief | **Ask** | Which story this clip covers |
 | 2 | Draft the spec: hook, 10 beats, 3 cards, takeaway, A/B question | Auto, from the brief and cited headlines only | (Reviewed later in the PR) |
-| 3 | Collect images: news pages, Wikimedia Commons, then Gemini prompts to fill up to 10 | Auto, except Gemini images | The owner generates Gemini images or video from the prompts and sends them back |
-| 4 | Find YouTube cuts from the official channels | **Ask** | Approve each cut (channel, URL, start and end, max 10 s) before it is added |
+| 3 | Collect at least 10 images from news pages, Wikimedia Commons and YouTube cuts | Auto | Nothing. The agent never asks the owner to draw Gemini pictures |
+| 4 | Pick and add YouTube cuts from the official channels (max 10 s each) | Auto | Nothing now. The owner sees the cuts at review |
 | 5 | Write the spoken lines (`say`) in presenter style | Auto | Lines with `!` sound excited, a `แต่` line sounds serious |
 | 6 | Make the voiceover (costs ElevenLabs characters, about 1,000 a clip; unchanged lines are reused) | Auto | Only when the voice or tone should change |
 | 7 | Render clip, cover, caption, first comment | Auto | |

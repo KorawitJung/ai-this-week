@@ -670,7 +670,8 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
         return out + [f"{name}: images must be a list"]
     if len(stills(spec)) < MIN_IMAGES:
         out.append(f"{name}: has {len(stills(spec))} images, needs at least {MIN_IMAGES}; "
-                   f"run make_clip.py prompts {spec.get('id')} for Gemini prompts, then add-image")
+                   "add more pictures from the news pages or Commons (add-image), or cuts from the official "
+                   "YouTube channels (add-youtube)")
     for i, im in enumerate(images, 1):
         where = f"{name} image {i}"
         kind = KINDS.get(im.get("kind"))
