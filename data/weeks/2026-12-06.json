@@ -2,11 +2,11 @@
  "week_start": "2026-12-06",
  "week_end": "2026-12-12",
  "complete": false,
- "computed": "2026-12-10",
- "days_with_headlines": 5,
- "total": 582,
+ "computed": "2026-12-11",
+ "days_with_headlines": 6,
+ "total": 748,
  "total_last": 859,
- "sources": 293,
+ "sources": 352,
  "by_day": [
   {
    "date": "2026-12-06",
@@ -66,30 +66,30 @@
   },
   {
    "date": "2026-12-10",
-   "total": 45,
+   "total": 162,
    "counts": {
-    "Business": 6,
-    "Models & Research": 5,
-    "Policy & Society": 9,
-    "Products": 7,
-    "Health & Science": 1,
-    "Chips & Hardware": 3,
-    "Thailand": 5,
-    "General": 9
+    "Business": 14,
+    "Models & Research": 9,
+    "Policy & Society": 23,
+    "Products": 13,
+    "Health & Science": 2,
+    "Chips & Hardware": 8,
+    "Thailand": 57,
+    "General": 36
    }
   },
   {
    "date": "2026-12-11",
-   "total": 0,
+   "total": 49,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 3,
+    "Models & Research": 5,
+    "Policy & Society": 8,
+    "Products": 10,
+    "Health & Science": 2,
+    "Chips & Hardware": 4,
+    "Thailand": 4,
+    "General": 13
    }
   },
   {
@@ -110,49 +110,49 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 48,
+   "this": 59,
    "last": 88
   },
   {
    "name": "Models & Research",
-   "this": 48,
+   "this": 57,
    "last": 61
   },
   {
    "name": "Policy & Society",
-   "this": 76,
+   "this": 98,
    "last": 126
   },
   {
    "name": "Products",
-   "this": 43,
+   "this": 59,
    "last": 57
   },
   {
    "name": "Health & Science",
-   "this": 8,
+   "this": 11,
    "last": 20
   },
   {
    "name": "Chips & Hardware",
-   "this": 21,
+   "this": 30,
    "last": 29
   },
   {
    "name": "Thailand",
-   "this": 198,
+   "this": 254,
    "last": 301
   },
   {
    "name": "General",
-   "this": 140,
+   "this": 180,
    "last": 177
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 25,
+   "this": 33,
    "last": 34,
    "top": {
     "date": "2026-12-09",
@@ -165,8 +165,22 @@
    }
   },
   {
+   "name": "Nvidia",
+   "this": 29,
+   "last": 37,
+   "top": {
+    "date": "2026-12-11",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "source": "The Verge",
+    "category": "Chips & Hardware",
+    "coverage": 2,
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "title_th": "เจนเซน หวง: Nvidia จะ “คงความเป็นเจ้าของ” ระบบคลาวด์ AI เพื่อสกัดการลักลอบส่งชิป"
+   }
+  },
+  {
    "name": "OpenAI",
-   "this": 24,
+   "this": 27,
    "last": 32,
    "top": {
     "date": "2026-12-06",
@@ -178,22 +192,8 @@
    }
   },
   {
-   "name": "Nvidia",
-   "this": 23,
-   "last": 37,
-   "top": {
-    "date": "2026-12-08",
-    "title": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน",
-    "source": "ข่าวหุ้นธุรกิจออนไลน์",
-    "category": "Thailand",
-    "coverage": 2,
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5",
-    "title_th": "ดีอีจับมือ Google–NVIDIA ดัน TH-AI Passport ให้คนไทยใช้ AI ฟรี สมัครแล้ว 2.28 ล้านคน"
-   }
-  },
-  {
    "name": "Anthropic",
-   "this": 18,
+   "this": 21,
    "last": 26,
    "top": {
     "date": "2026-12-06",
@@ -205,8 +205,21 @@
    }
   },
   {
+   "name": "Amazon",
+   "this": 20,
+   "last": 15,
+   "top": {
+    "date": "2026-12-11",
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "source": "Amazon Web Services (AWS)",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdMS1MtRV96T0FFcnRxcWx0MFg3VGl0TTRDS0VySC1GU1Fnb3djd3BTelNMd0l2djRNcXgwVkFGcHhLUVJGM252OUxlclp6aDlSNXdMSFlKVUJlanlBSnAzcEYtYmZfTUN1a3hnZHFGWE04OXU5S25iX2pRR05IM3BuR3M5dm15WEs4MU80RFcwVjdSUy1PSDZnYlJyU2d4N2t5RWp2TUNRblhoeW5QUzhZNGlpUQ?oc=5"
+   }
+  },
+  {
    "name": "Microsoft",
-   "this": 13,
+   "this": 14,
    "last": 10,
    "top": {
     "date": "2026-12-09",
@@ -219,16 +232,16 @@
    }
   },
   {
-   "name": "Amazon",
-   "this": 12,
-   "last": 15,
+   "name": "Meta",
+   "this": 6,
+   "last": 5,
    "top": {
     "date": "2026-12-10",
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "source": "TechCrunch",
+    "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers)",
+    "source": "Nasdaq",
     "category": "Business",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5"
    }
   },
   {
@@ -260,52 +273,49 @@
    }
   },
   {
-   "name": "Meta",
-   "this": 4,
-   "last": 5,
-   "top": {
-    "date": "2026-12-10",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "source": "TechCrunch",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-   }
-  },
-  {
-   "name": "Perplexity",
+   "name": "DeepSeek",
    "this": 2,
    "last": 1,
    "top": {
-    "date": "2026-12-09",
-    "title": "Perplexity สร้างระบบค้นหา AI ที่ปลอดภัยด้วย Codex และ Daybreak",
-    "source": "OpenAI",
-    "category": "Thailand",
+    "date": "2026-12-11",
+    "title": "Artificial intelligence: DeepSeek eyes higher valuation as US-China talks continue",
+    "source": "Table.Briefings",
+    "category": "Models & Research",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZyTHpBLWdiQnc2cEgxeW42TkY4bC1MVHdQUjdubFdJMm9CMW9reFJKTVVfWUdTWFBaeEFuR0lnbTBQUHJ4VGw5eW9tMjU4XzNVeXJvOWlYY0hyR2ZUd0Z3aTZYQWNHUWNhNVBfWjVrbWhVaXpwNXFaeG5WZzZrQzZIc1g3QU14S20xdVlXZHE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWlnWE9VV3A3c3d4a204N2M3b2JRMndaamllN013RXA1ZmZGZ0FhZHpISkxCbjdCVm44c0dCZkI5M2NZb1J1MnYtTTA0MnY4RXk4OXQ5cFZ0OF9lckc2aG1EWGNuTkRxX1JtbFBGbFYzTHRrWGNvY013VDdMREdvOWhFbkxmaEc1aVcxNEJad0FCYU5rZ252UE5qVDIzSjJPamZBZG9kZXoxZG81bXRIRlVmbTJvZw?oc=5"
    }
   }
  ],
  "rising_words": [
   {
    "word": "passport",
-   "this": 22,
+   "this": 44,
    "last": 1
   },
   {
    "word": "th-ai",
-   "this": 20,
+   "this": 43,
    "last": 1
   },
   {
+   "word": "help",
+   "this": 17,
+   "last": 7
+  },
+  {
    "word": "canva",
-   "this": 7,
+   "this": 8,
    "last": 0
   },
   {
    "word": "lawmakers",
-   "this": 10,
+   "this": 11,
    "last": 3
+  },
+  {
+   "word": "cora",
+   "this": 7,
+   "last": 0
   },
   {
    "word": "used",
@@ -318,24 +328,14 @@
    "last": 2
   },
   {
-   "word": "cora",
-   "this": 6,
-   "last": 0
-  },
-  {
-   "word": "iron",
+   "word": "assistant",
    "this": 6,
    "last": 0
   },
   {
    "word": "development",
-   "this": 8,
+   "this": 9,
    "last": 3
-  },
-  {
-   "word": "nano",
-   "this": 5,
-   "last": 0
   }
  ],
  "top_stories": [
@@ -442,6 +442,42 @@
  ],
  "briefed": [
   {
+   "date": "2026-12-11",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "title_th": "Apple HomeView อัปเดตแรก คุยกับผู้ช่วย AI อย่าง ChatGPT, Gemini และ Claude ได้"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "source": "The Verge",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "title_th": "เจนเซน หวง: Nvidia จะ “คงความเป็นเจ้าของ” ระบบคลาวด์ AI เพื่อสกัดการลักลอบส่งชิป"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "source": "TechCrunch",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "title_th": "วิศวกร Google ลาออกหลังทำงาน 14 ปี ประณาม “ความเร็วที่ประมาท” ในการพัฒนา AI"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "อภิปรายไม่ไว้วางใจ 2569 : ฝ่ายค้านรุมซักฟอก TH-AI Passport กล่าวหาไชยชนก \"ล็อกสเปก\" ผ่าน TOR",
+   "source": "BBC",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NHk0QnU3T3NMa0RfM1JqVXVhTlV1b0RUUDZmbzNEUHdXU2xXTlFMVFZCeW5wMDNCN2diWHNoc2VBQlZpeGhIVHQ3QTZyUEQ5SjVkVGNJUEtVT0HSAWBBVV95cUxPWXZBMDN0ZjJKb0lKMUFTbjlMallpT3hyTm9LQVRJV2Y3MGI2RHhkelhjQ0VzSXpLenZvWlRTT2RUVFY1UXlyNUxMeHhPUGtwWnFKWVgtb3dkNlZndVlhNWs?oc=5",
+   "title_th": "อภิปรายไม่ไว้วางใจ: ฝ่ายค้านซักโครงการ TH-AI Passport กล่าวหา “ล็อกสเปก” ผ่าน TOR"
+  },
+  {
    "date": "2026-12-10",
    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
    "source": "Reuters",
@@ -476,6 +512,15 @@
    "coverage": 1,
    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
    "title_th": "Nvidia เตือนนักลงทุนถึงผลกระทบทางการเงินจากเรื่องอื้อฉาวของ Jensen Huang"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "France’s Mirage 2000D takes to the skies with artificial intelligence onboard",
+   "source": "AeroTime",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRHRpVGhYNGM4R0pSSEd0eUxmZi1IRW13YWxJMDZ3WVVYNUt5RERZT2J1SkdXak52RUhfUkkweW1aRXEzdk1CamNTVHN6V3B0UER6QUtQSzg2a00wZjM0UFNTdWhfNVRMaFpwWFdteFBMaHJZQ0VGenFB0gF_QVVfeXFMTjdKMEwwQUswdW43NkRVd09PaGVsYV8zclhtRG9CVFF0Qm9YdHZUcUFJODZKSDRjVGZFeW93eE1HNWUtUnIyRmdrQXFqMV92azRSZC03RlFyYjhuTVgzemdPWUdoWGpvQXpqSmE2Y1dTRl92Y1RaVU5LVVR5MjQ3RQ?oc=5",
+   "title_th": "ฝรั่งเศสทดสอบบิน Mirage 2000D พร้อมระบบปัญญาประดิษฐ์บนเครื่องเป็นครั้งแรก"
   },
   {
    "date": "2026-12-09",
@@ -641,9 +686,21 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 4,
-  "searches": 57,
-  "ai_touched": [],
+  "days_with_data": 5,
+  "searches": 70,
+  "ai_touched": [
+   {
+    "date": "2026-12-11",
+    "term": "ดูดวง",
+    "traffic": 100,
+    "news_title": "คนไทยใช้ ChatGPT ติด Top 20 ของโลก ตลาดไทยมีอะไรน่าสนใจในสายตา OpenAI ยอดผู้ใช้โตแรง 40%",
+    "news_url": "https://www.thairath.co.th/money/tech_innovation/tech_companies/2977390",
+    "ai_words": [
+     "chatgpt",
+     "openai"
+    ]
+   }
+  ],
   "top": [
    {
     "date": "2026-12-06",
@@ -651,24 +708,29 @@
     "traffic": 20000
    },
    {
+    "date": "2026-12-11",
+    "term": "มิลาน พบ ซันเดอร์แลนด์",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-10",
     "term": "วันหยุดพิเศษ 16 ธันวาคม 2569",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-10",
-    "term": "10 ธันวาคม",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-10",
-    "term": "วันรัฐธรรมนูญธนาคารหยุดไหม",
     "traffic": 2000
    },
    {
     "date": "2026-12-09",
     "term": "16 ธันวาคม 2569 หยุดไหม",
     "traffic": 2000
+   },
+   {
+    "date": "2026-12-11",
+    "term": "ไบรตัน พบ มอนาโก",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-11",
+    "term": "nba",
+    "traffic": 1000
    },
    {
     "date": "2026-12-10",
@@ -678,11 +740,6 @@
    {
     "date": "2026-12-10",
     "term": "wetter",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-10",
-    "term": "climate",
     "traffic": 1000
    },
    {
