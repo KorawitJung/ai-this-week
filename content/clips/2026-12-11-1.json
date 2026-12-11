@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-11-1",
+ "story": {
+  "title_th": "เจนเซน หวง: Nvidia จะ “คงความเป็นเจ้าของ” ระบบคลาวด์ AI เพื่อสกัดการลักลอบส่งชิป",
+  "summary_th": "ซีอีโอ Nvidia ระบุว่าบริษัทจะใช้นโยบายกำกับดูแลใหม่ตอบข้อกังวลเรื่องการลักลอบส่งชิป ตามคำแถลงที่เตรียมไว้สำหรับการไต่สวนปิดของคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐฯ สื่อหลายแห่งรายงานว่า Nvidia จะหยุดขายระบบ AI ขั้นสูงขาดให้ลูกค้าบางราย",
+  "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "source": "The Verge"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-11T06:41:55+07:00",
+ "hook": "Nvidia ขอ *คงความเป็นเจ้าของ* ระบบ AI",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "ซีอีโอ *Nvidia* แถลงต่อสภาสหรัฐฯ เรื่องลักลอบส่งชิป"
+  },
+  {
+   "head": "ทำอะไรได้",
+   "text": "ใช้นโยบายใหม่ และหยุดขายระบบ AI ขั้นสูงขาดบางราย"
+  },
+  {
+   "head": "ทำไมต้องสนใจ",
+   "text": "ชิป AI คุมได้แค่ไหน กำลังเป็นเรื่องใหญ่"
+  }
+ ],
+ "beats": [
+  "ซีอีโอ *Nvidia* แถลงต่อสภาสหรัฐฯ",
+  "เป็นการไต่สวน *ปิด* ของคณะกรรมาธิการข่าวกรอง",
+  "ประเด็นคือ *การลักลอบส่งชิป*",
+  "Nvidia จะใช้ *นโยบายกำกับดูแลใหม่*",
+  "จะ *คงความเป็นเจ้าของ* ระบบคลาวด์ AI",
+  "สื่อหลายแห่งรายงานว่า *หยุดขายขาด*",
+  "ระบบ AI ขั้นสูงที่ขายขาด ให้ลูกค้าบางราย",
+  "แต่ยังต้องดูว่า *ทำได้จริง* แค่ไหน"
+ ],
+ "takeaway": "ชิป AI ไม่ใช่แค่ของขาย แต่ *ต้องคุมให้ได้*",
+ "question": {
+  "text": "คุณว่าวิธีนี้ *ได้ผล* ไหม?",
+  "a": "ได้ผล สกัดได้",
+  "b": "ไม่ ยังมีช่องโหว่"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Pronoia",
+   "commons_title": "File:Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (2).jpg",
+   "credit": "ภาพ: Pronoia / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_RTX_Blackwell_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_(2).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Pronoia",
+   "commons_title": "File:Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (3).jpg",
+   "credit": "ภาพ: Pronoia / Wikimedia Commons (CC0)",
+   "file": "img/commons-2.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_RTX_Blackwell_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_(3).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Pokiiri",
+   "commons_title": "File:Nvidia DGX GB200.jpg",
+   "credit": "ภาพ: Pokiiri / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_GB200.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Pokiiri",
+   "commons_title": "File:Nvidia DGX-B200-HGX.jpg",
+   "credit": "ภาพ: Pokiiri / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daniel Lu (User:dllu)",
+   "commons_title": "File:Nvidia DGX front view dllu.jpg",
+   "credit": "ภาพ: Daniel Lu (User:dllu) / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_front_view_dllu.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "author": "Noclip",
+   "commons_title": "File:Capitol Building Full View.jpg",
+   "credit": "ภาพ: Noclip / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:House_Permanent_Select_Committee_on_Intelligence_logo_2023.jpg",
+   "author": "HPSCI",
+   "commons_title": "File:House Permanent Select Committee on Intelligence logo 2023.jpg",
+   "credit": "ภาพ: HPSCI / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_Permanent_Select_Committee_on_Intelligence_logo_2023.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:United_States_House_Committee_on_Intelligence_hearing_on_Emerging_Technologies_and_National_Security_-_Posturing_the_U.S._Intelligence_Community_for_Success.jpg",
+   "author": "Adam Schiff",
+   "commons_title": "File:United States House Committee on Intelligence hearing on Emerging Technologies and National Security - Posturing the U.S. Intelligence Community for Success.jpg",
+   "credit": "ภาพ: Adam Schiff / Wikimedia Commons (Public domain)",
+   "file": "img/commons-9.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_House_Committee_on_Intelligence_hearing_on_Emerging_Technologies_and_National_Security_-_Posturing_the_U.S._Intelligence_Community_for_Success.jpg"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-11T16:40:43+07:00",
+ "say": {
+  "hook": "เอาแล้ว! Nvidia ขอคงความเป็นเจ้าของระบบ AI!",
+  "beat0": "ฟังให้ดีนะ ซีอีโอ Nvidia แถลงต่อสภาสหรัฐฯ",
+  "beat1": "เป็นการไต่สวนปิด ของคณะกรรมาธิการข่าวกรองเลย!",
+  "beat2": "ประเด็นร้อนคือ การลักลอบส่งชิป!",
+  "beat3": "Nvidia บอกว่าจะใช้ นโยบายกำกับดูแลใหม่!",
+  "beat4": "โดยจะคงความเป็นเจ้าของ ระบบคลาวด์ AI ไว้",
+  "beat5": "สื่อหลายแห่งรายงานว่า Nvidia จะหยุดขายขาดเลย!",
+  "beat6": "คือระบบ AI ขั้นสูง ที่ขายขาดให้ลูกค้าบางราย",
+  "beat7": "แต่ต้องรอดูนะ... ว่าจะทำได้จริงแค่ไหน",
+  "card0": "สรุปประเด็น! หนึ่ง ซีอีโอ Nvidia แถลงต่อสภาสหรัฐฯ เรื่องลักลอบส่งชิป",
+  "card1": "สอง ใช้นโยบายใหม่ และหยุดขายระบบ AI ขั้นสูงขาดให้ลูกค้าบางราย",
+  "card2": "สาม ชิป AI คุมได้แค่ไหน กำลังเป็นเรื่องใหญ่",
+  "close": "ชิป AI ไม่ใช่แค่ของขาย แต่ต้องคุมให้ได้ แล้วคุณล่ะ ว่าวิธีนี้ได้ผลไหม? A ได้ผล สกัดได้ หรือ B ไม่ ยังมีช่องโหว่ comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,133 @@
+{
+ "story": {
+  "title_th": "ฝรั่งเศสทดสอบบิน Mirage 2000D พร้อมระบบปัญญาประดิษฐ์บนเครื่องเป็นครั้งแรก",
+  "summary_th": "รายงานระบุว่าเครื่องบินขับไล่ Mirage 2000D ของฝรั่งเศสขึ้นบินพร้อมระบบ AI บนเครื่องเป็นครั้งแรก ซึ่งสะท้อนการนำ AI เข้าสู่งานด้านการทหาร",
+  "title_en": "France's Mirage 2000D takes to the skies with AI onboard",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRHRpVGhYNGM4R0pSSEd0eUxmZi1IRW13YWxJMDZ3WVVYNUt5RERZT2J1SkdXak52RUhfUkkweW1aRXEzdk1CamNTVHN6V3B0UER6QUtQSzg2a00wZjM0UFNTdWhfNVRMaFpwWFdteFBMaHJZQ0VGenFB0gF_QVVfeXFMTjdKMEwwQUswdW43NkRVd09PaGVsYV8zclhtRG9CVFF0Qm9YdHZUcUFJODZKSDRjVGZFeW93eE1HNWUtUnIyRmdrQXFqMV92azRSZC03RlFyYjhuTVgzemdPWUdoWGpvQXpqSmE2Y1dTRl92Y1RaVU5LVVR5MjQ3RQ?oc=5",
+  "source": "AeroTime"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-11T06:41:55+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Rob Schleiffert from Holland",
+   "commons_title": "File:Mirage 2000D (cropped).jpg",
+   "credit": "ภาพ: Rob Schleiffert from Holland / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-1.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_(cropped).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Rob Schleiffert from Holland",
+   "commons_title": "File:Mirage 2000D (26432497715).jpg",
+   "credit": "ภาพ: Rob Schleiffert from Holland / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-2.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_(26432497715).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Airwolfhound from Hertfordshire, UK",
+   "commons_title": "File:Mirage 2000D (54126803187).jpg",
+   "credit": "ภาพ: Airwolfhound from Hertfordshire, UK / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-3.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_(54126803187).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Graham Haley",
+   "commons_title": "File:Couteau Delta Mirage 2000D (43528972471).jpg",
+   "credit": "ภาพ: Graham Haley / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-4.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Couteau_Delta_Mirage_2000D_(43528972471).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Mirage 2000D 1 (53780763075).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_1_(53780763075).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Mirage 2000D 4 (53779411052).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-6.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_4_(53779411052).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Mirage 2000D 8 (53780763035).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-7.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_8_(53780763035).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Mirage 2000D 12 (53780762825).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-8.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_12_(53780762825).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Mirage 2000D 16 (53785861272).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mirage_2000D_16_(53785861272).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Pair of Mirage 2000D 1 (53780660809).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-10.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pair_of_Mirage_2000D_1_(53780660809).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "commons_title": "File:Pair of Mirage 2000D 4 (53780762870).jpg",
+   "credit": "ภาพ: Tony Hisgett from Birmingham, UK / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-11.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pair_of_Mirage_2000D_4_(53780762870).jpg"
+  }
+ ]
+}

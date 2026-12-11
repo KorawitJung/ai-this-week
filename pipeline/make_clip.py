@@ -534,7 +534,8 @@ def add_commons(clip_id: str, title: str, specs: Path = SPECS, out: Path = OUT, 
         raise SystemExit(f"{title}: not a png, jpeg or webp")
     return _store(clip_id, data, ext, "commons", {
         "kind": "commons", "label": KINDS["commons"]["label"], "license": f["license"],
-        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page "source_page": f["source_page"],
+        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page
+        "source_page": f["source_page"],
         "commons_title": title, "credit": f"ภาพ: {f['author'][:40]} / Wikimedia Commons ({f['license']})"}, specs, out)
 
 

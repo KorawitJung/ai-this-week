@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-11-5",
+ "story": {
+  "title_th": "Apple HomeView อัปเดตแรก คุยกับผู้ช่วย AI อย่าง ChatGPT, Gemini และ Claude ได้",
+  "summary_th": "HomeView Software Version 27.3 ซึ่งเป็นอัปเดตใหญ่ครั้งแรกของอุปกรณ์ เปิดให้ผู้ใช้พูดคุยกับแชตบอต AI ของบริษัทอื่นได้",
+  "title_en": "Apple's HomeView first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "source": "The Verge"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-11T06:41:55+07:00",
+ "hook": "Apple HomeView คุยกับ *ChatGPT* ได้แล้ว",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "*HomeView* ได้อัปเดตใหญ่ครั้งแรก เวอร์ชัน 27.3"
+  },
+  {
+   "head": "ทำอะไรได้",
+   "text": "คุยกับแชตบอต AI ของบริษัทอื่นได้"
+  },
+  {
+   "head": "ทำไมต้องสนใจ",
+   "text": "เลือกผู้ช่วย AI ที่ชอบ ใช้ในอุปกรณ์ Apple ได้"
+  }
+ ],
+ "beats": [
+  "Apple *HomeView* ได้อัปเดตใหญ่ครั้งแรก",
+  "คือ Software Version #27.3#",
+  "เปิดให้พูดคุยกับ *แชตบอต AI* ได้",
+  "เป็นของ *บริษัทอื่น* ด้วย",
+  "เช่น *ChatGPT*",
+  "เช่น *Gemini*",
+  "และ *Claude*",
+  "ผู้ช่วย AI ที่ชอบ *มาอยู่ในบ้าน* ได้"
+ ],
+ "takeaway": "ผู้ช่วย AI ที่ชอบ *ตามมาถึงอุปกรณ์ในบ้าน*",
+ "question": {
+  "text": "คุณจะคุยกับ AI ตัวไหน?",
+  "a": "ChatGPT",
+  "b": "Gemini หรือ Claude"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1687.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Seasider53",
+   "commons_title": "File:HomePod 2024.jpg",
+   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HomePod_2024.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "SimonWaldherr",
+   "commons_title": "File:HomePodMini.jpg",
+   "credit": "ภาพ: SimonWaldherr / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HomePodMini.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Rick4512",
+   "commons_title": "File:An Apple HomePod speaker .png",
+   "credit": "ภาพ: Rick4512 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.png",
+   "source_page": "https://commons.wikimedia.org/wiki/File:An_Apple_HomePod_speaker_.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daniel L. Lu (user:dllu)",
+   "commons_title": "File:Aerial view of Apple Park dllu.jpg",
+   "credit": "ภาพ: Daniel L. Lu (user:dllu) / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "IPhone01",
+   "commons_title": "File:Apple Park.jpg",
+   "credit": "ภาพ: IPhone01 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Park.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Flickr user Butz.2013",
+   "commons_title": "File:Apple Store LA.jpg",
+   "credit": "ภาพ: Flickr user Butz.2013 / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-6.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Store_LA.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kestrel",
+   "commons_title": "File:Apple Store Omotesando P9230569.jpg",
+   "credit": "ภาพ: Kestrel / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Store_Omotesando_P9230569.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "SimonWaldherr",
+   "commons_title": "File:HomePodMini 02.jpg",
+   "credit": "ภาพ: SimonWaldherr / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HomePodMini_02.jpg"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-11T16:41:00+07:00",
+ "say": {
+  "hook": "มาแล้ว! Apple HomeView คุยกับ ChatGPT ได้แล้ว!",
+  "beat0": "ฟังให้ดีนะ Apple HomeView ได้อัปเดตใหญ่ครั้งแรก!",
+  "beat1": "คือ Software Version 27.3!",
+  "beat2": "เปิดให้พูดคุยกับแชตบอต AI ได้เลย!",
+  "beat3": "และเป็นของบริษัทอื่นด้วยนะ!",
+  "beat4": "เช่น ChatGPT",
+  "beat5": "เช่น Gemini",
+  "beat6": "และ Claude!",
+  "beat7": "แบบนี้ผู้ช่วย AI ที่ชอบ ก็มาอยู่ในบ้านได้เลย!",
+  "card0": "สรุปประเด็น! หนึ่ง HomeView ได้อัปเดตใหญ่ครั้งแรก เวอร์ชัน 27.3",
+  "card1": "สอง คุยกับแชตบอต AI ของบริษัทอื่นได้",
+  "card2": "สาม เลือกผู้ช่วย AI ที่ชอบ ใช้ในอุปกรณ์ Apple ได้",
+  "close": "ผู้ช่วย AI ที่ชอบ ตามมาถึงอุปกรณ์ในบ้าน แล้วคุณล่ะ จะคุยกับ AI ตัวไหน? A ChatGPT หรือ B Gemini หรือ Claude comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
