@@ -26,7 +26,7 @@ What makes a short Thai news reel hold attention, learned from five reference re
 
 ## Landscape sources
 
-A landscape picture or video (news photos, Gemini and YouTube video) is shown whole on a black band, never cropped to fill the vertical frame, and it doesn't zoom or pan, so no edge is lost (owner's rule, 2026-12-11). `render` reads each file's size with ffprobe and sets `wide`.
+A landscape picture or video (news photos, Gemini and YouTube video) is shown whole on a blurred copy of itself (a video uses its middle review frame), never cropped to fill the vertical frame, and it doesn't zoom or pan, so no edge is lost (owner's rule, 2026-12-11). `render` reads each file's size with ffprobe and sets `wide`.
 
 ## Not copied, on purpose
 
