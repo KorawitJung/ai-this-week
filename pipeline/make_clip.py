@@ -725,17 +725,21 @@ def caption(spec: dict) -> str:
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
     q = spec["question"]
     lines += ["", spec["takeaway"].replace("*", ""), "",
-              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มา"]
-    lines += [f"- {u}" for u in dict.fromkeys(pages)]
-    for im in spec["images"]:
-        if im["kind"] == "commons":
-            lines.append(f"- ภาพ {im['author']} / Wikimedia Commons, {im['license']} {im['license_url']}")
-        if im["kind"] == "youtube":
-            lic = f", {im['license']} {im['license_url']}" if im["license"] == YT_CC[0] else ""
-            lines.append(f"- คลิป {im['author']} / YouTube {im['source_page']}{lic}")
+              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มาอยู่ในคอมเมนต์แรก"]
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", HASHTAGS]
+    return "\n".join(lines) + "\n"
+
+
+def first_comment(spec: dict) -> str:
+    """References for the first comment: one link per line, plus author and licence where a licence asks for credit."""
+    lines = ["ที่มา"]
+    for u in dict.fromkeys([spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
+        im = next((i for i in spec["images"] if i.get("source_page") == u
+                   and (i["kind"] == "commons" or (i["kind"] == "youtube" and i["license"] == YT_CC[0]))), None)
+        credit = f" ({im['author']}, {im['license']})" if im else ""
+        lines.append(f"- {u}{credit}")
     return "\n".join(lines) + "\n"
 
 
@@ -781,6 +785,7 @@ def render(spec: dict) -> Path:
         page_file.unlink(missing_ok=True)
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
     (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
+    (folder / "comment.txt").write_text(first_comment(spec), encoding="utf-8")
     write_cover(folder, timing(spec, {k: s for k, _, s in lines})["hook"])
     return folder / "clip.mp4"
 

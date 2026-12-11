@@ -168,13 +168,13 @@ def test_prompts_cover_only_the_missing_images_and_never_ask_for_people():
     assert all("No people" in p for p in prompts)
 
 
-def test_the_caption_carries_every_source_and_the_ai_note():
-    from make_clip import caption
+def test_the_caption_keeps_the_ai_note_and_the_first_comment_carries_every_source():
+    from make_clip import caption, first_comment
     spec = copy.deepcopy(GOOD)
     spec["images"][1]["source_page"] = "https://example.com/b"
-    text = caption(spec)
-    assert "- https://example.com/a" in text and "- https://example.com/b" in text
-    assert "สร้างด้วย AI" in text and "*" not in text and text.count("https://example.com/a") == 1
+    text, refs = caption(spec), first_comment(spec)
+    assert "สร้างด้วย AI" in text and "*" not in text and "https://" not in text
+    assert "- https://example.com/a" in refs and "- https://example.com/b" in refs and refs.count("https://example.com/a") == 1
 
 
 def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
@@ -298,7 +298,8 @@ def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path)
     im["license"] = "anything else"
     assert "must be CC BY 3.0" in " ".join(problems(saved, "clip", out))
     im["license"] = "CC BY 3.0"
-    assert "- คลิป SA Tech / YouTube https://www.youtube.com/watch?v=abc, CC BY 3.0" in caption(saved)
+    from make_clip import first_comment
+    assert "- https://www.youtube.com/watch?v=abc (SA Tech, CC BY 3.0)" in first_comment(saved)
 
 
 def test_a_voiceover_gives_each_line_its_own_slot_and_starts_it_there():
