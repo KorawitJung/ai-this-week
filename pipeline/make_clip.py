@@ -112,7 +112,7 @@ def scene_seconds(t: dict) -> float:
 
 # Voiceover through edge-tts (no key). The owner chose Thalita, a multilingual voice, at normal speed (2026-12-11):
 # it reads Latin text in English, so English words and Thai loanwords (spelled in English below) sound English.
-VOICE = {"voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%"}
+VOICE = {"voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%", "english_rate": "-20%"}   # English slower, clearer
 SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไตล์": "style", "คอมเมนต์": "comment", "โพสต์": "post",
           "อินโฟกราฟิก": "infographic", "ฟีเจอร์": "feature", "แอป": "app", "ออนไลน์": "online", "เวอร์ชัน": "version"}
 SAY_LIMIT = 160
@@ -136,13 +136,58 @@ def voice_lines(spec: dict) -> list[tuple[str, str]]:
     return out
 
 
-def edge_tts(text: str, dest: Path) -> None:
+# edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
+MOODS = {"excited": (8, "+12Hz"), "asking": (3, "+8Hz"), "serious": (-8, "-6Hz"), "bright": (2, "+4Hz")}
+
+
+def mood(key: str, text: str) -> str:
+    if key == "hook" or "!" in text:
+        return "excited"
+    if text.startswith("แต่"):
+        return "serious"
+    if "?" in text:
+        return "asking"
+    return "bright"
+
+
+def _rate(base: str, delta: int) -> str:
+    n = int(base.rstrip("%")) + delta
+    return f"{n:+d}%"
+
+
+def split_english(text: str) -> list[tuple[bool, str]]:
+    """Runs of English (Latin letters, digits) and of everything else, in order: (is_english, text)."""
+    parts = re.findall(r"[A-Za-z0-9][A-Za-z0-9 .'-]*[A-Za-z0-9]|[A-Za-z0-9]|[^A-Za-z0-9]+", text)
+    return [(bool(re.match(r"[A-Za-z0-9]", p)), p.strip()) for p in parts if p.strip(" ,")]
+
+
+def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz") -> None:
     for _ in range(3):   # the service sometimes drops the connection; a retry usually works
-        run = subprocess.run(["uvx", "edge-tts", "--voice", VOICE["voice"], f"--rate={VOICE['rate']}",
+        run = subprocess.run(["uvx", "edge-tts", "--voice", VOICE["voice"], f"--rate={rate}", f"--pitch={pitch}",
                               "--text", text, "--write-media", str(dest)], capture_output=True)
         if run.returncode == 0 and dest.is_file() and dest.stat().st_size:
             return
     raise SystemExit(f"edge-tts failed for: {text}")
+
+
+def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
+    """Thai at the normal rate, English words slower so they come out clear, joined into one file."""
+    delta, pitch = MOODS[feel]
+    with tempfile.TemporaryDirectory() as tmp:
+        parts = []
+        for n, (english, piece) in enumerate(split_english(text)):
+            part = Path(tmp) / f"{n:02d}.mp3"
+            _edge(piece, _rate(VOICE["english_rate"] if english else VOICE["rate"], delta), part, pitch)
+            # each edge-tts file carries its own silence at both ends; keep only a short breath between parts
+            trimmed = Path(tmp) / f"{n:02d}.wav"
+            edge = "silenceremove=start_periods=1:start_threshold=-45dB"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(part), "-af",
+                            f"{edge},areverse,{edge},areverse,apad=pad_dur=0.12", "-ar", "24000", "-ac", "1",
+                            str(trimmed)], check=True)
+            parts.append(trimmed)
+        (Path(tmp) / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
+                        str(Path(tmp) / "list.txt"), "-c:a", "libmp3lame", "-q:a", "3", str(dest)], check=True)
 
 
 def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float]]:
@@ -151,9 +196,10 @@ def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float
     (folder / "voice").mkdir(exist_ok=True)
     out = []
     for key, text in voice_lines(spec):
-        dest = folder / "voice" / (hashlib.sha1(f"{VOICE}{text}".encode()).hexdigest()[:12] + ".mp3")
+        feel = mood(key, text)
+        dest = folder / "voice" / (hashlib.sha1(f"trim{VOICE}{MOODS[feel]}{text}".encode()).hexdigest()[:12] + ".mp3")
         if not dest.is_file():
-            tts(text, dest)
+            tts(text, dest, feel)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(dest)], capture_output=True, text=True, check=True)
         out.append((key, dest, float(probe.stdout.strip())))

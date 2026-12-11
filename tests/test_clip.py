@@ -322,3 +322,17 @@ def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
     assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "Google เปิดตัว Nano Banana 3"
     spec["say"] = {"beat99": "x"}
     assert "say keys" in " ".join(problems(spec, "clip", setup(tmp_path)))
+
+
+def test_english_runs_are_split_from_thai_so_they_can_be_read_slower():
+    from make_clip import split_english
+    assert split_english("เรื่องเป็นยังไง? Google เปิดตัว Nano Banana 3 model ภาพ") == [
+        (False, "เรื่องเป็นยังไง?"), (True, "Google"), (False, "เปิดตัว"), (True, "Nano Banana 3 model"), (False, "ภาพ")]
+
+
+def test_each_line_gets_a_delivery_that_rises_and_falls():
+    from make_clip import _rate, mood
+    assert mood("hook", "AI มาแล้ว") == "excited" and mood("beat2", "เอาแล้ว!") == "excited"
+    assert mood("beat9", "แต่ต้องระวังนะ...") == "serious" and mood("card0", "เรื่องเป็นยังไง?") == "asking"
+    assert mood("beat1", "ใช้ได้ในระบบ Gemini") == "bright"
+    assert _rate("-20%", 8) == "-12%" and _rate("+0%", -8) == "-8%"
