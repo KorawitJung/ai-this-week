@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 600" width="1320" height="600" role="img" aria-labelledby="clip-workflow-title clip-workflow-desc">
+  <title id="clip-workflow-title">AI news clips workflow</title>
+  <desc id="clip-workflow-desc">How four or five Morning brief stories become Instagram reels: the owner starts the skill, Sonnet writes the scripts while Opus finds images, the pipeline voices and renders, and the owner approves with one word before posting.</desc>
+  <defs>
+    <marker id="cw-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b6b66"/>
+    </marker>
+    <marker id="cw-arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#111111"/>
+    </marker>
+    <style>
+      .name{font:600 15px "Geist","Noto Sans Thai","Segoe UI",system-ui,sans-serif;fill:#111111}
+      .sub{font:400 11px "Geist Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;fill:#6b6b66}
+      .lane{font:600 11px "Geist Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;fill:#6b6b66;letter-spacing:.08em}
+      .lab{font:600 10px "Geist Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;fill:#6b6b66;letter-spacing:.06em}
+      .title{font:400 30px "Instrument Serif",Georgia,"Noto Serif Thai",serif;fill:#111111}
+      .eyebrow{font:600 11px "Geist Mono",ui-monospace,Consolas,monospace;fill:#6b6b66;letter-spacing:.12em}
+      .leg{font:400 12px "Geist","Segoe UI",system-ui,sans-serif;fill:#111111}
+    </style>
+  </defs>
+
+  <rect width="1320" height="600" fill="#f4f1e8"/>
+  <text x="24" y="34" class="eyebrow">AI-THIS-WEEK · /ai-news-clips</text>
+  <text x="24" y="66" class="title">From the Morning brief to an Instagram reel</text>
+
+  <!-- lanes -->
+  <g stroke="#111111" stroke-opacity=".14" stroke-width="1">
+    <line x1="24" y1="88" x2="1296" y2="88"/>
+    <line x1="24" y1="188" x2="1296" y2="188"/>
+    <line x1="24" y1="288" x2="1296" y2="288"/>
+    <line x1="24" y1="388" x2="1296" y2="388"/>
+    <line x1="24" y1="488" x2="1296" y2="488"/>
+    <line x1="152" y1="88" x2="152" y2="488"/>
+  </g>
+  <text x="36" y="132" class="lane">OWNER</text>
+  <text x="36" y="148" class="sub">3 touches</text>
+  <text x="36" y="232" class="lane">CLAUDE SONNET</text>
+  <text x="36" y="248" class="sub">scripts</text>
+  <text x="36" y="332" class="lane">CLAUDE OPUS</text>
+  <text x="36" y="348" class="sub">media, checks</text>
+  <text x="36" y="432" class="lane">MAKE_CLIP.PY</text>
+  <text x="36" y="448" class="sub">pipeline</text>
+
+  <!-- arrows first -->
+  <g fill="none" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#cw-arrow)">
+    <path d="M236 166 V430 Q236 438 244 438 H312"/>
+    <path d="M356 410 V246 Q356 238 364 238 H452"/>
+    <path d="M396 410 V346 Q396 338 404 338 H452"/>
+    <path d="M576 238 H668 Q676 238 676 246 V306"/>
+    <path d="M576 338 H612"/>
+    <path d="M676 366 V430 Q676 438 684 438 H752"/>
+    <path d="M816 410 V346 Q816 338 824 338 H892"/>
+    <path d="M1156 138 H1172"/>
+    <path d="M1096 166 V430 Q1096 438 1088 438 H880" stroke-dasharray="5,4"/>
+  </g>
+  <path d="M956 310 V146 Q956 138 964 138 H1032" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#cw-arrow-accent)"/>
+
+  <!-- arrow labels -->
+  <rect x="244" y="292" width="64" height="18" fill="#f4f1e8"/>
+  <text x="248" y="305" class="lab">5 STORIES</text>
+  <rect x="404" y="194" width="44" height="18" fill="#f4f1e8"/>
+  <text x="408" y="207" class="lab">TEXT</text>
+  <rect x="404" y="350" width="44" height="18" fill="#f4f1e8"/>
+  <text x="408" y="363" class="lab">IMAGES</text>
+  <rect x="964" y="210" width="36" height="18" fill="#f4f1e8"/>
+  <text x="968" y="223" class="lab">PR</text>
+  <rect x="964" y="446" width="76" height="18" fill="#f4f1e8"/>
+  <text x="968" y="459" class="lab">CHANGES</text>
+
+  <!-- nodes -->
+  <g stroke="#111111" stroke-width="1.5">
+    <rect x="176" y="110" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="316" y="410" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="456" y="210" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="456" y="310" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="616" y="310" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="756" y="410" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="896" y="310" width="120" height="56" rx="6" fill="#fffdf7"/>
+    <rect x="1036" y="110" width="120" height="56" rx="6" fill="#c8f560" stroke-width="2"/>
+    <rect x="1176" y="110" width="120" height="56" rx="6" fill="#fffdf7"/>
+  </g>
+  <text x="188" y="134" class="name">Start skill</text>
+  <text x="188" y="152" class="sub">/ai-news-clips</text>
+  <text x="328" y="434" class="name">Draft specs</text>
+  <text x="328" y="452" class="sub">draft --item N</text>
+  <text x="468" y="234" class="name">Write scripts</text>
+  <text x="468" y="252" class="sub">facts from brief</text>
+  <text x="468" y="334" class="name">Find images</text>
+  <text x="468" y="352" class="sub">1 agent / clip</text>
+  <text x="628" y="334" class="name">Merge, check</text>
+  <text x="628" y="352" class="sub">make_clip check</text>
+  <text x="768" y="434" class="name">Voice, render</text>
+  <text x="768" y="452" class="sub">Liam · TEMPO</text>
+  <text x="908" y="334" class="name">Verify, PR</text>
+  <text x="908" y="352" class="sub">sync · pytest</text>
+  <text x="1048" y="134" class="name">Watch → ผ่าน</text>
+  <text x="1048" y="152" class="sub">merge = approve</text>
+  <text x="1188" y="134" class="name">Post to IG</text>
+  <text x="1188" y="152" class="sub">pin 1st comment</text>
+
+  <!-- legend -->
+  <line x1="24" y1="520" x2="1296" y2="520" stroke="#111111" stroke-opacity=".14"/>
+  <rect x="24" y="544" width="28" height="16" rx="3" fill="#c8f560" stroke="#111111" stroke-width="1.5"/>
+  <text x="62" y="557" class="leg">The owner's one decision</text>
+  <line x1="260" y1="552" x2="300" y2="552" stroke="#6b6b66" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="310" y="557" class="leg">Feedback loop: fix the lines, re-render (voice is cached)</text>
+  <rect x="720" y="544" width="28" height="16" rx="3" fill="#fffdf7" stroke="#111111" stroke-width="1.5"/>
+  <text x="758" y="557" class="leg">Automatic step. Sonnet and Opus run in parallel.</text>
+</svg>
