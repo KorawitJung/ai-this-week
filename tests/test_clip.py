@@ -279,16 +279,23 @@ def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path)
     src = _clip(tmp_path)
     cut = lambda url, a, b, dest: src  # noqa: E731
     std = lambda url: {"id": "abc", "channel": "Google", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA", "license": None}  # noqa: E731
-    with pytest.raises(SystemExit, match="not Creative Commons"):
-        add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=std, cut=cut)
+    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=std, cut=cut)
+    first = _json.loads((specs / f"{spec['id']}.json").read_text(encoding="utf-8"))["images"][-1]
+    assert first["license"].startswith("Standard YouTube licence") and first["author"] == "Google"
     with pytest.raises(SystemExit, match="official list"):
         add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=lambda u: {
             "id": "abc", "channel": "SA Tech", "license": "Creative Commons Attribution license (reuse allowed)"}, cut=cut)
     cc = lambda url: {"id": "abc", "channel": "SA Tech", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",  # noqa: E731
                       "license": "Creative Commons Attribution license (reuse allowed)"}
-    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=cc, cut=cut)
+    import subprocess as sp
+    src2 = tmp_path / "src2.mp4"
+    sp.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=red:s=320x180:d=2", str(src2)], check=True)
+    add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=cc, cut=lambda *a: src2)
     saved = _json.loads((specs / f"{spec['id']}.json").read_text(encoding="utf-8"))
     im = saved["images"][-1]
     assert im["kind"] == "youtube" and im["author"] == "SA Tech" and im["license"] == "CC BY 3.0"
     assert len(im["review_frames"]) == 3 and problems(saved, "clip", out) == []
+    im["license"] = "anything else"
+    assert "must be CC BY 3.0" in " ".join(problems(saved, "clip", out))
+    im["license"] = "CC BY 3.0"
     assert "- คลิป SA Tech / YouTube https://www.youtube.com/watch?v=abc, CC BY 3.0" in caption(saved)

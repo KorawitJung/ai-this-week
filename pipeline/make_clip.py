@@ -77,6 +77,9 @@ YT_CHANNELS = {
     "UCrp_UI8XtuYfpiqluWLD7Lw": "CNBC Television", "UCddiUEpeqJcYeBxX1IVBKvQ": "The Verge",
     "UCCjyq_K1Xwfg8Lndy7lKMpA": "TechCrunch", "UC5TOFhyb_LxL2VG_Zenhpzw": "Thai PBS",
 }
+# The owner decided in chat on 2026-12-11 to use short cuts from these channels under the standard licence too,
+# accepting that a post may be taken down or muted. Creative Commons cuts are kept as CC BY 3.0.
+YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11)."
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
@@ -427,14 +430,12 @@ def add_youtube(clip_id: str, url: str, start: float, end: float, about: str, sp
     m = meta(url)
     if m.get("channel_id") not in YT_CHANNELS:
         raise SystemExit(f"{url}: channel {m.get('channel')} is not on the official list (YT_CHANNELS)")
-    if "Creative Commons" not in str(m.get("license")):
-        raise SystemExit(f"{url}: licence is {m.get('license') or 'the standard YouTube licence'}, "
-                         "not Creative Commons, so it can't be reused")
     page = f"https://www.youtube.com/watch?v={m['id']}"
+    lic = YT_CC if "Creative Commons" in str(m.get("license")) else (YT_STANDARD, page)
     with tempfile.TemporaryDirectory() as tmp:
         video = cut(page, start, end, Path(tmp) / "cut.mp4")
         return _store_video(clip_id, video, {**_fixed("youtube"), "credit": f"คลิป: {m['channel']}",
-                            "author": m["channel"], "license": YT_CC[0], "license_url": YT_CC[1],
+                            "author": m["channel"], "license": lic[0], "license_url": lic[1],
                             "source_page": page, "title": m.get("title", ""), "cut": [start, end],
                             "about": about.strip()}, specs, out)
 
@@ -507,7 +508,10 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             continue
         if im.get("label") != kind["label"]:
             out.append(f"{where}: label must be exactly {kind['label']!r} for {im['kind']}")
-        if kind["license"] is None:
+        if im["kind"] == "youtube":
+            if im.get("license") not in (YT_CC[0], YT_STANDARD):
+                out.append(f"{where}: a YouTube cut must be CC BY 3.0 or the recorded standard-licence decision")
+        elif kind["license"] is None:
             if not OPEN_LICENSE_RE.match(str(im.get("license", ""))):
                 out.append(f"{where}: license {im.get('license')!r} is not CC0, public domain, CC BY or CC BY-SA")
         elif im.get("license") != kind["license"]:
@@ -555,7 +559,8 @@ def caption(spec: dict) -> str:
         if im["kind"] == "commons":
             lines.append(f"- ภาพ {im['author']} / Wikimedia Commons, {im['license']} {im['license_url']}")
         if im["kind"] == "youtube":
-            lines.append(f"- คลิป {im['author']} / YouTube {im['source_page']}, {im['license']} {im['license_url']}")
+            lic = f", {im['license']} {im['license_url']}" if im["license"] == YT_CC[0] else ""
+            lines.append(f"- คลิป {im['author']} / YouTube {im['source_page']}{lic}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", HASHTAGS]
