@@ -719,7 +719,8 @@ def gemini_prompts(spec: dict) -> list[str]:
 
 def caption(spec: dict) -> str:
     """The post caption. References live here instead of on screen, as in the reference reels."""
-    pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]
+    pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"]
+                                      if im.get("source_page") and im["kind"] not in ("commons", "youtube")]
     lines = [spec["hook"].replace("*", ""), ""]
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
     q = spec["question"]
@@ -780,7 +781,14 @@ def render(spec: dict) -> Path:
         page_file.unlink(missing_ok=True)
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
     (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
+    write_cover(folder, timing(spec, {k: s for k, _, s in lines})["hook"])
     return folder / "clip.mp4"
+
+
+def write_cover(folder: Path, hook: float) -> None:
+    """The post cover is the last hook frame: picture, headline and the length promise, all inside IG's 3:4 grid crop."""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, hook - 0.5):.2f}",
+                    "-i", str(folder / "clip.mp4"), "-frames:v", "1", "-q:v", "2", str(folder / "cover.jpg")], check=True)
 
 
 def main(argv: list[str]) -> int:
