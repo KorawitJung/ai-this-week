@@ -65,7 +65,7 @@ NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
-LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45}
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24}
 BEATS = (4, 10)
 CARDS = 3
 MIN_IMAGES = 10
@@ -247,6 +247,7 @@ def draft(item_no: int, also: list[str]) -> Path:
                   {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
         "beats": split_beats(story["summary_th"]),
         "takeaway": "แก้ในไฟล์นี้ก่อน render",
+        "question": {"text": "แก้ในไฟล์นี้ก่อน render", "a": "แก้ในไฟล์นี้", "b": "แก้ในไฟล์นี้"},
         "images": [{**im, **KINDS[im["kind"]]} for im in images],
         "skipped": skipped,
         "written_by": "make_clip.py draft",
@@ -402,6 +403,10 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     out: list[str] = []
     texts = [_text(out, f"{name} hook", spec.get("hook"), LIMITS["hook"]),
              _text(out, f"{name} takeaway", spec.get("takeaway"), LIMITS["takeaway"])]
+    q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
+    texts += [_text(out, f"{name} question", q.get("text"), LIMITS["question"]),
+              _text(out, f"{name} question choice a", q.get("a"), LIMITS["choice"]),
+              _text(out, f"{name} question choice b", q.get("b"), LIMITS["choice"])]
     cards = spec.get("cards")
     if not isinstance(cards, list) or len(cards) != CARDS:
         out.append(f"{name}: cards must be a list of exactly {CARDS}")
@@ -478,7 +483,9 @@ def caption(spec: dict) -> str:
     pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]
     lines = [spec["hook"].replace("*", ""), ""]
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
-    lines += ["", spec["takeaway"].replace("*", ""), "", "ที่มา"]
+    q = spec["question"]
+    lines += ["", spec["takeaway"].replace("*", ""), "",
+              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มา"]
     lines += [f"- {u}" for u in dict.fromkeys(pages)]
     for im in spec["images"]:
         if im["kind"] == "commons":

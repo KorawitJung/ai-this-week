@@ -26,6 +26,7 @@ GOOD = {
               {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
     "beats": ["Google เปิดตัว *Nano Banana 3*", "แก้ภาพเป็นเลเยอร์ได้", "ทำพื้นโปร่งใสได้", "แก้ได้หลายรอบ"],
     "takeaway": "ดูให้ดีก่อนเชื่อ",
+    "question": {"text": "คุณจะใช้ AI แต่งภาพ *ไหม*?", "a": "ใช้เลย", "b": "แต่งเอง"},
     "images": NEWS + AI,
 }
 
@@ -235,3 +236,13 @@ def test_an_infographic_says_which_fact_it_shows(tmp_path):
     bad["images"][-1] = {"kind": "infographic", "file": "img/gemini-2.png", "credit": "ทำโดย Claude",
                          **{k: KINDS["infographic"][k] for k in ("label", "license")}}
     assert any("infographic needs about" in p for p in problems(bad, "clip", setup(tmp_path)))
+
+
+def test_a_clip_ends_on_an_a_or_b_question_that_also_reaches_the_caption(tmp_path):
+    from make_clip import caption
+    bad = copy.deepcopy(GOOD)
+    del bad["question"]
+    found = " ".join(problems(bad, "clip", setup(tmp_path)))
+    assert "question: empty" in found and "choice a: empty" in found
+    text = caption(GOOD)
+    assert "A) ใช้เลย B) แต่งเอง" in text and "*" not in text

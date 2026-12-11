@@ -18,7 +18,7 @@
   "Google ให้สร้างและแก้ภาพใน *Search* ได้ด้วย",
   "เข้าใกล้งานแก้ภาพระดับ *มืออาชีพ*",
   "คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น",
-  "แต่ภาพ AI ที่เหมือนจริงจะมีมากขึ้นด้วย"
+  "แต่ภาพ AI ที่เหมือนจริงจะ *มีมากขึ้น* ด้วย"
  ],
  "images": [
   {
@@ -174,5 +174,10 @@
  "image_prompts": [
   "Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, about: แต่ภาพ AI ที่เหมือนจริงจะมีมากขึ้นด้วย. No people, no faces, no text, no letters, no logos, nothing photorealistic.",
   "Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, about: คนทำโพสต์ขายของ แต่งภาพเองได้ง่ายขึ้น. No people, no faces, no text, no letters, no logos, nothing photorealistic."
- ]
+ ],
+ "question": {
+  "text": "คุณจะใช้ AI แต่งภาพ *ไหม*?",
+  "a": "ใช้เลย ประหยัดเวลา",
+  "b": "ไม่ ชอบแต่งเอง"
+ }
 }

@@ -1,0 +1,30 @@
+# Clip style guide
+
+What makes a short Thai news reel hold attention, learned from five reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
+
+## Reference reels
+
+| Reel | Format | What to take |
+|---|---|---|
+| kamegrowx DgxLR66lPec, 88 s | Thai AI news, voiceover, motion-graphic cards | The closest model for this channel. Every point below draws on it. |
+| obsidiandiffusion Dghw8jDp18B, 25 s | Before and after, 8 numbered steps | A step counter and progress bar, then a recap question. |
+| natvrk DgxW-HITBTm, 43 s | Talking head teaching an "SOP for AI" | Write the style down once so the AI edits to it every time. This file is that SOP. |
+| mint.sharesouls Dgw5etVguPj, 50 s | Talking head plus screen recording, split screen | Real screens of the product beat stock pictures. |
+| DgworcmjX4n | Not studied | Instagram served no video file. |
+
+## Lessons
+
+1. **Hook in two lines.** Name the actor and the shock, then promise the length ("สรุปจบใน 90 วินาที"). The template shows `สรุปจบใน N วิ` under the hook, with N computed from the clip's own timing.
+2. **One idea per screen, one keyword highlighted.** KAME highlights a single word in each title in red or purple. The spec does the same with `*word*`.
+3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and convert it to baht. This is an infographic job (`add-infographic`).
+4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.
+5. **Show progress.** Obsidian shows a segmented bar and the step number. The story scene shows one segment for each beat, filled as the clip goes.
+6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.
+7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
+8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". This is not done yet.
+9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
+
+## Not copied, on purpose
+
+- KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).
+- Photos of real people stay news photos with a source. Never generate one.

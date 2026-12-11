@@ -6,6 +6,8 @@ AI แต่งภาพแบบมี เลเยอร์ มาแล้ว
 
 เห็นภาพที่สวยเกินจริง ดูให้ดีก่อนเชื่อ
 
+คุณจะใช้ AI แต่งภาพ ไหม? A) ใช้เลย ประหยัดเวลา B) ไม่ ชอบแต่งเอง คอมเมนต์มาคุยกัน
+
 ที่มา
 - https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
 - https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
