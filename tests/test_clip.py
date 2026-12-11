@@ -278,7 +278,7 @@ def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path)
     (specs / f"{spec['id']}.json").write_text(_json.dumps(spec, ensure_ascii=False), encoding="utf-8")
     src = _clip(tmp_path)
     cut = lambda url, a, b, dest: src  # noqa: E731
-    std = lambda url: {"id": "abc", "channel": "Somebody", "license": None}  # noqa: E731
+    std = lambda url: {"id": "abc", "channel": "Google", "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA", "license": None}  # noqa: E731
     with pytest.raises(SystemExit, match="not Creative Commons"):
         add_youtube(spec["id"], "https://youtu.be/abc", 1, 4, "demo", specs, out, meta=std, cut=cut)
     with pytest.raises(SystemExit, match="official list"):
