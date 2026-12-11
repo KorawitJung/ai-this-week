@@ -28,9 +28,8 @@ This is how clip 2026-12-09-1 was made, written as the steps a future skill shou
 | 7 | Render clip, cover, caption, first comment | Auto | |
 | 8 | Check: `make_clip.py check`, pytest, voice starts match scene starts, look at frames | Auto | |
 | 9 | Push to the PR and send clip, cover, caption, comment | Auto | |
-| 10 | Review | **Ask** | Watch and listen. Ask for changes, or approve |
-| 11 | Merge the PR | **Ask** | Only the owner says merge |
-| 12 | Post to IG: clip, cover, caption, then pin the first comment | Owner | The agent never posts |
+| 10 | Review and approve | **Ask** | Watch and listen, then ask for changes or say "ผ่าน" in chat. That word is the go-ahead, and the agent merges the PR right away |
+| 11 | Post to IG: clip, cover, caption, then pin the first comment | Owner | The agent never posts |
 
 ## What the agent cannot check
 
