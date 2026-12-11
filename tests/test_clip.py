@@ -299,3 +299,26 @@ def test_add_youtube_takes_only_creative_commons_and_keeps_the_channel(tmp_path)
     assert "must be CC BY 3.0" in " ".join(problems(saved, "clip", out))
     im["license"] = "CC BY 3.0"
     assert "- คลิป SA Tech / YouTube https://www.youtube.com/watch?v=abc, CC BY 3.0" in caption(saved)
+
+
+def test_a_voiceover_gives_each_line_its_own_slot_and_starts_it_there():
+    from make_clip import timing, voice_lines, voice_starts
+    keys = [k for k, _ in voice_lines(GOOD)]
+    assert keys[0] == "hook" and keys[-1] == "close" and len(keys) == 1 + 3 + len(GOOD["beats"]) + 1
+    assert all("*" not in text for _, text in voice_lines(GOOD))
+    t = timing(GOOD, {"hook": 4.0, "card1": 5.0, "beat0": 2.0, "close": 9.0})
+    assert t["hook"] == 4.4 and t["card_each"] == [3, 5.3, 3] and t["beat_each"][:2] == [2.3, 3.3] and t["close"] == 9.8
+    s = voice_starts(GOOD, t)
+    assert s["card1"] == 7.4 and s["beat1"] == round(4.4 + 11.3 + 2.3, 2)
+    assert s["close"] == round(t["hook"] + t["cards"] + t["story"], 2)
+    assert timing(GOOD) == timing(GOOD, {})
+
+
+def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
+    from make_clip import voice_lines
+    spec = copy.deepcopy(GOOD)
+    spec["say"] = {"hook": "เอาแล้ว! แยกภาพเป็นเลเยอร์"}
+    lines = dict(voice_lines(spec))
+    assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "Google เปิดตัว Nano Banana 3"
+    spec["say"] = {"beat99": "x"}
+    assert "say keys" in " ".join(problems(spec, "clip", setup(tmp_path)))

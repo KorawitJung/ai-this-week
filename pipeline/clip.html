@@ -128,6 +128,12 @@ function showPic(box, i, local, slotSeconds) {
     m.readyState >= 1 ? go() : m.addEventListener("loadedmetadata", go, { once: true });
   });
 }
+// Which slot of a list of durations `s` falls in, and how far through it (0..1).
+function slot(each, s) {
+  let k = 0;
+  while (k < each.length - 1 && s >= each[k]) s -= each[k++];
+  return [k, Math.min(1, s / each[k])];
+}
 window.render = function (sec) {
   bar.style.width = (sec / TOTAL * 100).toFixed(2) + "%";
   const a = T.hook, b = a + T.cards, c = b + T.story;
@@ -144,12 +150,12 @@ window.render = function (sec) {
   const i = Math.min(m - 1, Math.floor(p * m)), il = p * m - i;
   const seeking = showPic(document.querySelector(`#${scene} [data-slot]`), i, il, (T.cards + T.story) / m);
   if (scene === "cards") {
-    const lit = Math.min(D.cards.length - 1, Math.floor((sec - a) / T.cards * D.cards.length));
+    const lit = slot(T.card_each, sec - a)[0];
     cardrow.querySelectorAll(".card").forEach((e, j) => e.classList.toggle("lit", j <= lit));
     return seeking;
   }
   const s = sec - b, n = D.beats.length;
-  const k = Math.min(n - 1, Math.floor(s / T.story * n)), local = s / T.story * n - k;
+  const [k, local] = slot(T.beat_each, s);
   const fig = D.beats[k].match(/#(.+?)#/);
   sub.innerHTML = fig ? `<span class="num">${esc(fig[1])}</span><span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `<span>${mark(D.beats[k])}</span>`;
   sub.classList.toggle("fig", !!fig);

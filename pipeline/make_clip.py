@@ -95,9 +95,79 @@ GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright co
                  "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
 
 
-def timing(spec: dict) -> dict[str, float]:
-    return {"hook": SECONDS["hook"], "cards": CARDS * SECONDS["card"],
-            "story": round(len(spec["beats"]) * SECONDS["beat"], 2), "close": SECONDS["close"]}
+def timing(spec: dict, said: dict[str, float] | None = None) -> dict:
+    """Scene lengths, plus each card's and beat's own slot. With a voiceover, a slot lasts as long as its line."""
+    said = said or {}
+    fit = lambda key, least, pad: round(said[key] + pad, 2) if key in said else least  # noqa: E731
+    card = [fit(f"card{i}", SECONDS["card"], 0.3) for i in range(CARDS)]
+    beat = [fit(f"beat{i}", SECONDS["beat"], 0.3) for i in range(len(spec["beats"]))]
+    return {"hook": max(SECONDS["hook"], fit("hook", 0, 0.4)), "cards": round(sum(card), 2),
+            "story": round(sum(beat), 2), "close": max(SECONDS["close"], fit("close", 0, 0.8)),
+            "card_each": card, "beat_each": beat}
+
+
+def scene_seconds(t: dict) -> float:
+    return t["hook"] + t["cards"] + t["story"] + t["close"]
+
+
+# Voiceover through edge-tts (no key). The owner chose Thalita, a multilingual voice, at normal speed (2026-12-11):
+# it reads Latin text in English, so English words and Thai loanwords (spelled in English below) sound English.
+VOICE = {"voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%"}
+SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไตล์": "style", "คอมเมนต์": "comment", "โพสต์": "post",
+          "อินโฟกราฟิก": "infographic", "ฟีเจอร์": "feature", "แอป": "app", "ออนไลน์": "online", "เวอร์ชัน": "version"}
+SAY_LIMIT = 160
+
+
+def voice_lines(spec: dict) -> list[tuple[str, str]]:
+    """What is read in each slot: the hook, each card, each beat, then the takeaway and the question."""
+    plain = lambda s: s.replace("*", "").replace("#", "")  # noqa: E731
+    q = spec["question"]
+    lines = ([("hook", plain(spec["hook"]))]
+            + [(f"card{i}", plain(f"{c['head']} {c['text']}")) for i, c in enumerate(spec["cards"])]
+            + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
+            + [("close", plain(f"{spec['takeaway']} {q['text']} A {q['a']} หรือ B {q['b']} คอมเมนต์มาคุยกัน"))])
+    say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
+    out = []
+    for key, text in lines:
+        text = say.get(key, text)
+        for th, en in SAY_EN.items():
+            text = text.replace(th, f" {en} ")
+        out.append((key, " ".join(text.split())))
+    return out
+
+
+def edge_tts(text: str, dest: Path) -> None:
+    for _ in range(3):   # the service sometimes drops the connection; a retry usually works
+        run = subprocess.run(["uvx", "edge-tts", "--voice", VOICE["voice"], f"--rate={VOICE['rate']}",
+                              "--text", text, "--write-media", str(dest)], capture_output=True)
+        if run.returncode == 0 and dest.is_file() and dest.stat().st_size:
+            return
+    raise SystemExit(f"edge-tts failed for: {text}")
+
+
+def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float]]:
+    """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
+    import hashlib
+    (folder / "voice").mkdir(exist_ok=True)
+    out = []
+    for key, text in voice_lines(spec):
+        dest = folder / "voice" / (hashlib.sha1(f"{VOICE}{text}".encode()).hexdigest()[:12] + ".mp3")
+        if not dest.is_file():
+            tts(text, dest)
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(dest)], capture_output=True, text=True, check=True)
+        out.append((key, dest, float(probe.stdout.strip())))
+    return out
+
+
+def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
+    starts = {"hook": 0.0, "close": round(t["hook"] + t["cards"] + t["story"], 2)}
+    at = t["hook"]
+    for i, d in enumerate(t["card_each"]):
+        starts[f"card{i}"], at = round(at, 2), at + d
+    for i, d in enumerate(t["beat_each"]):
+        starts[f"beat{i}"], at = round(at, 2), at + d
+    return starts
 def load_dotenv(path: Path = ROOT / ".env") -> None:
     """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
     if not path.is_file():
@@ -483,6 +553,13 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
         out.append(f"{name}: beats must be a list of {BEATS[0]} to {BEATS[1]} lines")
         beats = []
     texts += [_text(out, f"{name} beat {i}", b, LIMITS["beat"]) for i, b in enumerate(beats, 1)]
+    say = spec.get("say")
+    if say is not None:
+        slots = {"hook", "close", *(f"card{i}" for i in range(CARDS)), *(f"beat{i}" for i in range(len(beats)))}
+        if not isinstance(say, dict) or set(say) - slots:
+            out.append(f"{name}: say keys must be among hook, card0-2, beat0-{len(beats) - 1}, close")
+        else:
+            texts += [_text(out, f"{name} say {k}", v, SAY_LIMIT) for k, v in say.items()]
     story = spec.get("story") or {}
     # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
     said = " ".join(str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")).replace(",", "")
@@ -580,8 +657,9 @@ def render(spec: dict) -> Path:
     folder = OUT / spec["id"]
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
-    t = timing(spec)
-    frames = round(sum(t.values()) * FPS)
+    lines = speak(spec, folder) if spec.get("voice") else []
+    t = timing(spec, {k: d for k, _, d in lines})
+    frames = round(scene_seconds(t) * FPS)
     try:
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
             browser = p.chromium.launch()
@@ -599,7 +677,18 @@ def render(spec: dict) -> Path:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS),
                             "-i", str(Path(tmp) / "%04d.png"), "-vf", "scale=1080:1920:flags=lanczos",
                             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
-                            str(folder / "clip.mp4")], check=True)
+                            str(folder / ("silent.mp4" if lines else "clip.mp4"))], check=True)
+        if lines:   # each line starts at its slot
+            starts = voice_starts(spec, t)
+            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(folder / "silent.mp4")]
+            for _, f, _ in lines:
+                cmd += ["-i", str(f)]
+            delays = "".join(f"[{i + 1}:a]adelay={round(starts[k] * 1000)}:all=1[a{i}];" for i, (k, _, _) in enumerate(lines))
+            mix = "".join(f"[a{i}]" for i in range(len(lines))) + f"amix=inputs={len(lines)}:normalize=0[v]"
+            subprocess.run(cmd + ["-filter_complex", delays + mix, "-map", "0:v", "-map", "[v]", "-c:v", "copy",
+                                  "-c:a", "aac", "-b:a", "160k", "-t", f"{scene_seconds(t):.2f}", "-movflags",
+                                  "+faststart", str(folder / "clip.mp4")], check=True)
+            (folder / "silent.mp4").unlink()
     finally:
         page_file.unlink(missing_ok=True)
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})

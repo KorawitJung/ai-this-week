@@ -24,6 +24,10 @@ What makes a short Thai news reel hold attention, learned from five reference re
 8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". This is not done yet.
 9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
 
+## Voiceover
+
+`"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot when it should differ from the screen text. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen keeps the Thai.
+
 ## Landscape sources
 
 A landscape picture or video (news photos, Gemini and YouTube video) is shown whole on a blurred copy of itself (a video uses its middle review frame), never cropped to fill the vertical frame, and it doesn't zoom or pan, so no edge is lost (owner's rule, 2026-12-11). `render` reads each file's size with ffprobe and sets `wide`.
