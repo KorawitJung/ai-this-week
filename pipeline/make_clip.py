@@ -132,12 +132,13 @@ def voice_lines(spec: dict) -> list[tuple[str, str]]:
         text = say.get(key, text)
         for th, en in SAY_EN.items():
             text = text.replace(th, f" {en} ")
+        text = re.sub(r"\bAI\b", "เอไอ", text)   # Thai viewers say เอไอ, so the voice does too
         out.append((key, " ".join(text.split())))
     return out
 
 
 # edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
-MOODS = {"excited": (8, "+12Hz"), "asking": (3, "+8Hz"), "serious": (-8, "-6Hz"), "bright": (2, "+4Hz")}
+MOODS = {"excited": (15, "+22Hz"), "asking": (10, "+16Hz"), "serious": (-4, "-2Hz"), "bright": (10, "+12Hz")}
 
 
 def mood(key: str, text: str) -> str:
@@ -178,11 +179,11 @@ def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
         for n, (english, piece) in enumerate(split_english(text)):
             part = Path(tmp) / f"{n:02d}.mp3"
             _edge(piece, _rate(VOICE["english_rate"] if english else VOICE["rate"], delta), part, pitch)
-            # each edge-tts file carries its own silence at both ends; keep only a short breath between parts
+            # each edge-tts file carries its own silence at both ends; trim it so Thai and English run on without a gap
             trimmed = Path(tmp) / f"{n:02d}.wav"
             edge = "silenceremove=start_periods=1:start_threshold=-45dB"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(part), "-af",
-                            f"{edge},areverse,{edge},areverse,apad=pad_dur=0.12", "-ar", "24000", "-ac", "1",
+                            f"{edge},areverse,{edge},areverse,apad=pad_dur=0.02", "-ar", "24000", "-ac", "1",
                             str(trimmed)], check=True)
             parts.append(trimmed)
         (Path(tmp) / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
@@ -197,7 +198,7 @@ def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float
     out = []
     for key, text in voice_lines(spec):
         feel = mood(key, text)
-        dest = folder / "voice" / (hashlib.sha1(f"trim{VOICE}{MOODS[feel]}{text}".encode()).hexdigest()[:12] + ".mp3")
+        dest = folder / "voice" / (hashlib.sha1(f"trim2{VOICE}{MOODS[feel]}{text}".encode()).hexdigest()[:12] + ".mp3")
         if not dest.is_file():
             tts(text, dest, feel)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",

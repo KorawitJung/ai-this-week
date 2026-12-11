@@ -319,6 +319,9 @@ def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
     spec = copy.deepcopy(GOOD)
     spec["say"] = {"hook": "เอาแล้ว! แยกภาพเป็นเลเยอร์"}
     lines = dict(voice_lines(spec))
+    spec["say"]["card0"] = "AI แต่งภาพ"
+    lines = dict(voice_lines(spec))
+    assert lines["card0"] == "เอไอ แต่งภาพ"
     assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "Google เปิดตัว Nano Banana 3"
     spec["say"] = {"beat99": "x"}
     assert "say keys" in " ".join(problems(spec, "clip", setup(tmp_path)))
