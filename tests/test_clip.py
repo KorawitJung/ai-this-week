@@ -246,3 +246,15 @@ def test_a_clip_ends_on_an_a_or_b_question_that_also_reaches_the_caption(tmp_pat
     assert "question: empty" in found and "choice a: empty" in found
     text = caption(GOOD)
     assert "A) ใช้เลย B) แต่งเอง" in text and "*" not in text
+
+
+def test_a_number_beat_takes_only_a_figure_from_the_story(tmp_path):
+    spec = copy.deepcopy(GOOD)
+    spec["story"]["summary_th"] = "ใช้ไฟสูงสุด 6 กิกะวัตต์ แบตเตอรี่ 24 GWh"
+    spec["beats"][1] = "ใช้ไฟสูงสุด #6 GW#"
+    root = setup(tmp_path)
+    assert problems(spec, "clip", root) == []
+    spec["beats"][1] = "ใช้ไฟสูงสุด #7 GW#"
+    spec["beats"][2] = "แยกได้ #หลายชั้น#"
+    found = " ".join(problems(spec, "clip", root))
+    assert "not a figure from the story" in found and "has no number" in found

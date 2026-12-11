@@ -16,7 +16,7 @@ What makes a short Thai news reel hold attention, learned from five reference re
 
 1. **Hook in two lines.** Name the actor and the shock, then promise the length ("สรุปจบใน 90 วินาที"). The template shows `สรุปจบใน N วิ` under the hook, with N computed from the clip's own timing.
 2. **One idea per screen, one keyword highlighted.** KAME highlights a single word in each title in red or purple. The spec does the same with `*word*`.
-3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and convert it to baht. This is an infographic job (`add-infographic`).
+3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and wrap the figure in `#`, as in `ใช้ไฟสูงสุด #6 GW#`. The clip shows it at 110 px on a dark card. `check` accepts the beat only when every number in it appears in the story's title or summary, so a figure can't be invented or misremembered. Write a baht conversion only when the brief gives one.
 4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.
 5. **Show progress.** Obsidian shows a segmented bar and the step number. The story scene shows one segment for each beat, filled as the clip goes.
 6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.

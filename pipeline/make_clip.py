@@ -389,7 +389,7 @@ def stills(spec: dict) -> list[dict]:
 
 
 def _text(out: list[str], where: str, value: object, limit: int) -> str:
-    text = value.replace("*", "") if isinstance(value, str) else ""
+    text = value.replace("*", "").replace("#", "") if isinstance(value, str) else ""
     if not text.strip():
         out.append(f"{where}: empty")
     elif len(text) > limit:
@@ -421,6 +421,15 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
         beats = []
     texts += [_text(out, f"{name} beat {i}", b, LIMITS["beat"]) for i, b in enumerate(beats, 1)]
     story = spec.get("story") or {}
+    # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
+    said = " ".join(str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")).replace(",", "")
+    for i, b in enumerate(beats, 1):
+        for fig in re.findall(r"#(.+?)#", b if isinstance(b, str) else ""):
+            digits = re.findall(r"\d+(?:\.\d+)?", fig.replace(",", ""))
+            if not digits:
+                out.append(f"{name} beat {i}: #{fig}# has no number in it")
+            elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
+                out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title or summary")
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
     texts.append(str(story.get("title_th", "")))
@@ -466,7 +475,7 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
 def gemini_prompts(spec: dict) -> list[str]:
     """One prompt per missing image, each about a different line of the story, never about a person."""
     missing = MIN_IMAGES - len(stills(spec))
-    beats = [b.replace("*", "") for b in spec.get("beats", [])] or [spec["story"]["title_th"]]
+    beats = [b.replace("*", "").replace("#", "") for b in spec.get("beats", [])] or [spec["story"]["title_th"]]
     asked = {im.get("prompt") for im in spec.get("images", [])}
     out = []
     for i in range(len(beats) * 2):
