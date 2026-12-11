@@ -42,3 +42,7 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 ## Order
 
 Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. Read speed per part is `TEMPO`: hook 1x, story 1.25x, recap 1.5x, close 1.25x (owner, 2026-12-11). The spoken file is cached at 1x and sped up into a second file, so changing a speed costs no ElevenLabs characters.
+
+## Loudness
+
+Every spoken line goes through `LEVEL` (compressor, dynaudnorm, loudnorm to -16 LUFS) after its speed change, so lines don't swing between excited and serious, and a line's end doesn't fade (owner, 2026-12-11). Measured on clips 2026-12-11: line-to-line spread dropped from about 10.5 LU to 0.3 to 1.6 LU.
