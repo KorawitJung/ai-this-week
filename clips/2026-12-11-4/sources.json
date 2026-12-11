@@ -1,0 +1,123 @@
+{
+ "story": {
+  "title_th": "วิศวกร Google ลาออกหลังทำงาน 14 ปี ประณาม “ความเร็วที่ประมาท” ในการพัฒนา AI",
+  "summary_th": "เจฟฟ์ คลิงเนอร์ ลาออกอย่างเปิดเผย โดยระบุว่า Google ละทิ้งจุดยืนเดิมเรื่องการสร้างอาวุธ AI และพัฒนา AI อย่างประมาทเกินไป",
+  "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+  "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "source": "TechCrunch"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-11T06:41:55+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.webp",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Grendelkhan",
+   "commons_title": "File:Googleplex with Pride colors 2015.gk.jpg",
+   "credit": "ภาพ: Grendelkhan / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-1.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_with_Pride_colors_2015.gk.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Photographer: Lukasz Kobus (European Commission)",
+   "commons_title": "File:Sundar Pichai - 2023 (cropped).jpg",
+   "credit": "ภาพ: Photographer: Lukasz Kobus (European Com / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_(cropped).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Maurizio Pesce from Milan, Italia",
+   "commons_title": "File:Sundar Pichai (cropped1).jpg",
+   "credit": "ภาพ: Maurizio Pesce from Milan, Italia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_(cropped1).jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Nguyen Hung Vu from Hanoi, Vietnam",
+   "commons_title": "File:Vietnamese IT community Meets Google CEO Sundar Pichai at Hanoi04.jpg",
+   "credit": "ภาพ: Nguyen Hung Vu from Hanoi, Vietnam / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vietnamese_IT_community_Meets_Google_CEO_Sundar_Pichai_at_Hanoi04.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Erholungsfläche -- 2022 -- 2909.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Erholungsfläche_--_2022_--_2909.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "YouTube",
+   "commons_title": "File:Sundar pichai.png",
+   "credit": "ภาพ: YouTube / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-10.png",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sundar_pichai.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Asoundd",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+   "commons_title": "File:Googleplex HQ (cropped).jpg",
+   "credit": "ภาพ: Asoundd / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Googleplex_Welcome_Sign.jpg",
+   "author": "Ardo191 at English Wikipedia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_Welcome_Sign.jpg",
+   "commons_title": "File:Googleplex Welcome Sign.jpg",
+   "credit": "ภาพ: Ardo191 at English Wikipedia / Wikimedia Commons (Public domain)",
+   "file": "img/commons-12.jpg"
+  }
+ ]
+}

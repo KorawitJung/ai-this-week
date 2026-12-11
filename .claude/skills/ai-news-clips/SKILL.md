@@ -1,0 +1,38 @@
+---
+name: ai-news-clips
+description: Make the Thai 9:16 AI-news reels for ai-this-week from the 5 stories in the ai-news-dashboard Morning brief. Sonnet drafts the scripts, Opus gathers images and renders, the owner only reviews and says ผ่าน. Use when the owner says ทำคลิปข่าว, ทำคลิปจาก Morning brief, ทำ 5 ข่าววันนี้, or names a brief item to turn into a clip.
+---
+
+# AI news clips
+
+The owner's job is three things: watch each clip, say ผ่าน (which means merge that PR now), and post to IG. Everything else runs without asking. The full step table and the reason for each settled rule are in `docs/clip-workflow.md`. The rules the check enforces are in `AGENTS.md`. Read both once per session.
+
+## Settled. Never ask about these again
+
+- Stories: all 5 items of the live Morning brief (`DASHBOARD_BRIEF` in `pipeline/make_clip.py`). **Skip** any Thai politics or lottery story, because the check refuses it. Say which one you skipped and why.
+- Images: news pages from `draft`, then Wikimedia Commons (`commons`). At least 10 stills. Never ask the owner to draw Gemini images. YouTube cuts from `YT_CHANNELS` are optional extras (max 10 s); you pick them, no approval needed. They don't count toward the 10.
+- Every image must show the story's own subject: its people, company, product or place. A person the story doesn't name gets cut (example: Demis Hassabis on a story about a Google engineer).
+- Voice: `"voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"` (Liam, eleven_v3). Costs about 1,000 characters per clip. Unchanged lines are reused.
+- Speed (`TEMPO`): hook 1x, story 1.25x, recap 1.5x, close 1.25x. Story `say` lines explain the detail the story gives, not just the on-screen beat.
+- Screen: no ข่าว AI tag, no AI สัปดาห์นี้ brand, no สรุปจบใน N วิ (a test enforces this). Order: hook, story, recap cards, close.
+- Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment).
+
+## Steps
+
+1. **Branch.** Use `clips/<date>` cut from `main`. Until PR #3 (the clip pipeline) is merged, cut it from `clips/news-clip` instead.
+2. **Draft** each story: `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py draft --item N`. Pass `--item`; a bare number is ignored and overwrites item 1.
+3. **In parallel, in one message, start these agents** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
+   - **1 × Sonnet** (`model: sonnet`). Writes the text of every clip to `content/clips/drafts/<id>.text.json` and never edits `content/clips/*.json`. Keys: hook, cards, beats (8–10), takeaway, question, say, voice. Facts only from the spec's `story` fields. In `say`: the hook and exciting lines end with `!`, the turn line starts with แต่, card0 starts with `สรุปประเด็น! หนึ่ง`, then `สอง` and `สาม`, and close ends with `comment มาคุยกัน!`. Ask it to run `problems()` on the spec merged with its text until it gets an empty list.
+   - **1 × Opus per clip** (`model: opus`). Brings that clip to 10 or more stills with `commons` (and `add-youtube` if footage fits), and only through make_clip.py commands. It never touches the text fields. It reports each file and how it relates to the subject.
+4. **Merge** once all agents are done. For each id, load the spec, `update()` it with the drafts text file, and save. Drop any image that fails the subject rule, and refill with `commons` if fewer than 10 remain. Then run `make_clip.py check`.
+5. **Render** all clips in one background command: `make_clip.py render content/clips/<id>.json` for each.
+6. **Verify each clip.** Confirm the duration. `voice_starts()` must match the `silencedetect` ends (d=0.15). Look at one story frame and one recap frame. Run pytest and save its exit code: `pytest > file; rc=$?`. Never pipe it to tail before the commit.
+7. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
+8. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
+
+## Known traps
+
+- `add-image` accepts only Gemini pictures, so there is no command for a news photo from another outlet. Use `draft --also URL`, but only before any text is written, because draft rewrites the spec.
+- edge-tts and ElevenLabs both add silence; `speak()` trims it. If the length jumps, look for silence first.
+- Never read or print `.env`. Run Windows Python as `.venv/Scripts/python` with `PYTHONUTF8=1`.
+- The agent can't listen to audio, so the owner's review is the only check on pronunciation.

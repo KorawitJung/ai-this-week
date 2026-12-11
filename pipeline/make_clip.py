@@ -216,7 +216,10 @@ def elevenlabs_tts(voice_id: str):
     return tts
 
 
-RECAP_TEMPO = 1.25
+# Read speed per part (owner, 2026-12-11): the hook at normal speed, the story and close brisk, the recap fast.
+LEVEL = "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=6,dynaudnorm=f=100:g=5:m=8,loudnorm=I=-16:TP=-1.5:LRA=4"
+LEVEL_TAG = "lv2"
+TEMPO = {"hook": 1.0, "beat": 1.25, "card": 1.5, "close": 1.25}
 
 
 def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
@@ -232,15 +235,16 @@ def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
         voice = str(spec.get("voice"))
         engine = (f"{voice}{EL_MODEL}{EL_TAGS[feel]}" if voice.startswith("elevenlabs:")
                   else f"trim2{VOICE}{MOODS[feel]}")
-        tempo = RECAP_TEMPO if key.startswith("card") else 1.0   # the recap cards are read quickly
-        dest = folder / "voice" / (hashlib.sha1(f"{engine}{tempo}{text}".encode()).hexdigest()[:12] + ".mp3")
+        tempo = TEMPO[key.rstrip("0123456789")]
+        # the spoken file is cached apart from its speed, so changing a TEMPO never pays for the voice again
+        raw = folder / "voice" / (hashlib.sha1(f"{engine}1.0{text}".encode()).hexdigest()[:12] + ".mp3")
+        if not raw.is_file():
+            tts(text, raw, feel)
+        # every line leaves at one loudness, and dynaudnorm keeps a line's tail from fading (owner, 2026-12-11)
+        dest = raw.with_name(f"{raw.stem}-x{tempo}-{LEVEL_TAG}.mp3")
         if not dest.is_file():
-            tts(text, dest, feel)
-            if tempo != 1.0:
-                fast = dest.with_suffix(".fast.mp3")
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dest), "-af", f"atempo={tempo}",
-                                "-c:a", "libmp3lame", "-q:a", "2", str(fast)], check=True)
-                fast.replace(dest)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={tempo},{LEVEL}",
+                            "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(dest)], capture_output=True, text=True, check=True)
         out.append((key, dest, float(probe.stdout.strip())))
@@ -534,7 +538,8 @@ def add_commons(clip_id: str, title: str, specs: Path = SPECS, out: Path = OUT, 
         raise SystemExit(f"{title}: not a png, jpeg or webp")
     return _store(clip_id, data, ext, "commons", {
         "kind": "commons", "label": KINDS["commons"]["label"], "license": f["license"],
-        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page "source_page": f["source_page"],
+        "license_url": f["license_url"] or f["source_page"], "author": f["author"],   # a PD file states its status on its page
+        "source_page": f["source_page"],
         "commons_title": title, "credit": f"ภาพ: {f['author'][:40]} / Wikimedia Commons ({f['license']})"}, specs, out)
 
 
