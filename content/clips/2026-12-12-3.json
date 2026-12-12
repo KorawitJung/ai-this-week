@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-12-3",
+ "story": {
+  "title_th": "AWS เปิดตัว Claude Managed Agents บน Amazon Bedrock แบบพรีวิว",
+  "summary_th": "AWS ประกาศ Claude Managed Agents สำหรับ Amazon Bedrock ในรุ่นพรีวิว",
+  "title_en": "AWS introduces Claude Managed Agents for Amazon Bedrock (preview)",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
+  "source": "Amazon Web Services (AWS)"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-12T06:42:25+07:00",
+ "hook": "AWS เปิดตัว *Claude Managed Agents*",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "*AWS* ประกาศ *Claude Managed Agents*"
+  },
+  {
+   "head": "ใช้กับอะไร",
+   "text": "สำหรับ *Amazon Bedrock*"
+  },
+  {
+   "head": "สถานะ",
+   "text": "ตอนนี้เป็นรุ่น *พรีวิว*"
+  }
+ ],
+ "beats": [
+  "*AWS* ประกาศของใหม่",
+  "ชื่อ *Claude Managed Agents*",
+  "สำหรับ *Amazon Bedrock*",
+  "แต่ตอนนี้เป็นรุ่น *พรีวิว*"
+ ],
+ "takeaway": "AWS ประกาศแล้ว แต่ยัง *เป็นพรีวิว*",
+ "question": {
+  "text": "คุณจะ *ลองพรีวิว* ไหม?",
+  "a": "ลองเลย",
+  "b": "รอก่อน"
+ },
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Webster from Minneapolis, Minnesota, United States",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AWS_-_Amazon_Web_Services_Office_in_Houston,_Texas_(46600198075).jpg",
+   "commons_title": "File:AWS - Amazon Web Services Office in Houston, Texas (46600198075).jpg",
+   "credit": "ภาพ: Tony Webster from Minneapolis, Minnesota / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "author": "Software: Anthropic PBC\nScreenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "commons_title": "File:Claude AI website screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.webp"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tedder",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_beach_AZ.jpg",
+   "commons_title": "File:Amazon AWS us-west-2 beach AZ.jpg",
+   "credit": "ภาพ: Tedder / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Biodin",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle_Spheres_on_May_10,_2018.jpg",
+   "commons_title": "File:Seattle Spheres on May 10, 2018.jpg",
+   "credit": "ภาพ: Biodin / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_Opus_4.1_output_example_screenshot.webp",
+   "author": "Software: Anthropic PBCScreenshot: VulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_Opus_4.1_output_example_screenshot.webp",
+   "commons_title": "File:Claude Opus 4.1 output example screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBCScreenshot: Vulca / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.webp"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Shkuru Afshar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_Sydney_office.jpg",
+   "commons_title": "File:Amazon Sydney office.jpg",
+   "credit": "ภาพ: Shkuru Afshar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Aapehill",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_HQ2_Phase_1_from_Metropolitan_Park.jpg",
+   "commons_title": "File:Amazon HQ2 Phase 1 from Metropolitan Park.jpg",
+   "credit": "ภาพ: Aapehill / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Ishanjyotibora",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Office_building_of_Amazon_at_financial_district_of_Hyderabad.jpg",
+   "commons_title": "File:Office building of Amazon at financial district of Hyderabad.jpg",
+   "credit": "ภาพ: Ishanjyotibora / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Visitor7",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_Datacenter.jpg",
+   "commons_title": "File:Amazon Datacenter.jpg",
+   "credit": "ภาพ: Visitor7 / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "TennesseeEditor",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_1_Nashville_(taken_during_July_17,_2026).jpg",
+   "commons_title": "File:Amazon Tower 1 Nashville (taken during July 17, 2026).jpg",
+   "credit": "ภาพ: TennesseeEditor / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=I1BvAHOsjBU",
+   "source_page": "https://www.youtube.com/watch?v=I1BvAHOsjBU",
+   "title": "Introducing Claude Managed Agents",
+   "cut": [
+    14.0,
+    22.0
+   ],
+   "about": "Official Claude video: the title Introducing Claude Managed Agents, then the screen for describing an agent to build",
+   "seconds": 8.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=NLWiIj47IdI",
+   "source_page": "https://www.youtube.com/watch?v=NLWiIj47IdI",
+   "title": "What is Claude Managed Agents?",
+   "cut": [
+    22.5,
+    27.5
+   ],
+   "about": "Official Claude video: diagram of the Managed Agents parts, with harness, tools, sandbox, orchestration and session",
+   "seconds": 5.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  }
+ ],
+ "skipped": {
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-12T10:24:04+07:00",
+ "say": {
+  "hook": "มาแล้ว! AWS เปิดตัว Claude Managed Agents!",
+  "beat0": "ฟังให้ดีนะ AWS ประกาศของใหม่ออกมาแล้ว!",
+  "beat1": "ชื่อว่า Claude Managed Agents!",
+  "beat2": "และเป็นของสำหรับ Amazon Bedrock นะ",
+  "beat3": "แต่ตอนนี้ยังเป็นรุ่นพรีวิว คือรุ่นตัวอย่างนะ!",
+  "card0": "สรุปประเด็น! หนึ่ง AWS ประกาศ Claude Managed Agents",
+  "card1": "สอง สำหรับ Amazon Bedrock",
+  "card2": "สาม ตอนนี้เป็นรุ่นพรีวิว",
+  "close": "AWS ประกาศแล้ว แต่ยังเป็นพรีวิว แล้วคุณล่ะ จะลองพรีวิวไหม? A ลองเลย หรือ B รอก่อน comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

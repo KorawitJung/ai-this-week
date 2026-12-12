@@ -1,0 +1,144 @@
+{
+ "story": {
+  "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงใหม่ รองรับวิดีโอและเสียงโดยตรง",
+  "summary_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงที่มีประสิทธิภาพมากขึ้น และเป็นครั้งแรกที่รับรู้ทั้งเสียงและวิดีโอได้โดยตรง แทนการใช้เครื่องมือแยกขั้นตอนแบบเดิม",
+  "title_en": "OpenAI launches GPT-6.3 Astra, a flagship model with native video and audio understanding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "The Verge"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-12T06:42:25+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+   "commons_title": "File:OpenAI logo with magnifying glass (52916339167).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+   "commons_title": "File:1515 Third Street.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HaeB",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+   "commons_title": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+   "credit": "ภาพ: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Focal Foto",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_OpenAI_on_a_phone.jpg",
+   "commons_title": "File:OpenAI OpenAI on a phone.jpg",
+   "credit": "ภาพ: Focal Foto / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg",
+   "commons_title": "File:Smartphone with ChatGPT app and laptop (52917381683).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_and_OpenAI_text_(52917312010).jpg",
+   "commons_title": "File:Hand holding smartphone with ChatGPT and OpenAI text (52917312010).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GPT_keyboard_keys_(52917312130).jpg",
+   "commons_title": "File:GPT keyboard keys (52917312130).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Esculenta",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Codex_page.png",
+   "commons_title": "File:Codex page.png",
+   "credit": "ภาพ: Esculenta / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_5.2_Thinking_Wikipedia_historia_PDF_screenshot.png",
+   "author": "Gio Antonio",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_5.2_Thinking_Wikipedia_historia_PDF_screenshot.png",
+   "commons_title": "File:ChatGPT 5.2 Thinking Wikipedia historia PDF screenshot.png",
+   "credit": "ภาพ: Gio Antonio / Wikimedia Commons (Public domain)",
+   "file": "img/commons-10.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+   "source_page": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+   "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+   "cut": [
+    12.0,
+    21.0
+   ],
+   "about": "OpenAI demo: GPT-6.3 Astra is asked to listen to a phone video of a peacock and turn its sounds into a beat pad",
+   "seconds": 9.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  }
+ ]
+}

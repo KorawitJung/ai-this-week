@@ -1,0 +1,41 @@
+{
+ "hook": "AWS เปิดตัว *Claude Managed Agents*",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "*AWS* ประกาศ *Claude Managed Agents*"
+  },
+  {
+   "head": "ใช้กับอะไร",
+   "text": "สำหรับ *Amazon Bedrock*"
+  },
+  {
+   "head": "สถานะ",
+   "text": "ตอนนี้เป็นรุ่น *พรีวิว*"
+  }
+ ],
+ "beats": [
+  "*AWS* ประกาศของใหม่",
+  "ชื่อ *Claude Managed Agents*",
+  "สำหรับ *Amazon Bedrock*",
+  "แต่ตอนนี้เป็นรุ่น *พรีวิว*"
+ ],
+ "takeaway": "AWS ประกาศแล้ว แต่ยัง *เป็นพรีวิว*",
+ "question": {
+  "text": "คุณจะ *ลองพรีวิว* ไหม?",
+  "a": "ลองเลย",
+  "b": "รอก่อน"
+ },
+ "say": {
+  "hook": "มาแล้ว! AWS เปิดตัว Claude Managed Agents!",
+  "beat0": "ฟังให้ดีนะ AWS ประกาศของใหม่ออกมาแล้ว!",
+  "beat1": "ชื่อว่า Claude Managed Agents!",
+  "beat2": "และเป็นของสำหรับ Amazon Bedrock นะ",
+  "beat3": "แต่ตอนนี้ยังเป็นรุ่นพรีวิว คือรุ่นตัวอย่างนะ!",
+  "card0": "สรุปประเด็น! หนึ่ง AWS ประกาศ Claude Managed Agents",
+  "card1": "สอง สำหรับ Amazon Bedrock",
+  "card2": "สาม ตอนนี้เป็นรุ่นพรีวิว",
+  "close": "AWS ประกาศแล้ว แต่ยังเป็นพรีวิว แล้วคุณล่ะ จะลองพรีวิวไหม? A ลองเลย หรือ B รอก่อน comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

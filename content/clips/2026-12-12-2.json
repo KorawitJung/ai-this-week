@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-12-2",
+ "story": {
+  "title_th": "Google ให้ SynthID Detector ตรวจ C2PA content credentials ได้แล้ว",
+  "summary_th": "SynthID Detector ของ Google ตรวจจับข้อมูล C2PA ได้ด้วย ช่วยระบุสื่อที่สร้างหรือแก้ไขด้วย AI ได้มากขึ้น พร้อมข้อมูลว่าสื่อนั้นถูกสร้างมาอย่างไร",
+  "title_en": "Google's SynthID Detector now checks C2PA metadata",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source": "The Verge"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-12T06:42:25+07:00",
+ "hook": "SynthID ตรวจ *C2PA* ได้แล้ว",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "*SynthID Detector* ของ Google ตรวจ C2PA ได้แล้ว"
+  },
+  {
+   "head": "ทำอะไรได้",
+   "text": "ช่วยระบุสื่อที่ *AI* สร้างหรือแก้ไข"
+  },
+  {
+   "head": "ทำไมต้องสนใจ",
+   "text": "รู้ว่าสื่อนั้น *สร้างมาอย่างไร*"
+  }
+ ],
+ "beats": [
+  "Google มี *SynthID Detector*",
+  "ตรวจ *C2PA content credentials* ได้แล้ว",
+  "ช่วยระบุสื่อที่ *สร้างด้วย AI*",
+  "รวมถึงสื่อที่ *แก้ไขด้วย AI*",
+  "ระบุได้ *มากขึ้น* กว่าเดิม",
+  "แต่ยังได้ *ข้อมูลที่มา* ด้วย",
+  "รู้ว่าสื่อนั้น *สร้างมาอย่างไร*"
+ ],
+ "takeaway": "สื่อ AI ตรวจที่มาได้ *มากขึ้นแล้ว*",
+ "question": {
+  "text": "คุณจะ *เช็กที่มา* สื่อไหม?",
+  "a": "เช็ก ก่อนแชร์",
+  "b": "ไม่ค่อยเช็ก"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Content_credentials_logo.png",
+   "author": "Coalition for Content Provenance and Authenticity (C2PA)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Content_credentials_logo.png",
+   "commons_title": "File:Content credentials logo.png",
+   "credit": "ภาพ: Coalition for Content Provenance and Aut / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coalition for Content Provenance and Authenticity",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Examples_of_indicators_for_the_presence_of_C2PA_metadata.png",
+   "commons_title": "File:Examples of indicators for the presence of C2PA metadata.png",
+   "credit": "ภาพ: Coalition for Content Provenance and Aut / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coalition for Content Provenance and Authenticity",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visual_glossary_of_C2PA_metadata.png",
+   "commons_title": "File:Visual glossary of C2PA metadata.png",
+   "credit": "ภาพ: Coalition for Content Provenance and Aut / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Google_DeepMind_logo.png",
+   "author": "DeepMind Technologies Limited (Alphabet, Inc.).",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_DeepMind_logo.png",
+   "commons_title": "File:Google DeepMind logo.png",
+   "credit": "ภาพ: DeepMind Technologies Limited (Alphabet, / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Wiki.cullin",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_office_logo_in_Toronto_behind_tree_branches.jpg",
+   "commons_title": "File:Google office logo in Toronto behind tree branches.jpg",
+   "credit": "ภาพ: Wiki.cullin / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GoogleTorontoOffice4.jpg",
+   "commons_title": "File:GoogleTorontoOffice4.jpg",
+   "credit": "ภาพ: Raysonho @ Open Grid Scheduler / Grid En / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Fabe56",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+   "commons_title": "File:Arrière du Google Pixel 10 Pro pierre de lune de 256 Go.jpg",
+   "credit": "ภาพ: Fabe56 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Chad Davis",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg",
+   "commons_title": "File:Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "ภาพ: Chad Davis / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google DeepMind",
+   "author": "Google DeepMind",
+   "license_url": "https://www.youtube.com/watch?v=9btDaOcfIMY",
+   "source_page": "https://www.youtube.com/watch?v=9btDaOcfIMY",
+   "title": "SynthID: A tool for watermarking and identifying AI-generated content",
+   "cut": [
+    21.0,
+    25.5
+   ],
+   "about": "SynthID shield logo animation from Google DeepMind's own SynthID explainer",
+   "seconds": 4.5,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-12T10:24:02+07:00",
+ "say": {
+  "hook": "มาแล้ว! SynthID Detector ตรวจ C2PA ได้แล้ว!",
+  "beat0": "ฟังให้ดีนะ Google มี SynthID Detector เครื่องมือตรวจจับสื่อที่ทำด้วย AI!",
+  "beat1": "ตอนนี้ตรวจ C2PA content credentials ได้แล้ว!",
+  "beat2": "ช่วยระบุสื่อที่สร้างด้วย AI ได้",
+  "beat3": "รวมถึงสื่อที่ถูกแก้ไขด้วย AI ด้วย!",
+  "beat4": "ระบุสื่อได้มากขึ้นกว่าเดิมเลย!",
+  "beat5": "แต่ไม่ใช่แค่นั้น! ยังได้ข้อมูลที่มาด้วย",
+  "beat6": "คือรู้ได้ว่าสื่อนั้น ถูกสร้างมาอย่างไร!",
+  "card0": "สรุปประเด็น! หนึ่ง SynthID Detector ของ Google ตรวจ C2PA ได้แล้ว",
+  "card1": "สอง ช่วยระบุสื่อที่ AI สร้างหรือแก้ไขได้มากขึ้น",
+  "card2": "สาม รู้ว่าสื่อนั้นถูกสร้างมาอย่างไร",
+  "close": "สื่อ AI ตรวจที่มาได้มากขึ้นแล้ว แล้วคุณล่ะ จะเช็กที่มาสื่อไหม? A เช็ก ก่อนแชร์ หรือ B ไม่ค่อยเช็ก comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
