@@ -19,7 +19,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 
 ## Steps
 
-1. **Branch.** Use `clips/<date>` cut from `main`. Until PR #3 (the clip pipeline) is merged, cut it from `clips/news-clip` instead.
+1. **Branch.** Use `clips/<date>` cut from `main`.
 2. **Draft** each story: `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py draft --item N`. Pass `--item`; a bare number is ignored and overwrites item 1.
 3. **In parallel, in one message, start these agents** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
    - **1 × Sonnet** (`model: sonnet`). Writes the text of every clip to `content/clips/drafts/<id>.text.json` and never edits `content/clips/*.json`. Keys: hook, cards, beats (8–10), takeaway, question, say, voice. Facts only from the spec's `story` fields. In `say`: the hook and exciting lines end with `!`, the turn line starts with แต่, card0 starts with `สรุปประเด็น! หนึ่ง`, then `สอง` and `สาม`, and close ends with `comment มาคุยกัน!`. Ask it to run `problems()` on the spec merged with its text until it gets an empty list.
