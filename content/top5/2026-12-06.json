@@ -1,0 +1,85 @@
+{
+ "week_start": "2026-12-06",
+ "cover_th": "สัปดาห์ที่ใครเป็นเจ้าของงาน AI กลายเป็นคำถามใหญ่",
+ "cover_en": "The week everyone asked who owns what AI makes",
+ "intro_th": "สื่อใหญ่ฟ้องบริษัท AI เรื่องลิขสิทธิ์ YouTube เลิกจ่ายเงินให้เพลงที่ AI ทำล้วน ส่วนคนไทยได้ใช้ AI ฟรีผ่านโครงการรัฐ นี่คือ 5 เรื่องที่ควรรู้ (ฉบับร่างกลางสัปดาห์)",
+ "intro_en": "A big newspaper sued an AI company over copyright, YouTube stopped paying for fully AI music, and Thais got free AI through a public program. Five things worth knowing (mid-week draft).",
+ "items": [
+  {
+   "title_th": "คนไทยใช้ AI ฟรีผ่าน TH-AI Passport สมัครแล้ว 2.28 ล้านคน",
+   "title_en": "TH-AI Passport gives Thais free AI, 2.28 million signed up",
+   "what_th": "กระทรวงดิจิทัลฯ (ดีอี) จับมือ Google และ NVIDIA ทำโครงการ TH-AI Passport ให้คนไทยใช้เครื่องมือ AI ได้ฟรี มีรายงานว่ายอดสมัครทะลุ 2.28 ล้านคนแล้ว",
+   "what_en": "Thailand's digital ministry teamed up with Google and NVIDIA on TH-AI Passport, which lets Thais use AI tools for free. Sign-ups reportedly passed 2.28 million.",
+   "why_th": "ถ้ายังไม่เคยลองใช้ AI จริงจัง นี่เป็นทางเริ่มที่ไม่ต้องจ่ายเงิน ลองหาข้อมูลโครงการจากช่องทางของกระทรวงโดยตรง ระวังเว็บปลอมที่อ้างชื่อโครงการ",
+   "why_en": "If you haven't tried AI properly yet, this is a free way in. Look the program up through the ministry's own channels and watch out for fake sites using its name.",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "New York Times ฟ้อง SpaceX ปม Grok ใช้ข่าวโดยไม่ขอ",
+   "title_en": "The New York Times sues SpaceX over Grok and its news",
+   "what_th": "หนังสือพิมพ์ New York Times ฟ้องบริษัท SpaceX ของ Elon Musk ซึ่งดูแลแชตบอต Grok ข้อหาละเมิดลิขสิทธิ์ ฝั่ง NYT อ้างว่า Grok ถูกออกแบบให้ดึงข่าวด่วนมาเล่าใหม่แบบทันที",
+   "what_en": "The New York Times sued Elon Musk's SpaceX, which runs the Grok chatbot, for copyright infringement. The paper claims Grok was designed to pull breaking news and retell it in real time.",
+   "why_th": "คดีแบบนี้จะตัดสินว่า AI เอางานของคนอื่นมาใช้ได้แค่ไหน ถ้าสื่อชนะ แชตบอตอาจต้องจ่ายค่าข่าวหรืออ้างแหล่งชัดขึ้น และคนเขียนงานจะได้รับการคุ้มครองมากขึ้น",
+   "why_en": "Cases like this decide how far AI can use other people's work. If the paper wins, chatbots may have to pay for news or cite sources more clearly.",
+   "term": {
+    "word": "ลิขสิทธิ์ (Copyright)",
+    "th": "สิทธิ์ของคนสร้างงาน เช่น ข่าว เพลง ภาพ ที่จะเลือกว่าใครเอาไปใช้ได้",
+    "en": "A creator's right to decide who may use their work, like news, music or images."
+   },
+   "links": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "YouTube เลิกแบ่งรายได้ให้เพลงที่ AI ทำล้วน",
+   "title_en": "YouTube stops paying out for fully AI-made music",
+   "what_th": "YouTube ระบุว่าจะตัดเพลงที่สร้างด้วย AI ทั้งเพลงออกจากการแบ่งรายได้ของแพ็กเกจสมาชิก ช่วงเดียวกัน Suno แอปทำเพลงด้วย AI ก็เสนอป้ายแบบใหม่ว่าเพลงแบบไหนควรนับเป็นเพลง AI",
+   "what_en": "YouTube said it will cut tracks made entirely by AI out of its subscription payouts. Around the same time Suno, an AI music app, proposed a new label for what should count as AI music.",
+   "why_th": "ใครหวังทำเงินจากเพลง AI ล้วนต้องคิดใหม่ ส่วนนักดนตรีที่ทำเพลงเองน่าจะได้ส่วนแบ่งมากขึ้น และต่อไปเราน่าจะเห็นป้ายบอกว่าเพลงไหนใช้ AI",
+   "why_en": "Anyone hoping to earn from fully AI songs needs a new plan. Human musicians may get a bigger share, and we'll likely see labels saying which songs used AI.",
+   "links": [
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "Google เปิดตัว Nano Banana 3 แต่งภาพด้วย AI แบบมีเลเยอร์",
+   "title_en": "Google's Nano Banana 3 brings layers to AI image editing",
+   "what_th": "Google เปิดตัว Nano Banana 3 โมเดล AI สร้างและแต่งภาพรุ่นใหม่ ทำภาพแยกเป็นชั้น (เลเยอร์) และพื้นหลังโปร่งใสได้ และปรับให้ภาพออกมาตามสไตล์ที่เราตั้งไว้ได้",
+   "what_en": "Google launched Nano Banana 3, a new AI model for making and editing images. It can work in layers, make transparent backgrounds, and match a style you set.",
+   "why_th": "คนทำโพสต์ขายของหรือทำการ์ดเองจะแก้ภาพได้ง่ายขึ้นโดยไม่ต้องเริ่มใหม่ทุกครั้ง แต่ภาพ AI ที่เหมือนจริงจะมีมากขึ้นด้วย ควรดูให้ดีก่อนเชื่อ",
+   "why_en": "People making their own shop posts or cards can edit without starting over each time. Realistic AI images will also get more common, so look twice before believing one.",
+   "term": {
+    "word": "เลเยอร์ (Layer)",
+    "th": "การแยกภาพเป็นชั้นซ้อนกัน แก้ชั้นหนึ่งได้โดยไม่กระทบชั้นอื่น",
+    "en": "Splitting an image into stacked parts so you can edit one without touching the rest."
+   },
+   "links": [
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+   ],
+   "money": false
+  },
+  {
+   "title_th": "AI เจอจุดอ่อนในระบบเข้ารหัสของอินเทอร์เน็ต",
+   "title_en": "AI labs find weak spots in internet encryption",
+   "what_th": "OpenAI และ Anthropic ระบุว่าเจอจุดอ่อนในระบบเข้ารหัสที่อินเทอร์เน็ตใช้ แต่ยังไม่เป็นภัยเร่งด่วน ต่อมา Anthropic ห้ามใช้ Claude หาช่องโหว่ของการเข้ารหัสที่ใช้กันแพร่หลาย",
+   "what_en": "OpenAI and Anthropic said they found weaknesses in the encryption the internet relies on, but not an immediate threat. Anthropic then banned using Claude to hunt for flaws in widely used encryption.",
+   "why_th": "การเข้ารหัสคือสิ่งที่ปกป้องรหัสผ่านและแอปธนาคารของเรา ข่าวนี้บอกว่า AI เก่งพอจะช่วยทั้งคนป้องกันและคนโจมตี ทางที่เราทำได้คืออัปเดตแอปและมือถือสม่ำเสมอ",
+   "why_en": "Encryption protects our passwords and banking apps. This shows AI is now good enough to help both defenders and attackers. What you can do is keep apps and phones updated.",
+   "links": [
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+   ],
+   "money": false
+  }
+ ],
+ "written_by": "Claude (mid-week partial draft, for Kwit's review)",
+ "written_at": "2026-12-09T15:00:00+07:00"
+}
