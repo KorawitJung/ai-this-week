@@ -397,7 +397,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 29,
+  "searches": 20,
   "ai_touched": [],
   "top": [
    {
@@ -432,23 +432,23 @@
    },
    {
     "date": "2026-12-13",
-    "term": "อินเตอร์มิลาน",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-13",
-    "term": "อาเซนอล",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-13",
-    "term": "sunderland vs nottm forest",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-13",
     "term": "coventry vs aston villa",
     "traffic": 500
+   },
+   {
+    "date": "2026-12-13",
+    "term": "hoffenheim vs bayern",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-13",
+    "term": "บาเยิร์น มิวนิค",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-13",
+    "term": "ตารางคะแนนบุนเดสลีกา",
+    "traffic": 200
    }
   ]
  }
