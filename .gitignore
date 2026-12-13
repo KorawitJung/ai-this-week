@@ -8,3 +8,6 @@ data/thai-trends.json
 # Local secrets. Never commit.
 .env
 .venv/
+
+# Where each clip went on YouTube. An unlisted link must not leak from this public repository.
+clips/*/youtube.json

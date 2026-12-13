@@ -1,0 +1,100 @@
+"""Uploading to YouTube: only merged clips, private by default, never twice. No network."""
+
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+
+import upload_youtube as yt  # noqa: E402
+
+SPEC = {"id": "c1", "hook": "AI *เก่งขึ้น*"}
+CAPTION = "หัวเรื่อง\n\nที่มาอยู่ในคอมเมนต์แรก\n\n#ข่าวAI #AI\n"
+
+
+def test_the_sources_move_into_the_description_and_the_default_is_private():
+    m = yt.metadata(SPEC, CAPTION, "ที่มา\n- https://a.example/x (<b>Ann</b>, CC0)\n")
+    d = m["snippet"]["description"]
+    assert m["snippet"]["title"] == "AI เก่งขึ้น"
+    assert "https://a.example/x" in d and "คอมเมนต์แรก" not in d and "<" not in d and ">" not in d
+    assert m["snippet"]["tags"] == ["ข่าวAI", "AI"]
+    assert m["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
+
+
+def test_too_long_a_description_is_refused():
+    with pytest.raises(SystemExit, match="5000"):
+        yt.metadata(SPEC, CAPTION, "x" * 5000)
+
+
+@pytest.mark.parametrize("shape", [(1920, 1080, 50), (1080, 1920, 181)])
+def test_what_would_not_be_a_short_is_refused(shape):
+    with pytest.raises(SystemExit, match="not a Short"):
+        yt.require_short("c1", *shape)
+
+
+def test_only_the_version_merged_to_main_goes_up(tmp_path):
+    origin, repo = tmp_path / "origin.git", tmp_path / "repo"
+    git = lambda *a: subprocess.run(["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@example.com", *a],   # noqa: E731
+                                    check=True, capture_output=True)
+    subprocess.run(["git", "init", "-q", "--bare", str(origin)], check=True)
+    subprocess.run(["git", "init", "-q", "-b", "main", str(repo)], check=True)
+    git("remote", "add", "origin", str(origin))
+    git("commit", "--allow-empty", "-m", "start")
+    git("push", "-q", "origin", "main")
+    (repo / "content/clips").mkdir(parents=True)
+    (repo / "clips/c1").mkdir(parents=True)
+    for f in ("content/clips/c1.json", "clips/c1/clip.mp4", "clips/c1/caption.txt", "clips/c1/comment.txt"):
+        (repo / f).write_text("x")
+    with pytest.raises(SystemExit, match="merge"):   # never committed
+        yt.require_merged("c1", repo)
+    git("add", ".")
+    git("commit", "-m", "clip")
+    with pytest.raises(SystemExit, match="merge"):   # committed, not on main
+        yt.require_merged("c1", repo)
+    git("push", "-q", "origin", "main")
+    yt.require_merged("c1", repo)
+    (repo / "clips/c1/clip.mp4").write_text("rendered again")
+    with pytest.raises(SystemExit, match="merge"):
+        yt.require_merged("c1", repo)
+
+
+class FakeYouTube:
+    """Takes 4 bytes, drops the connection, then answers the status question."""
+
+    def __init__(self, lost_reply: bool):
+        self.got, self.sessions, self.dropped, self.lost_reply = b"", 0, False, lost_reply
+
+    def __call__(self, url, method, headers, data=b""):
+        if method == "POST":
+            self.sessions += 1
+            return 200, {"Location": "https://session"}, b""
+        if data:
+            start = int(headers["Content-Range"].split()[1].split("-")[0])
+            assert start == len(self.got)
+            if not self.dropped:
+                self.dropped = True
+                self.got += data if self.lost_reply else data[:4]
+                raise ConnectionResetError
+            self.got += data
+        if len(self.got) == 10:
+            return 201, {}, json.dumps({"id": "vid"}).encode()
+        return 308, {"Range": f"bytes=0-{len(self.got) - 1}"}, b""
+
+
+@pytest.mark.parametrize("lost_reply", [False, True])
+def test_a_dropped_connection_resumes_and_never_uploads_twice(lost_reply):
+    fake = FakeYouTube(lost_reply)
+    assert yt.send_video({}, b"0123456789", "t", fake, lambda s: None) == {"id": "vid"}
+    assert fake.got == b"0123456789" and fake.sessions == 1
+
+
+def test_login_keeps_the_other_keys_in_env(tmp_path):
+    f = tmp_path / ".env"
+    f.write_text("OTHER=1\nYOUTUBE_REFRESH_TOKEN=old\n", encoding="utf-8")
+    yt.save_env("YOUTUBE_REFRESH_TOKEN", "new", f)
+    assert f.read_text(encoding="utf-8") == "OTHER=1\nYOUTUBE_REFRESH_TOKEN=new\n"

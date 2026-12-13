@@ -30,6 +30,7 @@ This is how clip 2026-12-09-1 was made, written as the steps a future skill shou
 | 9 | Push to the PR and send clip, cover, caption, comment | Auto | |
 | 10 | Review and approve | **Ask** | Watch and listen, then ask for changes or say "ผ่าน" in chat. That word is the go-ahead, and the agent merges the PR right away |
 | 11 | Post to IG: clip, cover, caption, then pin the first comment | Owner | The agent never posts |
+| 12 | Upload to YouTube as a private Short: `upload_youtube.py upload <id>` | Auto when the owner asks | Check copyright in Studio, then make it public. Set up once with `docs/youtube-upload.md` |
 
 ## What the agent cannot check
 
