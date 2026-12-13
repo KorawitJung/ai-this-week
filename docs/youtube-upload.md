@@ -1,6 +1,12 @@
 # Upload a clip to YouTube Shorts
 
-Use this after a clip's pull request is merged. Each clip goes up as a private video. You make it public in YouTube Studio.
+A merged clip goes up by itself. Every night at about 23:45, a scheduled task in the Claude app on the owner's computer uploads each merged clip that isn't on YouTube yet, oldest first, as a **public** video (owner, 2026-12-13). The computer and the Claude app must be on.
+
+- A clip that fails its own check is skipped and reported, and the queue goes on.
+- When YouTube refuses, usually because the channel's daily limit is reached, the queue stops and tries again the next night.
+- To keep a clip off YouTube, say so before you approve its pull request. To pause the queue, turn the task off on the app's **Scheduled** page.
+
+The queue's script is on that computer, not in this repository. It calls `pipeline/upload_youtube.py`, described below.
 
 ## Set up once (about 10 minutes)
 
@@ -25,16 +31,18 @@ You do this part, because it uses your Google account.
 
 Google may warn that it hasn't verified the app. The app is your own. The sign-in lets it upload and nothing else: it can't read, edit or delete videos.
 
-## Upload
+## Upload by hand
+
+Only when the owner asks, for example to keep a clip private. Run it from the owner's main checkout: the queue looks there for the record of each upload, and a clip uploaded from another folder would go up twice.
 
 ```powershell
 .venv\Scripts\python pipeline\upload_youtube.py upload 2026-12-13-3 --dry-run
 .venv\Scripts\python pipeline\upload_youtube.py upload 2026-12-13-3
 ```
 
-The first command shows the title and description and sends nothing. The second uploads the clip.
+The first command shows the title and description and sends nothing. The second uploads the clip as private. Add `--privacy public` to publish it at once.
 
-Then open the Studio link it prints, wait for the copyright check, and set the video to public.
+For a private upload, open the Studio link it prints, wait for the copyright check, and set the video to public.
 
 ## What it does
 
@@ -49,7 +57,7 @@ Then open the Studio link it prints, wait for the copyright check, and set the v
 
 ## Copyright on clips over one minute
 
-[YouTube blocks a Short over one minute worldwide](https://support.google.com/youtube/answer/15424877) while it has any active copyright claim. The clips use news footage, so wait for the check in Studio before you make one public. A clip under one minute doesn't have this rule, but a claim can still limit it.
+[YouTube blocks a Short over one minute worldwide](https://support.google.com/youtube/answer/15424877) while it has any active copyright claim. The clips use news footage, and the queue publishes without waiting for the check, so look at the notices in Studio the next morning. For a manual upload, wait for the check before you make it public. A clip under one minute doesn't have this rule, but a claim can still limit it.
 
 ## Not included
 
