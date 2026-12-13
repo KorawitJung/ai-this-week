@@ -441,3 +441,56 @@ def test_a_clip_shorter_than_45_seconds_is_refused():
     with pytest.raises(SystemExit, match="the least is 45 s"):
         make_clip.require_length("clip", short)
     make_clip.require_length("clip", {**short, "close": 8})
+
+
+def _proof(url="https://example.com/a"):
+    return {"file": "img/1-1.png", "credit": "ภาพ: Example", "source_page": url, "on": "proof", "kind": "page_image",
+            **{k: KINDS["page_image"][k] for k in ("label", "license")}}
+
+
+def test_a_new_clip_needs_topics_and_a_proof_but_an_old_one_does_not(tmp_path):
+    spec = {**copy.deepcopy(GOOD), "id": "2026-12-14-1"}
+    setup(tmp_path / "x")
+    (tmp_path / "x" / GOOD["id"]).rename(tmp_path / "x" / spec["id"])
+    found = " ".join(problems(spec, "clip", tmp_path / "x"))
+    assert "topics must be a list" in found and "on = proof" in found
+    spec["topics"] = [{"beat": 0, "label": "เปิดตัว"}, {"beat": 2, "label": "ทำอะไรได้"}]
+    spec["images"].append(_proof())
+    assert problems(spec, "clip", tmp_path / "x") == []
+
+
+def test_topics_go_up_from_the_first_beat_and_stay_on_real_beats():
+    for at in ([1, 2], [0, 0], [0, 4], [0, "2"]):
+        bad = {**copy.deepcopy(GOOD), "topics": [{"beat": b, "label": "x"} for b in at]}
+        assert any("start at beat 0" in p for p in make_clip.lesson_problems(bad, "clip")), at
+
+
+def test_a_topic_label_is_held_to_the_blocked_topics(tmp_path):
+    bad = {**copy.deepcopy(GOOD), "topics": [{"beat": 0, "label": "ข่าวเลือกตั้ง"}, {"beat": 1, "label": "x"}]}
+    assert "kept off the site" in " ".join(problems(bad, "clip", setup(tmp_path)))
+
+
+def test_the_proof_is_a_page_the_story_cites_and_never_the_cover():
+    spec = copy.deepcopy(GOOD)
+    spec["images"].append(_proof("https://elsewhere.com/x"))
+    assert "a page the story cites" in " ".join(make_clip.lesson_problems(spec, "clip"))
+    spec["images"] = [_proof()] + spec["images"][:-1]
+    assert "can't be the first image" in " ".join(make_clip.lesson_problems(spec, "clip"))
+
+
+def test_add_proof_shoots_only_a_cited_page_and_adds_it_once(tmp_path):
+    (tmp_path / f"{GOOD['id']}.json").write_text(json.dumps(GOOD), encoding="utf-8")
+    shoot = lambda url, dest: dest.write_bytes(b"\x89PNG page") and "Headline"  # noqa: E731
+    with pytest.raises(SystemExit, match="not a page this story cites"):
+        make_clip.add_proof(GOOD["id"], "https://elsewhere.com/x", tmp_path, tmp_path / "out", shoot)
+    make_clip.add_proof(GOOD["id"], "https://example.com/a", tmp_path, tmp_path / "out", shoot)
+    im = json.loads((tmp_path / f"{GOOD['id']}.json").read_text(encoding="utf-8"))["images"][-1]
+    assert im["on"] == "proof" and im["about"] == "Page headline: Headline"
+    with pytest.raises(SystemExit, match="already has a proof"):
+        make_clip.add_proof(GOOD["id"], "https://example.com/a", tmp_path, tmp_path / "out", shoot)
+
+
+def test_outliers_compare_a_video_with_its_own_channel():
+    videos = [{"title": str(v), "view_count": v} for v in (100, 100, 100, 120, 500)]
+    assert [(x, v["title"]) for x, v in make_clip.outliers(videos, 2)] == [(5.0, "500")]
+    assert make_clip.outliers(videos[-3:], 2) == []   # too few videos for a median

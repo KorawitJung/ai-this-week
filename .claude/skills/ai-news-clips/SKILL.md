@@ -17,25 +17,28 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 - A story the owner names that isn't in the brief: write `content/clips/<date>-6.json` by hand with its facts in `story.summary_th` and its pages in `story.url` and `story.pages`, then follow the same steps. A death or disaster gets `"tone": "gentle"` and its own `"hashtags"`.
 - Screen: the Prompts with facts look and logo, built into the template. No ข่าว AI tag, no AI สัปดาห์นี้ name, no สรุปจบใน N วิ (a test enforces this). Order: hook, story, recap cards, close.
 - Motion graphics: every beat gets one in `spec.graphics`, and every image gets an `on`. Kinds and fields are in `docs/clip-style.md`. The background is the bright Paper theme.
+- Topic line: `spec.topics`, 2 to 5 of `{"beat": 0, "label": "ต้นเหตุ"}` (16 characters at most). The clip shows the current topic and `ต่อไป:` the next one above the progress bar. Labels name what the beats cover; they never tease something the clip doesn't tell.
+- Proof: the source page's headline replaces the first picture 1.5 s into the hook. `add-proof <id> <page>` shoots it. Use the primary document when there is one, otherwise the news article.
 - Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment).
 
 ## Steps
 
 1. **Branch.** Use `clips/<date>` cut from `main`.
-2. **Draft** each story: `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py draft --item N`. Pass `--item`; a bare number is ignored and overwrites item 1.
-3. **In parallel, in one message, start these agents** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
-   - **1 × Sonnet** (`model: sonnet`). Writes the text of every clip to `content/clips/drafts/<id>.text.json` and never edits `content/clips/*.json`. Keys: hook, cards, beats (8–10, fewer for a thin story; a `#number#` goes first and the rest must read alone), takeaway, question, say, voice. Facts only from the spec's `story` fields. In `say`: the hook and exciting lines end with `!`, the turn line starts with แต่, card0 starts with `สรุปประเด็น! หนึ่ง`, then `สอง` and `สาม`, and close ends with `comment มาคุยกัน!`. Ask it to run `problems()` on the spec merged with its text until it gets an empty list.
+2. **Look at what is breaking out**, once per session: `make_clip.py outliers --match "\bAI\b|Claude|Gemini|GPT"`. It ranks recent videos by views over their own channel's median, so a small channel counts too. Pass `@handle` for other channels and `--tab shorts` for Shorts. Use it to choose hook wording, YouTube cuts and which clip to suggest posting first. It is never a source of facts, and it doesn't change which stories are made. Company channels often pay to promote launches, so trust a news outlet's or creator's multiple more than theirs. If YouTube refuses, carry on without it.
+3. **Draft** each story: `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py draft --item N`. Pass `--item`; a bare number is ignored and overwrites item 1.
+4. **In parallel, in one message, start these agents** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
+   - **1 × Sonnet** (`model: sonnet`). Writes the text of every clip to `content/clips/drafts/<id>.text.json` and never edits `content/clips/*.json`. Keys: hook, cards, beats (8–10, fewer for a thin story; a `#number#` goes first and the rest must read alone), topics, takeaway, question, say, voice. Facts only from the spec's `story` fields. In `say`: the hook and exciting lines end with `!`, the turn line starts with แต่, card0 starts with `สรุปประเด็น! หนึ่ง`, then `สอง` and `สาม`, and close ends with `comment มาคุยกัน!`. Ask it to run `problems()` on the spec merged with its text until it gets an empty list.
    - **1 × Opus per clip** (`model: opus`). Brings that clip to 10 or more stills with `commons` (and `add-youtube` if footage fits), and only through make_clip.py commands. It never touches the text fields. It reports each file and how it relates to the subject.
-4. **Merge** once all agents are done. For each id, load the spec, `update()` it with the drafts text file, and save. Drop any image that fails the subject rule, and refill with `commons` if fewer than 10 remain. Then run `make_clip.py check`.
-5. **Render** all clips in one background command: `make_clip.py render content/clips/<id>.json` for each.
-6. **Verify each clip.** Confirm the duration. `voice_starts()` must match the `silencedetect` ends (d=0.15). Look at one story frame and one recap frame. Run pytest and save its exit code: `pytest > file; rc=$?`. Never pipe it to tail before the commit.
-7. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
-8. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
-9. **YouTube, after the merge.** Run `pipeline/upload_youtube.py upload <id> ...`. It uploads as private; give the owner the Studio links and name the clips over one minute. If it says a `YOUTUBE_` key is not set, point the owner to `docs/youtube-upload.md` and stop there.
+5. **Merge** once all agents are done. For each id, load the spec, `update()` it with the drafts text file, and save. Then run `add-proof` and look at the picture: a cookie banner, a login wall or the wrong headline means remove it and shoot another page the story cites. Drop any image that fails the subject rule, and refill with `commons` if fewer than 10 remain. Then run `make_clip.py check`.
+6. **Render** all clips in one background command: `make_clip.py render content/clips/<id>.json` for each.
+7. **Verify each clip.** Confirm the duration. `voice_starts()` must match the `silencedetect` ends (d=0.15). Look at the hook at 1 s and 2.5 s (first picture, then the proof), one story frame with its topic line, and one recap frame. Run pytest and save its exit code: `pytest > file; rc=$?`. Never pipe it to tail before the commit.
+8. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
+9. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
+10. **YouTube, after the merge.** Run `pipeline/upload_youtube.py upload <id> ...`. It uploads as private; give the owner the Studio links and name the clips over one minute. If it says a `YOUTUBE_` key is not set, point the owner to `docs/youtube-upload.md` and stop there.
 
 ## Length
 
-Every clip runs 45 seconds or more (owner, 2026-12-13; `render` refuses less). The brief is too thin for that, so before step 3 read the source article and the primary document, and put the causes, background and next steps in `story.facts` as `{"text", "url"}`. Sonnet writes 9 or 10 beats from them. Add YouTube cuts to match, but skip footage of a different event that viewers could take for this one.
+Every clip runs 45 seconds or more (owner, 2026-12-13; `render` refuses less). The brief is too thin for that, so before step 4 read the source article and the primary document, and put the causes, background and next steps in `story.facts` as `{"text", "url"}`. Sonnet writes 9 or 10 beats from them. Add YouTube cuts to match, but skip footage of a different event that viewers could take for this one.
 
 ## Known traps
 

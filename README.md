@@ -35,6 +35,8 @@ python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the
 python pipeline/make_clip.py prompts <id>      # Gemini prompts when the news pages gave fewer than 10 images
 python pipeline/make_clip.py add-image <id> picture.png --prompt "what you asked Gemini for"
 python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
+python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
+python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
 python pipeline/make_clip.py add-infographic <id> diagram.png --about "the fact it shows"
 python pipeline/make_clip.py add-video <id> veo.mp4 --prompt "abstract ..., no people"   # made in the Gemini app; it is landscape only, so ask for 16:9 with the subject in the centre third
 python pipeline/make_clip.py check

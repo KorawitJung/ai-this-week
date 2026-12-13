@@ -9,6 +9,8 @@
     python pipeline/make_clip.py add-infographic <id> <png> --about "..."
     python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
     python pipeline/make_clip.py add-x <id> <post url> [--n 1] [--start 0 --end 8] --about "..."   (owner's exception only)
+    python pipeline/make_clip.py add-proof <id> <page>            screenshot of the source page's headline, shown in the hook
+    python pipeline/make_clip.py outliers [channel ...]           recent YouTube videos that beat their own channel's median
     python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
@@ -28,6 +30,7 @@ import html
 import json
 import os
 import re
+import statistics
 import subprocess
 import sys
 import tempfile
@@ -91,13 +94,18 @@ YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
-LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24}
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24, "topic": 16}
 BEATS = (4, 10)
 CARDS = 3
 MIN_IMAGES = 10
 MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 MIN_SECONDS = 45           # owner, 2026-12-13: a short story gets its background told, never padding
+# Taken from the JooJhome reel Dg2l1hXztv_ (owner, 2026-12-13): the hook shows the source page early, and a line
+# above the progress bar names the topic and the next one. Clips made before that date keep their old look.
+PROOF_AT = 1.5             # seconds into the hook when the source page replaces the first picture; at least half the hook is left
+TOPICS = (2, 5)
+LESSONS_FROM = "2026-12-14"
 FPS = 24
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
 GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
@@ -591,6 +599,64 @@ def _store_video(clip_id: str, video: Path, fields: dict, specs: Path, out: Path
     return path
 
 
+def story_pages(spec: dict) -> list[str]:
+    story = spec.get("story") or {}
+    return [story.get("url")] + list(story.get("pages") or []) + [f.get("url") for f in story.get("facts") or [] if isinstance(f, dict)]
+
+
+def shoot_headline(url: str, dest: Path) -> str:
+    """Screenshot a page at its headline, unedited, and return the headline so the agent can see what was shot."""
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 640, "height": 600}, device_scale_factor=2)
+        answer = page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        page.wait_for_timeout(3000)
+        h1 = page.locator("h1:visible").first
+        if (answer and answer.status >= 400) or not h1.count():
+            browser.close()
+            raise SystemExit(f"{url}: the page did not open to a headline; use another page the story cites")
+        h1.evaluate("e => window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 120)")
+        page.wait_for_timeout(500)
+        headline = " ".join(h1.inner_text().split())
+        page.screenshot(path=str(dest))
+        browser.close()
+    return headline
+
+
+def add_proof(clip_id: str, url: str, specs: Path = SPECS, out: Path = OUT, shoot=shoot_headline) -> Path:
+    """Add the source page's headline as the hook's proof shot. Only a page the story already cites."""
+    spec = read_json(specs / f"{clip_id}.json") or {}
+    if url not in story_pages(spec):
+        raise SystemExit(f"{url}: not a page this story cites (story.url, story.pages or story.facts)")
+    if any(im.get("on") == "proof" for im in spec.get("images", [])):
+        raise SystemExit(f"{clip_id}: already has a proof; remove it from images first")
+    with tempfile.TemporaryDirectory() as tmp:
+        shot = Path(tmp) / "proof.png"
+        headline = shoot(url, shot)
+        host = urllib.parse.urlsplit(url).netloc.removeprefix("www.")
+        return _store(clip_id, shot.read_bytes(), ".png", "proof", {**_fixed("page_image"), "credit": f"ภาพ: {host}",
+                      "source_page": url, "about": f"Page headline: {headline}", "on": "proof"}, specs, out)
+
+
+def channel_videos(channel: str, tab: str, n: int) -> list[dict]:
+    """The channel's latest public videos with their view counts. Reads the public listing, never a login."""
+    base = channel if channel.startswith("https://") else f"https://www.youtube.com/{channel if channel.startswith('@') else 'channel/' + channel}"
+    run = subprocess.run(["uvx", "yt-dlp", "--flat-playlist", "--dump-single-json", "--playlist-end", str(n),
+                          f"{base.rstrip('/')}/{tab}"], capture_output=True, text=True, encoding="utf-8")
+    return (json.loads(run.stdout).get("entries") or []) if run.returncode == 0 else []
+
+
+def outliers(videos: list[dict], least: float) -> list[tuple[float, dict]]:
+    """Videos at `least` times their own channel's median views or more, best first. Under 4 videos a median means nothing."""
+    seen = [v for v in videos if v.get("view_count")]
+    if len(seen) < 4:
+        return []
+    middle = statistics.median(v["view_count"] for v in seen)
+    return sorted(((v["view_count"] / middle, v) for v in seen if v["view_count"] >= least * middle), key=lambda x: -x[0])
+
+
 def youtube_meta(url: str) -> dict:
     """Channel, title and licence of a YouTube video, as YouTube itself reports them."""
     run = subprocess.run(["uvx", "yt-dlp", "--skip-download", "--dump-json", url], capture_output=True, text=True,
@@ -657,6 +723,32 @@ def add_x(clip_id: str, url: str, n: int, start: float | None, end: float | None
 def stills(spec: dict) -> list[dict]:
     return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")
             and not str(im.get("file", "")).endswith(VIDEO_EXT)]
+
+
+def lesson_problems(spec: dict, name: str) -> list[str]:
+    """The topic line and the proof shot: required from LESSONS_FROM on, and checked wherever they are used."""
+    out, topics = [], spec.get("topics")
+    required = str(spec.get("id", ""))[:10] >= LESSONS_FROM
+    if topics is not None or required:
+        if not isinstance(topics, list) or not TOPICS[0] <= len(topics) <= TOPICS[1]:
+            out.append(f"{name}: topics must be a list of {TOPICS[0]} to {TOPICS[1]} of {{beat, label}}")
+        else:
+            topics = [t if isinstance(t, dict) else {} for t in topics]
+            for i, t in enumerate(topics, 1):
+                _text(out, f"{name} topic {i}", t.get("label"), LIMITS["topic"])
+            at = [t.get("beat") for t in topics]
+            if not all(type(b) is int for b in at) or at[0] != 0 or at != sorted(set(at)) or at[-1] >= len(spec.get("beats") or []):
+                out.append(f"{name}: topics must start at beat 0 and go up, each on a beat that exists")
+    images = [im for im in spec.get("images") or [] if isinstance(im, dict)]
+    proofs = [im for im in images if im.get("on") == "proof"]
+    if len(proofs) > 1 or (required and not proofs):
+        out.append(f"{name}: needs one picture with on = proof, the source page's headline (add-proof)")
+    for im in proofs:
+        if im.get("kind") != "page_image" or im.get("source_page") not in story_pages(spec):
+            out.append(f"{name}: the proof must be a page_image of a page the story cites (url, pages or facts)")
+        if im is images[0]:
+            out.append(f"{name}: the proof can't be the first image, which opens the hook and makes the cover")
+    return out
 
 
 def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -736,6 +828,8 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
+    out += lesson_problems(spec, name)
+    texts += [str(t.get("label", "")) for t in spec.get("topics") or [] if isinstance(t, dict)]
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
     texts.append(str(story.get("title_th", "")))
@@ -847,7 +941,7 @@ def render(spec: dict) -> Path:
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
             wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "images": wide, "timing": t}, ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "images": wide, "timing": t, "proof_at": PROOF_AT}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
@@ -875,13 +969,15 @@ def render(spec: dict) -> Path:
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
     (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
     (folder / "comment.txt").write_text(first_comment(spec), encoding="utf-8")
-    write_cover(folder, timing(spec, {k: s for k, _, s in lines})["hook"])
+    # The cover shows the first picture, not the proof page that replaces it.
+    proof = any(im.get("on") == "proof" for im in spec["images"])
+    write_cover(folder, PROOF_AT - 0.1 if proof else t["hook"] - 0.5)
     return folder / "clip.mp4"
 
 
-def write_cover(folder: Path, hook: float) -> None:
-    """The post cover is the last hook frame: picture, headline and the length promise, all inside IG's 3:4 grid crop."""
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, hook - 0.5):.2f}",
+def write_cover(folder: Path, at: float) -> None:
+    """The post cover is a hook frame: picture and headline, inside IG's 3:4 grid crop."""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, at):.2f}",
                     "-i", str(folder / "clip.mp4"), "-frames:v", "1", "-q:v", "2", str(folder / "cover.jpg")], check=True)
 
 
@@ -904,6 +1000,29 @@ def main(argv: list[str]) -> int:
         ap.add_argument("--about", required=True, help="what the footage shows")
         a = ap.parse_args(argv[1:])
         print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
+        return 0
+    if argv[:1] == ["add-proof"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-proof")
+        ap.add_argument("clip_id")
+        ap.add_argument("url", help="a page in the story's url, pages or facts")
+        a = ap.parse_args(argv[1:])
+        print(add_proof(a.clip_id, a.url))
+        return 0
+    if argv[:1] == ["outliers"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py outliers")
+        ap.add_argument("channels", nargs="*", default=list(YT_CHANNELS), help="@handle, channel id or link; default YT_CHANNELS")
+        ap.add_argument("--tab", choices=("videos", "shorts"), default="videos")
+        ap.add_argument("--min", type=float, default=2.0, help="times the channel's own median")
+        ap.add_argument("--match", default="", help="regular expression the title must match, after the median is taken")
+        a = ap.parse_args(argv[1:])
+        rows = []
+        for c in a.channels:
+            videos = channel_videos(c, a.tab, 30)
+            if sum(1 for v in videos if v.get("view_count")) < 4:
+                print(f"skipped {YT_CHANNELS.get(c, c)}: fewer than 4 videos with a view count", file=sys.stderr)
+            rows += [(x, YT_CHANNELS.get(c, c), v) for x, v in outliers(videos, a.min) if re.search(a.match, v.get("title") or "", re.I)]
+        for x, c, v in sorted(rows, key=lambda r: -r[0]):
+            print(f"{x:5.1f}x  {v['view_count']:>11,}  {c}  {v.get('title')}  https://www.youtube.com/watch?v={v['id']}")
         return 0
     if argv[:1] == ["add-x"]:
         ap = argparse.ArgumentParser(prog="make_clip.py add-x")
