@@ -3,23 +3,23 @@
  "week_end": "2026-12-19",
  "complete": false,
  "computed": "2026-12-13",
- "days_with_headlines": 0,
- "total": 0,
- "total_last": 849,
- "sources": 0,
+ "days_with_headlines": 1,
+ "total": 70,
+ "total_last": 858,
+ "sources": 41,
  "by_day": [
   {
    "date": "2026-12-13",
-   "total": 0,
+   "total": 70,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 7,
+    "Models & Research": 2,
+    "Policy & Society": 11,
+    "Products": 3,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 3,
+    "Thailand": 35,
+    "General": 9
    }
   },
   {
@@ -110,23 +110,23 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 0,
-   "last": 67
+   "this": 7,
+   "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 0,
+   "this": 2,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 0,
-   "last": 111
+   "this": 11,
+   "last": 112
   },
   {
    "name": "Products",
-   "this": 0,
-   "last": 65
+   "this": 3,
+   "last": 66
   },
   {
    "name": "Health & Science",
@@ -135,27 +135,269 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 0,
-   "last": 31
+   "this": 3,
+   "last": 32
   },
   {
    "name": "Thailand",
-   "this": 0,
-   "last": 288
+   "this": 35,
+   "last": 292
   },
   {
    "name": "General",
-   "this": 0,
-   "last": 208
+   "this": 9,
+   "last": 209
   }
  ],
- "players": [],
+ "players": [
+  {
+   "name": "Anthropic",
+   "this": 6,
+   "last": 26,
+   "top": {
+    "date": "2026-12-13",
+    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+    "source": "Yahoo Finance",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 5,
+   "last": 29,
+   "top": {
+    "date": "2026-12-13",
+    "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
+    "source": "China Labour Bulletin",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+    "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "this": 4,
+   "last": 34,
+   "top": {
+    "date": "2026-12-13",
+    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+    "source": "Yahoo Finance",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+   }
+  },
+  {
+   "name": "Google",
+   "this": 3,
+   "last": 34,
+   "top": {
+    "date": "2026-12-13",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "source": "Wired",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "this": 2,
+   "last": 17,
+   "top": {
+    "date": "2026-12-13",
+    "title": "แฮกเกอร์ใช้ AI เจาะ Microsoft IIS ลุกลามปล่อยแรนซัมแวร์เรียกค่าไถ่แล้ว | การเงินธนาคาร",
+    "source": "LINE TODAY",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POEFVYndka1VKNVdEb3UxS2tESWJKa1hSLXAwcmVSanNNd1JsTm9BMGdrM0lUZk9qamFzMmg5TmRDNDBiUi1Obk9SaGJjVXVJX3VfRDJn?oc=5"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 1,
+   "last": 21,
+   "top": {
+    "date": "2026-12-13",
+    "title": "Learn, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
+    "source": "Business Standard",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc3lYa09BOUROSjFJS2p6YmdVaWNqTmVGSjdTbThDWUFGZUtQaTZJaHVzaUVXVlJpWUlseUNHZ0lSOFNOZzRBdHEtbjFBbk1LLUZ1NVl0Wm11eFNWZlJ1TVpoa3BsdUE5bGwxbjEyX3hjZXVmSFMtb3g4MTFvNUJUT2FWNmFGQ3BuQlpzRGxXWXBlVzlkWFRQSFFDUVJpdmx3ZS1mZHdXRnNhOEFJcjFIWXUzbVVNYmJCQk84M1BIandsbUhpNWNfT3JWcl9fU0ZhN2VDbG9pdEtja0RjZzV4N0pvZlotaU82ZWtYcFRlY3TSAfYBQVVfeXFMTXJTei1DRUhRYmtKLTRRaHdkcTU4MDFYalFSb1RqQ1IwQVJqU2dsZ0pkMWZ5eW1Gek0wQm96REk5NGVIX25nMjM1VFlsRVIwSEJ6eFpaNzhZSHMwM2NHVDhjTkRWX1NqTENucnBHd2IwMlBVNFhwaWp1aFFQUDZGNVA5OXVBbGI1WkhaSWNaS3FpN0RSQWdKTzZadTBFYncydWplTG9PZU55d1plZ283dFpBeHZmOXlGYi1fa2UwTHFONlBxUGcwS0NmOGhRM19jTno5OXh1czFjUmJtcWg4MEhYdnNWd3Q3TjdJOWR2QkE4X0pIS2ZR?oc=5"
+   }
+  },
+  {
+   "name": "Samsung",
+   "this": 1,
+   "last": 0,
+   "top": {
+    "date": "2026-12-13",
+    "title": "Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions",
+    "source": "China Labour Bulletin",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFQeGZwMkl1ZnRnT2pCQm50UGx5eG05SlplMHhpVzdDaU1qbHpNV2MxZkUyWVFHUmRtNGtEbGFCRkFTOFd1UjhlMVVlNjlLaUtUQ3VsR2JvMmc2X1ZMLVdjeF8xa0UtQXJjR1JhdWdTZTRzNG9iMFZwTWhraDczbTJaOFRxcGxiOS1jUktzbGs2TFFCLU1ZcUFuRWt0Z1NsVHZ1QlJPN3NxSXNiSm5JRWl3?oc=5"
+   }
+  }
+ ],
  "rising_words": [],
- "top_stories": [],
- "briefed": [],
+ "top_stories": [
+  {
+   "date": "2026-12-13",
+   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+   "source": "Yahoo Finance",
+   "category": "Business",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+   "source": "The Motley Fool",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "‘สภาพัฒน์’ เตือนปัจจัยเสี่ยงเศรษฐกิจปี 70 จับตาหนี้กลุ่มเทค-ฟองสบู่ AI-ภูมิรัฐศาสตร์ . นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือ สภาพัฒน์ เปิดเผยถึงแนวโน้มเศรษฐกิจไทยในปี 2570 ว่า คาดการณ์ว่าเศรษฐกิจจะยังขยายตัวได้ต่อเนื่องตามกรอบที่ประเมินไว้ที่ 2.0% ถึง 3.0%…",
+   "source": "Facebook",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
+   "title_th": "สภาพัฒน์เตือนความเสี่ยงเศรษฐกิจไทยปี 2570 ทั้งหนี้กลุ่มเทคและฟองสบู่ AI"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
+   "source": "China Labour Bulletin",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+   "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Nvidia เปลี่ยนจากการขายชิป AI มาเป็นการให้เช่าชิป AI แทน",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
+   "title_th": "Nvidia เปลี่ยนจากขายชิป AI มาเป็นให้เช่าชิป AI"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "source": "Wired",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
+   "source": "Blognone",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
+   "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่เข้าใจโครงสร้างไฟล์ Canva ดีขึ้น"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "“เกาะสีชังโมเดล” แผลงฤทธิ์! ตร.ใช้ CCTV AI ตรวจจับใบหน้า รวบหนุ่มใหญ่บัญชีม้า หนีหมายจับศาลร้อยเอ็ด กบดานเกาะดัง",
+   "source": "COP'S Magazine",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12SVBscjRIdlp1c3NjMmhXeWtDUXI4NE5tOGtPRFM2SDZReENiaTBvd0NSVkJDQmx0SWZESEpxbXdQTmRObHpiSHFGbUY1NkZTV3N1aGlR?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "“การจ้างงาน รายได้ AI” เป้าหมายเศรษฐกิจจีนปี 2027 ตั้งเป้าเพิ่มรายได้ให้ประชาชน",
+   "source": "TNN Thailand",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5OTBrSlUxSmp6NjJIcGcycUpwN1RPT3pYeXRKNW5xWlNYNmRRUVFSelQ5dFozQlp3UWd6eG5fYUN6VGFPZHVNeVFDRE85dzhqc1pr?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "แฮกเกอร์ใช้ AI เจาะ Microsoft IIS ลุกลามปล่อยแรนซัมแวร์เรียกค่าไถ่แล้ว | การเงินธนาคาร",
+   "source": "LINE TODAY",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POEFVYndka1VKNVdEb3UxS2tESWJKa1hSLXAwcmVSanNNd1JsTm9BMGdrM0lUZk9qamFzMmg5TmRDNDBiUi1Obk9SaGJjVXVJX3VfRDJn?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "เปิดกรณีศึกษา เดอะมอลล์ กรุ๊ป ใช้ AI Agent ช่วยค้นข้อมูล คาดคืนเวลาผู้บริหารได้ 10,000 ชั่วโมงต่อปี",
+   "source": "Brand Buffet",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzNqc254YmNQSmpHTUROZEtlNWVvWkR6SE1JcTRXanVlcWgxX003b0w2T2JKWk1DSnNaMUhhVzl2NmVXT090M2tNUlh0WDl0SUdKbDdEM1kwZnpwRFZnWklEMTRsaDlsTUJhS21ENTh2cm5fQzhtT2p0b2RWZXhVYmdHM3g4d0haZ290djRZQ2tCZ2FJWXc?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "เนื่องจากปัญญาประดิษฐ์ (AI) พัฒนาไปอย่างรวดเร็ว มหาวิทยาลัยจึงจำเป็นต้องก้าวล้ำนำหน้าทั้งในด้านการบริหารจัดการและการฝึกอบรม",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFp0TWgzNkdES2VhYTNBRnNxbEQ0LUpKaTZiS094c3hCZG5nNXo4ZkxGaDgwSEpMM1FiUV9acGtiR1paMEVaVFhDV0NHdjdJeGhNQnY2SWktTnZmdFNHLVYzdzZ3eFI1UkZRTnhBM2xRTTllT21JbnhIRy1QQnRndldjNTFlbVU1QjRyUzZzWDFSMzRMeGpN?oc=5"
+  }
+ ],
+ "briefed": [
+  {
+   "date": "2026-12-13",
+   "title": "‘สภาพัฒน์’ เตือนปัจจัยเสี่ยงเศรษฐกิจปี 70 จับตาหนี้กลุ่มเทค-ฟองสบู่ AI-ภูมิรัฐศาสตร์ . นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือ สภาพัฒน์ เปิดเผยถึงแนวโน้มเศรษฐกิจไทยในปี 2570 ว่า คาดการณ์ว่าเศรษฐกิจจะยังขยายตัวได้ต่อเนื่องตามกรอบที่ประเมินไว้ที่ 2.0% ถึง 3.0%…",
+   "source": "Facebook",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
+   "title_th": "สภาพัฒน์เตือนความเสี่ยงเศรษฐกิจไทยปี 2570 ทั้งหนี้กลุ่มเทคและฟองสบู่ AI"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
+   "source": "China Labour Bulletin",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+   "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Nvidia เปลี่ยนจากการขายชิป AI มาเป็นการให้เช่าชิป AI แทน",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
+   "title_th": "Nvidia เปลี่ยนจากขายชิป AI มาเป็นให้เช่าชิป AI"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "source": "Wired",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
+   "source": "Blognone",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
+   "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่เข้าใจโครงสร้างไฟล์ Canva ดีขึ้น"
+  }
+ ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 20,
+  "searches": 30,
   "ai_touched": [],
   "top": [
    {
@@ -185,6 +427,11 @@
    },
    {
     "date": "2026-12-13",
+    "term": "โคเวนทรี พบ แอสตันวิลลา",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-13",
     "term": "คําขวัญวันเด็ก 2570",
     "traffic": 500
    },
@@ -195,18 +442,13 @@
    },
    {
     "date": "2026-12-13",
-    "term": "เวสเทิร์น ซิดนีย์ พบ เวลลิงตัน ฟีนิกซ์",
-    "traffic": 200
+    "term": "อินเตอร์มิลาน",
+    "traffic": 500
    },
    {
     "date": "2026-12-13",
-    "term": "อุระวะ เรด พบ คาวาซากิ ฟรอนตาเล่",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-13",
-    "term": "คาชิว่า เรย์โซล",
-    "traffic": 200
+    "term": "อาเซนอล",
+    "traffic": 500
    }
   ]
  }
