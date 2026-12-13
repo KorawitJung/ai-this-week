@@ -1,0 +1,501 @@
+{
+ "id": "2026-12-13-5",
+ "story": {
+  "title_th": "ทรัมป์ลงนามบันทึกคำสั่งเสริมความมั่นคงไซเบอร์ด้วย AI",
+  "summary_th": "ประธานาธิบดีทรัมป์ลงนามบันทึกคำสั่งเพื่อเสริมความมั่นคงไซเบอร์โดยใช้ปัญญาประดิษฐ์ ตามรายงานของ SC Media",
+  "title_en": "Trump signs memorandum to bolster cybersecurity with AI",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+  "source": "SC Media",
+  "facts": [
+   {
+    "text": "เอกสารนี้คือบันทึกคำสั่งประธานาธิบดีด้านความมั่นคงแห่งชาติ NSPM-19 สั่งหน่วยงานพลเรือนของรัฐบาลกลาง",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
+    "text": "ลงนามวันศุกร์ที่ 11 ธันวาคม หลังเกิดการโจมตีไซเบอร์ต่อเนื่อง ซึ่งหลายครั้งใช้ AI ช่วย",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-signs-memo-boost-ai-214531407.html"
+   },
+   {
+    "text": "FBI เตือนเมื่อต้นเดือนว่าการโจมตีไซเบอร์ที่ใช้ AI เพิ่มขึ้น และ AI ขั้นสูงหาช่องโหว่ซอฟต์แวร์ได้มากจนทีมความปลอดภัยตามแก้ไม่ทัน",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-signs-memo-boost-ai-214531407.html"
+   },
+   {
+    "text": "หน่วยงานต้องทำบัญชีระบบที่ต่ออินเทอร์เน็ตภายใน 30 วัน และประเมินความเสี่ยงภายใน 90 วัน โดยใช้ AI ช่วยตามความเหมาะสม",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
+    "text": "ระบบที่ล้าสมัยต้องถูกถอดหรือเปลี่ยนภายใน 12 เดือน ขึ้นอยู่กับงบประมาณ",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
+    "text": "ภายใน 60 วันต้องรายงานแนวทางให้บริษัท AI และบริษัทไซเบอร์ของสหรัฐร่วมมือแบบสมัครใจเพื่อปกป้องโครงสร้างพื้นฐานสำคัญ",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-13T06:42:22+07:00",
+ "hook": "ทรัมป์ลงนาม *บันทึกคำสั่ง* AI ไซเบอร์",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "ทรัมป์ลงนาม *บันทึกคำสั่ง* NSPM-19"
+  },
+  {
+   "head": "สาเหตุ",
+   "text": "โจมตีไซเบอร์ต่อเนื่อง หลายครั้ง *ใช้ AI*"
+  },
+  {
+   "head": "ต่อไป",
+   "text": "เริ่มที่ *30 วัน* ทำบัญชีระบบ"
+  }
+ ],
+ "beats": [
+  "โจมตีไซเบอร์ต่อเนื่อง หลายครั้ง *ใช้ AI* ช่วย",
+  "FBI เตือนโจมตีด้วย AI *เพิ่มขึ้น*",
+  "AI หาช่องโหว่ได้มากจน *ตามแก้ไม่ทัน*",
+  "ศุกร์ที่ 11 ธ.ค. ทรัมป์ลงนาม *NSPM-19*",
+  "เป็น *บันทึกคำสั่ง* ถึงหน่วยงานพลเรือนรัฐ",
+  "ใน *30 วัน* ทำบัญชีระบบต่ออินเทอร์เน็ต",
+  "ใน *90 วัน* ประเมินความเสี่ยง ใช้ AI ช่วย",
+  "ระบบล้าสมัย ถอดใน *12 เดือน* ตามงบ",
+  "ใน *60 วัน* รายงานแนวทางร่วมมือกับบริษัท"
+ ],
+ "takeaway": "บันทึกคำสั่งนี้สั่ง *หน่วยงานรัฐ* รับมือไซเบอร์",
+ "question": {
+  "text": "ใช้ AI เสริมความมั่นคงไซเบอร์ *ดีไหม*?",
+  "a": "น่าสนใจ",
+  "b": "ต้องดูรายละเอียด"
+ },
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "author": "Daniel Torok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "commons_title": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "credit": "ภาพ: Daniel Torok / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    64.4,
+    70.8
+   ],
+   "about": "Servers and network cables, Reuters report on an AI-discovered flaw",
+   "seconds": 6.41,
+   "file": "img/video-8.mp4",
+   "review_frames": [
+    "img/video-8-review-1.jpg",
+    "img/video-8-review-2.jpg",
+    "img/video-8-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "ajay_suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg",
+   "commons_title": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+   "credit": "ภาพ: ajay_suresh / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=moy3waNDQa8",
+   "source_page": "https://www.youtube.com/watch?v=moy3waNDQa8",
+   "title": "Websites taken down worldwide as AI reveals critical cyber-security threat | BBC News",
+   "cut": [
+    38,
+    48
+   ],
+   "about": "Sites taken down after AI revealed a critical flaw, BBC News, Oct 2026",
+   "seconds": 10.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "G. Edward Johnson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2026-10-12_Helipad_on_the_South_Lawn_of_the_White_House_Washington_DC_11-39-11.jpg",
+   "commons_title": "File:2026-10-12 Helipad on the South Lawn of the White House Washington DC 11-39-11.jpg",
+   "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Geraldshields11",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_White_House_West_wing_001.jpg",
+   "commons_title": "File:Exterior of the White House West wing 001.jpg",
+   "credit": "ภาพ: Geraldshields11 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:CISA_Logo.png",
+   "author": "Department of Homeland Security - Cybersecurity and Infrastructure Security Agency",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CISA_Logo.png",
+   "commons_title": "File:CISA Logo.png",
+   "credit": "ภาพ: Department of Homeland Security - Cybers / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Abovfold",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenhower_Executive_Office_Building_2021.jpg",
+   "commons_title": "File:Eisenhower Executive Office Building 2021.jpg",
+   "credit": "ภาพ: Abovfold / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    85.0,
+    90.4
+   ],
+   "about": "Office workers at computers, Reuters report on an AI-discovered flaw",
+   "seconds": 5.41,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    136.9,
+    142.5
+   ],
+   "about": "People testing systems on laptops, Reuters report on an AI-discovered flaw",
+   "seconds": 5.61,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    97.5,
+    101.1
+   ],
+   "about": "Network hardware, Reuters report on an AI-discovered flaw",
+   "seconds": 3.6,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    128.7,
+    131.5
+   ],
+   "about": "Network cables, Reuters report on an AI-discovered flaw",
+   "seconds": 2.8,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:NSOC-2012.jpg",
+   "author": "Unknown photographer",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NSOC-2012.jpg",
+   "commons_title": "File:NSOC-2012.jpg",
+   "credit": "ภาพ: Unknown photographer / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:White_House_W._Wing_in_April_2019.jpg",
+   "author": "Dan Scavino",
+   "source_page": "https://commons.wikimedia.org/wiki/File:White_House_W._Wing_in_April_2019.jpg",
+   "commons_title": "File:White House W. Wing in April 2019.jpg",
+   "credit": "ภาพ: Dan Scavino / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "source_page": "https://www.youtube.com/watch?v=SGTz2kKFZXI",
+   "title": "How an AI-discovered flaw in PHP sparked a global security scramble",
+   "cut": [
+    148.3,
+    152.4
+   ],
+   "about": "Hands typing in the dark, Reuters report on an AI-discovered flaw",
+   "seconds": 4.1,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "User:ParkerHiggins (Electronic Frontier Foundation)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+   "commons_title": "File:EFF photograph of NSA's Utah Data Center.jpg",
+   "credit": "ภาพ: User:ParkerHiggins (Electronic Frontier  / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Frypie",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenhower_Executive_Office_Building_front_facade.jpg",
+   "commons_title": "File:Eisenhower Executive Office Building front facade.jpg",
+   "credit": "ภาพ: Frypie / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-14.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+   "author": "National Security Agency",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+   "commons_title": "File:National Security Agency headquarters, Fort Meade, Maryland.jpg",
+   "credit": "ภาพ: National Security Agency / Wikimedia Commons (Public domain)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-13T14:48:13+07:00",
+ "say": {
+  "hook": "เอาแล้ว! ทรัมป์ลงนามบันทึกคำสั่งเรื่อง AI กับไซเบอร์!",
+  "beat0": "ต้นเรื่องคือ มีการโจมตีไซเบอร์ต่อเนื่อง และหลายครั้งใช้ AI ช่วย ตามรายงานของ Bloomberg!",
+  "beat1": "FBI เตือนเมื่อต้นเดือนว่าการโจมตีไซเบอร์ที่ใช้ AI เพิ่มขึ้น",
+  "beat2": "AI ขั้นสูงหาช่องโหว่ซอฟต์แวร์ได้มาก จนทีมตามแก้ไม่ทัน!",
+  "beat3": "วันศุกร์ที่ 11 ธันวาคม ทรัมป์จึงลงนามเอกสารที่ชื่อว่า NSPM-19!",
+  "beat4": "เอกสารนี้เป็นบันทึกคำสั่งด้านความมั่นคงแห่งชาติ สั่งตรงถึงหน่วยงานพลเรือนของรัฐบาลกลางสหรัฐ",
+  "beat5": "ภายใน 30 วัน ทุกหน่วยงานต้องทำบัญชีระบบทั้งหมดที่ต่อกับอินเทอร์เน็ต",
+  "beat6": "ภายใน 90 วัน ต้องประเมินความเสี่ยงของระบบเหล่านั้น โดยใช้ AI ช่วยตามความเหมาะสม!",
+  "beat7": "ระบบที่ล้าสมัยต้องถูกถอดหรือเปลี่ยนภายใน 12 เดือน ขึ้นอยู่กับงบประมาณ",
+  "beat8": "ภายใน 60 วัน ต้องรายงานแนวทางให้บริษัท AI กับไซเบอร์ของสหรัฐร่วมมือแบบสมัครใจ",
+  "card0": "สรุปประเด็น! หนึ่ง ทรัมป์ลงนามบันทึกคำสั่ง NSPM-19",
+  "card1": "สอง หลังโจมตีไซเบอร์ต่อเนื่อง หลายครั้งใช้ AI",
+  "card2": "สาม หน่วยงานต้องทำบัญชีระบบใน 30 วัน",
+  "close": "แล้วคุณล่ะ ใช้ AI เสริมความมั่นคงไซเบอร์ ดีไหม? A น่าสนใจ หรือ B ต้องดูรายละเอียด comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI"
+    },
+    {
+     "icon": "alert",
+     "label": "โจมตีไซเบอร์"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "spread",
+   "from": "FBI",
+   "label": "เตือนภัย",
+   "to": "เพิ่มขึ้น"
+  },
+  "beat2": {
+   "type": "balance",
+   "light": "ทีมแก้ไข",
+   "heavy": "ช่องโหว่ที่เจอ"
+  },
+  "beat3": {
+   "type": "sign",
+   "label": "11 ธันวาคม"
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "บันทึกคำสั่ง"
+    },
+    {
+     "icon": "users",
+     "label": "หน่วยงานพลเรือน"
+    }
+   ]
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "30 วัน",
+     "label": "ทำบัญชีระบบ"
+    },
+    {
+     "date": "90 วัน",
+     "label": "ประเมินเสี่ยง"
+    },
+    {
+     "date": "12 เดือน",
+     "label": "เปลี่ยนระบบ"
+    }
+   ],
+   "at": 0
+  },
+  "beat6": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "30 วัน",
+     "label": "ทำบัญชีระบบ"
+    },
+    {
+     "date": "90 วัน",
+     "label": "ประเมินเสี่ยง"
+    },
+    {
+     "date": "12 เดือน",
+     "label": "เปลี่ยนระบบ"
+    }
+   ],
+   "at": 1
+  },
+  "beat7": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "30 วัน",
+     "label": "ทำบัญชีระบบ"
+    },
+    {
+     "date": "90 วัน",
+     "label": "ประเมินเสี่ยง"
+    },
+    {
+     "date": "12 เดือน",
+     "label": "เปลี่ยนระบบ"
+    }
+   ],
+   "at": 2
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "รัฐบาลสหรัฐ"
+    },
+    {
+     "icon": "users",
+     "label": "บริษัท AI และไซเบอร์"
+    }
+   ],
+   "hot": -1
+  }
+ }
+}

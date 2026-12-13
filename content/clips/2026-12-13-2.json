@@ -1,0 +1,482 @@
+{
+ "id": "2026-12-13-2",
+ "story": {
+  "title_th": "อดีตทีมความปลอดภัยของ OpenAI และ Anthropic ผลักดันกฎหมายชะลอ AI ระดับแนวหน้า",
+  "summary_th": "อดีตพนักงานด้านความปลอดภัยของทั้งสองบริษัทเรียกร้องให้ออกกฎหมายชะลอการพัฒนา AI ระดับแนวหน้า โดยให้เหตุผลว่าแรงกดดันด้านการแข่งขันในห้องปฏิบัติการบั่นทอนความพยายามด้านความปลอดภัย",
+  "title_en": "Ex-OpenAI and Anthropic safety staff turn to lawmakers to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch",
+  "facts": [
+   {
+    "text": "Gavin Weinberg ลาออกจาก Anthropic และ Jasmine Wang อดีตพนักงานความปลอดภัยของ OpenAI ไปร่วมงานกับ Encode องค์กรไม่แสวงกำไรที่ผลักดันการพัฒนา AI อย่างรับผิดชอบ",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   },
+   {
+    "text": "Encode ร่วมผลักดันกฎหมาย SB 53 ของแคลิฟอร์เนียปี 2025 ที่ให้บริษัท AI รายใหญ่เปิดเผยเรื่องความปลอดภัยมากขึ้น และตอนนี้ร่วมสนับสนุนร่างกฎหมาย SB 27",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   },
+   {
+    "text": "ร่าง SB 27 จะให้รัฐจำกัดพลังประมวลผลที่ใช้วิจัย AI แนวหน้าได้ และบังคับให้รอช่วงหนึ่งก่อนใช้โมเดลใหม่ไปพัฒนา AI ต่อ ระยะเวลายังไม่สรุป",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   },
+   {
+    "text": "สิ่งที่ทั้งคู่กังวลคือการแข่งกันให้ AI พัฒนาตัวเอง Weinberg บอกว่าตอนเข้า Anthropic เดือนกุมภาพันธ์ Claude นำงานวิจัยและพัฒนาราว 1% พอเดือนสิงหาคมเพิ่มเป็นราว 26%",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   },
+   {
+    "text": "OpenAI โต้แย้งคำวิจารณ์ที่ว่างานวิจัยความปลอดภัยเริ่มจากพนักงานไม่ใช่ผู้บริหาร โดยชี้ว่าผู้บริหารเคยสั่งหยุดฝึกโมเดลแนวหน้า 2 ครั้ง และเลื่อนปล่อย GPT-6.1 Astra เพราะไม่ผ่านมาตรฐานความปลอดภัยของบริษัท",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-13T06:42:22+07:00",
+ "hook": "อดีตทีมความปลอดภัย *OpenAI* ขอกฎหมาย",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "อดีตทีมความปลอดภัยหนุนร่างกฎหมาย *SB 27*"
+  },
+  {
+   "head": "เหตุผลของพวกเขา",
+   "text": "*แข่งขัน* กดดัน บั่นทอนความปลอดภัย"
+  },
+  {
+   "head": "ฝั่ง OpenAI",
+   "text": "*โต้แย้ง* ว่าผู้บริหารเคยสั่งหยุดฝึกโมเดล"
+  }
+ ],
+ "beats": [
+  "อดีตทีม *ความปลอดภัย* ไปทำงานกฎหมาย",
+  "กังวลการแข่งให้ AI *พัฒนาตัวเอง*",
+  "Claude นำงานวิจัยจากราว 1% เป็น *26%*",
+  "เหตุผล: *การแข่งขัน* บั่นทอนความปลอดภัย",
+  "Encode เคยหนุนกฎหมาย *SB 53* ปี 2025",
+  "ตอนนี้หนุน *SB 27* จำกัดพลังประมวลผล",
+  "ให้ *รอ* ก่อนใช้โมเดลใหม่ ระยะเวลายังไม่สรุป",
+  "แต่ OpenAI *โต้แย้ง* คำวิจารณ์",
+  "ชี้ว่าเคยสั่งหยุดฝึก *2 ครั้ง*"
+ ],
+ "takeaway": "คนในวงการ *ขอกฎหมาย* ชะลอ AI",
+ "question": {
+  "text": "ควรมีกฎหมาย *ชะลอ* AI ไหม?",
+  "a": "ควรมี",
+  "b": "ไม่ควรมี"
+ },
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+   "commons_title": "File:OpenAI logo with magnifying glass (52916339167).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    30.3,
+    34.5
+   ],
+   "about": "Anthropic's website, Reuters footage",
+   "seconds": 4.2,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    125.9,
+    130.6
+   ],
+   "about": "ChatGPT on a laptop, Reuters footage",
+   "seconds": 4.7,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "WOTW2026",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_Code_loGO.png",
+   "commons_title": "File:Claude Code loGO.png",
+   "credit": "ภาพ: WOTW2026 / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    104,
+    113
+   ],
+   "about": "Typing a question to Claude, Reuters footage",
+   "seconds": 9.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Lugab89",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT.png",
+   "commons_title": "File:ChatGPT.png",
+   "credit": "ภาพ: Lugab89 / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-10.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "author": "Software: Anthropic PBC\nScreenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "commons_title": "File:Claude AI website screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.webp",
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Antony-22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:California_Capitol_Assembly_Chamber_2025a.jpg",
+   "commons_title": "File:California Capitol Assembly Chamber 2025a.jpg",
+   "credit": "ภาพ: Antony-22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=77tLWgpVlLA",
+   "source_page": "https://www.youtube.com/watch?v=77tLWgpVlLA",
+   "title": "AI data center backlash reaches Silicon Valley's doorstep",
+   "cut": [
+    126.8,
+    135.5
+   ],
+   "about": "Data center racks, Reuters footage; not a named AI lab's site",
+   "seconds": 8.71,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Andre m",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+   "commons_title": "File:Sacramento,-California---State-Capitol.jpg",
+   "credit": "ภาพ: Andre m / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "source_page": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "title": "OpenAI scraps rollout of new ChatGPT model over safety concerns | BBC News",
+   "cut": [
+    30.6,
+    33.9
+   ],
+   "about": "OpenAI logo, BBC News report on OpenAI scrapping a model rollout over safety",
+   "seconds": 3.3,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HaeB",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+   "commons_title": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+   "credit": "ภาพ: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "source_page": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "title": "OpenAI scraps rollout of new ChatGPT model over safety concerns | BBC News",
+   "cut": [
+    12,
+    18.9
+   ],
+   "about": "BBC News report on OpenAI scrapping a model rollout over safety concerns",
+   "seconds": 6.9,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up.jpg",
+   "author": "Photograph:  Radomianin",
+   "source_page": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up.jpg",
+   "commons_title": "File:California State Capitol (top), NW view up.jpg",
+   "credit": "ภาพ: Photograph:  Radomianin / Wikimedia Commons (Public domain)",
+   "file": "img/commons-14.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Antony-22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:California_Capitol_Assembly_Chamber_2025b.jpg",
+   "commons_title": "File:California Capitol Assembly Chamber 2025b.jpg",
+   "credit": "ภาพ: Antony-22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-15.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "source_page": "https://www.youtube.com/watch?v=4McMxLrom2M",
+   "title": "OpenAI scraps rollout of new ChatGPT model over safety concerns | BBC News",
+   "cut": [
+    19.6,
+    24.5
+   ],
+   "about": "ChatGPT on screen, BBC News report on OpenAI's model rollout",
+   "seconds": 4.9,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-13T14:48:10+07:00",
+ "say": {
+  "hook": "เอาแล้ว! อดีตทีมความปลอดภัยของ OpenAI ขอกฎหมายชะลอ AI!",
+  "beat0": "อดีตพนักงาน Anthropic และ OpenAI สองคน ย้ายไปอยู่ Encode องค์กรไม่แสวงกำไรที่ผลักดัน AI อย่างรับผิดชอบ!",
+  "beat1": "สิ่งที่ทั้งคู่กังวล คือการแข่งกันให้ AI พัฒนาตัวเอง!",
+  "beat2": "Weinberg ที่ออกจาก Anthropic บอกว่า Claude นำงานวิจัยราว 1 เปอร์เซ็นต์ในเดือนกุมภาพันธ์ พอสิงหาคมเพิ่มเป็นราว 26 เปอร์เซ็นต์!",
+  "beat3": "พวกเขาให้เหตุผลว่า แรงกดดันจากการแข่งขัน บั่นทอนความพยายามด้านความปลอดภัย",
+  "beat4": "Encode เคยร่วมผลักดันกฎหมาย SB 53 ของแคลิฟอร์เนีย ให้บริษัท AI รายใหญ่เปิดเผยเรื่องความปลอดภัยมากขึ้น",
+  "beat5": "ตอนนี้ร่วมสนับสนุนร่างกฎหมาย SB 27 ที่จะให้รัฐจำกัดพลังประมวลผล ที่ใช้วิจัย AI แนวหน้าได้!",
+  "beat6": "ร่างนี้ให้รอช่วงหนึ่งก่อนใช้โมเดลใหม่พัฒนา AI ต่อ แต่ระยะเวลายังไม่สรุป",
+  "beat7": "แต่ OpenAI โต้แย้งคำวิจารณ์ ที่ว่างานวิจัยความปลอดภัยเริ่มจากพนักงาน ไม่ใช่ผู้บริหาร",
+  "beat8": "โดยชี้ว่าผู้บริหารเคยสั่งหยุดฝึกโมเดลแนวหน้า 2 ครั้ง และเลื่อนปล่อย GPT-6.1 Astra เพราะไม่ผ่านมาตรฐานความปลอดภัย",
+  "card0": "สรุปประเด็น! หนึ่ง อดีตทีมความปลอดภัยหนุนร่างกฎหมาย SB 27",
+  "card1": "สอง พวกเขาบอกว่าการแข่งขันบั่นทอนความปลอดภัย",
+  "card2": "สาม OpenAI โต้แย้ง ว่าผู้บริหารเคยสั่งหยุดฝึกโมเดลมาแล้ว",
+  "close": "แล้วคุณล่ะ ควรมีกฎหมายชะลอ AI ไหม? A ควรมี หรือ B ไม่ควรมี comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "อดีตพนักงาน"
+    },
+    {
+     "icon": "gavel",
+     "label": "Encode"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "loop",
+   "a": "AI",
+   "b": "AI รุ่นใหม่",
+   "icon_b": "chip"
+  },
+  "beat2": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "ก.พ.",
+     "label": "ราว 1%"
+    },
+    {
+     "date": "ส.ค.",
+     "label": "ราว 26%"
+    }
+   ],
+   "at": 1
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "ความปลอดภัย",
+   "heavy": "การแข่งขัน"
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "SB 53"
+    },
+    {
+     "icon": "doc",
+     "label": "เปิดเผยความปลอดภัย"
+    }
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "ร่าง SB 27"
+    },
+    {
+     "icon": "server",
+     "label": "จำกัดพลังประมวลผล"
+    }
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "โมเดลใหม่"
+    },
+    {
+     "icon": "alert",
+     "label": "รอก่อน"
+    },
+    {
+     "icon": "chip",
+     "label": "พัฒนา AI ต่อ"
+    }
+   ]
+  },
+  "beat7": {
+   "type": "stamp",
+   "text": "OpenAI โต้แย้ง",
+   "note": "คำวิจารณ์เรื่องงานความปลอดภัย"
+  },
+  "beat8": {
+   "type": "checklist",
+   "items": [
+    "หยุดฝึกโมเดลแนวหน้า 2 ครั้ง",
+    "เลื่อนปล่อย GPT-6.1 Astra"
+   ]
+  }
+ }
+}

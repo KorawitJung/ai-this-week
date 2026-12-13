@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import copy
+import json
+import subprocess
 
 import pytest
 import sys
@@ -11,6 +13,7 @@ from pathlib import Path
 CODE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(CODE / "pipeline"))
 
+import make_clip  # noqa: E402
 from make_clip import KINDS, problems, split_beats  # noqa: E402
 
 NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png", "credit": "ภาพ: Example",
@@ -372,8 +375,69 @@ def test_an_elevenlabs_voice_is_picked_from_the_spec_and_gets_an_emotion_tag(tmp
     assert len(lines) == len(sent) and all(f.is_file() for _, f, _ in lines)
 
 
-def test_the_clip_shows_no_headline_tag_brand_or_length_promise():
+def test_a_gentle_clip_is_never_read_excitedly(tmp_path, monkeypatch):
+    import make_clip
+    feels = []
+    def tts(text, dest, feel="bright"):
+        feels.append(feel)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=d=0.5", str(dest)], check=True)
+    make_clip.speak({**copy.deepcopy(GOOD), "tone": "gentle", "voice": "x"}, tmp_path, tts)
+    assert set(feels) == {"gentle"}
+
+
+def test_a_story_off_the_brief_cites_all_its_pages_and_keeps_its_own_hashtags():
+    from make_clip import HASHTAGS, caption, first_comment
+    spec = copy.deepcopy(GOOD)
+    spec["story"]["pages"] = ["https://example.com/zoo"]
+    spec["hashtags"] = "#punch"
+    assert "- https://example.com/zoo" in first_comment(spec)
+    assert "#punch" in caption(spec) and HASHTAGS not in caption(spec)
+
+
+def test_the_clip_shows_the_logo_but_no_headline_tag_or_length_promise():
     from make_clip import ROOT
     page = (ROOT / "pipeline" / "clip.html").read_text(encoding="utf-8")
     for word in ("ข่าว AI", "AI สัปดาห์นี้", "สรุปจบใน"):
         assert word not in page, f"the owner removed {word} from the clip screen"
+    assert page.count("brand/lockup-paper.svg") == 2 and (ROOT / "pipeline" / "brand" / "lockup-paper.svg").is_file()
+
+
+def test_a_motion_graphic_cannot_invent_a_number_a_beat_or_a_kind():
+    spec = {"beats": ["a"], "graphics": {"beat0": {"type": "dots", "count": 61, "one": "x", "all": "y"},
+                                         "beat7": {"type": "stamp", "text": "x"}}}
+    found = " ".join(make_clip.graphic_problems(spec, "clip", "a troop of 60"))
+    assert "61 is not a figure" in found and "no such beat" in found
+    spec["graphics"] = {"beat0": {"type": "dots", "count": 60, "one": "x", "all": "y"}}
+    assert make_clip.graphic_problems(spec, "clip", "a troop of 60") == []
+    spec["graphics"] = {"beat0": {"type": "hologram"}}
+    assert "type must be one of" in make_clip.graphic_problems(spec, "clip", "")[0]
+
+
+def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
+    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)
+
+
+def test_a_social_post_needs_the_owners_exception(tmp_path):
+    (tmp_path / "c.json").write_text(json.dumps({"id": "c", "images": []}), encoding="utf-8")
+    with pytest.raises(SystemExit, match="media_exception"):
+        make_clip.add_x("c", "https://x.com/a/status/1", 1, None, None, "a picture", tmp_path, tmp_path, lookup=None)
+
+
+def test_a_background_fact_backs_a_figure_and_its_page_reaches_the_first_comment(tmp_path):
+    from make_clip import first_comment
+    spec, root = copy.deepcopy(GOOD), setup(tmp_path)
+    spec["beats"][1] = "รอ #14 วัน# ก่อนใช้"
+    assert "not a figure from the story" in " ".join(problems(spec, "clip", root))
+    spec["story"]["facts"] = [{"text": "ทดลองกฎรอ 14 วัน", "url": "https://example.com/report"}]
+    assert problems(spec, "clip", root) == []
+    assert "- https://example.com/report" in first_comment(spec)
+    spec["story"]["facts"][0]["url"] = ""
+    assert "fact 1: needs text and the https page" in " ".join(problems(spec, "clip", root))
+
+
+def test_a_clip_shorter_than_45_seconds_is_refused():
+    short = {"hook": 3, "cards": 9, "story": 25, "close": 7.9}
+    with pytest.raises(SystemExit, match="the least is 45 s"):
+        make_clip.require_length("clip", short)
+    make_clip.require_length("clip", {**short, "close": 8})

@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-13-4",
+ "story": {
+  "title_th": "ตัวเลขการใช้น้ำและไฟฟ้าที่ OpenAI เปิดเผยถูกวิจารณ์ว่ายังไม่สะท้อนผลกระทบจริงของดาต้าเซ็นเตอร์",
+  "summary_th": "OpenAI เผยแพร่รายงานเทคนิคและบล็อกเรื่องผลกระทบต่อสิ่งแวดล้อม แต่ The Verge ชี้ว่าใช้หน่วยเปรียบเทียบอย่างเมล็ดงาและเวลาดูทีวี แทนผลกระทบที่ชุมชนรับจริง",
+  "title_en": "OpenAI's new water and power figures criticized as missing the bigger picture",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "source": "The Verge",
+  "facts": [
+   {
+    "text": "OpenAI ระบุว่าคำถามหนึ่งครั้งใน ChatGPT ใช้ไฟค่ากลาง 0.33 วัตต์ชั่วโมง เท่ากับดูทีวีราว 15 วินาที และใช้น้ำ 0.002 มิลลิลิตร หยดขนาดเท่าเมล็ดงา",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   {
+    "text": "ตัวเลขนี้ไม่รวมไฟที่ใช้ฝึกโมเดล การผลิตชิป และการสร้างดาต้าเซ็นเตอร์ OpenAI เขียนเองว่าวัดที่คำถาม ไม่ได้วัดที่ชุมชน",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   {
+    "text": "OpenAI แยกคำนวณการฝึกโมเดลเรือธงรุ่นหนึ่งไว้ เมื่อหารต่อคำถามได้ 2.43 วัตต์ชั่วโมง แต่ไม่ได้รวมในตัวเลขหลัก",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   {
+    "text": "ดาต้าเซ็นเตอร์ขนาดยักษ์หนึ่งแห่งอาจใช้ไฟเท่ากับหลายเมือง และน้ำที่ใช้พุ่งขึ้นได้เมื่ออากาศร้อน ซึ่งกดดันระบบน้ำของชุมชนเล็ก",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   {
+    "text": "OpenAI บอกว่ายังไม่มีข้อมูลระดับชุมชนเพราะเช่ากำลังประมวลผล ไม่ได้สร้างดาต้าเซ็นเตอร์เอง และสัญญาจะเปิดเผยข้อมูลของศูนย์ที่เป็นเจ้าของและดูแลเองในอนาคต",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   {
+    "text": "สัปดาห์ก่อนหน้านั้นกลุ่มระหว่างประเทศยื่นเรื่องร้องเรียนด้านสิทธิมนุษยชนต่อสหประชาชาติเรื่องผลกระทบต่อสภาพภูมิอากาศของ OpenAI",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-13T06:42:22+07:00",
+ "hook": "ตัวเลขน้ำไฟ *OpenAI* ถูกวิจารณ์",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "OpenAI เปิดตัวเลขน้ำไฟต่อ *1 คำถาม*"
+  },
+  {
+   "head": "ถูกวิจารณ์ว่า",
+   "text": "ใช้หน่วย *เมล็ดงา* ไม่ใช่ผลกระทบชุมชน"
+  },
+  {
+   "head": "ต่อไป",
+   "text": "สัญญาเปิดข้อมูล *ศูนย์ของตัวเอง* ในอนาคต"
+  }
+ ],
+ "beats": [
+  "ถามหนึ่งครั้ง ใช้ไฟ *0.33 วัตต์ชั่วโมง*",
+  "เท่าดูทีวี *15 วินาที* ใช้น้ำ 0.002 มล.",
+  "แต่ *The Verge* ชี้ว่าเป็นแค่หน่วยเปรียบเทียบ",
+  "ไม่รวม *ฝึกโมเดล* ชิป และสร้างดาต้าเซ็นเตอร์",
+  "OpenAI เขียนเอง: วัดที่ *คำถาม* ไม่ใช่ชุมชน",
+  "แยกคิดไฟฝึกโมเดล *2.43 วัตต์ชั่วโมง*",
+  "ดาต้าเซ็นเตอร์ยักษ์ อาจใช้ไฟ *หลายเมือง*",
+  "ยังไม่มีข้อมูลชุมชน เพราะ *เช่า* กำลังประมวลผล",
+  "สัปดาห์ก่อนหน้า มี *ร้องเรียน* ต่อสหประชาชาติ"
+ ],
+ "takeaway": "ตัวเลขน้ำไฟ ถูกวิจารณ์ว่า *ยังไม่พอ*",
+ "question": {
+  "text": "OpenAI ควรเปิดเผย *แบบไหน*?",
+  "a": "ผลกระทบต่อชุมชน",
+  "b": "แบบที่ทำอยู่พอแล้ว"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_and_OpenAI_text_(52917312010).jpg",
+   "commons_title": "File:Hand holding smartphone with ChatGPT and OpenAI text (52917312010).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_on_keyboard_(52917311050).jpg",
+   "commons_title": "File:Smartphone with ChatGPT on keyboard (52917311050).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Shixart1985",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_uses_remote_control_to_watch_TV_at_home.jpg",
+   "commons_title": "File:Person uses remote control to watch TV at home.jpg",
+   "credit": "ภาพ: Shixart1985 / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "author": "Sanjay ach",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sa_white_sesame_seeds.jpg",
+   "commons_title": "File:Sa white sesame seeds.jpg",
+   "credit": "ภาพ: Sanjay ach / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "source_page": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "title": "Ohio residents sound the alarm over AI data center 'threat'",
+   "cut": [
+    0.2,
+    6.4
+   ],
+   "about": "Homes and an AI data center site in Ohio, Reuters; not an OpenAI site",
+   "seconds": 6.21,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "source_page": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "title": "Ohio residents sound the alarm over AI data center 'threat'",
+   "cut": [
+    14.9,
+    19.4
+   ],
+   "about": "Data center under construction in Ohio, Reuters; not an OpenAI site",
+   "seconds": 4.5,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+   "commons_title": "File:1515 Third Street.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "source_page": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "title": "Ohio residents sound the alarm over AI data center 'threat'",
+   "cut": [
+    139.9,
+    148.5
+   ],
+   "about": "Server racks, Reuters footage; not an OpenAI site",
+   "seconds": 8.61,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=3Yh9OddmgS0",
+   "source_page": "https://www.youtube.com/watch?v=3Yh9OddmgS0",
+   "title": "How data centers work and why AI is driving their growth",
+   "cut": [
+    16.0,
+    25.5
+   ],
+   "about": "Associated Press explainer animation: data centers need a lot of electricity and water for cooling; a generic building, not an OpenAI site",
+   "seconds": 9.5,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=InJsWEoppo8",
+   "source_page": "https://www.youtube.com/watch?v=InJsWEoppo8",
+   "title": "Data centers seek sustainable solutions to rising water consumption",
+   "cut": [
+    72.9,
+    76.3
+   ],
+   "about": "Data center cooling units, CNBC report on data centers and water",
+   "seconds": 3.4,
+   "file": "img/video-8.mp4",
+   "review_frames": [
+    "img/video-8-review-1.jpg",
+    "img/video-8-review-2.jpg",
+    "img/video-8-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Matthew T Rader",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Transmission_towers_and_lines_at_sunset_in_East_Texas.jpg",
+   "commons_title": "File:Transmission towers and lines at sunset in East Texas.jpg",
+   "credit": "ภาพ: Matthew T Rader / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HaeB",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+   "commons_title": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+   "credit": "ภาพ: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=dnzxcYl4xYI",
+   "source_page": "https://www.youtube.com/watch?v=dnzxcYl4xYI",
+   "title": "The Texas Town at the forefront of OpenAI's Stargate Project",
+   "cut": [
+    52.2,
+    60.4
+   ],
+   "about": "Large industrial pipes in OpenAI's own video about Abilene, Texas and its Stargate data center project; the video does not label the exact site",
+   "seconds": 8.22,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "MediaSociety",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg",
+   "commons_title": "File:Palais des Nations, United Nations, Geneva.jpg",
+   "credit": "ภาพ: MediaSociety / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Jakub Hałun",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg",
+   "commons_title": "File:Headquarters of the United Nations, New York City, 20231001 1103 1006.jpg",
+   "credit": "ภาพ: Jakub Hałun / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rsparks3",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg",
+   "commons_title": "File:Data center cooling tower.jpg",
+   "credit": "ภาพ: Rsparks3 / Wikimedia Commons (CC0)",
+   "file": "img/commons-5.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "source_page": "https://www.youtube.com/watch?v=uuVOox_r_SI",
+   "title": "Ohio residents sound the alarm over AI data center 'threat'",
+   "cut": [
+    88.6,
+    98.5
+   ],
+   "about": "Aerial view of an AI data center site beside farmland in Ohio, Reuters; not an OpenAI site",
+   "seconds": 9.91,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rsparks3",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+   "commons_title": "File:Data center roof.jpg",
+   "credit": "ภาพ: Rsparks3 / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "PtiBzh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pont-l%27Abb%C3%A9_high-voltage_substation_09_-_Eastern_transformer.jpg",
+   "commons_title": "File:Pont-l'Abbé high-voltage substation 09 - Eastern transformer.jpg",
+   "credit": "ภาพ: PtiBzh / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-13T14:48:12+07:00",
+ "say": {
+  "hook": "เอาแล้ว! ตัวเลขน้ำและไฟของ OpenAI ถูกวิจารณ์!",
+  "beat0": "OpenAI ระบุว่าถาม ChatGPT หนึ่งครั้ง ใช้ไฟค่ากลาง 0.33 วัตต์ชั่วโมง!",
+  "beat1": "เท่ากับดูทีวีราว 15 วินาที ส่วนน้ำใช้ 0.002 มิลลิลิตร หยดเล็กเท่าเมล็ดงา!",
+  "beat2": "แต่ The Verge ชี้ว่า นี่เป็นแค่หน่วยเปรียบเทียบ ไม่ใช่ผลกระทบที่ชุมชนรับจริง!",
+  "beat3": "ตัวเลขหลักนี้ไม่รวมไฟที่ใช้ฝึกโมเดล การผลิตชิป และการสร้างดาต้าเซ็นเตอร์",
+  "beat4": "OpenAI ก็เขียนไว้เองว่า วัดที่คำถาม ไม่ได้วัดที่ชุมชน",
+  "beat5": "พอแยกคำนวณไฟที่ใช้ฝึกโมเดลเรือธงรุ่นหนึ่ง หารต่อคำถามได้ 2.43 วัตต์ชั่วโมง แต่ไม่ได้รวมในตัวเลขหลัก",
+  "beat6": "ดาต้าเซ็นเตอร์ยักษ์แห่งเดียว อาจใช้ไฟเท่าหลายเมือง และพออากาศร้อน น้ำที่ใช้ก็พุ่งขึ้นได้!",
+  "beat7": "OpenAI บอกว่ายังไม่มีข้อมูลระดับชุมชน เพราะเช่ากำลังประมวลผล แต่สัญญาจะเปิดข้อมูลของศูนย์ที่เป็นเจ้าของเองในอนาคต",
+  "beat8": "ก่อนหน้านั้นหนึ่งสัปดาห์ กลุ่มระหว่างประเทศก็เพิ่งร้องเรียน OpenAI ต่อสหประชาชาติ เรื่องผลกระทบต่อสภาพภูมิอากาศ",
+  "card0": "สรุปประเด็น! หนึ่ง OpenAI เปิดตัวเลขน้ำไฟต่อคำถาม",
+  "card1": "สอง The Verge ชี้ว่าไม่ใช่ผลกระทบจริง",
+  "card2": "สาม OpenAI สัญญาจะเปิดข้อมูลศูนย์ของตัวเองในอนาคต",
+  "close": "แล้วคุณล่ะ OpenAI ควรเปิดเผยแบบไหน? A ผลกระทบต่อชุมชน หรือ B แบบที่ทำอยู่พอแล้ว comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "คำถามหนึ่งครั้ง"
+    },
+    {
+     "icon": "bolt",
+     "label": "0.33 วัตต์ชั่วโมง"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "ทีวี 15 วินาที"
+    },
+    {
+     "icon": "seed",
+     "label": "น้ำ 0.002 มล."
+    }
+   ],
+   "hot": -1
+  },
+  "beat2": {
+   "type": "balance",
+   "light": "หน่วยเปรียบเทียบ",
+   "heavy": "ผลกระทบจริง"
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "ไม่รวมการฝึกโมเดล",
+    "ไม่รวมการผลิตชิป",
+    "ไม่รวมสร้างดาต้าเซ็นเตอร์"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "วัดที่คำถาม"
+    },
+    {
+     "icon": "home",
+     "label": "ไม่ได้วัดที่ชุมชน"
+    }
+   ],
+   "hot": 0
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "ไฟฝึกโมเดล"
+    },
+    {
+     "icon": "bolt",
+     "label": "2.43 วัตต์ชั่วโมง"
+    }
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "ศูนย์ยักษ์แห่งเดียว"
+    },
+    {
+     "icon": "home",
+     "label": "ไฟเท่าหลายเมือง"
+    }
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "ตอนนี้ เช่าใช้"
+    },
+    {
+     "icon": "doc",
+     "label": "ศูนย์ตัวเอง เปิดเผย"
+    }
+   ]
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "กลุ่มระหว่างประเทศ"
+    },
+    {
+     "icon": "gavel",
+     "label": "สหประชาชาติ"
+    }
+   ]
+  }
+ }
+}
