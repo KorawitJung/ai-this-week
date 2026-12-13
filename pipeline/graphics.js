@@ -109,5 +109,20 @@ const GRAPHICS = {
     const k = ease(t, 0.35, 0.3), s = 2.2 - 1.2 * k, w = Math.max(260, g.text.length * 27 + 60);
     return `<g opacity="${k}" transform="translate(320 108) rotate(-4) scale(${s})"><rect x="${-w / 2}" y="-52" width="${w}" height="104" rx="6" fill="${CORAL}"/>` + txt(0, 17, g.text, 48, INK) + `</g>` + txt(320, 222, g.note || "", 27, INK, "middle", ease(t, 0.9, 0.5));
   },
+  // a bare chat box: a file drops in, the request types itself, a large cursor presses send. No product's logo or
+  // look, and it always says it is a mock-up, so nobody takes it for a screenshot.
+  chat(g, t, dur) {
+    const letters = [...new Intl.Segmenter("th").segment(g.ask)].map(s => s.segment), from = g.file ? 0.8 : 0.3;
+    const len = Math.min(1.8, Math.max(0.6, dur - from - 1.4)), typed = Math.floor(letters.length * Math.min(1, Math.max(0, (t - from) / len)));
+    const sent = from + len + 0.6, go = ease(t, sent - 0.6, 0.55), press = t > sent ? 1 - 0.15 * (1 - ease(t, sent, 0.35)) : 1, f = ease(t, 0.1, 0.5);
+    const caret = typed < letters.length || t % 1 < 0.5 ? "|" : "";
+    const file = g.file ? `<g opacity="${f}" transform="translate(0 ${-30 * (1 - f)})"><rect x="46" y="34" width="${70 + 15 * g.file.length}" height="50" rx="6" fill="${HAIR}"/>` +
+      icon("doc", 72, 59, 32, INK) + txt(98, 68, g.file, 24, INK, "start") + `</g>` : "";
+    return `<rect x="22" y="16" width="596" height="186" rx="14" fill="#fff" stroke="${DIM}" stroke-width="3"/>` + file +
+      txt(46, g.file ? 126 : 84, letters.slice(0, typed).join("") + caret, 32, INK, "start") +
+      `<g transform="translate(578 162) scale(${press})"><rect x="-27" y="-27" width="54" height="54" rx="8" fill="${t > sent ? CORAL : LIME}"/><path d="M0 14V-13M-12 -2 0 -14 12 -2" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>` +
+      `<path transform="translate(${400 + 180 * go} ${206 - 40 * go}) scale(1.7)" opacity="${go}" d="M0 0V30L8 23 13 35 19 32 14 21H24Z" fill="${INK}" stroke="#fff" stroke-width="2"/>` +
+      txt(22, 236, "ภาพจำลอง ไม่ใช่หน้าจอจริง", 22, DIM, "start");
+  },
 };
 const drawGraphic = (g, t, dur) => `<svg viewBox="0 0 640 252">${GRAPHICS[g.type](g, t, dur)}</svg>`;

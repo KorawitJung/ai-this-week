@@ -73,7 +73,8 @@ VIDEO_EXT = (".mp4", ".webm", ".mov")
 GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline": (("points", "at"), 14),
             "dots": (("count", "one", "all"), 24), "spread": (("from", "label", "to"), 20), "pulse": (("label",), 30),
             "gauge": (("from", "to"), 16), "goal": (("label", "goal"), 20), "balance": (("light", "heavy"), 16),
-            "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30)}
+            "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30),
+            "chat": (("ask",), 30)}
 CUED = {"flow": "nodes", "checklist": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
 NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
