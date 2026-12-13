@@ -1,12 +1,12 @@
 {
  "week_start": "2026-12-06",
  "week_end": "2026-12-12",
- "complete": false,
- "computed": "2026-12-11",
- "days_with_headlines": 6,
- "total": 748,
+ "complete": true,
+ "computed": "2026-12-13",
+ "days_with_headlines": 7,
+ "total": 849,
  "total_last": 859,
- "sources": 352,
+ "sources": 388,
  "by_day": [
   {
    "date": "2026-12-06",
@@ -80,79 +80,79 @@
   },
   {
    "date": "2026-12-11",
-   "total": 49,
+   "total": 67,
    "counts": {
-    "Business": 3,
-    "Models & Research": 5,
-    "Policy & Society": 8,
-    "Products": 10,
+    "Business": 4,
+    "Models & Research": 6,
+    "Policy & Society": 12,
+    "Products": 11,
     "Health & Science": 2,
     "Chips & Hardware": 4,
-    "Thailand": 4,
-    "General": 13
+    "Thailand": 9,
+    "General": 19
    }
   },
   {
    "date": "2026-12-12",
-   "total": 0,
+   "total": 83,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 7,
+    "Models & Research": 7,
+    "Policy & Society": 9,
+    "Products": 5,
+    "Health & Science": 3,
+    "Chips & Hardware": 1,
+    "Thailand": 29,
+    "General": 22
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 59,
+   "this": 67,
    "last": 88
   },
   {
    "name": "Models & Research",
-   "this": 57,
+   "this": 65,
    "last": 61
   },
   {
    "name": "Policy & Society",
-   "this": 98,
+   "this": 111,
    "last": 126
   },
   {
    "name": "Products",
-   "this": 59,
+   "this": 65,
    "last": 57
   },
   {
    "name": "Health & Science",
-   "this": 11,
+   "this": 14,
    "last": 20
   },
   {
    "name": "Chips & Hardware",
-   "this": 30,
+   "this": 31,
    "last": 29
   },
   {
    "name": "Thailand",
-   "this": 254,
+   "this": 288,
    "last": 301
   },
   {
    "name": "General",
-   "this": 180,
+   "this": 208,
    "last": 177
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 33,
+   "this": 34,
    "last": 34,
    "top": {
     "date": "2026-12-09",
@@ -166,7 +166,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 29,
+   "this": 33,
    "last": 37,
    "top": {
     "date": "2026-12-11",
@@ -180,7 +180,7 @@
   },
   {
    "name": "OpenAI",
-   "this": 27,
+   "this": 29,
    "last": 32,
    "top": {
     "date": "2026-12-06",
@@ -193,7 +193,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 21,
+   "this": 26,
    "last": 26,
    "top": {
     "date": "2026-12-06",
@@ -206,47 +206,48 @@
   },
   {
    "name": "Amazon",
-   "this": 20,
+   "this": 21,
    "last": 15,
    "top": {
     "date": "2026-12-11",
-    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services",
     "source": "Amazon Web Services (AWS)",
     "category": "Products",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdMS1MtRV96T0FFcnRxcWx0MFg3VGl0TTRDS0VySC1GU1Fnb3djd3BTelNMd0l2djRNcXgwVkFGcHhLUVJGM252OUxlclp6aDlSNXdMSFlKVUJlanlBSnAzcEYtYmZfTUN1a3hnZHFGWE04OXU5S25iX2pRR05IM3BuR3M5dm15WEs4MU80RFcwVjdSUy1PSDZnYlJyU2d4N2t5RWp2TUNRblhoeW5QUzhZNGlpUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5"
    }
   },
   {
    "name": "Microsoft",
-   "this": 14,
+   "this": 17,
    "last": 10,
    "top": {
-    "date": "2026-12-09",
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "source": "TechCrunch",
-    "category": "Policy & Society",
+    "date": "2026-12-12",
+    "title": "Microsoft เตือน AI ใช้ภาษา Neuralese แต่ไม่ได้น่ากลัวอย่างที่คิด - แอพดิสคัส",
+    "source": "AppDisqus",
+    "category": "Thailand",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "title_th": "ไมโครซอฟท์เรียกร้องให้ออกกฎควบคุม AI ภายในปี 2027"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZHBGaF9CVzRxNnc1UkxSNzlpV2pCU2E0MEpxa3NyRzJzeFZJRHAxMEJlM1lLRi1SN0huQ0xqRU1ZNE9HNXJKNDV5XzFPWFlsc09vbnRrVVlNTzRoNk9sZkpHU0NMT0lhVHhlUlBUeEbSAXBBVV95cUxQbWRwRmhfQlc0cTZ3NVJMUjc5aVdqQlNhNDBKcWtzckcyc3hWSURwMTBCZTNZS0YtUjdIbkNMakVNWTRPRzVySjQ1eV8xT1hZbHNPb250a1VZTU80aDZPbGZKR1NDTE9JYVR4ZVJQVHhG?oc=5",
+    "title_th": "Microsoft เตือน AI Agent เริ่มสื่อสารกันด้วย “Neuralese” แต่ไม่น่ากลัวอย่างที่คิด"
    }
   },
   {
    "name": "Meta",
-   "this": 6,
+   "this": 8,
    "last": 5,
    "top": {
-    "date": "2026-12-10",
-    "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers)",
-    "source": "Nasdaq",
-    "category": "Business",
+    "date": "2026-12-12",
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "source": "Wired",
+    "category": "Products",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5"
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "title_th": "WhatsApp เปิดตัวเครื่องมือเตือนมิจฉาชีพที่ใช้ AI ประมวลผลบนเครื่อง"
    }
   },
   {
    "name": "xAI / Grok",
-   "this": 5,
+   "this": 6,
    "last": 2,
    "top": {
     "date": "2026-12-08",
@@ -289,12 +290,12 @@
  "rising_words": [
   {
    "word": "passport",
-   "this": 44,
+   "this": 45,
    "last": 1
   },
   {
    "word": "th-ai",
-   "this": 43,
+   "this": 44,
    "last": 1
   },
   {
@@ -303,14 +304,19 @@
    "last": 7
   },
   {
+   "word": "lawmakers",
+   "this": 12,
+   "last": 3
+  },
+  {
    "word": "canva",
    "this": 8,
    "last": 0
   },
   {
-   "word": "lawmakers",
-   "this": 11,
-   "last": 3
+   "word": "youtube",
+   "this": 10,
+   "last": 2
   },
   {
    "word": "cora",
@@ -318,24 +324,19 @@
    "last": 0
   },
   {
+   "word": "next",
+   "this": 10,
+   "last": 3
+  },
+  {
    "word": "used",
    "this": 9,
    "last": 2
   },
   {
-   "word": "youtube",
-   "this": 9,
-   "last": 2
-  },
-  {
-   "word": "assistant",
-   "this": 6,
-   "last": 0
-  },
-  {
-   "word": "development",
-   "this": 9,
-   "last": 3
+   "word": "approach",
+   "this": 7,
+   "last": 1
   }
  ],
  "top_stories": [
@@ -441,6 +442,51 @@
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-12",
+   "title": "‘หุ้น Dell ดิ่ง 7%’ ลูกค้า AI สะดุดปัญหาเงินทุน ผู้ขายเซิร์ฟเวอร์เสี่ยงรับเคราะห์",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyaHdtV0NCc3VSMmpUMGN3RGhZRXVfQV9HNGE2UFE2MnE1ZUFsVk4wTi1XUXI5bmRyUGxEdUlqc0d2NnVfcXhSekp2RGxVcE90YlpsY1BZLUxaeFR2M2g0REt1MUg?oc=5",
+   "title_th": "หุ้น Dell ร่วง 7% หลังลูกค้า AI สะดุดปัญหาเงินทุนและพักโครงการดาต้าเซ็นเตอร์"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "คลื่นกู้เงินลงทุน AI ทะลัก สะเทือนตลาดตราสารหนี้ ดันต้นทุนการเงินพุ่ง",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1QjViSDRyV2syMDRmaWYxdTFUQmdyd1VBMWlkNmVCc3N6anBWNmVPQjFPaW5KRXo0WHZCLWMwYmU0dG9kOEY0bVpXT3FNZ29WRmx3OEJLd0tXR3dMLUNsdk00RWM?oc=5",
+   "title_th": "กระแสกู้เงินลงทุน AI ทะลักตลาดตราสารหนี้ ดันต้นทุนการเงินสูงขึ้น"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "source": "Wired",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+   "title_th": "WhatsApp เปิดตัวเครื่องมือเตือนมิจฉาชีพที่ใช้ AI ประมวลผลบนเครื่อง"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Microsoft เตือน AI ใช้ภาษา Neuralese แต่ไม่ได้น่ากลัวอย่างที่คิด - แอพดิสคัส",
+   "source": "AppDisqus",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZHBGaF9CVzRxNnc1UkxSNzlpV2pCU2E0MEpxa3NyRzJzeFZJRHAxMEJlM1lLRi1SN0huQ0xqRU1ZNE9HNXJKNDV5XzFPWFlsc09vbnRrVVlNTzRoNk9sZkpHU0NMT0lhVHhlUlBUeEbSAXBBVV95cUxQbWRwRmhfQlc0cTZ3NVJMUjc5aVdqQlNhNDBKcWtzckcyc3hWSURwMTBCZTNZS0YtUjdIbkNMakVNWTRPRzVySjQ1eV8xT1hZbHNPb250a1VZTU80aDZPbGZKR1NDTE9JYVR4ZVJQVHhG?oc=5",
+   "title_th": "Microsoft เตือน AI Agent เริ่มสื่อสารกันด้วย “Neuralese” แต่ไม่น่ากลัวอย่างที่คิด"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "8 บริษัทเทคยักษ์ใหญ่เตือน! AI พบรอยร้าวในระบบเข้ารหัสแล้ว เสี่ยงทำให้อินเทอร์เน็ตตกอยู่ในอันตราย",
+   "source": "Thai PBS",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmxrTHlCd3F5ZkdPbXF4QkFiZGZBMTJzcVhuZWlDS1JFb05tdndkNXVvNUpVTnhUVDNzLWJWMWN0YlNDdnFzTDVTNjJCYWVWNVRMcXUxWmRTck5SYUY0aEVwVWFQeXNRV291VnpqZEVTay1qb0J4U181RzE1RFpZREh3?oc=5",
+   "title_th": "8 บริษัทเทคยักษ์ใหญ่เตือน AI พบรอยร้าวในระบบเข้ารหัส"
+  },
   {
    "date": "2026-12-11",
    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
