@@ -4,7 +4,33 @@
   "summary_th": "มีรายงานว่า OpenAI ทำรายได้ไม่ถึงเป้าหมายส่วนใหญ่ของเดือนพฤศจิกายน",
   "title_en": "OpenAI reportedly sees major revenue slowdown",
   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "source": "TechCrunch"
+  "source": "TechCrunch",
+  "facts": [
+   {
+    "text": "ตัวเลขทั้งหมดมาจากรายงานของ Wall Street Journal ที่ TechCrunch อ้างถึง ไม่ใช่ประกาศของ OpenAI",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "text": "ยอดขายผลิตภัณฑ์สำหรับองค์กรต่ำกว่าเป้า 42% และยอดสมัครสมาชิกของผู้ใช้ทั่วไปก็ต่ำกว่าเป้า",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "text": "ยอดขายลูกค้าองค์กรโตเพียง 1% จากเดือนก่อน ส่วนฝั่งผู้ใช้ทั่วไปโต 6%",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "text": "รายได้เมื่อคิดเป็นทั้งปีอยู่ราว 50,000 ล้านดอลลาร์ช่วงปลายเดือนพฤศจิกายน สะท้อนว่าการเติบโตนิ่งมาราวสองเดือน",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "text": "TechCrunch มองว่าเหตุผลที่เป็นไปได้คือการลดราคาเมื่อต้นปี และการเปิดตัว GPT 6.2 ที่เสียงตอบรับไม่ดี Sam Altman ยอมรับว่ามีบางอย่างในรุ่น 6.2 ที่คนไม่ชอบ",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "text": "ตอนนี้ความหวังอยู่ที่ GPT 6.3 Astra ที่เพิ่งเปิดตัว",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   }
+  ]
  },
  "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-13T06:42:22+07:00",
  "images": [
@@ -57,6 +83,53 @@
    "on": "beat1"
   },
   {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Wikideas1",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_Codex_extention_for_VScode.png",
+   "commons_title": "File:OpenAI Codex extention for VScode.png",
+   "credit": "ภาพ: Wikideas1 / Wikimedia Commons (CC0)",
+   "file": "img/commons-11.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Artem.G",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Books_about_ChatGPT_in_Osaka_bookstore.jpg",
+   "commons_title": "File:Books about ChatGPT in Osaka bookstore.jpg",
+   "credit": "ภาพ: Artem.G / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    125.9,
+    130.6
+   ],
+   "about": "ChatGPT on a laptop, Reuters footage",
+   "seconds": 4.7,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
    "kind": "youtube",
    "label": "คลิปจาก YouTube",
    "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
@@ -77,31 +150,122 @@
     "img/video-1-review-2.jpg",
     "img/video-1-review-3.jpg"
    ],
-   "on": "beat2"
+   "on": "beat5"
   },
   {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "Artem.G",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Books_about_ChatGPT_in_Osaka_bookstore.jpg",
-   "commons_title": "File:Books about ChatGPT in Osaka bookstore.jpg",
-   "credit": "ภาพ: Artem.G / Wikimedia Commons (CC BY 4.0)",
-   "file": "img/commons-7.jpg",
-   "on": "beat3"
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
+   "source_page": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
+   "title": "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world",
+   "cut": [
+    9.6,
+    13.1
+   ],
+   "about": "OpenAI's own GPT-6.2 launch film",
+   "seconds": 3.5,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat6"
   },
   {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC0",
-   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Wikideas1",
-   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_Codex_extention_for_VScode.png",
-   "commons_title": "File:OpenAI Codex extention for VScode.png",
-   "credit": "ภาพ: Wikideas1 / Wikimedia Commons (CC0)",
-   "file": "img/commons-11.png",
-   "on": "beat3"
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
+   "source_page": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
+   "title": "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world",
+   "cut": [
+    110.8,
+    117
+   ],
+   "about": "OpenAI's own GPT-6.2 launch film, title",
+   "seconds": 6.21,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "source_page": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "title": "Trump asks AI firms to submit models for cyber tests",
+   "cut": [
+    40,
+    47.6
+   ],
+   "about": "Sam Altman speaking, Reuters archive footage of June 2026",
+   "seconds": 7.61,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+   "source_page": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+   "title": "Introducing GPT-6.3 Astra",
+   "cut": [
+    2,
+    8.5
+   ],
+   "about": "OpenAI's own GPT-6.3 Astra launch film",
+   "seconds": 6.5,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+   "source_page": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+   "title": "Introducing GPT-6.3 Astra",
+   "cut": [
+    110,
+    118
+   ],
+   "about": "OpenAI's own GPT-6.3 Astra launch film",
+   "seconds": 8.0,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "beat8"
   },
   {
    "kind": "commons",

@@ -4,7 +4,33 @@
   "summary_th": "Anthropic ระบุว่าความเสี่ยงจากการใช้ AI ทำงานวิจัยด้าน AI เองกำลังประเมินยากขึ้น โดยมีสื่อรายงานเรื่องนี้ว่า Anthropic ยกระดับการประเมินความเสี่ยงที่เกี่ยวข้อง",
   "title_en": "Anthropic warns risks of automated AI research are getting harder to assess",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
-  "source": "Security Affairs"
+  "source": "Security Affairs",
+  "facts": [
+   {
+    "text": "รายงานเดือนสิงหาคม 2026 Anthropic ประเมินความเสี่ยงร้ายแรงจากการใช้ AI สร้าง AI รุ่นถัดไปว่า ต่ำ ตอนนี้เปลี่ยนเป็น ไม่แน่นอน หมายถึงบอกอย่างมั่นใจไม่ได้แล้วว่าต่ำ แต่บริษัทมองว่าจะเรียกว่าปานกลางหรือสูงก็เกินจริง",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "text": "ต้นเหตุคือโมเดลภายในตัวใหม่ที่เรียกว่า Model 7 เก่งกว่ารุ่นในรายงานเดือนสิงหาคมมาก ไม่ได้มาจากเหตุการณ์ผิดปกติภายในบริษัท",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "text": "อีกเหตุผลหลักคือความปลอดภัยของตัวโมเดล Anthropic มองว่ายังไม่มีผู้พัฒนา AI แนวหน้ารายใดป้องกันการขโมยโมเดลจากกลุ่มที่เก่งและทุนหนาที่สุดได้",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "text": "AI ยังสร้างรุ่นถัดไปเองทั้งหมดไม่ได้ แต่เริ่มมีบางกรณีที่ AI พัฒนาส่วนปรับปรุงเองตั้งแต่ต้นจนจบและใช้งานจริงได้",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "text": "Anthropic เลื่อนการเริ่มฝึกโมเดลแนวหน้ารุ่นถัดไปไปถึงเดือนมกราคม และทดลองกฎรอ 14 วันก่อนใช้โมเดลใหม่ทำวิจัยเพิ่มความสามารถ AI",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "text": "Anthropic ย้ายพนักงานกว่า 100 คนไปทำงานด้านความปลอดภัยและการทำให้ AI ทำตามเจตนามนุษย์",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+   }
+  ]
  },
  "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-13T06:42:22+07:00",
  "images": [
@@ -21,6 +47,29 @@
    "on": "hook"
   },
   {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    30.3,
+    34.5
+   ],
+   "about": "Anthropic's website, Reuters footage",
+   "seconds": 4.2,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
    "license": "Public domain",
@@ -30,41 +79,6 @@
    "commons_title": "File:Claude AI website screenshot.webp",
    "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
    "file": "img/commons-2.webp",
-   "on": "beat0"
-  },
-  {
-   "kind": "youtube",
-   "label": "คลิปจาก YouTube",
-   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
-   "credit": "คลิป: Claude",
-   "author": "Claude",
-   "license_url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-   "source_page": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-   "title": "Claude Code Review, explained",
-   "cut": [
-    22.0,
-    32.0
-   ],
-   "about": "Official Claude video: Claude Code Review checks a code change and lists the problems it confirmed (marked Illustrative in the video)",
-   "seconds": 10.0,
-   "file": "img/video-1.mp4",
-   "review_frames": [
-    "img/video-1-review-1.jpg",
-    "img/video-1-review-2.jpg",
-    "img/video-1-review-3.jpg"
-   ],
-   "on": "beat1"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC0",
-   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Polygnotus",
-   "source_page": "https://commons.wikimedia.org/wiki/File:WikipediaClaude4.png",
-   "commons_title": "File:WikipediaClaude4.png",
-   "credit": "ภาพ: Polygnotus / Wikimedia Commons (CC0)",
-   "file": "img/commons-9.png",
    "on": "beat1"
   },
   {
@@ -89,19 +103,157 @@
    "commons_title": "File:Claude ru wiki.png",
    "credit": "ภาพ: Прикли / Wikimedia Commons (CC0)",
    "file": "img/commons-5.png",
-   "on": "beat2"
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    104,
+    113
+   ],
+   "about": "Typing a question to Claude, Reuters footage",
+   "seconds": 9.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
   },
   {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Orwell reader",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png",
-   "commons_title": "File:Screenshot of Claude.ai web app.png",
-   "credit": "ภาพ: Orwell reader / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-4.png",
-   "on": "beat3"
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Polygnotus",
+   "source_page": "https://commons.wikimedia.org/wiki/File:WikipediaClaude4.png",
+   "commons_title": "File:WikipediaClaude4.png",
+   "credit": "ภาพ: Polygnotus / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.png",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=FPPTnI88RR8",
+   "source_page": "https://www.youtube.com/watch?v=FPPTnI88RR8",
+   "title": "How Anthropic uses Claude in Cybersecurity",
+   "cut": [
+    41.9,
+    45.8
+   ],
+   "about": "Security alert on a screen, from Anthropic's own cybersecurity video",
+   "seconds": 3.92,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=FPPTnI88RR8",
+   "source_page": "https://www.youtube.com/watch?v=FPPTnI88RR8",
+   "title": "How Anthropic uses Claude in Cybersecurity",
+   "cut": [
+    26.8,
+    30.5
+   ],
+   "about": "Code on a screen, from Anthropic's own cybersecurity video",
+   "seconds": 3.71,
+   "file": "img/video-8.mp4",
+   "review_frames": [
+    "img/video-8-review-1.jpg",
+    "img/video-8-review-2.jpg",
+    "img/video-8-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+   "source_page": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+   "title": "Claude Code Review, explained",
+   "cut": [
+    22.0,
+    32.0
+   ],
+   "about": "Official Claude video: Claude Code Review checks a code change and lists the problems it confirmed (marked Illustrative in the video)",
+   "seconds": 10.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
+   "source_page": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
+   "title": "Anthropic delays model for safety: What you need to know",
+   "cut": [
+    9,
+    17
+   ],
+   "about": "CNBC report of 30 Nov 2026 on Anthropic delaying its model for safety",
+   "seconds": 8.01,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "source_page": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "title": "Trump asks AI firms to submit models for cyber tests",
+   "cut": [
+    12,
+    17
+   ],
+   "about": "Anthropic logo on a phone, Reuters footage",
+   "seconds": 5.0,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "beat9"
   },
   {
    "kind": "commons",
@@ -149,6 +301,18 @@
    "commons_title": "File:لقطة شاشة لنموذج كلود 3.5 سونت.png",
    "credit": "ภาพ: البرمجية: كلود\n\nلقطة الشاشة: أنون / Wikimedia Commons (Public domain)",
    "file": "img/commons-8.png",
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Orwell reader",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png",
+   "commons_title": "File:Screenshot of Claude.ai web app.png",
+   "credit": "ภาพ: Orwell reader / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.png",
    "on": "card2"
   }
  ]
