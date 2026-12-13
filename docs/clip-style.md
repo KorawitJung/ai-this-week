@@ -1,6 +1,6 @@
 # Clip style guide
 
-What makes a short Thai news reel hold attention, learned from five reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
+What makes a short Thai news reel hold attention, learned from six reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
 
 ## Reference reels
 
@@ -10,6 +10,7 @@ What makes a short Thai news reel hold attention, learned from five reference re
 | obsidiandiffusion Dghw8jDp18B, 25 s | Before and after, 8 numbered steps | A step counter and progress bar, then a recap question. |
 | natvrk DgxW-HITBTm, 43 s | Talking head teaching an "SOP for AI" | Write the style down once so the AI edits to it every time. This file is that SOP. |
 | mint.sharesouls Dgw5etVguPj, 50 s | Talking head plus screen recording, split screen | Real screens of the product beat stock pictures. |
+| joojhome Dg2l1hXztv_, 52 s | Talking head plus motion graphics about a set of YouTube skills | The topic line, the early proof, and ranking videos against their own channel. |
 | DgworcmjX4n | Not studied | Instagram served no video file. |
 
 ## Lessons
@@ -23,6 +24,11 @@ What makes a short Thai news reel hold attention, learned from five reference re
 7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
 8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". The close opens with the Prompts with facts logo.
 9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
+10. **Name the topic, and the next one.** JooJhome runs a line of topics under the picture, with the next one already showing in grey. `spec.topics` does this above the progress bar: the current topic, and `ต่อไป:` the next.
+11. **Prove it early.** The GitHub page is on screen 3 seconds in, right after the claim. Here the source page's own headline (`add-proof`, an unedited screenshot) replaces the first picture at 1.5 s (`PROOF_AT`). The cover keeps the first picture.
+12. **Compare a video with its own channel.** Raw views rank channel size. `make_clip.py outliers` ranks by the multiple over the channel's median, so a small channel's hit shows up. It guides hooks and cuts, never facts.
+
+Topics and the proof are required from clip 2026-12-14 on (`LESSONS_FROM`); older specs keep passing.
 
 ## Look
 
