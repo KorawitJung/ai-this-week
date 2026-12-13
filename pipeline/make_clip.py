@@ -8,6 +8,7 @@
     python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
     python pipeline/make_clip.py add-infographic <id> <png> --about "..."
     python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
+    python pipeline/make_clip.py add-x <id> <post url> [--n 1] [--start 0 --end 8] --about "..."   (owner's exception only)
     python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
@@ -58,11 +59,18 @@ KINDS = {
                     "needs": ("about",)},
     "youtube": {"label": "คลิปจาก YouTube", "license": None,
                 "needs": ("source_page", "author", "license_url", "review_frames"), "video": True},
+    "social": {"label": "ภาพจากโซเชียล", "license": NEWS_LICENSE, "needs": ("source_page", "author", "about")},
     "gemini_video": {"label": "วิดีโอสร้างด้วย AI",
                      "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
                      "needs": ("prompt", "review_frames"), "video": True},
 }
 OPEN_LICENSE_RE = re.compile(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0)$")
+VIDEO_EXT = (".mp4", ".webm", ".mov")
+# Motion graphics drawn by pipeline/graphics.js: the fields each kind needs, and how long a label may be.
+GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline": (("points", "at"), 14),
+            "dots": (("count", "one", "all"), 24), "spread": (("from", "label", "to"), 20), "pulse": (("label",), 30),
+            "gauge": (("from", "to"), 16), "goal": (("label", "goal"), 20), "balance": (("light", "heavy"), 16),
+            "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30)}
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
 NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -138,7 +146,8 @@ def voice_lines(spec: dict) -> list[tuple[str, str]]:
 
 
 # edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
-MOODS = {"excited": (15, "+22Hz"), "asking": (10, "+16Hz"), "serious": (-4, "-2Hz"), "bright": (10, "+12Hz")}
+MOODS = {"excited": (15, "+22Hz"), "asking": (10, "+16Hz"), "serious": (-4, "-2Hz"), "bright": (10, "+12Hz"),
+         "gentle": (-6, "-2Hz")}   # for a whole clip about a loss: spec["tone"] = "gentle"
 
 
 def mood(key: str, text: str) -> str:
@@ -194,7 +203,8 @@ def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
 # ElevenLabs eleven_v3 reads Thai and takes emotion tags. The owner chose Liam on 2026-12-11.
 # spec["voice"] = "elevenlabs:<voice id>" picks it; the key comes from ELEVENLABS_API_KEY in .env.
 EL_MODEL = "eleven_v3"
-EL_TAGS = {"excited": "[excited]", "asking": "[curious]", "serious": "[serious]", "bright": "[cheerful]"}
+EL_TAGS = {"excited": "[excited]", "asking": "[curious]", "serious": "[serious]", "bright": "[cheerful]",
+           "gentle": "[softly]"}
 
 
 def elevenlabs_tts(voice_id: str):
@@ -231,7 +241,7 @@ def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
         tts = elevenlabs_tts(voice.split(":", 1)[1]) if voice.startswith("elevenlabs:") else edge_tts
     out = []
     for key, text in voice_lines(spec):
-        feel = mood(key, text)
+        feel = "gentle" if spec.get("tone") == "gentle" else mood(key, text)
         voice = str(spec.get("voice"))
         engine = (f"{voice}{EL_MODEL}{EL_TAGS[feel]}" if voice.startswith("elevenlabs:")
                   else f"trim2{VOICE}{MOODS[feel]}")
@@ -597,7 +607,7 @@ def add_youtube(clip_id: str, url: str, start: float, end: float, about: str, sp
     if not 0 <= start < end <= start + 10:
         raise SystemExit("--start and --end must give a cut of 10 seconds or less")
     m = meta(url)
-    if m.get("channel_id") not in YT_CHANNELS:
+    if m.get("channel_id") not in YT_CHANNELS and not (read_json(specs / f"{clip_id}.json") or {}).get("media_exception"):
         raise SystemExit(f"{url}: channel {m.get('channel')} is not on the official list (YT_CHANNELS)")
     page = f"https://www.youtube.com/watch?v={m['id']}"
     lic = YT_CC if "Creative Commons" in str(m.get("license")) else (YT_STANDARD, page)
@@ -609,8 +619,59 @@ def add_youtube(clip_id: str, url: str, start: float, end: float, about: str, sp
                             "about": about.strip()}, specs, out)
 
 
+def x_post(post: str) -> dict:
+    """One public X post, from the endpoint X serves to pages that embed it."""
+    return json.loads(fetch(f"https://cdn.syndication.twimg.com/tweet-result?id={post}&lang=en&token=a"))
+
+
+def add_x(clip_id: str, url: str, n: int, start: float | None, end: float | None, about: str,
+          specs: Path = SPECS, out: Path = OUT, lookup=x_post) -> Path:
+    """Add picture or video number n of an X post. Only for a clip whose spec records the owner's media_exception."""
+    if not (read_json(specs / f"{clip_id}.json") or {}).get("media_exception"):
+        raise SystemExit(f"{clip_id}: a social post needs the owner's decision in spec.media_exception")
+    if not about.strip():
+        raise SystemExit("--about is required: say what the picture shows")
+    d = lookup(url.rstrip("/").rsplit("/", 1)[-1])
+    m, who = d["mediaDetails"][n - 1], d["user"]["screen_name"]
+    fields = {**_fixed("social"), "credit": f"X: @{who}", "author": f"@{who}", "source_page": url, "about": about.strip()}
+    with tempfile.TemporaryDirectory() as tmp:
+        if m["type"] == "photo":
+            data = fetch(m["media_url_https"] + "?name=large")
+            return _store(clip_id, data, image_ext(data) or ".jpg", "social", fields, specs, out)
+        if start is None or end is None or not 0 <= start < end <= start + 10:
+            raise SystemExit("--start and --end must give a cut of 10 seconds or less")
+        best = max((v for v in m["video_info"]["variants"] if v.get("bitrate")), key=lambda v: v["bitrate"])
+        cut = Path(tmp) / "cut.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-t", str(end - start), "-i", best["url"],
+                        "-an", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", str(cut)], check=True)
+        return _store_video(clip_id, cut, {**fields, "cut": [start, end]}, specs, out)
+
+
 def stills(spec: dict) -> list[dict]:
-    return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")]
+    return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")
+            and not str(im.get("file", "")).endswith(VIDEO_EXT)]
+
+
+def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
+    """Each motion graphic must be a kind graphics.js draws, sit on a real beat, and use no number the story lacks."""
+    out = []
+    for slot, g in (spec.get("graphics") or {}).items():
+        where = f"{name} graphic {slot}"
+        if slot not in {f"beat{i}" for i in range(len(spec.get("beats") or []))}:
+            out.append(f"{where}: there is no such beat")
+        if not isinstance(g, dict) or g.get("type") not in GRAPHICS:
+            out.append(f"{where}: type must be one of {', '.join(GRAPHICS)}")
+            continue
+        needs, limit = GRAPHICS[g["type"]]
+        out += [f"{where}: {g['type']} needs {f}" for f in needs if g.get(f) in (None, "", [])]
+        words = [v for k, v in g.items() if isinstance(v, str) and k not in ("type", "join", "icon_a", "icon_b")]
+        for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []):
+            words += [part] if isinstance(part, str) else [v for k, v in part.items() if k != "icon"]
+        out += [f"{where}: {w!r} is over {limit} characters" for w in words if len(w) > limit]
+        for d in re.findall(r"\d+(?:\.\d+)?", " ".join(words + [str(g.get("count", ""))])):
+            if not re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said):
+                out.append(f"{where}: {d} is not a figure from the story title or summary")
+    return out
 
 
 def _text(out: list[str], where: str, value: object, limit: int) -> str:
@@ -662,6 +723,7 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
                 out.append(f"{name} beat {i}: #{fig}# has no number in it")
             elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title or summary")
+    out += graphic_problems(spec, name, said)
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
     texts.append(str(story.get("title_th", "")))
@@ -685,6 +747,10 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             continue
         if im.get("label") != kind["label"]:
             out.append(f"{where}: label must be exactly {kind['label']!r} for {im['kind']}")
+        if im["kind"] == "social" and not spec.get("media_exception"):
+            out.append(f"{where}: a social post needs the owner's decision in spec.media_exception")
+        if str(im.get("file", "")).endswith(VIDEO_EXT) and not im.get("review_frames"):
+            out.append(f"{where}: a video needs review_frames")
         if im["kind"] == "youtube":
             if im.get("license") not in (YT_CC[0], YT_STANDARD):
                 out.append(f"{where}: a YouTube cut must be CC BY 3.0 or the recorded standard-licence decision")
@@ -736,7 +802,7 @@ def caption(spec: dict) -> str:
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
-    lines += ["", HASHTAGS]
+    lines += ["", spec.get("hashtags") or HASHTAGS]
     return "\n".join(lines) + "\n"
 
 
@@ -744,7 +810,7 @@ def first_comment(spec: dict) -> str:
     """References for the first comment: one link per line, plus author and licence where a licence asks for credit."""
     lines = ["ที่มา"]
     note = [spec["caption_note"]["source_page"]] if spec.get("caption_note") else []
-    for u in dict.fromkeys([spec["story"]["url"]] + note + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
+    for u in dict.fromkeys([spec["story"]["url"]] + spec["story"].get("pages", []) + note + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
         im = next((i for i in spec["images"] if i.get("source_page") == u
                    and (i["kind"] == "commons" or (i["kind"] == "youtube" and i["license"] == YT_CC[0]))), None)
         credit = f" ({im['author']}, {im['license']})" if im else ""
@@ -824,6 +890,17 @@ def main(argv: list[str]) -> int:
         ap.add_argument("--about", required=True, help="what the footage shows")
         a = ap.parse_args(argv[1:])
         print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
+        return 0
+    if argv[:1] == ["add-x"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py add-x")
+        ap.add_argument("clip_id")
+        ap.add_argument("url", help="https://x.com/<name>/status/<id>")
+        ap.add_argument("--n", type=int, default=1, help="which picture of the post")
+        ap.add_argument("--start", type=float)
+        ap.add_argument("--end", type=float)
+        ap.add_argument("--about", required=True, help="what the picture shows")
+        a = ap.parse_args(argv[1:])
+        print(add_x(a.clip_id, a.url, a.n, a.start, a.end, a.about))
         return 0
     if argv[:1] in (["add-infographic"], ["add-video"], ["commons"]):
         ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")

@@ -14,15 +14,41 @@ What makes a short Thai news reel hold attention, learned from five reference re
 
 ## Lessons
 
-1. **Hook in two lines.** Name the actor and the shock. The owner removed the on-screen extras on 2026-12-11: no `ข่าว AI` tag, no `AI สัปดาห์นี้` brand and no `สรุปจบใน N วิ` promise. The only tag left is `สรุปประเด็น` on the recap cards.
+1. **Hook in two lines.** Name the actor and the shock. The owner removed the on-screen extras on 2026-12-11: no `ข่าว AI` tag, no `AI สัปดาห์นี้` name and no `สรุปจบใน N วิ` promise. The only tag left is `สรุปประเด็น` on the recap cards.
 2. **One idea per screen, one keyword highlighted.** KAME highlights a single word in each title in red or purple. The spec does the same with `*word*`.
 3. **Make numbers the picture.** "$50,000,000,000" with "≈ 1.7 ล้านล้านบาท" under it, "x7", "-40%". When a story has a figure, give it a beat of its own and wrap the figure in `#`, as in `ใช้ไฟสูงสุด #6 GW#`. The clip shows it at 110 px on a dark card. `check` accepts the beat only when every number in it appears in the story's title or summary, so a figure can't be invented or misremembered. Write a baht conversion only when the brief gives one.
 4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.
 5. **Show progress.** Obsidian shows a segmented bar and the step number. The story scene shows one segment for each beat, filled as the clip goes.
 6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.
 7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
-8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". This is not done yet.
+8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". The close opens with the Prompts with facts logo.
 9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
+
+## Look
+
+The clip wears the owner's [Prompts with facts design system](https://claude.ai/artifact/CSMhXL1cpWAccY1kucaRCk) in its light Paper theme (owner, 2026-12-13: a bright background). `pipeline/brand/` holds the logo and the Space Grotesk font, unchanged from there; Thai is IBM Plex Sans Thai. The logo is on every scene, larger on the close. The cover pattern (caret, line of text, rows of full stops ending in coral) sits under the hook and the close. Lime marks the keyword, coral the turn (`แต่`) and the call to comment. Text on lime or coral is always ink, and neither is ever a text colour on paper. Never redraw, recolour or round the logo.
+
+## Motion graphics and matched pictures
+
+Every beat carries a motion graphic that shows what its line says (owner, 2026-12-13). Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on; `pipeline/graphics.js` draws them under the picture.
+
+| type | Shows | Fields |
+|---|---|---|
+| `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
+| `checklist` | points ticked one by one | `items` |
+| `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
+| `dots` | one among many | `count`, `one`, `all` |
+| `spread` | news going out | `from`, `label`, `to` |
+| `gauge`, `goal` | a direction, or a target missed; never a measured value | `from`, `to`; `label`, `goal` |
+| `balance` | the heavier of two | `light`, `heavy` |
+| `loop` | two things feeding each other | `a`, `b` |
+| `sign`, `stamp`, `pulse` | a signing, a verdict, a heart that weakens | `label`; `text`, `note`; `label` |
+
+A number in a graphic must be in the story, and the check refuses it otherwise. Give each image an `"on"` (`hook`, `beat3`, `card1`) so it shows while its line is read. Once one image has an `on`, every beat and card needs at least one.
+
+## A story about a loss
+
+Set `"tone": "gentle"` in the spec: every line is read softly, never excited. Write no `!`, say plainly what is not confirmed, and ask for a memory, not an opinion. `"hashtags"` replaces the AI ones when the story isn't about AI.
 
 ## Voiceover
 
