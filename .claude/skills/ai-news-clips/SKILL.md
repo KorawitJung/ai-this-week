@@ -31,6 +31,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 6. **Verify each clip.** Confirm the duration. `voice_starts()` must match the `silencedetect` ends (d=0.15). Look at one story frame and one recap frame. Run pytest and save its exit code: `pytest > file; rc=$?`. Never pipe it to tail before the commit.
 7. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
 8. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
+9. **YouTube, after the merge.** Run `pipeline/upload_youtube.py upload <id> ...`. It uploads as private; give the owner the Studio links and name the clips over one minute. If it says a `YOUTUBE_` key is not set, point the owner to `docs/youtube-upload.md` and stop there.
 
 ## Length
 
