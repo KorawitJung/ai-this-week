@@ -397,7 +397,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 30,
+  "searches": 29,
   "ai_touched": [],
   "top": [
    {
@@ -412,7 +412,17 @@
    },
    {
     "date": "2026-12-13",
+    "term": "โคเวนทรี พบ แอสตันวิลลา",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-13",
     "term": "ลำดับของ โบรุสซีอาดอร์ทมุนท์ พบ เอาก์สบวร์ก",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-13",
+    "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
     "traffic": 2000
    },
    {
@@ -422,32 +432,22 @@
    },
    {
     "date": "2026-12-13",
-    "term": "india vs sri lanka",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-13",
-    "term": "โคเวนทรี พบ แอสตันวิลลา",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-13",
-    "term": "คําขวัญวันเด็ก 2570",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-13",
-    "term": "ฮุน เซน",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-13",
     "term": "อินเตอร์มิลาน",
     "traffic": 500
    },
    {
     "date": "2026-12-13",
     "term": "อาเซนอล",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-13",
+    "term": "sunderland vs nottm forest",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-13",
+    "term": "coventry vs aston villa",
     "traffic": 500
    }
   ]
