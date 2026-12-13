@@ -2,6 +2,8 @@
 
 This is how clip 2026-12-09-1 was made, written as the steps a future skill should follow. "Ask" means the owner must answer in chat. "Auto" means the agent does it and shows the result.
 
+![How a news clip is made](clip-workflow.svg)
+
 ## Decisions made once (already settled, keep them)
 
 | Decision | Settled answer | Where it lives |

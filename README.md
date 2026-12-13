@@ -9,6 +9,10 @@ No server, no API bill. GitHub Actions does the daily work, and a Claude Code ro
 
 ## How it works
 
+![System design: sources, drafts, one approval gate, and the two ways out](docs/system-design.svg)
+
+The numbers on the site are counted and published by the daily job. A Top 5 or a clip is published only after the owner merges its pull request.
+
 ```
 AI Daily archive ─┐                      ┌─ data/weeks/<sunday>.json  (numbers, counted, never written by AI)
 Google Trends TH ─┼─ collect.py ─ weekly.py ┤
@@ -58,7 +62,11 @@ Open a pull request with both folders. Merging is the approval. The text is the 
 
 ## News clips (Instagram reels)
 
-![From the Morning brief to an Instagram reel](docs/clip-workflow.svg)
+![How a news clip is made, with each check and where a failed one goes back to](docs/clip-workflow.svg)
+
+![How merged clips reach YouTube each night](docs/youtube-queue.svg)
+
+The nightly queue runs on the owner's computer, and its script is not in this repository. It uploads each clip as public, the owner's choice of 2026-12-13. `upload_youtube.py` run by hand still uploads as private unless told otherwise.
 
 Each news story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a 9:16 Thai reel. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
 
