@@ -212,5 +212,9 @@
   "card2": "สาม ประเทศรายได้น้อยต้องการ AI ที่จ่ายไหว",
   "close": "AI ที่อยากได้ต่างกันตามกลุ่มประเทศ แล้วคุณล่ะ อยากได้ AI แบบไหน? A ปลอดภัยขึ้น หรือ B จ่ายไหว comment มาคุยกัน!"
  },
- "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "caption_note": {
+  "text": "Anthropic สัมภาษณ์เฉพาะผู้ใช้ Claude ผลจึงไม่ใช่ตัวแทนของคนทั่วไป",
+  "source_page": "https://x.com/AnthropicAI/status/2131077848182280495"
+ }
 }
