@@ -732,6 +732,8 @@ def caption(spec: dict) -> str:
     q = spec["question"]
     lines += ["", spec["takeaway"].replace("*", ""), "",
               f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มาอยู่ในคอมเมนต์แรก"]
+    if spec.get("caption_note"):
+        lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", HASHTAGS]
@@ -741,7 +743,8 @@ def caption(spec: dict) -> str:
 def first_comment(spec: dict) -> str:
     """References for the first comment: one link per line, plus author and licence where a licence asks for credit."""
     lines = ["ที่มา"]
-    for u in dict.fromkeys([spec["story"]["url"]] + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
+    note = [spec["caption_note"]["source_page"]] if spec.get("caption_note") else []
+    for u in dict.fromkeys([spec["story"]["url"]] + note + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
         im = next((i for i in spec["images"] if i.get("source_page") == u
                    and (i["kind"] == "commons" or (i["kind"] == "youtube" and i["license"] == YT_CC[0]))), None)
         credit = f" ({im['author']}, {im['license']})" if im else ""

@@ -177,6 +177,14 @@ def test_the_caption_keeps_the_ai_note_and_the_first_comment_carries_every_sourc
     assert "- https://example.com/a" in refs and "- https://example.com/b" in refs and refs.count("https://example.com/a") == 1
 
 
+def test_a_caption_note_reaches_the_caption_and_its_source_the_first_comment():
+    from make_clip import caption, first_comment
+    spec = copy.deepcopy(GOOD)
+    spec["caption_note"] = {"text": "สัมภาษณ์เฉพาะผู้ใช้", "source_page": "https://example.com/note"}
+    assert "หมายเหตุ: สัมภาษณ์เฉพาะผู้ใช้" in caption(spec) and "https://" not in caption(spec)
+    assert "- https://example.com/note" in first_comment(spec)
+
+
 def test_add_image_refuses_a_thumbnail(tmp_path, monkeypatch):
     import json
     import pytest
