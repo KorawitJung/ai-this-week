@@ -8,7 +8,7 @@ You do this part, because it uses your Google account.
 
 1. Open [Google Cloud Console](https://console.cloud.google.com/) and create a project.
 2. Enable **YouTube Data API v3** in **APIs & Services > Library**.
-3. Set up the OAuth consent screen as **External**. Then set its publishing status to **In production**. In **Testing**, Google ends the sign-in every 7 days.
+3. Set up the OAuth consent screen as **External**. On the **Branding** page, use `https://korawitjung.github.io/ai-this-week/` as the home page, `https://korawitjung.github.io/ai-this-week/uploader.html#privacy` as the privacy policy, and `korawitjung.github.io` as the authorised domain. Then select **Publish app** on the **Audience** page. While the app is in **Testing**, only accounts listed as test users can sign in, and Google ends the sign-in every 7 days.
 4. Create an OAuth client of type **Desktop app**.
 5. Add its two values to `.env`, which git ignores. Don't paste them in chat.
 
