@@ -430,6 +430,19 @@ def test_a_cued_graphic_appears_when_its_word_is_spoken():
     assert "only flow and checklist take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
 
 
+def test_a_chat_graphic_needs_its_request_and_invents_no_number():
+    spec = {"beats": ["a"], "graphics": {"beat0": {"type": "chat", "file": "logo.png"}}}
+    assert "chat needs ask" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    spec["graphics"]["beat0"]["ask"] = "ทำวิดีโอ 30 วินาที"
+    assert "30 is not a figure" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    assert make_clip.graphic_problems(spec, "clip", "a 30 second video") == []
+
+
+def test_a_chat_graphic_says_it_is_a_mock_up():
+    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    assert "ภาพจำลอง ไม่ใช่หน้าจอจริง" in js.split("\n  chat(g, t")[1].split("\n  },")[0]
+
+
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
     assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)
