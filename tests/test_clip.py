@@ -413,6 +413,23 @@ def test_a_motion_graphic_cannot_invent_a_number_a_beat_or_a_kind():
     assert "type must be one of" in make_clip.graphic_problems(spec, "clip", "")[0]
 
 
+def test_a_cued_graphic_appears_when_its_word_is_spoken():
+    spec = copy.deepcopy(GOOD)
+    spec["say"] = {"beat0": "ต่อได้กับ TikTok แล้วก็ YouTube"}
+    spec["graphics"] = {"beat0": {"type": "checklist", "items": ["TikTok", "YouTube"], "cues": ["TikTok", "YouTube"]}}
+    assert make_clip.graphic_problems(spec, "clip", "") == []
+    first, second = make_clip.cued_graphics(spec, make_clip.timing(spec, {"beat0": 6.0}))["beat0"]["times"]
+    assert 0 < first < second < 6
+    assert "times" not in spec["graphics"]["beat0"]
+
+    spec["graphics"]["beat0"]["cues"] = ["YouTube", "TikTok"]
+    assert "'TikTok' is not in the spoken line" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    spec["graphics"]["beat0"]["cues"] = ["TikTok"]
+    assert "one spoken word for each of its 2 parts" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    spec["graphics"]["beat0"] = {"type": "stamp", "text": "x", "cues": ["TikTok"]}
+    assert "only flow and checklist take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+
+
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
     assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)

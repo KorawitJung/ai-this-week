@@ -18,26 +18,30 @@ const ICONS = {   // 48x48 line icons
 const icon = (name, cx, cy, size, color, w = 3) =>
   `<g transform="translate(${cx - size / 2} ${cy - size / 2}) scale(${size / 48})"><path d="${ICONS[name]}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 
+// A part waiting for its spoken cue is already there, faint, so the panel is never empty.
+const seen = (g, k) => g.times ? 0.22 + 0.78 * k : k;
+
 const GRAPHICS = {
   // nodes that pop in one after another; `join` draws the arrow or line between them
+  // with `cues` in the spec, render passes `times`: when the voice reaches each part
   flow(g, t) {
-    const n = g.nodes.length, gap = 640 / n;
+    const n = g.nodes.length, gap = 640 / n, at = i => g.times ? g.times[i] : i * 0.55;
     return g.nodes.map((d, i) => {
-      const cx = gap * (i + 0.5), k = ease(t, i * 0.55, 0.45), on = i === (g.hot ?? n - 1), next = gap * (i + 1.5);
-      const a = cx + 58, b = a + (next - 58 - a) * ease(t, i * 0.55 + 0.35, 0.4);
+      const cx = gap * (i + 0.5), k = ease(t, at(i), 0.45), on = i === (g.hot ?? n - 1), next = gap * (i + 1.5);
+      const a = cx + 58, b = a + (next - 58 - a) * ease(t, at(i + 1) - 0.2, 0.4);
       const arm = !g.join || i === n - 1 ? "" : `<path d="M${a} 92H${b}" stroke="${DIM}" stroke-width="4"/>` +
         (b > a + 14 && g.join === "arrow" ? `<path d="M${b - 13} 81 ${b} 92 ${b - 13} 103" fill="none" stroke="${DIM}" stroke-width="4"/>` : "");
       const beat = 1 + 0.03 * Math.sin(t * 4 + i);
-      return arm + `<g opacity="${k}" transform="translate(${cx} 92) scale(${(0.6 + 0.4 * k) * beat})"><rect x="-50" y="-50" width="100" height="100" rx="6" fill="${on ? LIME : HAIR}"/>` +
-        icon(d.icon, 0, 0, 58, INK) + `</g>` + txt(cx, 196, d.label, 28, INK, "middle", k);
+      return arm + `<g opacity="${seen(g, k)}" transform="translate(${cx} 92) scale(${(0.6 + 0.4 * k) * beat})"><rect x="-50" y="-50" width="100" height="100" rx="6" fill="${on ? LIME : HAIR}"/>` +
+        icon(d.icon, 0, 0, 58, INK) + `</g>` + txt(cx, 196, d.label, 28, INK, "middle", seen(g, k));
     }).join("");
   },
   checklist(g, t, dur) {
-    const step = Math.min(1.3, (dur - 0.8) / g.items.length), h = 252 / (g.items.length + 0.4);
+    const step = Math.min(1.3, (dur - 0.8) / g.items.length), h = 252 / (g.items.length + 0.4), at = i => g.times ? g.times[i] : 0.15 + i * step;
     return g.items.map((s, i) => {
-      const k = ease(t, 0.15 + i * step, 0.4), y = h * (i + 0.7);
-      return `<g opacity="${k}" transform="translate(${-30 * (1 - k)} 0)"><rect x="34" y="${y - 20}" width="40" height="40" rx="5" fill="${LIME}"/>` +
-        `<path d="M43 ${y}l8 9 14-17" fill="none" stroke="${INK}" stroke-width="5" stroke-dasharray="36" stroke-dashoffset="${36 * (1 - ease(t, 0.35 + i * step, 0.35))}"/>` +
+      const k = ease(t, at(i), 0.4), y = h * (i + 0.7);
+      return `<g opacity="${seen(g, k)}" transform="translate(${-30 * (1 - k)} 0)"><rect x="34" y="${y - 20}" width="40" height="40" rx="5" fill="${LIME}"/>` +
+        `<path d="M43 ${y}l8 9 14-17" fill="none" stroke="${INK}" stroke-width="5" stroke-dasharray="36" stroke-dashoffset="${36 * (1 - ease(t, at(i) + 0.2, 0.35))}"/>` +
         txt(96, y + 11, s, 32, INK, "start") + `</g>`;
     }).join("");
   },

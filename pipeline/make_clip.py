@@ -74,6 +74,7 @@ GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline":
             "dots": (("count", "one", "all"), 24), "spread": (("from", "label", "to"), 20), "pulse": (("label",), 30),
             "gauge": (("from", "to"), 16), "goal": (("label", "goal"), 20), "balance": (("light", "heavy"), 16),
             "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30)}
+CUED = {"flow": "nodes", "checklist": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
 NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -141,6 +142,13 @@ SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไ�
 SAY_LIMIT = 160
 
 
+def spoken(text: str) -> str:
+    for th, en in SAY_EN.items():
+        text = text.replace(th, f" {en} ")
+    text = re.sub(r"\bAI\b", "เอไอ", text)   # Thai viewers say เอไอ, so the voice does too
+    return " ".join(text.split())
+
+
 def voice_lines(spec: dict) -> list[tuple[str, str]]:
     """What is read in each slot: the hook, each card, each beat, then the takeaway and the question."""
     plain = lambda s: s.replace("*", "").replace("#", "")  # noqa: E731
@@ -150,13 +158,29 @@ def voice_lines(spec: dict) -> list[tuple[str, str]]:
             + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
             + [("close", plain(f"{spec['takeaway']} {q['text']} A {q['a']} หรือ B {q['b']} คอมเมนต์มาคุยกัน"))])
     say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
-    out = []
-    for key, text in lines:
-        text = say.get(key, text)
-        for th, en in SAY_EN.items():
-            text = text.replace(th, f" {en} ")
-        text = re.sub(r"\bAI\b", "เอไอ", text)   # Thai viewers say เอไอ, so the voice does too
-        out.append((key, " ".join(text.split())))
+    return [(key, spoken(say.get(key, text))) for key, text in lines]
+
+
+def cue_spots(line: str, cues: list[str]) -> list[float | None]:
+    """How far through the spoken line each cue word starts (0..1), in order; None when it isn't there."""
+    out, start = [], 0
+    for cue in cues:
+        word = spoken(cue)
+        i = line.find(word, start) if word else -1
+        out.append(None if i < 0 else i / len(line))
+        start = i + len(word) if i >= 0 else start
+    return out
+
+
+def cued_graphics(spec: dict, t: dict) -> dict:
+    """The graphics with `times`, the second each part appears. Estimated from the word's place in the line,
+    because the voice files carry no word timings; a touch early, since a late picture looks like a mistake."""
+    lines, out = dict(voice_lines(spec)), {}
+    for slot, g in (spec.get("graphics") or {}).items():
+        if g.get("cues"):
+            length = t["beat_each"][int(slot[4:])] - 0.3   # the pause timing() adds after a line
+            g = {**g, "times": [round(max(0.0, s * length - 0.1), 2) for s in cue_spots(lines[slot], g["cues"])]}
+        out[slot] = g
     return out
 
 
@@ -763,6 +787,16 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
             continue
         needs, limit = GRAPHICS[g["type"]]
         out += [f"{where}: {g['type']} needs {f}" for f in needs if g.get(f) in (None, "", [])]
+        if "cues" in g:
+            cues, parts = g["cues"], g.get(CUED.get(g["type"], "")) or []
+            line = dict(voice_lines(spec)).get(slot, "") if parts else ""
+            if not parts:
+                out.append(f"{where}: only {' and '.join(CUED)} take cues")
+            elif not isinstance(cues, list) or len(cues) != len(parts) or not all(isinstance(c, str) for c in cues):
+                out.append(f"{where}: cues needs one spoken word for each of its {len(parts)} parts")
+            else:
+                out += [f"{where}: cue {c!r} is not in the spoken line, in this order"
+                        for c, s in zip(cues, cue_spots(line, cues)) if s is None]
         words = [v for k, v in g.items() if isinstance(v, str) and k not in ("type", "join", "icon_a", "icon_b")]
         for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []):
             words += [part] if isinstance(part, str) else [v for k, v in part.items() if k != "icon"]
@@ -941,7 +975,7 @@ def render(spec: dict) -> Path:
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
             wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "images": wide, "timing": t, "proof_at": PROOF_AT}, ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "graphics": cued_graphics(spec, t), "images": wide, "timing": t, "proof_at": PROOF_AT}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")

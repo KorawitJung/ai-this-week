@@ -1,6 +1,6 @@
 # Clip style guide
 
-What makes a short Thai news reel hold attention, learned from six reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
+What makes a short Thai news reel hold attention, learned from seven reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
 
 ## Reference reels
 
@@ -11,6 +11,7 @@ What makes a short Thai news reel hold attention, learned from six reference ree
 | natvrk DgxW-HITBTm, 43 s | Talking head teaching an "SOP for AI" | Write the style down once so the AI edits to it every time. This file is that SOP. |
 | mint.sharesouls Dgw5etVguPj, 50 s | Talking head plus screen recording, split screen | Real screens of the product beat stock pictures. |
 | joojhome Dg2l1hXztv_, 52 s | Talking head plus motion graphics about a set of YouTube skills | The topic line, the early proof, and ranking videos against their own channel. |
+| qerchi DgzQPE6gz0V, 27 s | Voiceover over one animated world, a tool promo | One metaphor, pictures on the word, a camera that pans. Not its claims: every screen in it is marked EXAMPLE. |
 | DgworcmjX4n | Not studied | Instagram served no video file. |
 
 ## Lessons
@@ -27,6 +28,9 @@ What makes a short Thai news reel hold attention, learned from six reference ree
 10. **Name the topic, and the next one.** JooJhome runs a line of topics under the picture, with the next one already showing in grey. `spec.topics` does this above the progress bar: the current topic, and `ต่อไป:` the next.
 11. **Prove it early.** The GitHub page is on screen 3 seconds in, right after the claim. Here the source page's own headline (`add-proof`, an unedited screenshot) replaces the first picture at 1.5 s (`PROOF_AT`). The cover keeps the first picture.
 12. **Compare a video with its own channel.** Raw views rank channel size. `make_clip.py outliers` ranks by the multiple over the channel's median, so a small channel's hit shows up. It guides hooks and cuts, never facts.
+13. **Carry one metaphor through.** "Claude just plugged into your Instagram" is drawn as a car, a plug and a row of charging stations, from the first second to the last scene. One picture the viewer already knows explains the rest. A news clip may use one only when it claims no more than the story does.
+14. **Show it on the word.** Each station lights as the voice names that app. `cues` does this for `flow` and `checklist`.
+15. **Move the camera, don't cut.** The reel pans and zooms inside one scene. Here the motion-graphic panel pans from one beat's graphic to the next (0.45 s). The pictures above still wipe in, and a landscape one is never zoomed or panned.
 
 Topics and the proof are required from clip 2026-12-14 on (`LESSONS_FROM`); older specs keep passing.
 
@@ -50,6 +54,8 @@ Every beat carries a motion graphic that shows what its line says (owner, 2026-1
 | `loop` | two things feeding each other | `a`, `b` |
 | `sign`, `stamp`, `pulse` | a signing, a verdict, a heart that weakens | `label`; `text`, `note`; `label` |
 
+`flow` and `checklist` also take `cues`: one word from the spoken line for each part, in spoken order, as in `"cues": ["TikTok", "YouTube"]`. Every part starts faint and lights up about when its word is said. The voice files have no word timings, so the time is estimated from the word's place in the line; on three lines of the 13 Dec clips it was within about 0.4 s of the voice.
+
 A number in a graphic must be in the story, and the check refuses it otherwise. Give each image an `"on"` (`hook`, `beat3`, `card1`) so it shows while its line is read. Once one image has an `on`, every beat and card needs at least one.
 
 ## A story about a loss
@@ -68,6 +74,7 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 
 ## Not copied, on purpose
 
+- qerchi asks viewers to comment a word to get a link by DM. Clips here close on the A or B question.
 - KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).
 - Photos of real people stay news photos with a source. Never generate one.
 
