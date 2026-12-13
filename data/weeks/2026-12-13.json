@@ -2,7 +2,7 @@
  "week_start": "2026-12-13",
  "week_end": "2026-12-19",
  "complete": false,
- "computed": "2026-12-13",
+ "computed": "2026-12-14",
  "days_with_headlines": 1,
  "total": 70,
  "total_last": 858,
@@ -396,8 +396,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 1,
-  "searches": 20,
+  "days_with_data": 2,
+  "searches": 30,
   "ai_touched": [],
   "top": [
    {
@@ -416,6 +416,11 @@
     "traffic": 5000
    },
    {
+    "date": "2026-12-14",
+    "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-13",
     "term": "ลำดับของ โบรุสซีอาดอร์ทมุนท์ พบ เอาก์สบวร์ก",
     "traffic": 2000
@@ -426,29 +431,24 @@
     "traffic": 2000
    },
    {
+    "date": "2026-12-14",
+    "term": "arsenal f.c. vs afc bournemouth standings",
+    "traffic": 1000
+   },
+   {
     "date": "2026-12-13",
     "term": "málaga vs barcelona",
     "traffic": 1000
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "term": "coventry vs aston villa",
     "traffic": 500
    },
    {
     "date": "2026-12-13",
-    "term": "hoffenheim vs bayern",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-13",
-    "term": "บาเยิร์น มิวนิค",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-13",
-    "term": "ตารางคะแนนบุนเดสลีกา",
-    "traffic": 200
+    "term": "coventry vs aston villa",
+    "traffic": 500
    }
   ]
  }
