@@ -46,6 +46,8 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 /* a beat with a motion graphic: the picture gives up its lower part to the panel */
 #gfx{position:absolute;left:40px;right:40px;top:660px;height:254px;display:none;overflow:hidden}
 #gfx svg{width:100%;height:100%;display:block;font-family:var(--sans)}
+#gfx .pan{display:flex;width:200%;height:100%}
+#gfx .pan svg{width:50%}
 #story.g #gfx{display:block}
 #story.g .pic{height:372px}
 #sub{position:absolute;left:40px;right:40px;top:940px;min-height:150px;padding:24px 26px;font-size:40px;line-height:1.4;font-weight:700;display:flex;align-items:center}
@@ -198,7 +200,10 @@ window.render = function (sec) {
     return seeking;
   }
   story.classList.toggle("g", !!g);
-  gfx.innerHTML = g ? drawGraphic(g, local * T.beat_each[k], T.beat_each[k]) : "";
+  // The camera pans from the last beat's finished graphic to this one, so the panel reads as one world, not a cut.
+  const at = local * T.beat_each[k], last = k && D.graphics ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
+  gfx.innerHTML = g && last && at < 0.45
+    ? `<div class="pan" style="transform:translateX(${(-50 * ease(at, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[k - 1], T.beat_each[k - 1])}${now}</div>` : now;
   const fig = D.beats[k].match(/#(.+?)#/);
   sub.innerHTML = fig ? `<span class="num">${esc(fig[1])}</span><span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `<span>${mark(D.beats[k])}</span>`;
   sub.classList.toggle("fig", !!fig);
