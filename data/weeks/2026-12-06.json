@@ -4,9 +4,9 @@
  "complete": true,
  "computed": "2026-12-13",
  "days_with_headlines": 7,
- "total": 849,
+ "total": 858,
  "total_last": 859,
- "sources": 388,
+ "sources": 393,
  "by_day": [
   {
    "date": "2026-12-06",
@@ -94,23 +94,23 @@
   },
   {
    "date": "2026-12-12",
-   "total": 83,
+   "total": 92,
    "counts": {
-    "Business": 7,
+    "Business": 8,
     "Models & Research": 7,
-    "Policy & Society": 9,
-    "Products": 5,
+    "Policy & Society": 10,
+    "Products": 6,
     "Health & Science": 3,
-    "Chips & Hardware": 1,
-    "Thailand": 29,
-    "General": 22
+    "Chips & Hardware": 2,
+    "Thailand": 33,
+    "General": 23
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 67,
+   "this": 68,
    "last": 88
   },
   {
@@ -120,12 +120,12 @@
   },
   {
    "name": "Policy & Society",
-   "this": 111,
+   "this": 112,
    "last": 126
   },
   {
    "name": "Products",
-   "this": 65,
+   "this": 66,
    "last": 57
   },
   {
@@ -135,17 +135,17 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 31,
+   "this": 32,
    "last": 29
   },
   {
    "name": "Thailand",
-   "this": 288,
+   "this": 292,
    "last": 301
   },
   {
    "name": "General",
-   "this": 208,
+   "this": 209,
    "last": 177
   }
  ],
@@ -166,7 +166,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 33,
+   "this": 34,
    "last": 37,
    "top": {
     "date": "2026-12-11",
@@ -290,12 +290,12 @@
  "rising_words": [
   {
    "word": "passport",
-   "this": 45,
+   "this": 46,
    "last": 1
   },
   {
    "word": "th-ai",
-   "this": 44,
+   "this": 45,
    "last": 1
   },
   {
