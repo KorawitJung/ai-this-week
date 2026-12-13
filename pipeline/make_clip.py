@@ -97,6 +97,7 @@ CARDS = 3
 MIN_IMAGES = 10
 MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
+MIN_SECONDS = 45           # owner, 2026-12-13: a short story gets its background told, never padding
 FPS = 24
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
 GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
@@ -116,6 +117,12 @@ def timing(spec: dict, said: dict[str, float] | None = None) -> dict:
 
 def scene_seconds(t: dict) -> float:
     return t["hook"] + t["cards"] + t["story"] + t["close"]
+
+
+def require_length(clip_id: str, t: dict) -> None:
+    if scene_seconds(t) < MIN_SECONDS:
+        raise SystemExit(f"{clip_id}: {scene_seconds(t):.1f} s, the least is {MIN_SECONDS} s; "
+                         "add beats on the story's background, each from a fact in story.facts")
 
 
 # Voiceover through edge-tts (no key). The owner chose Thalita, a multilingual voice, at normal speed (2026-12-11):
@@ -668,9 +675,9 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
         for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []):
             words += [part] if isinstance(part, str) else [v for k, v in part.items() if k != "icon"]
         out += [f"{where}: {w!r} is over {limit} characters" for w in words if len(w) > limit]
-        for d in re.findall(r"\d+(?:\.\d+)?", " ".join(words + [str(g.get("count", ""))])):
+        for d in re.findall(r"\d+(?:\.\d+)?", " ".join(words + [str(g.get("count", ""))]).replace(",", "")):
             if not re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said):
-                out.append(f"{where}: {d} is not a figure from the story title or summary")
+                out.append(f"{where}: {d} is not a figure from the story title, summary or facts")
     return out
 
 
@@ -715,14 +722,19 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             texts += [_text(out, f"{name} say {k}", v, SAY_LIMIT) for k, v in say.items()]
     story = spec.get("story") or {}
     # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
-    said = " ".join(str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")).replace(",", "")
+    facts = story.get("facts") or []
+    for i, f in enumerate(facts, 1):
+        if not (isinstance(f, dict) and str(f.get("text", "")).strip() and str(f.get("url", "")).startswith("https://")):
+            out.append(f"{name} fact {i}: needs text and the https page it was read on")
+    said = " ".join([str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")]
+                    + [str(f.get("text", "")) for f in facts if isinstance(f, dict)]).replace(",", "")
     for i, b in enumerate(beats, 1):
         for fig in re.findall(r"#(.+?)#", b if isinstance(b, str) else ""):
             digits = re.findall(r"\d+(?:\.\d+)?", fig.replace(",", ""))
             if not digits:
                 out.append(f"{name} beat {i}: #{fig}# has no number in it")
             elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
-                out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title or summary")
+                out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
@@ -810,7 +822,8 @@ def first_comment(spec: dict) -> str:
     """References for the first comment: one link per line, plus author and licence where a licence asks for credit."""
     lines = ["ที่มา"]
     note = [spec["caption_note"]["source_page"]] if spec.get("caption_note") else []
-    for u in dict.fromkeys([spec["story"]["url"]] + spec["story"].get("pages", []) + note + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
+    for u in dict.fromkeys([spec["story"]["url"]] + spec["story"].get("pages", [])
+                           + [f["url"] for f in spec["story"].get("facts", [])] + note + [im["source_page"] for im in spec["images"] if im.get("source_page")]):
         im = next((i for i in spec["images"] if i.get("source_page") == u
                    and (i["kind"] == "commons" or (i["kind"] == "youtube" and i["license"] == YT_CC[0]))), None)
         credit = f" ({im['author']}, {im['license']})" if im else ""
@@ -826,6 +839,7 @@ def render(spec: dict) -> Path:
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
     lines = speak(spec, folder) if spec.get("voice") else []
     t = timing(spec, {k: d for k, _, d in lines})
+    require_length(spec["id"], t)
     frames = round(scene_seconds(t) * FPS)
     try:
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:

@@ -422,3 +422,22 @@ def test_a_social_post_needs_the_owners_exception(tmp_path):
     (tmp_path / "c.json").write_text(json.dumps({"id": "c", "images": []}), encoding="utf-8")
     with pytest.raises(SystemExit, match="media_exception"):
         make_clip.add_x("c", "https://x.com/a/status/1", 1, None, None, "a picture", tmp_path, tmp_path, lookup=None)
+
+
+def test_a_background_fact_backs_a_figure_and_its_page_reaches_the_first_comment(tmp_path):
+    from make_clip import first_comment
+    spec, root = copy.deepcopy(GOOD), setup(tmp_path)
+    spec["beats"][1] = "รอ #14 วัน# ก่อนใช้"
+    assert "not a figure from the story" in " ".join(problems(spec, "clip", root))
+    spec["story"]["facts"] = [{"text": "ทดลองกฎรอ 14 วัน", "url": "https://example.com/report"}]
+    assert problems(spec, "clip", root) == []
+    assert "- https://example.com/report" in first_comment(spec)
+    spec["story"]["facts"][0]["url"] = ""
+    assert "fact 1: needs text and the https page" in " ".join(problems(spec, "clip", root))
+
+
+def test_a_clip_shorter_than_45_seconds_is_refused():
+    short = {"hook": 3, "cards": 9, "story": 25, "close": 7.9}
+    with pytest.raises(SystemExit, match="the least is 45 s"):
+        make_clip.require_length("clip", short)
+    make_clip.require_length("clip", {**short, "close": 8})

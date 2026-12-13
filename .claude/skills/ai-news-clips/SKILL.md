@@ -32,6 +32,10 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 7. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
 8. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
 
+## Length
+
+Every clip runs 45 seconds or more (owner, 2026-12-13; `render` refuses less). The brief is too thin for that, so before step 3 read the source article and the primary document, and put the causes, background and next steps in `story.facts` as `{"text", "url"}`. Sonnet writes 9 or 10 beats from them. Add YouTube cuts to match, but skip footage of a different event that viewers could take for this one.
+
 ## Known traps
 
 - `add-image` accepts only Gemini pictures, so there is no command for a news photo from another outlet. Use `draft --also URL`, but only before any text is written, because draft rewrites the spec.
