@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-13-5",
+ "story": {
+  "title_th": "ทรัมป์ลงนามบันทึกข้อตกลงเสริมความมั่นคงไซเบอร์ด้วย AI",
+  "summary_th": "ประธานาธิบดีทรัมป์ลงนามบันทึกข้อตกลงเพื่อเสริมความมั่นคงไซเบอร์โดยใช้ปัญญาประดิษฐ์ ตามรายงานของ SC Media",
+  "title_en": "Trump signs memorandum to bolster cybersecurity with AI",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+  "source": "SC Media"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-13T06:42:22+07:00",
+ "hook": "ทรัมป์ลงนาม *บันทึกข้อตกลง* AI ไซเบอร์",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "ทรัมป์ลงนาม *บันทึกข้อตกลง*"
+  },
+  {
+   "head": "เรื่องอะไร",
+   "text": "เสริม *ความมั่นคงไซเบอร์* ด้วย AI"
+  },
+  {
+   "head": "แหล่งข่าว",
+   "text": "ตามรายงานของ *SC Media*"
+  }
+ ],
+ "beats": [
+  "ประธานาธิบดี *ทรัมป์* ลงนาม",
+  "บันทึกข้อตกลงฉบับหนึ่ง",
+  "เพื่อเสริม *ความมั่นคงไซเบอร์*",
+  "โดยใช้ *ปัญญาประดิษฐ์*",
+  "ตามรายงานของ *SC Media*"
+ ],
+ "takeaway": "บันทึกข้อตกลงนี้โยง *AI* กับไซเบอร์",
+ "question": {
+  "text": "ใช้ AI เสริมความมั่นคงไซเบอร์ *ดีไหม*?",
+  "a": "น่าสนใจ",
+  "b": "ต้องดูรายละเอียด"
+ },
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "author": "Daniel Torok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "commons_title": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "credit": "ภาพ: Daniel Torok / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "G. Edward Johnson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2026-10-12_Helipad_on_the_South_Lawn_of_the_White_House_Washington_DC_11-39-11.jpg",
+   "commons_title": "File:2026-10-12 Helipad on the South Lawn of the White House Washington DC 11-39-11.jpg",
+   "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Geraldshields11",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_White_House_West_wing_001.jpg",
+   "commons_title": "File:Exterior of the White House West wing 001.jpg",
+   "credit": "ภาพ: Geraldshields11 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:United_States_Cyber_Command_patch.jpg",
+   "author": "DoD News",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_Cyber_Command_patch.jpg",
+   "commons_title": "File:United States Cyber Command patch.jpg",
+   "credit": "ภาพ: DoD News / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:CISA_Logo.png",
+   "author": "Department of Homeland Security - Cybersecurity and Infrastructure Security Agency",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CISA_Logo.png",
+   "commons_title": "File:CISA Logo.png",
+   "credit": "ภาพ: Department of Homeland Security - Cybers / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:NSOC-2012.jpg",
+   "author": "Unknown photographer",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NSOC-2012.jpg",
+   "commons_title": "File:NSOC-2012.jpg",
+   "credit": "ภาพ: Unknown photographer / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "User:ParkerHiggins (Electronic Frontier Foundation)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+   "commons_title": "File:EFF photograph of NSA's Utah Data Center.jpg",
+   "credit": "ภาพ: User:ParkerHiggins (Electronic Frontier  / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+   "author": "National Security Agency",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+   "commons_title": "File:National Security Agency headquarters, Fort Meade, Maryland.jpg",
+   "credit": "ภาพ: National Security Agency / Wikimedia Commons (Public domain)",
+   "file": "img/commons-6.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:White_House_W._Wing_in_April_2019.jpg",
+   "author": "Dan Scavino",
+   "source_page": "https://commons.wikimedia.org/wiki/File:White_House_W._Wing_in_April_2019.jpg",
+   "commons_title": "File:White House W. Wing in April 2019.jpg",
+   "credit": "ภาพ: Dan Scavino / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Cyber_National_Mission_Force_logo.png",
+   "author": "U.S. Cyber Command",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cyber_National_Mission_Force_logo.png",
+   "commons_title": "File:Cyber National Mission Force logo.png",
+   "credit": "ภาพ: U.S. Cyber Command / Wikimedia Commons (Public domain)",
+   "file": "img/commons-9.png",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Nsa_sign.jpg",
+   "author": "National Security Agency",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nsa_sign.jpg",
+   "commons_title": "File:Nsa sign.jpg",
+   "credit": "ภาพ: National Security Agency / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.jpg",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-13T14:48:13+07:00",
+ "say": {
+  "hook": "เอาแล้ว! ทรัมป์ลงนามบันทึกข้อตกลงเรื่อง AI กับไซเบอร์!",
+  "beat0": "ฟังให้ดีนะ ประธานาธิบดีทรัมป์ ลงนามเรื่องหนึ่งแล้ว!",
+  "beat1": "เป็นบันทึกข้อตกลงฉบับหนึ่ง!",
+  "beat2": "เพื่อเสริมความมั่นคงไซเบอร์!",
+  "beat3": "โดยใช้ปัญญาประดิษฐ์ หรือ AI นั่นเอง!",
+  "beat4": "ทั้งหมดนี้ เป็นไปตามรายงานของ SC Media",
+  "card0": "สรุปประเด็น! หนึ่ง ทรัมป์ลงนามบันทึกข้อตกลง",
+  "card1": "สอง เพื่อเสริมความมั่นคงไซเบอร์ด้วย AI",
+  "card2": "สาม ตามรายงานของ SC Media",
+  "close": "บันทึกข้อตกลงนี้โยง AI กับไซเบอร์ แล้วคุณล่ะ ใช้ AI เสริมความมั่นคงไซเบอร์ ดีไหม? A น่าสนใจ หรือ B ต้องดูรายละเอียด comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "sign",
+   "label": "ลงนาม"
+  },
+  "beat1": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "บันทึกข้อตกลง"
+    }
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "บันทึกข้อตกลง"
+    },
+    {
+     "icon": "shield",
+     "label": "ความมั่นคงไซเบอร์"
+    }
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI"
+    },
+    {
+     "icon": "shield",
+     "label": "เสริมความมั่นคง"
+    }
+   ]
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "SC Media",
+   "note": "ที่มาของรายงาน"
+  }
+ }
+}

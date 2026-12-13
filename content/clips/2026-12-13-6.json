@@ -1,0 +1,647 @@
+{
+ "id": "2026-12-13-6",
+ "story": {
+  "title_th": "พันช์คุง ลิงน้อยจากสวนสัตว์ญี่ปุ่น จากไปแล้วในวัย 1 ปี",
+  "summary_th": "พันช์คุงเป็นลิงญี่ปุ่นเพศผู้ เกิดวันที่ 26 กรกฎาคม 2025 ที่สวนสัตว์เมืองอิจิกาวะ จังหวัดชิบะ ประเทศญี่ปุ่น ชื่อมาจาก Monkey Punch นักเขียนการ์ตูนผู้สร้าง Lupin the Third แม่ลิงไม่ได้เลี้ยงเอง เพราะปัญหาสุขภาพของแม่ตามที่สวนสัตว์บอก ผู้ดูแลจึงป้อนนมจากขวดตั้งแต่วันถัดจากวันเกิด ผู้ดูแลให้ตุ๊กตาอุรังอุตังของ IKEA เป็นที่พึ่งแทนแม่ พันช์คุงกอดตุ๊กตานอนและอุ้มไปไหนมาไหน วันที่ 19 มกราคม 2026 ได้เข้าอยู่กับฝูงลิงราว 60 ตัว ช่วงแรกชอบเกาะแขนและไหล่ผู้ดูแล และมักอยู่มุมกับตุ๊กตา โดนลิงตัวอื่นผลักหรือดุ เดือนกุมภาพันธ์ 2026 สวนสัตว์โพสต์เรื่องลง X แล้วดังไปทั่วโลก ต่อมาเริ่มเล่นกับลิงตัวอื่น กินอาหารเองได้ และห่างตุ๊กตามากขึ้น ผู้ดูแลบอกว่าเป็นลิงที่ใจสู้ ราววันที่ 9 ธันวาคม 2026 เริ่มเบื่ออาหาร วันที่ 10 ผลตรวจอุจจาระชี้ว่าสงสัยติดเชื้อปรสิตในลำไส้ชื่อ balantidiasis ได้รับยาและน้ำเกลือ วันที่ 11 ธันวาคม หัวใจอ่อนลงมาก ทีมสัตวแพทย์นวดหัวใจและให้ยากระตุ้นหัวใจแต่ไม่สำเร็จ จากไปเวลา 12:10 น. ตามเวลาญี่ปุ่น ที่โรงพยาบาลสัตว์ในสวนสัตว์ สาเหตุการตายยังไม่ยืนยัน สวนสัตว์ส่งร่างไปชันสูตรและจะเผยแพร่ผล ตุ๊กตาอุรังอุตังถูกวางไว้ข้างร่าง แฟน ๆ นำดอกไม้ไปวางที่สวนสัตว์",
+  "title_en": "Punch, the orphaned monkey loved worldwide, dies at Ichikawa City Zoo aged 1",
+  "url": "https://abcnews.com/International/punch-monkey-dies-japan-zoo-treated-suspected-parasitic/story?id=138841153",
+  "source": "ABC News",
+  "pages": [
+   "https://news.yahoo.co.jp/articles/db5f3c8566b29874d84cb44c0445603cf5ef199f",
+   "https://news.yahoo.co.jp/articles/36db027ce98e9afc50f2b0c11b98c05a8a3c0058",
+   "https://ja.wikipedia.org/wiki/パンチ_(ニホンザル)",
+   "https://en.wikipedia.org/wiki/Punch_(monkey)"
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-13",
+ "hook": "ลาก่อน *พันช์คุง* ลิงน้อยขวัญใจชาวเน็ต",
+ "cards": [
+  {
+   "head": "เขาคือใคร",
+   "text": "ลิงน้อยจาก *สวนสัตว์อิจิกาวะ*"
+  },
+  {
+   "head": "ช่วงสุดท้าย",
+   "text": "จากไปเมื่อวันที่ *11 ธันวาคม*"
+  },
+  {
+   "head": "สาเหตุ",
+   "text": "*ยังไม่ยืนยัน* รอผลชันสูตร"
+  }
+ ],
+ "beats": [
+  "*พันช์คุง* ลิงญี่ปุ่นจากอิจิกาวะ",
+  "ชื่อมาจาก *Monkey Punch*",
+  "แม่เลี้ยงเองไม่ได้ ผู้ดูแล *ป้อนนมขวด*",
+  "*ตุ๊กตาอุรังอุตัง* ที่พึ่งแทนแม่",
+  "เกาะ *แขนและไหล่* ผู้ดูแล ไม่ห่างตุ๊กตา",
+  "เข้าฝูงราว 60 ตัว ช่วงแรก *ไม่ง่าย*",
+  "โพสต์ของสวนสัตว์ทำให้ *ดังทั่วโลก*",
+  "โตขึ้น *เล่นกับเพื่อน* ห่างตุ๊กตา",
+  "9-10 ธ.ค. เบื่ออาหาร *สงสัยติดเชื้อ*",
+  "11 ธ.ค. *หัวใจอ่อนแรง* และจากไป"
+ ],
+ "takeaway": "พันช์คุงจากไปแล้ว ในวัย 1 ปี",
+ "question": {
+  "text": "คุณจำช่วงไหนของพันช์คุง *ได้ที่สุด*?",
+  "a": "ตอนกอดตุ๊กตา",
+  "b": "ตอนเล่นกับเพื่อน"
+ },
+ "tone": "gentle",
+ "hashtags": "#พันช์คุง #PunchMonkey #パンチくん #ลิงญี่ปุ่น #สวนสัตว์อิจิกาวะ",
+ "images": [
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2019304990565904830",
+   "about": "Punch hugging the plush, the post of 5 Feb 2026 that went viral",
+   "file": "img/social-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "四葉亭四迷",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ichikawa_Zoo_Main_Gate_20170204.jpg",
+   "commons_title": "File:Ichikawa Zoo Main Gate 20170204.jpg",
+   "credit": "ภาพ: 四葉亭四迷 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Eyewitness News ABC7NY",
+   "author": "Eyewitness News ABC7NY",
+   "license_url": "https://www.youtube.com/watch?v=8oq9WRMnAkA",
+   "source_page": "https://www.youtube.com/watch?v=8oq9WRMnAkA",
+   "title": "Vigil held for Punch the monkey at Japan zoo",
+   "cut": [
+    42.2,
+    44.4
+   ],
+   "about": "Punch as a newborn in a keeper's hand",
+   "seconds": 2.2,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2019643309875163241",
+   "about": "Punch with the plush, 6 Feb 2026",
+   "file": "img/social-2.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: TBS NEWS DIG Powered by JNN",
+   "author": "TBS NEWS DIG Powered by JNN",
+   "license_url": "https://www.youtube.com/watch?v=vEL_nFVWiF4",
+   "source_page": "https://www.youtube.com/watch?v=vEL_nFVWiF4",
+   "title": "がんばれ！子ザルの「パンチくん」 ぬいぐるみの“お母ちゃん”抱きしめ群れの中で奮闘中【Nスタ解説】｜TBS NEWS DIG",
+   "cut": [
+    84.2,
+    90.4
+   ],
+   "about": "Newborn Punch lying on the plush in a basket, photo given by the zoo",
+   "seconds": 6.21,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: PBS NewsHour",
+   "author": "PBS NewsHour",
+   "license_url": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "source_page": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "title": "Punch the monkey melts hearts after rejection and unlikely friendship",
+   "cut": [
+    20,
+    23
+   ],
+   "about": "Punch on the plush",
+   "seconds": 3.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=eb6vmXVOhsc",
+   "source_page": "https://www.youtube.com/watch?v=eb6vmXVOhsc",
+   "title": "Abandoned baby monkey 'Punch' finds comfort in stuffed orangutan",
+   "cut": [
+    26,
+    29
+   ],
+   "about": "Punch beside the plush on the monkey hill",
+   "seconds": 3.0,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: PBS NewsHour",
+   "author": "PBS NewsHour",
+   "license_url": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "source_page": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "title": "Punch the monkey melts hearts after rejection and unlikely friendship",
+   "cut": [
+    27.8,
+    30.2
+   ],
+   "about": "Punch clinging to a keeper",
+   "seconds": 2.4,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: PBS NewsHour",
+   "author": "PBS NewsHour",
+   "license_url": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "source_page": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "title": "Punch the monkey melts hearts after rejection and unlikely friendship",
+   "cut": [
+    36.3,
+    38.7
+   ],
+   "about": "Punch and the plush in a corner",
+   "seconds": 2.4,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_shi",
+   "author": "@ichikawa_shi",
+   "source_page": "https://x.com/ichikawa_shi/status/2023970733685194791",
+   "about": "Punch with the plush in a doorway, other macaques outside",
+   "file": "img/social-3.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: PBS NewsHour",
+   "author": "PBS NewsHour",
+   "license_url": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "source_page": "https://www.youtube.com/watch?v=EiNtaRfYBkg",
+   "title": "Punch the monkey melts hearts after rejection and unlikely friendship",
+   "cut": [
+    128,
+    130.6
+   ],
+   "about": "The macaque troop",
+   "seconds": 2.6,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2025862999849017440",
+   "about": "Punch behind an adult macaque, 23 Feb 2026",
+   "file": "img/social-4.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daiei Onoguchi",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ichikawa_City_Zoo_crowd_2026.png",
+   "commons_title": "File:Ichikawa City Zoo crowd 2026.png",
+   "credit": "ภาพ: Daiei Onoguchi / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: ANNnewsCH",
+   "author": "ANNnewsCH",
+   "license_url": "https://www.youtube.com/watch?v=Zr-094cj9yI",
+   "source_page": "https://www.youtube.com/watch?v=Zr-094cj9yI",
+   "title": "ぬいぐるみが母親代わり　ニホンザルのパンチくん死ぬ　市川市動植物園【報道ステーション】(2026年12月11日)",
+   "cut": [
+    0.1,
+    1.9
+   ],
+   "about": "Visitors queueing at the zoo",
+   "seconds": 1.8,
+   "file": "img/video-8.mp4",
+   "review_frames": [
+    "img/video-8-review-1.jpg",
+    "img/video-8-review-2.jpg",
+    "img/video-8-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_shi",
+   "author": "@ichikawa_shi",
+   "source_page": "https://x.com/ichikawa_shi/status/2023970733685194791",
+   "about": "Plush toys IKEA Japan gave the zoo",
+   "file": "img/social-5.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2119354221749559611",
+   "about": "Punch with other macaques, the zoo's video of 8 Nov 2026",
+   "cut": [
+    20,
+    23
+   ],
+   "seconds": 3.0,
+   "file": "img/video-9.mp4",
+   "review_frames": [
+    "img/video-9-review-1.jpg",
+    "img/video-9-review-2.jpg",
+    "img/video-9-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2107754897836048812",
+   "about": "Punch with other macaques, the zoo's video of 7 Oct 2026",
+   "cut": [
+    30,
+    33
+   ],
+   "seconds": 3.0,
+   "file": "img/video-10.mp4",
+   "review_frames": [
+    "img/video-10-review-1.jpg",
+    "img/video-10-review-2.jpg",
+    "img/video-10-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: ANNnewsCH",
+   "author": "ANNnewsCH",
+   "license_url": "https://www.youtube.com/watch?v=Zr-094cj9yI",
+   "source_page": "https://www.youtube.com/watch?v=Zr-094cj9yI",
+   "title": "ぬいぐるみが母親代わり　ニホンザルのパンチくん死ぬ　市川市動植物園【報道ステーション】(2026年12月11日)",
+   "cut": [
+    51,
+    54.3
+   ],
+   "about": "A keeper holding Punch; the caption says he lost his appetite from the 9th",
+   "seconds": 3.3,
+   "file": "img/video-11.mp4",
+   "review_frames": [
+    "img/video-11-review-1.jpg",
+    "img/video-11-review-2.jpg",
+    "img/video-11-review-3.jpg"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_zoo",
+   "author": "@ichikawa_zoo",
+   "source_page": "https://x.com/ichikawa_zoo/status/2119354221749559611",
+   "about": "Punch walking alone, the zoo's video of 8 Nov 2026",
+   "cut": [
+    0.2,
+    3.6
+   ],
+   "seconds": 3.4,
+   "file": "img/video-12.mp4",
+   "review_frames": [
+    "img/video-12-review-1.jpg",
+    "img/video-12-review-2.jpg",
+    "img/video-12-review-3.jpg"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daiei Onoguchi",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_7.png",
+   "commons_title": "File:Punch the Monkey Ichikawa City Zoo 2026 7.png",
+   "credit": "ภาพ: Daiei Onoguchi / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.png",
+   "on": "beat9"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: 共同通信  KYODO NEWS",
+   "author": "共同通信  KYODO NEWS",
+   "license_url": "https://www.youtube.com/watch?v=6pKgcEl_m8o",
+   "source_page": "https://www.youtube.com/watch?v=6pKgcEl_m8o",
+   "title": "ニホンザル「パンチ」死ぬ　動物園に献花台、悼むファンら涙　海外でも速報",
+   "cut": [
+    76.8,
+    79.8
+   ],
+   "about": "The flower table at the zoo, 12 Dec 2026",
+   "seconds": 3.0,
+   "file": "img/video-16.mp4",
+   "review_frames": [
+    "img/video-16-review-1.jpg",
+    "img/video-16-review-2.jpg",
+    "img/video-16-review-3.jpg"
+   ],
+   "on": "beat9"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: ANNnewsCH",
+   "author": "ANNnewsCH",
+   "license_url": "https://www.youtube.com/watch?v=sYu5gW0jiHE",
+   "source_page": "https://www.youtube.com/watch?v=sYu5gW0jiHE",
+   "title": "「パンチくん」に献花相次ぐ　ファンが追悼「感謝しかない」(2026年12月12日)",
+   "cut": [
+    18.3,
+    21.1
+   ],
+   "about": "Flowers for Punch at the zoo, 12 Dec 2026",
+   "seconds": 2.8,
+   "file": "img/video-14.mp4",
+   "review_frames": [
+    "img/video-14-review-1.jpg",
+    "img/video-14-review-2.jpg",
+    "img/video-14-review-3.jpg"
+   ],
+   "on": "beat9"
+  },
+  {
+   "kind": "social",
+   "label": "ภาพจากโซเชียล",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "X: @ichikawa_shi",
+   "author": "@ichikawa_shi",
+   "source_page": "https://x.com/ichikawa_shi/status/2023970733685194791",
+   "about": "Punch with the plush",
+   "file": "img/social-6.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: ANNnewsCH",
+   "author": "ANNnewsCH",
+   "license_url": "https://www.youtube.com/watch?v=sYu5gW0jiHE",
+   "source_page": "https://www.youtube.com/watch?v=sYu5gW0jiHE",
+   "title": "「パンチくん」に献花相次ぐ　ファンが追悼「感謝しかない」(2026年12月12日)",
+   "cut": [
+    22,
+    26.6
+   ],
+   "about": "Punch and the plush",
+   "seconds": 4.6,
+   "file": "img/video-15.mp4",
+   "review_frames": [
+    "img/video-15-review-1.jpg",
+    "img/video-15-review-2.jpg",
+    "img/video-15-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daiei Onoguchi",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_8.png",
+   "commons_title": "File:Punch the Monkey Ichikawa City Zoo 2026 8.png",
+   "credit": "ภาพ: Daiei Onoguchi / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.png",
+   "on": "card2"
+  }
+ ],
+ "skipped": {},
+ "written_by": "Claude",
+ "say": {
+  "hook": "วันนี้ขอเล่าถึงพันช์คุง ลิงน้อยขวัญใจชาวเน็ต ที่จากไปแล้ว",
+  "beat0": "พันช์คุงเป็นลิงญี่ปุ่นเพศผู้ เกิดวันที่ 26 กรกฎาคม 2025 ที่สวนสัตว์เมืองอิจิกาวะ จังหวัดชิบะ ประเทศญี่ปุ่น",
+  "beat1": "ชื่อของเขามาจาก Monkey Punch นักเขียนการ์ตูนผู้สร้าง Lupin the Third",
+  "beat2": "แม่ลิงไม่ได้เลี้ยงเอง เพราะปัญหาสุขภาพของแม่ ตามที่สวนสัตว์บอก ผู้ดูแลจึงป้อนนมจากขวดตั้งแต่วันถัดจากวันเกิด",
+  "beat3": "ผู้ดูแลให้ตุ๊กตาอุรังอุตังของ IKEA เป็นที่พึ่งแทนแม่ พันช์คุงกอดตุ๊กตานอน และอุ้มไปไหนมาไหน",
+  "beat4": "ช่วงแรกเขาติดผู้ดูแลมาก ชอบเกาะแขนและไหล่ และมักอยู่มุมกับตุ๊กตาตัวโปรด",
+  "beat5": "วันที่ 19 มกราคม 2026 เขาเข้าอยู่กับฝูงลิงราว 60 ตัว ช่วงแรกไม่ง่าย โดนลิงตัวอื่นผลักหรือดุ",
+  "beat6": "เดือนกุมภาพันธ์ 2026 สวนสัตว์โพสต์เรื่องของเขาลง X แล้วเรื่องราวก็ดังไปทั่วโลก",
+  "beat7": "ต่อมาเขาเริ่มเล่นกับลิงตัวอื่น กินอาหารเองได้ และห่างตุ๊กตามากขึ้น ผู้ดูแลบอกว่าเป็นลิงที่ใจสู้",
+  "beat8": "ราววันที่ 9 ธันวาคม เขาเริ่มเบื่ออาหาร วันที่ 10 ผลตรวจสงสัยว่าติดเชื้อปรสิตในลำไส้ และได้รับยากับน้ำเกลือ",
+  "beat9": "วันที่ 11 ธันวาคม หัวใจอ่อนลงมาก ทีมสัตวแพทย์นวดหัวใจและให้ยากระตุ้นหัวใจ แต่ไม่สำเร็จ พันช์คุงจากไปตอนเที่ยงสิบนาที",
+  "card0": "สรุปประเด็น หนึ่ง พันช์คุงเป็นลิงน้อยจากสวนสัตว์อิจิกาวะ ที่เป็นขวัญใจชาวเน็ต",
+  "card1": "สอง เขาจากไปเมื่อวันที่ 11 ธันวาคม ที่โรงพยาบาลสัตว์ในสวนสัตว์",
+  "card2": "สาม ก่อนจากไปสงสัยว่าติดเชื้อปรสิตในลำไส้ แต่สาเหตุจริงยังไม่ยืนยัน สวนสัตว์ส่งชันสูตร และจะเผยแพร่ผล",
+  "close": "พันช์คุงจากไปแล้ว ในวัย 1 ปี แล้วคุณล่ะ จำช่วงไหนของพันช์คุงได้ที่สุด? A ตอนกอดตุ๊กตา หรือ B ตอนเล่นกับเพื่อน comment มาคุยกัน"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "media_exception": {
+  "by": "owner, in chat",
+  "date": "2026-12-13",
+  "text": "For this clip only: use pictures and video from Google, X, Facebook and YouTube beyond the usual source rules."
+ },
+ "graphics": {
+  "beat0": {
+   "type": "timeline",
+   "at": 0,
+   "points": [
+    {
+     "date": "26 ก.ค. 2025",
+     "label": "เกิด"
+    },
+    {
+     "date": "19 ม.ค. 2026",
+     "label": "เข้าฝูง"
+    },
+    {
+     "date": "ก.พ. 2026",
+     "label": "ดังทั่วโลก"
+    },
+    {
+     "date": "11 ธ.ค. 2026",
+     "label": "จากไป"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Monkey Punch"
+    },
+    {
+     "icon": "heart",
+     "label": "พันช์คุง"
+    }
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "heart",
+     "label": "แม่เลี้ยงไม่ได้"
+    },
+    {
+     "icon": "users",
+     "label": "ผู้ดูแล"
+    },
+    {
+     "icon": "bottle",
+     "label": "ป้อนนมขวด"
+    }
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "ที่พึ่งแทนแม่",
+    "กอดตอนนอน",
+    "อุ้มไปไหนมาไหน"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "line",
+   "hot": 1,
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "ผู้ดูแล"
+    },
+    {
+     "icon": "heart",
+     "label": "พันช์คุง"
+    },
+    {
+     "icon": "star",
+     "label": "ตุ๊กตา"
+    }
+   ]
+  },
+  "beat5": {
+   "type": "dots",
+   "count": 60,
+   "one": "พันช์คุง",
+   "all": "ฝูงลิงราว 60 ตัว"
+  },
+  "beat6": {
+   "type": "spread",
+   "from": "X",
+   "label": "โพสต์ของสวนสัตว์",
+   "to": "ดังทั่วโลก"
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "เล่นกับลิงตัวอื่น",
+    "กินอาหารเองได้",
+    "ห่างตุ๊กตามากขึ้น"
+   ]
+  },
+  "beat8": {
+   "type": "checklist",
+   "items": [
+    "9 ธ.ค. เบื่ออาหาร",
+    "10 ธ.ค. สงสัยติดเชื้อปรสิต",
+    "ได้รับยาและน้ำเกลือ"
+   ]
+  },
+  "beat9": {
+   "type": "pulse",
+   "label": "11 ธันวาคม เวลา 12:10 น."
+  }
+ }
+}

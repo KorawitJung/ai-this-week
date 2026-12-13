@@ -1,0 +1,157 @@
+{
+ "story": {
+  "title_th": "อดีตทีมความปลอดภัยของ OpenAI และ Anthropic ผลักดันกฎหมายชะลอ AI ระดับแนวหน้า",
+  "summary_th": "อดีตพนักงานด้านความปลอดภัยของทั้งสองบริษัทเรียกร้องให้ออกกฎหมายชะลอการพัฒนา AI ระดับแนวหน้า โดยให้เหตุผลว่าแรงกดดันด้านการแข่งขันในห้องปฏิบัติการบั่นทอนความพยายามด้านความปลอดภัย",
+  "title_en": "Ex-OpenAI and Anthropic safety staff turn to lawmakers to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch"
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-13T06:42:22+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+   "commons_title": "File:OpenAI logo with magnifying glass (52916339167).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HaeB",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+   "commons_title": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+   "credit": "ภาพ: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "WOTW2026",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_Code_loGO.png",
+   "commons_title": "File:Claude Code loGO.png",
+   "credit": "ภาพ: WOTW2026 / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Martin Falbisoner",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "commons_title": "File:US Capitol west side.JPG",
+   "credit": "ภาพ: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Patrick Hills",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Russell_Senate_Office_Building_Entrance.jpg",
+   "commons_title": "File:Russell Senate Office Building Entrance.jpg",
+   "credit": "ภาพ: Patrick Hills / Wikimedia Commons (CC0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Lugab89",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT.png",
+   "commons_title": "File:ChatGPT.png",
+   "credit": "ภาพ: Lugab89 / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-10.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "author": "Software: Anthropic PBC\nScreenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "commons_title": "File:Claude AI website screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.webp",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "ajay_suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rayburn_House_Office_Building_(RHOB)_(55255174942).jpg",
+   "commons_title": "File:Rayburn House Office Building (RHOB) (55255174942).jpg",
+   "credit": "ภาพ: ajay_suresh / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Bradley  Weber",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_at_Night_(11487173253).jpg",
+   "commons_title": "File:United States Capitol at Night (11487173253).jpg",
+   "credit": "ภาพ: Bradley  Weber / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "ajay_suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg",
+   "commons_title": "File:Dirksen Senate Office Building (53831703501).jpg",
+   "credit": "ภาพ: ajay_suresh / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  }
+ ]
+}
