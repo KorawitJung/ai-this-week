@@ -25,6 +25,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 - One world: the panel pans from each beat's graphic to the next by itself. Help it by carrying something over: the last thing in one graphic is the first in the next.
 - Topic line: `spec.topics`, 2 to 5 of `{"beat": 0, "label": "ต้นเหตุ"}` (16 characters at most). The clip shows the current topic and `ต่อไป:` the next one above the progress bar. Labels name what the beats cover; they never tease something the clip doesn't tell.
 - Proof: the source page's headline replaces the first picture 1.5 s into the hook. `add-proof <id> <page>` shoots it. Use the primary document when there is one, otherwise the news article.
+- Sound effects: `render` adds them by itself, timed to the pictures and set under the voice (`docs/clip-style.md`, Sound effects). Choose none by hand. A gentle clip gets none; `"sfx": false` turns them off when the owner asks. To add or swap a sound, use the `sfx-kit` skill, copy the WAV to `pipeline/sfx/` and add its values to `sounds.json` there.
 - Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment). The caption has no references and no line pointing to them (owner, 2026-12-14).
 
 ## Steps
@@ -51,4 +52,4 @@ Every clip runs 45 seconds or more (owner, 2026-12-13; `render` refuses less). T
 - `add-image` accepts only Gemini pictures, so there is no command for a news photo from another outlet. Use `draft --also URL`, but only before any text is written, because draft rewrites the spec.
 - edge-tts and ElevenLabs both add silence; `speak()` trims it. If the length jumps, look for silence first.
 - Never read or print `.env`. Run Windows Python as `.venv/Scripts/python` with `PYTHONUTF8=1`.
-- The agent can't listen to audio, so the owner's review is the only check on pronunciation.
+- The agent can't listen to audio, so the owner's review is the only check on pronunciation and on how loud the sound effects feel.
