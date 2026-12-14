@@ -41,7 +41,7 @@ NEWS_CATEGORY = "25"       # News & Politics
 MAX_SECONDS = 180          # longer than this is not a Short
 CLAIM_SECONDS = 60         # over this, any copyright claim blocks the Short worldwide
 TITLE_LIMIT, DESCRIPTION_LIMIT = 100, 5000
-IN_COMMENT = "ที่มาอยู่ในคอมเมนต์แรก"   # true on Instagram; on YouTube the sources are in the description
+IN_COMMENT = "ที่มาอยู่ในคอมเมนต์แรก"   # captions made before 2026-12-14 end on this line
 TRIES = 6
 
 
@@ -49,8 +49,10 @@ def metadata(spec: dict, caption: str, sources: str, privacy: str = "private") -
     """The video resource for videos.insert. YouTube refuses < and > in the title and description."""
     clean = lambda s: s.replace("<", "").replace(">", "").strip()   # noqa: E731
     title = clean(spec["hook"].replace("*", ""))
-    description = clean(caption.replace(IN_COMMENT, sources.strip()) if IN_COMMENT in caption
-                        else f"{caption.strip()}\n\n{sources}")
+    # The owner wants no references here (2026-12-14). CC BY and CC BY-SA require naming the author, so only those stay.
+    credits = [line for line in sources.splitlines() if ", CC BY" in line]
+    text = caption.replace(f"{IN_COMMENT}\n\n", "").replace(IN_COMMENT, "").strip()
+    description = clean("\n".join([text] + (["", "เครดิตภาพ"] + credits if credits else [])))
     if not title or len(title) > TITLE_LIMIT:
         raise SystemExit(f"{spec['id']}: the title must be 1 to {TITLE_LIMIT} characters, it is {len(title)}")
     if len(description) > DESCRIPTION_LIMIT:

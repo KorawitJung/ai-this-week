@@ -25,7 +25,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 - One world: the panel pans from each beat's graphic to the next by itself. Help it by carrying something over: the last thing in one graphic is the first in the next.
 - Topic line: `spec.topics`, 2 to 5 of `{"beat": 0, "label": "ต้นเหตุ"}` (16 characters at most). The clip shows the current topic and `ต่อไป:` the next one above the progress bar. Labels name what the beats cover; they never tease something the clip doesn't tell.
 - Proof: the source page's headline replaces the first picture 1.5 s into the hook. `add-proof <id> <page>` shoots it. Use the primary document when there is one, otherwise the news article.
-- Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment).
+- Posting files: `clip.mp4`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment). The caption has no references and no line pointing to them (owner, 2026-12-14).
 
 ## Steps
 

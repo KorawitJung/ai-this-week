@@ -95,7 +95,7 @@ YT_CHANNELS = {
 YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11)."
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
-# matters), the story line by line over one picture at a time, then a takeaway. Sources go in the caption.
+# matters), the story line by line over one picture at a time, then a takeaway. Sources go in comment.txt.
 LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24, "topic": 16}
 BEATS = (4, 10)
 CARDS = 3
@@ -931,15 +931,14 @@ def gemini_prompts(spec: dict) -> list[str]:
 
 
 def caption(spec: dict) -> str:
-    """The post caption. References live here instead of on screen, as in the reference reels."""
-    pages = [spec["story"]["url"]] + [im["source_page"] for im in spec["images"]
-                                      if im.get("source_page") and im["kind"] not in ("commons", "youtube")]
+    """The post caption. It carries no references and no line pointing to them (owner, 2026-12-14)."""
     lines = [spec["hook"].replace("*", ""), ""]
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
     q = spec["question"]
     lines += ["", spec["takeaway"].replace("*", ""), "",
-              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", ""), "", "ที่มาอยู่ในคอมเมนต์แรก"]
+              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", "")]
     if spec.get("caption_note"):
+        lines.append("")
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")

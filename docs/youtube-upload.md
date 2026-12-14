@@ -51,7 +51,7 @@ For a private upload, open the Studio link it prints, wait for the copyright che
 | Which clips | Only files identical to the ones on `main`, so nothing goes up without your approval |
 | Shorts | YouTube makes a square or vertical video of three minutes or less a Short. The command refuses anything else |
 | Title | The clip's hook |
-| Description | `caption.txt`, with the sources from `comment.txt` in place of the line about the first comment |
+| Description | `caption.txt`, then the author credits that CC BY and CC BY-SA pictures require. No other references (owner, 2026-12-14) |
 | Audience | Not made for kids |
 | Repeat runs | `clips/<id>/youtube.json` records the upload on this computer, and a second run skips the clip. Delete that file to upload again |
 

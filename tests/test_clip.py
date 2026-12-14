@@ -176,7 +176,7 @@ def test_the_caption_keeps_the_ai_note_and_the_first_comment_carries_every_sourc
     spec = copy.deepcopy(GOOD)
     spec["images"][1]["source_page"] = "https://example.com/b"
     text, refs = caption(spec), first_comment(spec)
-    assert "สร้างด้วย AI" in text and "*" not in text and "https://" not in text
+    assert "สร้างด้วย AI" in text and "*" not in text and "https://" not in text and "ที่มา" not in text
     assert "- https://example.com/a" in refs and "- https://example.com/b" in refs and refs.count("https://example.com/a") == 1
 
 

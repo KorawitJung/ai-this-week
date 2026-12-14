@@ -14,7 +14,7 @@ This is how clip 2026-12-09-1 was made, written as the steps a future skill shou
 | Scene order | Hook, story, recap cards (`สรุปประเด็น`, read at 1.5x; story and close 1.25x), close with an A/B question | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on a blurred backdrop, never cropped | `is_landscape`, `backdrop()` |
 | On screen | Only the `สร้างด้วย AI` labels and one closing disclosure line. No ข่าว AI tag, AI สัปดาห์นี้ brand or length promise | test `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
-| References | Only in `comment.txt`, the pinned first comment. The caption points to it | `first_comment()` |
+| References | Only in `comment.txt`, the pinned first comment. The caption has no references and doesn't point to them (owner, 2026-12-14) | `first_comment()` |
 | Publishing | Only after the owner merges the PR | AGENTS.md |
 
 ## Steps for each new clip
