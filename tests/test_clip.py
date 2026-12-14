@@ -524,3 +524,47 @@ def test_outliers_compare_a_video_with_its_own_channel():
     videos = [{"title": str(v), "view_count": v} for v in (100, 100, 100, 120, 500)]
     assert [(x, v["title"]) for x, v in make_clip.outliers(videos, 2)] == [(5.0, "500")]
     assert make_clip.outliers(videos[-3:], 2) == []   # too few videos for a median
+
+
+def test_each_sound_effect_lands_on_its_moment_and_exists():
+    spec = copy.deepcopy(GOOD)
+    spec["beats"] = ["Google เปิดตัว", "ใช้ไฟ #6 GW#", "แต่ยังไม่จบ", "แก้ได้หลายรอบ"]
+    spec["graphics"] = {"beat0": {"type": "flow", "nodes": [{}, {}]}, "beat3": {"type": "stamp", "text": "x"}}
+    spec["images"][1]["on"] = "proof"
+    t = make_clip.timing(spec)
+    starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
+    assert got[0] == ("whoosh-fast-soft", 1.58)
+    assert [s for name, s in got if name == "pop-small-in"] == [starts["beat0"], round(starts["beat0"] + 0.55, 3)]
+    assert ("data-number-land", starts["beat1"]) in got and ("impact-medium-soft", starts["beat2"]) in got
+    assert ("impact-light-firm", round(starts["beat3"] + 0.5, 3)) in got
+    assert ("tone-step-3", starts["card2"]) in got
+    assert all(0 <= s < make_clip.scene_seconds(t) for _, s in got)
+
+
+def test_every_sound_the_code_names_is_in_the_folder():
+    import re
+    sounds = json.loads((make_clip.SFX / "sounds.json").read_text(encoding="utf-8"))
+    assert {p.stem for p in make_clip.SFX.glob("*.wav")} == set(sounds)
+    code = Path(make_clip.__file__).read_text(encoding="utf-8")
+    body = code[code.index("def sound_effects"):code.index("def mix_audio")]
+    named = set(re.findall(r'"((?:whoosh|pop|impact|writing|data|keyboard|click)-[a-z-]+)"', body))
+    assert named | {"tone-step-1", "tone-step-2", "tone-step-3"} == set(sounds)
+
+
+def test_a_gentle_clip_and_one_with_sfx_off_have_no_sound_effects():
+    for change in ({"tone": "gentle"}, {"sfx": False}):
+        spec = {**copy.deepcopy(GOOD), **change}
+        assert make_clip.sound_effects(spec, make_clip.timing(spec)) == []
+
+
+def test_mix_audio_puts_the_effect_on_its_second(tmp_path):
+    silent, out = tmp_path / "silent.mp4", tmp_path / "clip.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=black:s=64x64:r=24:d=3",
+                    str(silent)], check=True)
+    make_clip.mix_audio(silent, [], [("impact-medium-soft", 1.5)], 3, out)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(out), "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    import array
+    wave = array.array("h", raw)
+    peak = max(range(len(wave)), key=lambda i: abs(wave[i])) / 8000
+    assert abs(peak - 1.5) < 0.05

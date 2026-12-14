@@ -1,0 +1,50 @@
+{
+  "whoosh-fast-soft": {
+    "sync": 0.099,
+    "under_voice_db": -2
+  },
+  "pop-small-in": {
+    "sync": 0.01,
+    "under_voice_db": -2
+  },
+  "pop-medium-in": {
+    "sync": 0.011,
+    "under_voice_db": -2
+  },
+  "impact-medium-soft": {
+    "sync": 0.013,
+    "under_voice_db": -3
+  },
+  "impact-light-firm": {
+    "sync": 0.011,
+    "under_voice_db": -2
+  },
+  "writing-pen-tick": {
+    "sync": 0.155,
+    "under_voice_db": -1
+  },
+  "data-number-land": {
+    "sync": 0.011,
+    "under_voice_db": -2
+  },
+  "keyboard-typing-steady-medium": {
+    "sync": 0,
+    "under_voice_db": -1
+  },
+  "click-button-medium": {
+    "sync": 0.009,
+    "under_voice_db": -1
+  },
+  "tone-step-1": {
+    "sync": 0,
+    "under_voice_db": -2
+  },
+  "tone-step-2": {
+    "sync": 0,
+    "under_voice_db": -2
+  },
+  "tone-step-3": {
+    "sync": 0,
+    "under_voice_db": -2
+  }
+}

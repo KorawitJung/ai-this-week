@@ -46,6 +46,7 @@ DASHBOARD_BRIEF = "https://raw.githubusercontent.com/KorawitJung/ai-news-dashboa
 SPECS = ROOT / "content" / "clips"
 OUT = ROOT / "clips"
 TEMPLATE = Path(__file__).with_name("clip.html")
+SFX = Path(__file__).with_name("sfx")
 
 # The on-screen label is fixed per kind, and so is the licence, except a Commons file's, which must be
 # one of the open licences below. `needs` lists the fields check requires; `video` marks a moving clip.
@@ -309,6 +310,58 @@ def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
     for i, d in enumerate(t["card_each"]):
         starts[f"card{i}"], at = round(at, 2), at + d
     return starts
+
+
+def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
+    """Which sound meets which second of the clip. The times repeat those in clip.html and graphics.js, so a change
+    to an animation there changes them here. A story about a loss gets none; `"sfx": false` turns them off."""
+    if spec.get("tone") == "gentle" or spec.get("sfx") is False:
+        return []
+    starts, graphics = voice_starts(spec, t), cued_graphics(spec, t)
+    out = [("whoosh-fast-soft", PROOF_AT + 0.08)] if any(im.get("on") == "proof" for im in spec["images"]) else []
+    for i, beat in enumerate(spec["beats"]):
+        at, length, g = starts[f"beat{i}"], t["beat_each"][i], graphics.get(f"beat{i}") or {}
+        # the turn lands, a figure lands, any other beat slides in
+        out.append(("impact-medium-soft", at) if beat.startswith("แต่") else ("data-number-land", at) if "#" in beat
+                   else ("whoosh-fast-soft", at + 0.1))
+        kind, parts = g.get("type"), []
+        if kind == "flow":
+            parts = [("pop-small-in", s) for s in g.get("times") or [n * 0.55 for n in range(len(g["nodes"]))]]
+        elif kind == "checklist":
+            step = min(1.3, (length - 0.8) / len(g["items"]))
+            parts = [("writing-pen-tick", s + 0.3) for s in g.get("times") or [0.15 + n * step for n in range(len(g["items"]))]]
+        elif kind == "stamp":
+            parts = [("impact-light-firm", 0.5)]
+        elif kind == "timeline":
+            parts = [("pop-small-in", 1.0 if g["at"] else 0.3)]
+        elif kind == "chat":
+            begin = 0.8 if g.get("file") else 0.3
+            typing = min(1.8, max(0.6, length - begin - 1.4))
+            parts = [("keyboard-typing-steady-medium", begin), ("click-button-medium", begin + typing + 0.6)]
+        out += [(name, at + s) for name, s in parts if s < length]
+    out += [(f"tone-step-{i + 1}", starts[f"card{i}"]) for i in range(len(t["card_each"]))]
+    out.append(("pop-medium-in", starts["close"] + 0.55))   # the A or B question rises
+    return [(name, round(s, 3)) for name, s in out]
+
+
+def mix_audio(video: Path, voice: list[tuple[Path, float]], effects: list[tuple[str, float]], seconds: float,
+              dest: Path) -> None:
+    """Lay each spoken line at its start and each effect so its sync point meets its moment, lowered under the voice."""
+    sounds = read_json(SFX / "sounds.json")
+    tracks = [(f, s, 0) for f, s in voice] + [
+        (SFX / f"{name}.wav", max(0.0, s - sounds[name]["sync"]), sounds[name]["under_voice_db"]) for name, s in effects]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(video)]
+    for f, _, _ in tracks:
+        cmd += ["-i", str(f)]
+    chains = "".join(f"[{i}:a]aresample=44100,volume={db}dB,adelay={round(s * 1000)}:all=1[a{i}];"
+                     for i, (_, s, db) in enumerate(tracks, 1))
+    # the limiter holds the voice's own -1.5 dB ceiling where an effect lands on a loud syllable
+    mix = ("".join(f"[a{i}]" for i in range(1, len(tracks) + 1))
+           + f"amix=inputs={len(tracks)}:normalize=0,alimiter=limit=0.84:level=0:latency=1[v]")
+    subprocess.run(cmd + ["-filter_complex", chains + mix, "-map", "0:v", "-map", "[v]", "-c:v", "copy", "-c:a", "aac",
+                          "-b:a", "160k", "-t", f"{seconds:.2f}", "-movflags", "+faststart", str(dest)], check=True)
+
+
 def load_dotenv(path: Path = ROOT / ".env") -> None:
     """Read KEY=value lines from the git-ignored .env. A variable already set in the environment wins."""
     if not path.is_file():
@@ -987,16 +1040,10 @@ def render(spec: dict) -> Path:
                             "-i", str(Path(tmp) / "%04d.png"), "-vf", "scale=1080:1920:flags=lanczos",
                             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
                             str(folder / ("silent.mp4" if lines else "clip.mp4"))], check=True)
-        if lines:   # each line starts at its slot
+        if lines:   # each line starts at its slot, with the sound effects under it
             starts = voice_starts(spec, t)
-            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(folder / "silent.mp4")]
-            for _, f, _ in lines:
-                cmd += ["-i", str(f)]
-            delays = "".join(f"[{i + 1}:a]adelay={round(starts[k] * 1000)}:all=1[a{i}];" for i, (k, _, _) in enumerate(lines))
-            mix = "".join(f"[a{i}]" for i in range(len(lines))) + f"amix=inputs={len(lines)}:normalize=0[v]"
-            subprocess.run(cmd + ["-filter_complex", delays + mix, "-map", "0:v", "-map", "[v]", "-c:v", "copy",
-                                  "-c:a", "aac", "-b:a", "160k", "-t", f"{scene_seconds(t):.2f}", "-movflags",
-                                  "+faststart", str(folder / "clip.mp4")], check=True)
+            mix_audio(folder / "silent.mp4", [(f, starts[k]) for k, f, _ in lines], sound_effects(spec, t),
+                      scene_seconds(t), folder / "clip.mp4")
             (folder / "silent.mp4").unlink()
     finally:
         page_file.unlink(missing_ok=True)

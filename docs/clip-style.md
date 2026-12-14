@@ -25,7 +25,7 @@ What makes a short Thai news reel hold attention, learned from eight reference r
 6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.
 7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
 8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". The close opens with the Prompts with facts logo.
-9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have and this clip lacks. The Thai voiceover is on hold, so it is the biggest gap.
+9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have. The clip has the voiceover and the sound effects (see Sound effects); it has no music.
 10. **Name the topic, and the next one.** JooJhome runs a line of topics under the picture, with the next one already showing in grey. `spec.topics` does this above the progress bar: the current topic, and `ต่อไป:` the next.
 11. **Prove it early.** The GitHub page is on screen 3 seconds in, right after the claim. Here the source page's own headline (`add-proof`, an unedited screenshot) replaces the first picture at 1.5 s (`PROOF_AT`). The cover keeps the first picture.
 12. **Compare a video with its own channel.** Raw views rank channel size. `make_clip.py outliers` ranks by the multiple over the channel's median, so a small channel's hit shows up. It guides hooks and cuts, never facts.
@@ -87,6 +87,24 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 ## Order
 
 Hook, story, then the three cards as a recap (`สรุปประเด็น` tag, first card line opens with สรุปประเด็น), then the close. Read speed per part is `TEMPO`: hook 1x, story 1.25x, recap 1.5x, close 1.25x (owner, 2026-12-11). The spoken file is cached at 1x and sped up into a second file, so changing a speed costs no ElevenLabs characters.
+
+## Sound effects
+
+`render` adds them to every clip that has a voice; nothing is chosen by hand (owner, 2026-12-14). `sound_effects()` works out the moments from the spec, and each sound comes down under the voice by the amount its kit gives. The files are in `pipeline/sfx/`.
+
+| On screen | Sound |
+|---|---|
+| The proof page or a new beat slides in | `whoosh-fast-soft` |
+| A beat with a `#figure#` | `data-number-land` |
+| A beat that starts with `แต่` | `impact-medium-soft` |
+| A `flow` node, the point a `timeline` reaches | `pop-small-in` |
+| A `checklist` tick | `writing-pen-tick` |
+| A `stamp` lands | `impact-light-firm` |
+| A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |
+| Recap cards 1 to 3 | `tone-step-1` to `tone-step-3` |
+| The A or B question | `pop-medium-in` |
+
+A clip with `"tone": "gentle"` gets none, and `"sfx": false` turns them off for one clip. After changing when something moves in `clip.html` or `graphics.js`, change `sound_effects()` too.
 
 ## Loudness
 
