@@ -1,0 +1,224 @@
+{
+ "story": {
+  "title_th": "งานวิจัยชี้ AI เขียนข้อความเทียบเท่าอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+  "summary_th": "งานวิจัยจาก Sid.ai เปรียบเทียบปริมาณข้อความที่ LLM สร้างกับข้อความของมนุษย์ และระบุว่า AI เขียนข้อความเท่ากับอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+  "title_en": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source": "Hacker News",
+  "facts": [
+   {
+    "text": "ทีม SID Research เผยแพร่งานนี้เมื่อ 14 พฤศจิกายน 2026 ตัวเลขทั้งหมดเป็นการประมาณ",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "token คือหน่วยข้อความย่อยที่ AI ใช้นับ ทีมประมาณว่าเว็บสาธารณะที่ค้นเจอได้ทั้งหมดมีข้อความราว 602 ล้านล้าน token",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ปี 2026 AI น่าจะเขียนข้อความออกมาราว 15,000 ล้านล้าน token",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "เมื่อรวมข้อความดิจิทัลทั้งหมดของมนุษย์ ทั้งเว็บ แชต อีเมล และเอกสาร ประมาณได้ราว 8,700 ล้านล้าน token ส่วนข้อความที่ AI เขียน ณ เดือนธันวาคม 2026 อยู่ที่ราว 1.7 เท่าของทั้งหมดที่มนุษย์เขียน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ถ้าคนหนึ่งอ่านข้อความบนเว็บสาธารณะทั้งหมดโดยไม่หยุดพัก ต้องใช้เวลาราว 3.5 ล้านปี",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ข้อความส่วนใหญ่ที่ AI เขียนไม่ได้ไปอยู่บนเว็บสาธารณะ",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "อัตราการเติบโตของเว็บสาธารณะลดลงจาก 13% ในปี 2024 เหลือ 8% ในปี 2026 ทั้งที่ AI ทำให้เขียนเว็บง่ายขึ้น",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ตัวเลขยังไม่แน่นอนสูง ถ้าเว็บใหญ่กว่าที่ประมาณไว้มาก รอบจะยาวขึ้นเป็น 62 วันแทน 15 วัน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ข้อมูลราวสองในสามของปริมาณ token ทั้งโลกมาจากตัวเลขที่จีนเปิดเผย ซึ่งทีมบอกว่าแทบตรวจสอบไม่ได้",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ถ้าโตต่อในอัตราที่ช้าลงเหลือปีละ 3 เท่า ปี 2027 AI จะเขียนเท่าเว็บสาธารณะทุก 5 วัน และปี 2028 ทุก 2 วัน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-14T06:42:05+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Muzzleflash",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Binhai_library_bookshelves.jpg",
+   "commons_title": "File:Binhai library bookshelves.jpg",
+   "credit": "ภาพ: Muzzleflash / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "about": "Page headline: AI is writing the equivalent of the public internet every 15 days",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-1.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_essay_draft.png",
+   "author": "ChatGPT",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_essay_draft.png",
+   "commons_title": "File:ChatGPT essay draft.png",
+   "credit": "ภาพ: ChatGPT / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-3.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Evan Bench from paris, france",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Books_in_a_stack_(a_stack_of_books)_-_Flickr_-_austinevan.jpg",
+   "commons_title": "File:Books in a stack (a stack of books) - Flickr - austinevan.jpg",
+   "credit": "ภาพ: Evan Bench from paris, france / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-2.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Zimbra Inc",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zimbra-wikipedia-inbox.png",
+   "commons_title": "File:Zimbra-wikipedia-inbox.png",
+   "credit": "ภาพ: Zimbra Inc / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-4.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Hugovanmeijeren",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg",
+   "commons_title": "File:Cern datacenter.jpg",
+   "credit": "ภาพ: Hugovanmeijeren / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Sebastian Schelter",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visualization_of_the_world_wide_web_common_crawl_2012.png",
+   "commons_title": "File:Visualization of the world wide web common crawl 2012.png",
+   "credit": "ภาพ: Sebastian Schelter / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Muzzleflash",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Binhai_library_bookshelves.jpg",
+   "commons_title": "File:Binhai library bookshelves.jpg",
+   "credit": "ภาพ: Muzzleflash / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Carl Lender from Sunrise, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+   "commons_title": "File:Datacenter Server Racks (22370909788).jpg",
+   "credit": "ภาพ: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Sebastian Schelter",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visualization_of_the_world_wide_web_common_crawl_2012.png",
+   "commons_title": "File:Visualization of the world wide web common crawl 2012.png",
+   "credit": "ภาพ: Sebastian Schelter / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.png",
+   "on": "card2"
+  }
+ ]
+}

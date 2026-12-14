@@ -1,0 +1,443 @@
+{
+ "id": "2026-12-14-2",
+ "story": {
+  "title_th": "สถาบัน Shanghai Innovation Institute เปิดซอร์สโมเดล ETA0-27B ควบคุมแขนหุ่นยนต์",
+  "summary_th": "สถาบันในจีนเปิดซอร์สโมเดล embodied agent ที่สั่งงานแขนหุ่นยนต์ผ่านห้าขั้นพื้นฐาน ในวงรอบสังเกต คิด ลงมือ และตรวจสอบ",
+  "title_en": "Shanghai Innovation Institute open-sources ETA0-27B embodied agent model for robot control",
+  "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+  "source": "Pandaily",
+  "pages": [
+   "https://openmoss.ai/OpenETA/",
+   "https://github.com/OpenMOSS/OpenETA"
+  ],
+  "facts": [
+   {
+    "text": "ทีม OpenETA ของ Shanghai Innovation Institute เปิดตัวและเปิดซอร์ส ETA0-27B เมื่อ 10 ธันวาคม 2026",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "คำสั่งพื้นฐานห้าแบบคือ ชี้จุด วาดกรอบ เคลื่อนแขน อ่านตำแหน่งแขน และจบงาน",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "แต่ละรอบโมเดลดูภาพจากกล้องภายนอกและกล้องที่ข้อมือหุ่นยนต์ คิดว่าเป้าหมายอยู่ตรงไหน สั่งแขนขยับ แล้วเอาภาพใหม่กลับมาดูก่อนตัดสินใจครั้งต่อไป",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "ในชุดทดสอบ 1,640 งาน ทีมรายงานว่าอัตราสำเร็จเพิ่มจาก 21.71% ของโมเดลตั้งต้นเป็น 73.90%",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "กับแขนหุ่นยนต์ Franka จริง โดยไม่ได้ฝึกด้วยข้อมูลหุ่นยนต์จริงของงานนั้น หยิบและวางของบนโต๊ะสำเร็จ 9 จาก 10 ครั้ง และสำเร็จ 3 จาก 5 ครั้งกับของที่ไม่เคยเห็น",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "เมื่อให้ดูตัวอย่างจริงหนึ่งครั้ง หุ่นยนต์จัดดอกทานตะวันลงแจกันปากแคบได้ ใช้เวลา 181 วินาที",
+    "url": "https://openmoss.ai/OpenETA/"
+   },
+   {
+    "text": "ปากกาเมจิกแท่งบางและลื่นยังเป็นของที่หยิบยาก",
+    "url": "https://openmoss.ai/OpenETA/"
+   },
+   {
+    "text": "เมื่อหยิบพลาดหรือของลื่นหลุด โมเดลตรวจเจอและกลับไปหยิบใหม่ได้เอง",
+    "url": "https://openmoss.ai/OpenETA/"
+   },
+   {
+    "text": "รุ่นย่อขนาดรันในเครื่องด้วยการ์ดจอ RTX 5090 ใบเดียวได้",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "ผลทดสอบทั้งหมดเป็นตัวเลขที่ทีมผู้พัฒนารายงานเอง",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   },
+   {
+    "text": "ทีมปล่อยทั้งน้ำหนักโมเดล โค้ดสำหรับใช้งานและฝึก และชุดข้อมูลตัวอย่าง",
+    "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-14T06:42:05+07:00",
+ "hook": "หุ่นยนต์ *ดูก่อนหยิบ* คุมด้วย AI",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "ทีมจีนเปิดซอร์ส *ETA0-27B* คุมแขนหุ่นยนต์"
+  },
+  {
+   "head": "ผลที่ทีมระบุ",
+   "text": "สำเร็จ *73.90%* จากเดิม 21.71%"
+  },
+  {
+   "head": "ยังพลาด",
+   "text": "ของไม่เคยเห็นสำเร็จ *3 จาก 5* ปากกาเมจิกยังหยิบยาก"
+  }
+ ],
+ "beats": [
+  "ทีมจีนเปิดซอร์ส *ETA0-27B* คุมแขนหุ่นยนต์",
+  "วนรอบ *ดู คิด หยิบ ตรวจ*",
+  "#73.90%# สำเร็จ ในชุดทดสอบ 1,640 งาน",
+  "แขนจริงหยิบสำเร็จ *9 จาก 10*",
+  "แต่ของไม่เคยเห็น ได้ *3 จาก 5*",
+  "ปากกาเมจิก *ลื่น* หยิบยาก",
+  "รุ่นย่อรันบน *RTX 5090* ใบเดียว"
+ ],
+ "takeaway": "มือที่ *ดูก่อนหยิบ* เก่งขึ้นตามที่ทีมระบุ แต่ยังพลาด",
+ "question": {
+  "text": "หุ่นยนต์ *ดูก่อนหยิบ* ไว้ใจได้ไหม?",
+  "a": "ไว้ใจได้",
+  "b": "ขอดูผลอิสระก่อน"
+ },
+ "images": [
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/static/images/eta0/reel/math.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/reel-math-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+   "about": "Page headline: Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.png",
+   "credit": "ภาพ: github.com",
+   "source_page": "https://github.com/OpenMOSS/OpenETA",
+   "image_url": "https://opengraph.githubassets.com/ef622dfbe1eca7e5daff5a1379099360ea291766063e8f7722afd964343306bc/OpenMOSS/OpenETA",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Lloyd Tudor",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_skyline_of_Pudong_from_the_Huangpu_river.jpg",
+   "commons_title": "File:The skyline of Pudong from the Huangpu river.jpg",
+   "credit": "ภาพ: Lloyd Tudor / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/loop-1.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/chart-1.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/static/images/eta0/reel/carrot.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/reel-carrot-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/static/images/eta0/reel/chips.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/reel-chips-1.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/loop-1.png",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "PantheraLeo1359531",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palit_GeForce_RTX_5090_Gamerock_20250530_HOF3879_RAW-Export.png",
+   "commons_title": "File:Palit GeForce RTX 5090 Gamerock 20250530 HOF3879 RAW-Export.png",
+   "credit": "ภาพ: PantheraLeo1359531 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/static/images/eta0/reel/piper.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/reel-piper-1.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/chart-1.png",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: openmoss.ai",
+   "source_page": "https://openmoss.ai/OpenETA/",
+   "image_url": "https://openmoss.ai/OpenETA/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/realrobot-1.png",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-14T11:46:37+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "เปิดซอร์ส"
+  },
+  {
+   "beat": 1,
+   "label": "วงรอบดูคิดหยิบ"
+  },
+  {
+   "beat": 2,
+   "label": "ผลที่ทีมระบุ"
+  },
+  {
+   "beat": 4,
+   "label": "ที่ยังพลาด"
+  },
+  {
+   "beat": 6,
+   "label": "เปิดให้ใช้"
+  }
+ ],
+ "say": {
+  "hook": "AI คุมแขนหุ่นยนต์ ดูก่อนหยิบ ทีมระบุว่าหยิบวางสำเร็จ 9 จาก 10 ครั้ง!",
+  "beat0": "ทีม OpenETA ของ Shanghai Innovation Institute เปิดซอร์ส ETA0-27B เมื่อ 10 ธันวาคม!",
+  "beat1": "แต่ละรอบ โมเดลดูภาพจากกล้องภายนอกและกล้องที่ข้อมือ คิดว่าเป้าหมายอยู่ไหน สั่งขยับแขน แล้วดูภาพใหม่ก่อนตัดสินใจ",
+  "beat2": "ในชุดทดสอบ ทีมรายงานว่าอัตราสำเร็จเพิ่มจาก 21.71 เป็น 73.90 เปอร์เซ็นต์!",
+  "beat3": "ที่น่าสนใจกว่านั้นคือ กับแขน Franka จริง หยิบวางของบนโต๊ะสำเร็จ 9 จาก 10 ครั้ง!",
+  "beat4": "แต่กับของที่ไม่เคยเห็น สำเร็จแค่ 3 จาก 5 ครั้ง!",
+  "beat5": "ปากกาเมจิกแท่งบางและลื่นยังหยิบยาก แต่ถ้าพลาด โมเดลตรวจเจอแล้วกลับไปหยิบใหม่เอง",
+  "beat6": "รุ่นย่อรันบนการ์ดจอ RTX 5090 ใบเดียวได้ ส่วนผลทดสอบทั้งหมด ทีมรายงานเอง!",
+  "card0": "สรุปประเด็น! หนึ่ง ทีมจีนเปิดซอร์ส ETA0-27B โมเดลคุมแขนหุ่นยนต์",
+  "card1": "สอง ทีมรายงานว่าสำเร็จเพิ่มเป็น 73.90 เปอร์เซ็นต์ จาก 21.71",
+  "card2": "สาม ของที่ไม่เคยเห็นสำเร็จ 3 จาก 5 และปากกาเมจิกยังหยิบยาก",
+  "close": "ไว้ใจหุ่นยนต์แบบนี้ไหม? A ไว้ใจได้ B ขอดูผลอิสระก่อน comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "OpenETA"
+    },
+    {
+     "icon": "bolt",
+     "label": "ETA0-27B"
+    }
+   ],
+   "cues": [
+    "OpenETA",
+    "ETA0-27B"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "ดูภาพ"
+    },
+    {
+     "icon": "chip",
+     "label": "คิด"
+    },
+    {
+     "icon": "bolt",
+     "label": "หยิบ"
+    },
+    {
+     "icon": "shield",
+     "label": "ตรวจ"
+    }
+   ],
+   "cues": [
+    "ดูภาพ",
+    "คิด",
+    "ขยับ",
+    "ดูภาพใหม่"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "ดูก่อนหยิบ"
+    },
+    {
+     "icon": "bolt",
+     "label": "สำเร็จ 73.90%"
+    }
+   ],
+   "cues": [
+    "ชุดทดสอบ",
+    "73.90"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "ดูก่อนหยิบ"
+    },
+    {
+     "icon": "bolt",
+     "label": "สำเร็จ 9 จาก 10"
+    }
+   ],
+   "cues": [
+    "Franka",
+    "9"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "ของไม่เคยเห็น"
+    },
+    {
+     "icon": "bolt",
+     "label": "สำเร็จ 3 จาก 5"
+    }
+   ],
+   "cues": [
+    "ไม่เคยเห็น",
+    "3"
+   ],
+   "hot": 1
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "ลื่น หลุด"
+    },
+    {
+     "icon": "search",
+     "label": "ตรวจเจอ"
+    },
+    {
+     "icon": "bolt",
+     "label": "หยิบใหม่"
+    }
+   ],
+   "cues": [
+    "ลื่น",
+    "ตรวจเจอ",
+    "หยิบใหม่"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "รุ่นย่อ RTX 5090"
+    },
+    {
+     "icon": "alert",
+     "label": "ผลที่ทีมรายงานเอง"
+    }
+   ],
+   "cues": [
+    "RTX",
+    "ทีมรายงานเอง"
+   ]
+  }
+ }
+}

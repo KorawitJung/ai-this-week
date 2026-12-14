@@ -1,0 +1,414 @@
+{
+ "id": "2026-12-14-5",
+ "story": {
+  "title_th": "งานวิจัยชี้ AI เขียนข้อความเทียบเท่าอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+  "summary_th": "งานวิจัยจาก Sid.ai เปรียบเทียบปริมาณข้อความที่ LLM สร้างกับข้อความของมนุษย์ และระบุว่า AI เขียนข้อความเท่ากับอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+  "title_en": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source": "Hacker News",
+  "facts": [
+   {
+    "text": "ทีม SID Research เผยแพร่งานนี้เมื่อ 14 พฤศจิกายน 2026 ตัวเลขทั้งหมดเป็นการประมาณ",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "token คือหน่วยข้อความย่อยที่ AI ใช้นับ ทีมประมาณว่าเว็บสาธารณะที่ค้นเจอได้ทั้งหมดมีข้อความราว 602 ล้านล้าน token",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ปี 2026 AI น่าจะเขียนข้อความออกมาราว 15,000 ล้านล้าน token",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "เมื่อรวมข้อความดิจิทัลทั้งหมดของมนุษย์ ทั้งเว็บ แชต อีเมล และเอกสาร ประมาณได้ราว 8,700 ล้านล้าน token ส่วนข้อความที่ AI เขียน ณ เดือนธันวาคม 2026 อยู่ที่ราว 1.7 เท่าของทั้งหมดที่มนุษย์เขียน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ถ้าคนหนึ่งอ่านข้อความบนเว็บสาธารณะทั้งหมดโดยไม่หยุดพัก ต้องใช้เวลาราว 3.5 ล้านปี",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ข้อความส่วนใหญ่ที่ AI เขียนไม่ได้ไปอยู่บนเว็บสาธารณะ",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "อัตราการเติบโตของเว็บสาธารณะลดลงจาก 13% ในปี 2024 เหลือ 8% ในปี 2026 ทั้งที่ AI ทำให้เขียนเว็บง่ายขึ้น",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ตัวเลขยังไม่แน่นอนสูง ถ้าเว็บใหญ่กว่าที่ประมาณไว้มาก รอบจะยาวขึ้นเป็น 62 วันแทน 15 วัน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ข้อมูลราวสองในสามของปริมาณ token ทั้งโลกมาจากตัวเลขที่จีนเปิดเผย ซึ่งทีมบอกว่าแทบตรวจสอบไม่ได้",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "text": "ถ้าโตต่อในอัตราที่ช้าลงเหลือปีละ 3 เท่า ปี 2027 AI จะเขียนเท่าเว็บสาธารณะทุก 5 วัน และปี 2028 ทุก 2 วัน",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-14T06:42:05+07:00",
+ "hook": "AI เขียนเท่า *ห้องสมุดเว็บ* ทุก 15 วัน",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "AI เขียนเท่า *เว็บสาธารณะ* ทุก 15 วัน (ประมาณ)"
+  },
+  {
+   "head": "ที่ต้องรู้",
+   "text": "ส่วนใหญ่ *ไม่ขึ้นเว็บ* สาธารณะ"
+  },
+  {
+   "head": "ความไม่แน่นอน",
+   "text": "ถ้าเว็บใหญ่กว่า อาจเป็น *62 วัน*"
+  }
+ ],
+ "beats": [
+  "ทั้งหมดเป็น *ตัวเลขประมาณ*",
+  "token คือ *หน่วยข้อความ* ที่ AI ใช้นับ",
+  "#602# ล้านล้าน token คือขนาดเว็บ",
+  "AI ปี 2026 ราว *15,000 ล้านล้าน*",
+  "เทียบมนุษย์ทั้งหมด AI ราว *1.7 เท่า*",
+  "แต่ส่วนใหญ่ *ไม่ได้ขึ้นเว็บ* สาธารณะ",
+  "ไม่แน่นอนสูง อาจยาวเป็น *62 วัน*"
+ ],
+ "takeaway": "AI เขียนเท่า *ห้องสมุดเว็บ* ทุกราว 15 วัน",
+ "question": {
+  "text": "AI เขียนขนาดนี้ *รู้สึกยังไง*?",
+  "a": "กังวล",
+  "b": "ยังสบายใจ"
+ },
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Muzzleflash",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Binhai_library_bookshelves.jpg",
+   "commons_title": "File:Binhai library bookshelves.jpg",
+   "credit": "ภาพ: Muzzleflash / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "about": "Page headline: AI is writing the equivalent of the public internet every 15 days",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-1.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_essay_draft.png",
+   "author": "ChatGPT",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_essay_draft.png",
+   "commons_title": "File:ChatGPT essay draft.png",
+   "credit": "ภาพ: ChatGPT / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-3.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Evan Bench from paris, france",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Books_in_a_stack_(a_stack_of_books)_-_Flickr_-_austinevan.jpg",
+   "commons_title": "File:Books in a stack (a stack of books) - Flickr - austinevan.jpg",
+   "credit": "ภาพ: Evan Bench from paris, france / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-2.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Zimbra Inc",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zimbra-wikipedia-inbox.png",
+   "commons_title": "File:Zimbra-wikipedia-inbox.png",
+   "credit": "ภาพ: Zimbra Inc / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: sid.ai",
+   "source_page": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "image_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/fig-4.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Hugovanmeijeren",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg",
+   "commons_title": "File:Cern datacenter.jpg",
+   "credit": "ภาพ: Hugovanmeijeren / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Sebastian Schelter",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visualization_of_the_world_wide_web_common_crawl_2012.png",
+   "commons_title": "File:Visualization of the world wide web common crawl 2012.png",
+   "credit": "ภาพ: Sebastian Schelter / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Muzzleflash",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Binhai_library_bookshelves.jpg",
+   "commons_title": "File:Binhai library bookshelves.jpg",
+   "credit": "ภาพ: Muzzleflash / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Carl Lender from Sunrise, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+   "commons_title": "File:Datacenter Server Racks (22370909788).jpg",
+   "credit": "ภาพ: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Sebastian Schelter",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visualization_of_the_world_wide_web_common_crawl_2012.png",
+   "commons_title": "File:Visualization of the world wide web common crawl 2012.png",
+   "credit": "ภาพ: Sebastian Schelter / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.png",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://www.sid.ai/research/llm-output-vs-human-text": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-14T11:39:37+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "งานวิจัย"
+  },
+  {
+   "beat": 1,
+   "label": "token คืออะไร"
+  },
+  {
+   "beat": 3,
+   "label": "AI เขียนเท่าไร"
+  },
+  {
+   "beat": 5,
+   "label": "ไม่ขึ้นชั้นเว็บ"
+  },
+  {
+   "beat": 6,
+   "label": "ความไม่แน่นอน"
+  }
+ ],
+ "say": {
+  "hook": "ทีมวิจัยประมาณว่า AI เขียนข้อความเท่าเว็บสาธารณะทั้งเว็บ ทุก 15 วัน เหมือนสร้างห้องสมุดใหม่ทั้งหลัง!",
+  "beat0": "SID Research เผยแพร่งานนี้เมื่อ 14 พฤศจิกายน ตัวเลขทั้งหมดเป็นการประมาณ",
+  "beat1": "token คือหน่วยข้อความย่อยที่ AI ใช้นับ เหมือนนับจำนวนหน้าในห้องสมุด",
+  "beat2": "เว็บสาธารณะมีราว 602 ล้านล้าน token ถ้าอ่านไม่หยุดพัก ต้องใช้ราว 3.5 ล้านปี!",
+  "beat3": "ยังไม่จบแค่นี้! ปี 2026 AI น่าจะเขียนราว 15,000 ล้านล้าน token มากกว่าเว็บหลายเท่า!",
+  "beat4": "ถ้าเทียบข้อความดิจิทัลทั้งหมดของมนุษย์ ที่ AI เขียนมีราว 1.7 เท่า",
+  "beat5": "แต่ข้อความส่วนใหญ่ที่ AI เขียน ไม่ได้อยู่บนเว็บสาธารณะ เหมือนหนังสือที่พิมพ์เยอะ แต่ไม่ได้วางบนชั้น",
+  "beat6": "ตัวเลขยังไม่แน่นอนสูง จาก 15 วัน อาจยาวเป็น 62 วัน ถ้าเว็บใหญ่กว่าที่ประมาณไว้มาก",
+  "card0": "สรุปประเด็น! หนึ่ง AI เขียนข้อความเท่าเว็บสาธารณะ ทุก 15 วัน ตามที่ประมาณ",
+  "card1": "สอง ข้อความส่วนใหญ่ที่ AI เขียน ไม่ได้ขึ้นเว็บสาธารณะ",
+  "card2": "สาม ถ้าเว็บใหญ่กว่าที่ประมาณ รอบอาจเป็น 62 วัน",
+  "close": "แล้วคุณล่ะ AI เขียนเยอะขนาดนี้ รู้สึกยังไง? A กังวล หรือ B ยังสบายใจ comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "SID Research"
+    },
+    {
+     "icon": "alert",
+     "label": "ตัวเลขประมาณ"
+    }
+   ],
+   "cues": [
+    "SID",
+    "ประมาณ"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "token"
+    },
+    {
+     "icon": "book",
+     "label": "นับหน้าในห้องสมุด"
+    }
+   ],
+   "cues": [
+    "token",
+    "ห้องสมุด"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "ชั้นเว็บสาธารณะ"
+    },
+    {
+     "icon": "doc",
+     "label": "602 ล้านล้าน token"
+    }
+   ],
+   "cues": [
+    "เว็บสาธารณะ",
+    "602"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI ปี 2026"
+    },
+    {
+     "icon": "book",
+     "label": "15,000 ล้านล้าน"
+    }
+   ],
+   "cues": [
+    "AI",
+    "15,000"
+   ]
+  },
+  "beat4": {
+   "type": "balance",
+   "light": "มนุษย์ทั้งหมด",
+   "heavy": "AI ราว 1.7 เท่า"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI เขียนทั้งหมด"
+    },
+    {
+     "icon": "book",
+     "label": "ส่วนใหญ่ไม่ขึ้นชั้น"
+    }
+   ],
+   "cues": [
+    "AI",
+    "ชั้น"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "รอบ 15 วัน"
+    },
+    {
+     "icon": "alert",
+     "label": "อาจเป็น 62 วัน"
+    }
+   ],
+   "cues": [
+    "15",
+    "62"
+   ],
+   "hot": 1
+  }
+ }
+}
