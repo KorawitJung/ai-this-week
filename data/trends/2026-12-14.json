@@ -2,73 +2,73 @@
  "date": "2026-12-14",
  "items": [
   {
-   "term": "วันที่ 16 ธันวาคม 2569",
-   "traffic": 1000,
-   "news_title": "เปิดพิกัด \"จุดคัดกรอง\" เข้าร่วมงานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระบรมราชชนนีพันปีหลวง",
-   "news_url": "https://mgronline.com/travel/detail/9690000117696",
+   "term": "instagram",
+   "traffic": 2000,
+   "news_title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
+   "news_url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
    "rank": 1
   },
   {
-   "term": "ทองคำ",
-   "traffic": 1000,
-   "news_title": "อัปเดตราคาทองคำล่าสุด วันนี้ล่าสุด 14 ธันวาคม 69 เปิดตลาด ลดลง 300 บาท ส่งผลทองรูปพรรณขายออกบาทละ 60,500 บาท",
-   "news_url": "https://today.line.me/th/v3/article/5yOJaex",
+   "term": "น้ำประปา",
+   "traffic": 500,
+   "news_title": "14 ธ.ค. 69! “น้ำประปาไม่ไหล” 2 จุด ตามแผนปรับปรุงท่อ",
+   "news_url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/288647",
    "rank": 2
+  },
+  {
+   "term": "กัวดาลาจาร่า พบ ครูซ อซูล",
+   "traffic": 500,
+   "news_title": "Guadalajara vs Cruz Azul Liga MX: How to watch and live stream for FREE and without cable",
+   "news_url": "https://www.goal.com/en-us/news/watch-live-stream-guadalajara-cruz-azul-free/blt7cd65410f3dac4c4",
+   "rank": 3
+  },
+  {
+   "term": "deen castronovo",
+   "traffic": 200,
+   "news_title": "Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium",
+   "news_url": "https://ktar.com/arizona-news/journey-drummer-deen-castronovo-dies",
+   "rank": 4
+  },
+  {
+   "term": "ferry",
+   "traffic": 200,
+   "news_title": "Probe underway into ferry hitting Iconsiam pier",
+   "news_url": "https://www.bangkokpost.com/thailand/general/3372149/probe-underway-into-ferry-hitting-iconsiam-pier",
+   "rank": 5
   },
   {
    "term": "major",
    "traffic": 200,
    "news_title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
    "news_url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
-   "rank": 3
-  },
-  {
-   "term": "punch",
-   "traffic": 200,
-   "news_title": "NFL player restrained by teammates after fight, Bears score wild touchdown",
-   "news_url": "https://www.abc.net.au/news/2026-12-14/detroit-lions-safety-chuck-clark-ejected-nfl-week-14/107495916",
-   "rank": 4
-  },
-  {
-   "term": "กัวดาลาจาร่า พบ ครูซ อซูล",
-   "traffic": 200,
-   "news_title": "Guadalajara vs. Cruz Azul (Dec 13, 2026) Live Score",
-   "news_url": "https://www.espn.com/soccer/match/_/gameId/401938872/cruz-azul-guadalajara",
-   "rank": 5
-  },
-  {
-   "term": "น้ำประปา",
-   "traffic": 200,
-   "news_title": "14 ธ.ค. 69! “น้ำประปาไม่ไหล” 2 จุด ตามแผนปรับปรุงท่อ",
-   "news_url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/288647",
    "rank": 6
   },
   {
    "term": "spurs vs clippers",
    "traffic": 200,
-   "news_title": "NBA: Los Angeles Clippers at San Antonio Spurs",
-   "news_url": "https://www.reutersconnect.com/item/nba-los-angeles-clippers-at-san-antonio-spurs/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1ODYxNDI",
+   "news_title": "Victor Wembanyama gets emotional for Spurs amid Harper and Fox injuries",
+   "news_url": "https://basketnews.com/news-261200-victor-wembanyama-gets-emotional-for-spurs-amid-harper-and-fox-injuries.html",
    "rank": 7
   },
   {
-   "term": "ferry",
+   "term": "วรางคณา ลือโรจน์วงศ์",
    "traffic": 100,
-   "news_title": "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok",
-   "news_url": "https://www.straitstimes.com/asia/se-asia/5-singaporeans-among-24-people-injured-after-ferry-hits-pier-in-bangkok",
+   "news_title": "บอร์ดสรรหาเคาะชื่อ 'วรางคณา' หญิงคนแรกนั่ง DD การบินไทย",
+   "news_url": "https://www.bangkokbiznews.com/economics/1264624",
    "rank": 8
   },
   {
-   "term": "3",
+   "term": "แผ่นดินไหว",
    "traffic": 100,
-   "news_title": "ลพบุรี เตรียมจัดใหญ่! เทศกาลโคมลม ครั้งที่ 3 สืบสานวิถีลาวเวียงบ้านป่าตาล 25–26 ธ.ค. 69",
-   "news_url": "https://www.banmuang.co.th/news/region/501337",
+   "news_title": "ด่วน! แผ่นดินไหว 5.8 ในกานซู่ เสียชีวิตแล้ว 14 ราย เจ็บกว่า 100 ราย",
+   "news_url": "https://today.line.me/th/v3/article/NvMB8rp?view=topic&referral=hotclip",
    "rank": 9
   },
   {
-   "term": "ค่าฝุ่น",
+   "term": "punch",
    "traffic": 100,
-   "news_title": "เช้านี้ (14 ธ.ค.69) ฝุ่นละออง PM2.5 กทม. ค่าเกินมาตรฐาน 13 พื้นที่ | สวพ.FM91",
-   "news_url": "https://today.line.me/th/v3/article/DRqoK5m",
+   "news_title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
+   "news_url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
    "rank": 10
   }
  ]

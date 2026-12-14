@@ -422,7 +422,7 @@
  ],
  "thai_trends": {
   "days_with_data": 2,
-  "searches": 40,
+  "searches": 34,
   "ai_touched": [],
   "top": [
    {
@@ -442,7 +442,7 @@
    },
    {
     "date": "2026-12-14",
-    "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
+    "term": "instagram",
     "traffic": 2000
    },
    {
@@ -454,11 +454,6 @@
     "date": "2026-12-13",
     "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
     "traffic": 2000
-   },
-   {
-    "date": "2026-12-14",
-    "term": "arsenal f.c. vs afc bournemouth standings",
-    "traffic": 1000
    },
    {
     "date": "2026-12-14",
@@ -474,6 +469,11 @@
     "date": "2026-12-13",
     "term": "málaga vs barcelona",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-14",
+    "term": "น้ำประปา",
+    "traffic": 500
    }
   ]
  }
