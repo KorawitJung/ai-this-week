@@ -81,7 +81,7 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 
 - qerchi asks viewers to comment a word to get a link by DM. Clips here close on the A or B question.
 - finn.marketer asks for a follow and a comment word to get the file, and names the series on screen. Neither fits the owner's rules here.
-- KAME prints a small source line at the bottom of each card. This channel keeps every source in `caption.txt` (owner's rule).
+- KAME prints a small source line at the bottom of each card. This channel keeps every source in `comment.txt`, never on screen or in the caption (owner, 2026-12-14).
 - Photos of real people stay news photos with a source. Never generate one.
 
 ## Order

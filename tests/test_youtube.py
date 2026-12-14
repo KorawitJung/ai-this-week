@@ -17,18 +17,21 @@ SPEC = {"id": "c1", "hook": "AI *เก่งขึ้น*"}
 CAPTION = "หัวเรื่อง\n\nที่มาอยู่ในคอมเมนต์แรก\n\n#ข่าวAI #AI\n"
 
 
-def test_the_sources_move_into_the_description_and_the_default_is_private():
-    m = yt.metadata(SPEC, CAPTION, "ที่มา\n- https://a.example/x (<b>Ann</b>, CC0)\n")
+def test_the_description_has_only_licence_credits_and_the_default_is_private():
+    m = yt.metadata(SPEC, CAPTION, "ที่มา\n- https://news.example/n\n- https://a.example/z (Bo, CC0)\n"
+                                   "- https://a.example/x (<b>Ann</b>, CC BY-SA 4.0)\n")
     d = m["snippet"]["description"]
     assert m["snippet"]["title"] == "AI เก่งขึ้น"
     assert "https://a.example/x" in d and "คอมเมนต์แรก" not in d and "<" not in d and ">" not in d
+    assert "news.example" not in d and "a.example/z" not in d and "ที่มา" not in d
+    assert "เครดิต" not in yt.metadata(SPEC, CAPTION, "ที่มา\n- https://news.example/n\n")["snippet"]["description"]
     assert m["snippet"]["tags"] == ["ข่าวAI", "AI"]
     assert m["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
 
 
 def test_too_long_a_description_is_refused():
     with pytest.raises(SystemExit, match="5000"):
-        yt.metadata(SPEC, CAPTION, "x" * 5000)
+        yt.metadata(SPEC, "x" * 5001, "")
 
 
 @pytest.mark.parametrize("shape", [(1920, 1080, 50), (1080, 1920, 181)])

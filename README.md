@@ -49,7 +49,7 @@ python pipeline/make_clip.py render      # clips/<id>/clip.mp4, sources.json and
 
 `add-image` takes a picture you made in the Gemini app (a Gemini Pro plan covers that; the API needs its own billing). It is labelled `ภาพสร้างด้วย AI` like every Gemini image, and your prompt is kept in `sources.json`. Adding the same picture twice changes nothing.
 
-The clip runs like the reference reels: a hook, three cards (what happened, what it does, why it matters), the story line by line over one picture at a time, and a takeaway. Ten lines run about 49 seconds. The sources go in `caption.txt`, ready to paste under the post.
+The clip runs like the reference reels: a hook, three cards (what happened, what it does, why it matters), the story line by line over one picture at a time, and a takeaway. Ten lines run about 49 seconds. The sources go in `comment.txt`, for the first comment; `caption.txt` has none.
 
 Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Put the key in `.env` at the repository root, which git ignores, or in the environment. Rendering needs Playwright's Chromium and `ffmpeg`.
 
