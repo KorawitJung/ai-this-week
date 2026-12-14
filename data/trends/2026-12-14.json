@@ -2,66 +2,66 @@
  "date": "2026-12-14",
  "items": [
   {
-   "term": "ธนาคารกรุงเทพ",
-   "traffic": 20000,
-   "news_title": "ธนาคารกรุงเทพ ยกเลิก iBanking 15 ธ.ค. 69 เตือนลูกค้ารีบทำสิ่งนี้",
-   "news_url": "https://www.sanook.com/money/962975/",
-   "rank": 1
-  },
-  {
    "term": "เลขเด็ดหวยไทยรัฐ",
    "traffic": 2000,
    "news_title": "สถิติหวยออก 16 ธันวาคม ย้อนหลัง 20 ปี เปิดเลขออกซ้ำ ก่อนหวยออก 17 ธ.ค. 2569",
    "news_url": "https://www.sanook.com/news/9915034/",
-   "rank": 2
+   "rank": 1
   },
   {
    "term": "เฟสบุ๊คไอจีล่ม",
    "traffic": 2000,
    "news_title": "เฟซบุ๊ก-ไอจี ล่ม โพสต์รูป ส่งข้อความไม่ได้ | สวพ.FM91",
    "news_url": "https://today.line.me/th/v3/article/Kwv29X0",
+   "rank": 2
+  },
+  {
+   "term": "ความหนาวเย็น",
+   "traffic": 1000,
+   "news_title": "พยากรณ์อากาศวันนี้ 14 ธ.ค.69 ไทยเจออากาศแปรปรวน ส่งท้ายปี 69 ทั้งร้อน ทั้งฝน ส่วนภาคใต้ระวังฝนตกหนัก",
+   "news_url": "https://www.tnnthailand.com/earth/254909/",
    "rank": 3
+  },
+  {
+   "term": "งูเหลือม",
+   "traffic": 200,
+   "news_title": "อ้วนเป็นเหตุ! งูเหลือมยักษ์ 4.5 เมตร บุกบ้านอาม่า สุดท้ายติดแหง็ก | 14 ธ.ค. 69 | ห้องข่าวหัวเขียว",
+   "news_url": "https://www.thairath.co.th/video/channel/thairath_news/greenhead-news-studio/1203341",
+   "rank": 4
   },
   {
    "term": "לירית בלבן",
    "traffic": 200,
    "news_title": "\"הילדים אהבו לשנוא את גברת בלום, אבל התאהבו בלירית\": עולם התרבות המום ממותה של לירית בלבן",
    "news_url": "https://www.ynet.co.il/entertainment/article/hk9wbqtexe",
-   "rank": 4
+   "rank": 5
   },
   {
    "term": "fraud",
    "traffic": 200,
-   "news_title": "Home Loan Subvention Fraud | 'Mechanical Investigation' : Supreme Court Questions CBI For Targeting Only ...",
-   "news_url": "https://www.livelaw.in/top-stories/home-loan-subvention-fraud-mechanical-investigation-supreme-court-questions-cbi-for-targeting-only-lower-bank-officials-562436",
-   "rank": 5
-  },
-  {
-   "term": "microsoft",
-   "traffic": 200,
-   "news_title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
-   "news_url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
+   "news_title": "Three people arrested in nationality fraud bust",
+   "news_url": "https://www.bangkokpost.com/thailand/general/3371870/three-people-arrested-in-nationality-fraud-bust",
    "rank": 6
   },
   {
-   "term": "zoom",
-   "traffic": 200,
-   "news_title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-   "news_url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "term": "แรงเงา 2026 ย้อนหลังทุกตอน",
+   "traffic": 100,
+   "news_title": "📌 เรื่องย่อ แรงเงา 2026 EP.15 ดูก่อนใคร [สมัคร oneD PREMIUM]",
+   "news_url": "https://www.one31.net/news/detail/80979",
    "rank": 7
   },
   {
-   "term": "ลงทะเบียนรถไฟฟ้า",
-   "traffic": 200,
-   "news_title": "อย่าลืม! พรุ่งนี้(15 ธ.ค.) ลงทะเบียน ใช้สิทธิรถไฟฟ้า 14-45 บาท/เที่ยว ผ่านแอป “เป๋าตัง”",
-   "news_url": "https://www.thaipbs.or.th/news/content/574233",
+   "term": "พยากรณ์อากาศหนาว",
+   "traffic": 100,
+   "news_title": "จริงหรือไม่ ฤดูหนาวจ่อหมดกลางมกราคม 70 จับตาอากาศเย็นจะอยู่ยาวถึงตอนไหน?",
+   "news_url": "https://www.tnnthailand.com/tnnexclusive/254960/",
    "rank": 8
   },
   {
    "term": "ศิริโชค โสภา",
    "traffic": 100,
-   "news_title": "‘ศิริโชค’ ลั่น 14 ธ.ค. ฟ้องศาลทุจริตฯ เอาผิดประธานป.ป.ช. ปมยื้อคดี ‘ณัฏฐ์ชนน’",
-   "news_url": "https://www.dailynews.co.th/news/6435753/",
+   "news_title": "อดีตผู้พิพากษา ผ่าปม ศิริโชค ยื่นฟ้อง ป.ป.ช. ชี้องค์กรอิสระไม่ได้อยู่เหนือการตรวจสอบ",
+   "news_url": "https://www.naewna.com/n/politics/258710/",
    "rank": 9
   },
   {
