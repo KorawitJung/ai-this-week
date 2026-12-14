@@ -422,9 +422,14 @@
  ],
  "thai_trends": {
   "days_with_data": 2,
-  "searches": 32,
+  "searches": 40,
   "ai_touched": [],
   "top": [
+   {
+    "date": "2026-12-14",
+    "term": "ธนาคารกรุงเทพ",
+    "traffic": 20000
+   },
    {
     "date": "2026-12-13",
     "term": "แมนซิตี พบ เชลซี",
@@ -442,12 +447,12 @@
    },
    {
     "date": "2026-12-14",
-    "term": "instagram",
+    "term": "messenger",
     "traffic": 2000
    },
    {
     "date": "2026-12-14",
-    "term": "messenger",
+    "term": "เฟสบุ๊คไอจีล่ม",
     "traffic": 2000
    },
    {
@@ -468,11 +473,6 @@
    {
     "date": "2026-12-14",
     "term": "น้ำประปา",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-14",
-    "term": "กัวดาลาจาร่า พบ ครูซ อซูล",
     "traffic": 500
    }
   ]
