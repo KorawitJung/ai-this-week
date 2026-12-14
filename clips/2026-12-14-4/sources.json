@@ -1,0 +1,233 @@
+{
+ "story": {
+  "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่",
+  "summary_th": "Canva เปิดตัวผู้ช่วย AI ชื่อ Cora ซึ่งเข้าใจโครงสร้างไฟล์ Canva ได้ดีกว่าเดิม",
+  "title_en": "Canva launches Cora, a new AI assistant",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
+  "source": "Blognone",
+  "pages": [
+   "https://www.blognone.com/node/152407",
+   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant",
+   "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "https://www.pcworld.com/article/3307942/canvas-ai-wasnt-good-enough-so-it-started-over.html",
+   "https://www.computerworld.com/article/4258043/",
+   "https://techmitra.in/canva-cora-ai-test/",
+   "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/"
+  ],
+  "facts": [
+   {
+    "text": "Canva เปิดตัว Cora เมื่อ 8 ธันวาคม 2026 และทยอยเปิดให้ผู้ใช้ทั้งแบบฟรีและแบบเสียเงิน",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "Cora สร้างโปสเตอร์ เว็บไซต์ สเปรดชีต งานนำเสนอ และกราฟได้",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "เดิม Canva AI ใช้ agent หลายตัวแยกกันทำงาน Cora ใช้ agent ตัวเดียวดูแลงานตั้งแต่ต้นจนจบ",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora เข้าใจ Canva Design Format ซึ่งเป็นโครงสร้างไฟล์ของ Canva โดยตรง งานที่ได้จึงแก้ไขต่อได้ทุกส่วน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Canva AI 2.0 เปิดตัวเดือนเมษายน 2026 การใช้งานเพิ่มเป็นสามเท่าแทบข้ามคืน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "ต้นทุนค่ารัน AI พุ่งสูงจน Canva ต้องพักการปล่อยฟีเจอร์ AI บางส่วน",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "Canva ระบุว่าเทคโนโลยีใหม่ลดต้นทุนค่ารัน AI ได้สูงสุดถึง 95%",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora สร้างคอนเทนต์โซเชียลสำหรับหนึ่งสัปดาห์จากคำสั่งเดียวได้ และทำงานต่อเบื้องหลังได้",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora เชื่อมกับ Brand Kit และแอปอย่าง Slack Gmail และ Zoom",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "การเปิดตัวเกิดขึ้นหลัง Canva ปลดพนักงาน 22% หรือราว 1,271 คน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora มีระดับความฉลาดให้เลือกสามระดับ คือ Standard Premium และ Ultra",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-14T06:42:05+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-1.webp",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: marketing-interactive.com",
+   "source_page": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant",
+   "about": "Page headline: Meet Cora, Canva's new AI assistant",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/Agentic-Orchestration.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-11.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: computerworld.com",
+   "source_page": "https://www.computerworld.com/article/4258043/",
+   "image_url": "https://www.computerworld.com/wp-content/uploads/2026/12/4258043-0-54698100-1796754073-Canva-Cora-AI-Assistant.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-1.webp",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-cora2.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-5.webp",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: pcworld.com",
+   "source_page": "https://www.pcworld.com/article/3307942/canvas-ai-wasnt-good-enough-so-it-started-over.html",
+   "image_url": "https://b2c-contenthub.com/wp-content/uploads/2026/12/Canva-Cora-computers-of-the-next-millenium.png?w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-8.webp",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techmitra.in",
+   "source_page": "https://techmitra.in/canva-cora-ai-test/",
+   "image_url": "https://techmitra.in/wp-content/uploads/2026/12/Canva-Cora-Dashboard-1200x675.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-9.webp",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/Canva-AI-2.0.jpeg?resize=1200,675",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-10.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-brand.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-6.webp",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homepage_of_CANVA_Website_magnified_on_logo_with_magnifying_glass_(53147379985).jpg",
+   "commons_title": "File:Homepage of CANVA Website magnified on logo with magnifying glass (53147379985).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-cora.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-3.webp",
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/New-Prompt-Box.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-7.webp",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cora-interface.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-4.webp",
+   "on": "card2"
+  }
+ ]
+}

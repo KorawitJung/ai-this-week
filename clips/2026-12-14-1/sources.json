@@ -1,0 +1,230 @@
+{
+ "story": {
+  "title_th": "ผู้ใช้ Claude ขอให้ Anthropic เน้นความปลอดภัยของ AI มากที่สุด",
+  "summary_th": "Anthropic สำรวจความเห็นผู้ใช้ Claude และ Claude Code 490,074 คนว่า AI ส่งผลต่อชีวิตอย่างไรและอยากให้บริษัททำอะไร โดยคำขอที่พบมากที่สุดคือเรื่องความปลอดภัยของ AI",
+  "title_en": "Claude users' top request is AI safety",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "source": "TechCrunch",
+  "pages": [
+   "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+  ],
+  "facts": [
+   {
+    "text": "เมื่อถามว่าอยากให้ Anthropic ทำอะไร 32% ขอให้พัฒนา AI อย่างปลอดภัยขึ้น รองลงมา 27% ขอให้เข้าถึง AI ได้ดีขึ้น",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "text": "ในประเทศไทยมีผู้ให้สัมภาษณ์ 3,809 คน ขอ AI ที่ปลอดภัยขึ้น 21.7% และบอกว่า AI แพงเกินไป 4.6% ส่วนเอเชียตะวันออกเฉียงใต้ คำตอบอันดับหนึ่งคือขอให้เข้าถึง AI ได้ดีขึ้น 30%",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   },
+   {
+    "text": "ความกังวลเรื่องความปลอดภัยที่พบบ่อยที่สุดในประเทศรายได้สูงคือ AI ก้าวไปเร็วเกินกว่าที่มนุษย์จะควบคุมได้",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   },
+   {
+    "text": "เรื่องเล่าผลต่อฐานะการเงินของตัวเอง 76% บอกว่า AI ช่วย แต่เมื่อพูดถึงคนรอบตัว 82% บอกว่า AI ทำให้แย่ลง",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   },
+   {
+    "text": "กลุ่มงานช่าง งานใช้แรง และงานบริการ เล่าว่าได้ประโยชน์มากกว่าเสียประโยชน์ 79 จุดเปอร์เซ็นต์ ส่วนคนทำงานศิลปะ ออกแบบ และสื่อ เล่าว่าเสียมากกว่าได้ 14 จุด และถ้าเป็นฟรีแลนซ์สายนี้เสียมากกว่าได้ 39 จุด",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   },
+   {
+    "text": "สิ่งที่คนไม่อยากให้ AI เปลี่ยนมากที่สุดคือ งาน 12% มิตรภาพและชีวิตสังคม 12% และศิลปะ 10%",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "text": "สิ่งที่คนอยากให้ AI เปลี่ยนมากที่สุดคือ การศึกษา 29% งานและเศรษฐกิจ 29% และภาครัฐ 27%",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "text": "หลายคนกังวลว่าจะพึ่ง AI มากเกินไป ทั้งที่ Anthropic ไม่ได้ถามเรื่องนี้ตรงๆ ผู้ปกครองชาวเยอรมันคนหนึ่งเสียใจที่อ่านนิทานก่อนนอนที่ AI เขียนให้ลูกฟัง และตัดสินใจไม่ทำอีก",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "text": "ผู้ตอบเป็นผู้ใช้ Claude ที่สมัครใจสัมภาษณ์ราว 15 นาที Anthropic ยอมรับเองว่าไม่ใช่ตัวแทนของประชาชนทั่วไป",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "text": "เก็บข้อมูลระหว่าง 29 กันยายนถึง 7 ตุลาคม 2026 โดยใช้เครื่องมือที่ให้ Claude เป็นผู้สัมภาษณ์",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-14T06:42:05+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "about": "Page headline: What half a million people want from AI",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "author": "Software: Anthropic PBC\nScreenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "commons_title": "File:Claude AI website screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.webp",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/7-1.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/7-1.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Grendelkhan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Electrician_servicing_an_overhead_light_from_a_scissor_jack.jpg",
+   "commons_title": "File:Electrician servicing an overhead light from a scissor jack.jpg",
+   "credit": "ภาพ: Grendelkhan / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Kwamitsey",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Electrician_repairing_a_fun_3.jpg",
+   "commons_title": "File:Electrician repairing a fun 3.jpg",
+   "credit": "ภาพ: Kwamitsey / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/6-1.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Iwan Gabovitch from Berlin, Germany",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drawing_Cats_on_Wacom_Intuos3_A5_graphics_tablet_-_Global_Game_Jam_Berlin_2014.jpg",
+   "commons_title": "File:Drawing Cats on Wacom Intuos3 A5 graphics tablet - Global Game Jam Berlin 2014.jpg",
+   "credit": "ภาพ: Iwan Gabovitch from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Vyacheslav Argenberg",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bangkok_skyline,_BTS_Skytrain,_Bangkok,_Thailand.jpg",
+   "commons_title": "File:Bangkok skyline, BTS Skytrain, Bangkok, Thailand.jpg",
+   "credit": "ภาพ: Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/2-1.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg",
+   "author": "Anthropic",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg",
+   "commons_title": "File:Claude AI logo.svg",
+   "credit": "ภาพ: Anthropic / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.png",
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/7-1.png",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: institute.anthropic.com",
+   "source_page": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "image_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/3-1.png",
+   "on": "card2"
+  }
+ ]
+}

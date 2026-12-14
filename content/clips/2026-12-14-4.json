@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-14-4",
+ "story": {
+  "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่",
+  "summary_th": "Canva เปิดตัวผู้ช่วย AI ชื่อ Cora ซึ่งเข้าใจโครงสร้างไฟล์ Canva ได้ดีกว่าเดิม",
+  "title_en": "Canva launches Cora, a new AI assistant",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
+  "source": "Blognone",
+  "pages": [
+   "https://www.blognone.com/node/152407",
+   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant",
+   "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "https://www.pcworld.com/article/3307942/canvas-ai-wasnt-good-enough-so-it-started-over.html",
+   "https://www.computerworld.com/article/4258043/",
+   "https://techmitra.in/canva-cora-ai-test/",
+   "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/"
+  ],
+  "facts": [
+   {
+    "text": "Canva เปิดตัว Cora เมื่อ 8 ธันวาคม 2026 และทยอยเปิดให้ผู้ใช้ทั้งแบบฟรีและแบบเสียเงิน",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "Cora สร้างโปสเตอร์ เว็บไซต์ สเปรดชีต งานนำเสนอ และกราฟได้",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "เดิม Canva AI ใช้ agent หลายตัวแยกกันทำงาน Cora ใช้ agent ตัวเดียวดูแลงานตั้งแต่ต้นจนจบ",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora เข้าใจ Canva Design Format ซึ่งเป็นโครงสร้างไฟล์ของ Canva โดยตรง งานที่ได้จึงแก้ไขต่อได้ทุกส่วน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Canva AI 2.0 เปิดตัวเดือนเมษายน 2026 การใช้งานเพิ่มเป็นสามเท่าแทบข้ามคืน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "ต้นทุนค่ารัน AI พุ่งสูงจน Canva ต้องพักการปล่อยฟีเจอร์ AI บางส่วน",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+   },
+   {
+    "text": "Canva ระบุว่าเทคโนโลยีใหม่ลดต้นทุนค่ารัน AI ได้สูงสุดถึง 95%",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora สร้างคอนเทนต์โซเชียลสำหรับหนึ่งสัปดาห์จากคำสั่งเดียวได้ และทำงานต่อเบื้องหลังได้",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora เชื่อมกับ Brand Kit และแอปอย่าง Slack Gmail และ Zoom",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "การเปิดตัวเกิดขึ้นหลัง Canva ปลดพนักงาน 22% หรือราว 1,271 คน",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   },
+   {
+    "text": "Cora มีระดับความฉลาดให้เลือกสามระดับ คือ Standard Premium และ Ultra",
+    "url": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-14T06:42:05+07:00",
+ "hook": "Cora ผู้ช่วย AI *เชฟคนเดียว* ของ Canva",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "Canva เปิดตัว *Cora* ผู้ช่วย AI ตัวเดียว"
+  },
+  {
+   "head": "ต่างจากเดิม",
+   "text": "จาก *agent หลายตัว* เป็น *ตัวเดียว*"
+  },
+  {
+   "head": "ที่ควรรู้",
+   "text": "Canva ระบุว่าลดค่ารัน AI ได้ *สูงสุด 95%*"
+  }
+ ],
+ "beats": [
+  "เดิมมี *agent หลายตัว* แยกกันทำ",
+  "Cora ใช้ *agent ตัวเดียว* ดูแลตั้งแต่ต้นจนจบ",
+  "ขอ *คอนเทนต์โซเชียล* ทั้งสัปดาห์",
+  "เข้าใจ *โครงสร้างไฟล์* Canva แก้ต่อได้ทุกส่วน",
+  "ทำได้ทั้ง *โปสเตอร์* เว็บ งานนำเสนอ กราฟ",
+  "แต่ค่ารัน AI พุ่ง ต้อง *พัก* ฟีเจอร์",
+  "Canva ระบุว่าลดค่ารันได้ *สูงสุด 95%*",
+  "เปิดตัวหลัง *ปลดพนักงาน 22%* ราว 1,271 คน"
+ ],
+ "takeaway": "ครัวเหลือ *หัวหน้าเชฟ* คนเดียว ชื่อ Cora",
+ "question": {
+  "text": "คุณอยากได้ *เชฟ AI* แบบไหน?",
+  "a": "เชฟคนเดียวคุมหมด",
+  "b": "หลายคนแยกงาน"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-1.webp",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: marketing-interactive.com",
+   "source_page": "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant",
+   "about": "Page headline: Meet Cora, Canva's new AI assistant",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/Agentic-Orchestration.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-11.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: computerworld.com",
+   "source_page": "https://www.computerworld.com/article/4258043/",
+   "image_url": "https://www.computerworld.com/wp-content/uploads/2026/12/4258043-0-54698100-1796754073-Canva-Cora-AI-Assistant.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-1.webp",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-cora2.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-5.webp",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: pcworld.com",
+   "source_page": "https://www.pcworld.com/article/3307942/canvas-ai-wasnt-good-enough-so-it-started-over.html",
+   "image_url": "https://b2c-contenthub.com/wp-content/uploads/2026/12/Canva-Cora-computers-of-the-next-millenium.png?w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-8.webp",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techmitra.in",
+   "source_page": "https://techmitra.in/canva-cora-ai-test/",
+   "image_url": "https://techmitra.in/wp-content/uploads/2026/12/Canva-Cora-Dashboard-1200x675.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-9.webp",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/Canva-AI-2.0.jpeg?resize=1200,675",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-10.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-brand.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-6.webp",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homepage_of_CANVA_Website_magnified_on_logo_with_magnifying_glass_(53147379985).jpg",
+   "commons_title": "File:Homepage of CANVA Website magnified on logo with magnifying glass (53147379985).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/canva-cora.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-3.webp",
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/New-Prompt-Box.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-7.webp",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cora-interface.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "file": "img/news-4.webp",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5": "no usable image on the page",
+  "https://marketing-interactive-assets.b-cdn.net/article_images/meet-cora-canva-s-new-ai-assistant-that-goes-beyond-the-dr": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/prmms-hero-2026/1786096185_PRMMS%202026%20MI%20HERO%20LEA%2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/article_images/watsons-brings-health-and-beauty-to-hyrox-apac-race-days/1": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/article_images/amazon-taps-kai-cenat-in-multiyear-creator-entertainment-d": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/article_images/mini-embraces-the-mess-of-outdoor-adventure/1796809163_min": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/article_images/spotify-to-reportedly-cut-5-of-workforce/1796803605_canva%": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/digital-marketing-asia-2027-thailand/1796374280_DMATH_Anima": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/loyalty-engagement-awards-2027/1796374726_LEA_2027_Animated": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/content360-2027-singapore/1794471863_C360-SG-Animated-Banne": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/marketing-masterclasses-series/1733730029_Master-Class-MI_2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://marketing-interactive-assets.b-cdn.net/banner_images/lighthouse-events-2026/1772446600_banner_images-lighthouse-": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+  "https://www.marketing-interactive.com/meet-cora-canva-s-new-ai-assistant": "no usable image on the page",
+  "https://www.blognone.com/node/152407": "no usable image on the page",
+  "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Canva-Cora.jpg?resize=1200%2C630&ssl=1": "HTTP Error 404: Not Found",
+  "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-14T11:46:42+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "หลายตัวเป็นหนึ่ง"
+  },
+  {
+   "beat": 2,
+   "label": "ทำอะไรได้"
+  },
+  {
+   "beat": 5,
+   "label": "ค่ารัน AI"
+  },
+  {
+   "beat": 7,
+   "label": "ปลดพนักงาน"
+  }
+ ],
+ "say": {
+  "hook": "Canva เปิดตัว Cora ผู้ช่วย AI ตัวเดียวดูแลทั้งงาน เหมือนครัวที่มีหัวหน้าเชฟคนเดียว!",
+  "beat0": "เดิม Canva AI ใช้ agent หลายตัวแยกกันทำ เหมือนครัวที่มีพ่อครัวหลายคนต่างคนต่างทำ",
+  "beat1": "Cora เหมือนหัวหน้าเชฟคนเดียว ใช้ agent ตัวเดียวดูแลงานตั้งแต่ต้นจนจบ",
+  "beat2": "สั่งครั้งเดียว ขอคอนเทนต์โซเชียลทั้งสัปดาห์ได้ และทำต่อเบื้องหลังได้ด้วย!",
+  "beat3": "ที่น่าสนใจกว่านั้นคือ Cora เข้าใจ Canva Design Format โครงสร้างไฟล์ของ Canva โดยตรง งานเลยแก้ต่อได้ทุกส่วน!",
+  "beat4": "Cora สร้างโปสเตอร์ เว็บไซต์ สเปรดชีต งานนำเสนอ และกราฟได้",
+  "beat5": "แต่รุ่นก่อนเมื่อเดือนเมษายน คนใช้เพิ่มสามเท่าแทบข้ามคืน ค่ารัน AI พุ่งจนต้องพักบางฟีเจอร์",
+  "beat6": "Canva ระบุว่าเทคโนโลยีใหม่ลดค่ารัน AI ได้สูงสุด 95 เปอร์เซ็นต์",
+  "beat7": "ก่อนหน้านี้ Canva ปลดพนักงาน 22 เปอร์เซ็นต์ แล้วจึงเปิดตัว Cora",
+  "card0": "สรุปประเด็น! หนึ่ง Canva เปิดตัว Cora ผู้ช่วย AI ตัวเดียว",
+  "card1": "สอง จาก agent หลายตัว เปลี่ยนเป็นตัวเดียวดูแลงานทั้งหมด",
+  "card2": "สาม Canva ระบุว่าค่ารัน AI ลดได้สูงสุด 95 เปอร์เซ็นต์",
+  "close": "แล้วคุณล่ะ อยากได้เชฟ AI แบบไหน? A เชฟคนเดียวคุมหมด หรือ B หลายคนแยกงาน comment มาคุยกัน!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "agent หลายตัว"
+    },
+    {
+     "icon": "users",
+     "label": "พ่อครัวหลายคน"
+    }
+   ],
+   "cues": [
+    "agent",
+    "พ่อครัว"
+   ],
+   "hot": 0
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "หัวหน้าเชฟ"
+    },
+    {
+     "icon": "chip",
+     "label": "agent ตัวเดียว"
+    }
+   ],
+   "cues": [
+    "หัวหน้าเชฟ",
+    "agent"
+   ]
+  },
+  "beat2": {
+   "type": "chat",
+   "ask": "ทำคอนเทนต์โซเชียลทั้งสัปดาห์"
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "ไฟล์ Canva"
+    },
+    {
+     "icon": "star",
+     "label": "แก้ต่อได้ทุกส่วน"
+    }
+   ],
+   "cues": [
+    "Canva Design",
+    "แก้ต่อ"
+   ]
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "โปสเตอร์",
+    "เว็บไซต์",
+    "สเปรดชีต",
+    "งานนำเสนอ",
+    "กราฟ"
+   ],
+   "cues": [
+    "โปสเตอร์",
+    "เว็บไซต์",
+    "สเปรดชีต",
+    "งานนำเสนอ",
+    "กราฟ"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "ค่ารัน AI พุ่ง"
+    },
+    {
+     "icon": "alert",
+     "label": "พักฟีเจอร์"
+    }
+   ],
+   "cues": [
+    "ค่ารัน",
+    "พัก"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "ค่ารันเดิม"
+    },
+    {
+     "icon": "bolt",
+     "label": "ลดสูงสุด 95%"
+    }
+   ],
+   "cues": [
+    "เทคโนโลยีใหม่",
+    "95"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "ปลดพนักงาน 22%"
+    },
+    {
+     "icon": "star",
+     "label": "เปิดตัว Cora"
+    }
+   ],
+   "cues": [
+    "ปลดพนักงาน",
+    "Cora"
+   ],
+   "hot": 1
+  }
+ }
+}
