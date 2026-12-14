@@ -73,7 +73,7 @@ Each news story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboa
 - **Claude Sonnet** writes each script, using only facts from the brief.
 - **Claude Opus** finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
 - **`pipeline/make_clip.py`** voices each line with ElevenLabs and renders the clip, cover, caption and first comment into `clips/<id>/`.
-- **The owner** watches the clips and types `ผ่าน`. That merges the pull request. Then the owner posts to Instagram.
+- **The owner** watches the clips and types `ผ่าน`. That merges the pull request. Then the owner posts to Instagram, by hand or with `pipeline/post_instagram.py` (`docs/instagram-upload.md`).
 
 A Thai politics story is skipped, because `make_clip.py check` refuses it. Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
 

@@ -11,3 +11,4 @@ data/thai-trends.json
 
 # Where each clip went on YouTube. An unlisted link must not leak from this public repository.
 clips/*/youtube.json
+clips/*/instagram.json
