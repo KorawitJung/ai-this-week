@@ -3,28 +3,28 @@
  "week_end": "2026-12-19",
  "complete": false,
  "computed": "2026-12-14",
- "days_with_headlines": 1,
- "total": 70,
+ "days_with_headlines": 2,
+ "total": 104,
  "total_last": 858,
- "sources": 41,
+ "sources": 55,
  "by_day": [
   {
    "date": "2026-12-13",
-   "total": 70,
+   "total": 103,
    "counts": {
-    "Business": 7,
-    "Models & Research": 2,
+    "Business": 12,
+    "Models & Research": 9,
     "Policy & Society": 11,
-    "Products": 3,
+    "Products": 9,
     "Health & Science": 0,
-    "Chips & Hardware": 3,
-    "Thailand": 35,
-    "General": 9
+    "Chips & Hardware": 5,
+    "Thailand": 39,
+    "General": 18
    }
   },
   {
    "date": "2026-12-14",
-   "total": 0,
+   "total": 1,
    "counts": {
     "Business": 0,
     "Models & Research": 0,
@@ -33,7 +33,7 @@
     "Health & Science": 0,
     "Chips & Hardware": 0,
     "Thailand": 0,
-    "General": 0
+    "General": 1
    }
   },
   {
@@ -110,12 +110,12 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 7,
+   "this": 12,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 2,
+   "this": 9,
    "last": 65
   },
   {
@@ -125,7 +125,7 @@
   },
   {
    "name": "Products",
-   "this": 3,
+   "this": 9,
    "last": 66
   },
   {
@@ -135,17 +135,17 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 3,
+   "this": 5,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 35,
+   "this": 39,
    "last": 292
   },
   {
    "name": "General",
-   "this": 9,
+   "this": 19,
    "last": 209
   }
  ],
@@ -159,7 +159,7 @@
     "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
     "source": "Yahoo Finance",
     "category": "Business",
-    "coverage": 2,
+    "coverage": 3,
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
    }
   },
@@ -178,6 +178,19 @@
    }
   },
   {
+   "name": "Google",
+   "this": 4,
+   "last": 34,
+   "top": {
+    "date": "2026-12-13",
+    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "source": "Nasdaq",
+    "category": "Business",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
+   }
+  },
+  {
    "name": "Nvidia",
    "this": 4,
    "last": 34,
@@ -186,22 +199,8 @@
     "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
     "source": "Yahoo Finance",
     "category": "Business",
-    "coverage": 2,
+    "coverage": 3,
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
-   }
-  },
-  {
-   "name": "Google",
-   "this": 3,
-   "last": 34,
-   "top": {
-    "date": "2026-12-13",
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "source": "Wired",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้"
    }
   },
   {
@@ -231,6 +230,32 @@
    }
   },
   {
+   "name": "DeepSeek",
+   "this": 1,
+   "last": 2,
+   "top": {
+    "date": "2026-12-13",
+    "title": "DeepSeek Harness Releases v0.3.0-rc.1 Pre-Release With Code Review, Connectors and IM Plugin",
+    "source": "Pandaily",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://pandaily.com/deepseek-harness-v0-3-0-rc-1-code-review-connectors-im-plugin"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 1,
+   "last": 8,
+   "top": {
+    "date": "2026-12-13",
+    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "source": "Nasdaq",
+    "category": "Business",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
+   }
+  },
+  {
    "name": "Samsung",
    "this": 1,
    "last": 0,
@@ -251,7 +276,7 @@
    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
    "source": "Yahoo Finance",
    "category": "Business",
-   "coverage": 2,
+   "coverage": 3,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
   },
   {
@@ -259,8 +284,32 @@
    "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
    "source": "The Motley Fool",
    "category": "Chips & Hardware",
-   "coverage": 2,
+   "coverage": 3,
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+   "source": "Nasdaq",
+   "category": "Business",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
   },
   {
    "date": "2026-12-13",
@@ -322,30 +371,6 @@
    "category": "Thailand",
    "coverage": 1,
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5OTBrSlUxSmp6NjJIcGcycUpwN1RPT3pYeXRKNW5xWlNYNmRRUVFSelQ5dFozQlp3UWd6eG5fYUN6VGFPZHVNeVFDRE85dzhqc1pr?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "แฮกเกอร์ใช้ AI เจาะ Microsoft IIS ลุกลามปล่อยแรนซัมแวร์เรียกค่าไถ่แล้ว | การเงินธนาคาร",
-   "source": "LINE TODAY",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POEFVYndka1VKNVdEb3UxS2tESWJKa1hSLXAwcmVSanNNd1JsTm9BMGdrM0lUZk9qamFzMmg5TmRDNDBiUi1Obk9SaGJjVXVJX3VfRDJn?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "เปิดกรณีศึกษา เดอะมอลล์ กรุ๊ป ใช้ AI Agent ช่วยค้นข้อมูล คาดคืนเวลาผู้บริหารได้ 10,000 ชั่วโมงต่อปี",
-   "source": "Brand Buffet",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzNqc254YmNQSmpHTUROZEtlNWVvWkR6SE1JcTRXanVlcWgxX003b0w2T2JKWk1DSnNaMUhhVzl2NmVXT090M2tNUlh0WDl0SUdKbDdEM1kwZnpwRFZnWklEMTRsaDlsTUJhS21ENTh2cm5fQzhtT2p0b2RWZXhVYmdHM3g4d0haZ290djRZQ2tCZ2FJWXc?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "เนื่องจากปัญญาประดิษฐ์ (AI) พัฒนาไปอย่างรวดเร็ว มหาวิทยาลัยจึงจำเป็นต้องก้าวล้ำนำหน้าทั้งในด้านการบริหารจัดการและการฝึกอบรม",
-   "source": "Vietnam.vn",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFp0TWgzNkdES2VhYTNBRnNxbEQ0LUpKaTZiS094c3hCZG5nNXo4ZkxGaDgwSEpMM1FiUV9acGtiR1paMEVaVFhDV0NHdjdJeGhNQnY2SWktTnZmdFNHLVYzdzZ3eFI1UkZRTnhBM2xRTTllT21JbnhIRy1QQnRndldjNTFlbVU1QjRyUzZzWDFSMzRMeGpN?oc=5"
   }
  ],
  "briefed": [
@@ -397,7 +422,7 @@
  ],
  "thai_trends": {
   "days_with_data": 2,
-  "searches": 30,
+  "searches": 40,
   "ai_touched": [],
   "top": [
    {
@@ -436,19 +461,19 @@
     "traffic": 1000
    },
    {
-    "date": "2026-12-13",
-    "term": "málaga vs barcelona",
+    "date": "2026-12-14",
+    "term": "วันที่ 16 ธันวาคม 2569",
     "traffic": 1000
    },
    {
     "date": "2026-12-14",
-    "term": "coventry vs aston villa",
-    "traffic": 500
+    "term": "ทองคำ",
+    "traffic": 1000
    },
    {
     "date": "2026-12-13",
-    "term": "coventry vs aston villa",
-    "traffic": 500
+    "term": "málaga vs barcelona",
+    "traffic": 1000
    }
   ]
  }
