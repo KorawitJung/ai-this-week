@@ -64,9 +64,10 @@ For a private upload, open the Studio link it prints, wait for the copyright che
 `clips/<id>/english.mp3` is the clip read in English, as long as the video. YouTube's API doesn't offer this, so attach it by hand, on a computer, after the clip is up:
 
 1. In [YouTube Studio](https://studio.youtube.com), open **Languages** and pick the clip.
-2. Click **Add Language** and choose English.
-3. Next to **Dub**, click **Add**, then **Select file**, and choose the MP3.
-4. Click **Publish**.
+2. Click **Add language** and choose English.
+3. Next to **Audio**, click **Add**, then **Select file**, and choose the MP3.
+4. Click **Publish**, then **Update** at the top right. Without **Update** nothing is saved.
+5. Reload the page. The English row should say **Processing** or **Published** under Audio.
 
 The channel needs [Advanced features](https://support.google.com/youtube/answer/13338784). If YouTube already made an automatic English dub, delete it first.
 
