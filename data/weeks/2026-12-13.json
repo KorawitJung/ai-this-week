@@ -2,38 +2,38 @@
  "week_start": "2026-12-13",
  "week_end": "2026-12-19",
  "complete": false,
- "computed": "2026-12-14",
+ "computed": "2026-12-15",
  "days_with_headlines": 2,
- "total": 104,
+ "total": 261,
  "total_last": 858,
- "sources": 55,
+ "sources": 138,
  "by_day": [
   {
    "date": "2026-12-13",
-   "total": 103,
+   "total": 108,
    "counts": {
     "Business": 12,
-    "Models & Research": 9,
-    "Policy & Society": 11,
+    "Models & Research": 10,
+    "Policy & Society": 12,
     "Products": 9,
     "Health & Science": 0,
     "Chips & Hardware": 5,
-    "Thailand": 39,
-    "General": 18
+    "Thailand": 41,
+    "General": 19
    }
   },
   {
    "date": "2026-12-14",
-   "total": 1,
+   "total": 153,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 1
+    "Business": 13,
+    "Models & Research": 12,
+    "Policy & Society": 17,
+    "Products": 17,
+    "Health & Science": 2,
+    "Chips & Hardware": 6,
+    "Thailand": 56,
+    "General": 30
    }
   },
   {
@@ -110,49 +110,49 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 12,
+   "this": 25,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 9,
+   "this": 22,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 11,
+   "this": 29,
    "last": 112
   },
   {
    "name": "Products",
-   "this": 9,
+   "this": 26,
    "last": 66
   },
   {
    "name": "Health & Science",
-   "this": 0,
+   "this": 2,
    "last": 14
   },
   {
    "name": "Chips & Hardware",
-   "this": 5,
+   "this": 11,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 39,
+   "this": 97,
    "last": 292
   },
   {
    "name": "General",
-   "this": 19,
+   "this": 49,
    "last": 209
   }
  ],
  "players": [
   {
    "name": "Anthropic",
-   "this": 6,
+   "this": 14,
    "last": 26,
    "top": {
     "date": "2026-12-13",
@@ -164,22 +164,8 @@
    }
   },
   {
-   "name": "OpenAI",
-   "this": 5,
-   "last": 29,
-   "top": {
-    "date": "2026-12-13",
-    "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
-    "source": "China Labour Bulletin",
-    "category": "Business",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
-    "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
-   }
-  },
-  {
    "name": "Google",
-   "this": 4,
+   "this": 7,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -192,7 +178,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 4,
+   "this": 7,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -204,16 +190,43 @@
    }
   },
   {
-   "name": "Microsoft",
-   "this": 2,
-   "last": 17,
+   "name": "OpenAI",
+   "this": 6,
+   "last": 29,
    "top": {
     "date": "2026-12-13",
-    "title": "แฮกเกอร์ใช้ AI เจาะ Microsoft IIS ลุกลามปล่อยแรนซัมแวร์เรียกค่าไถ่แล้ว | การเงินธนาคาร",
-    "source": "LINE TODAY",
+    "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
+    "source": "China Labour Bulletin",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+    "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "this": 3,
+   "last": 17,
+   "top": {
+    "date": "2026-12-14",
+    "title": "Microsoft แนะ 5 กรอบแนวทางกำกับดูแล AI ก่อนเกินการควบคุม",
+    "source": "posttoday",
     "category": "Thailand",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POEFVYndka1VKNVdEb3UxS2tESWJKa1hSLXAwcmVSanNNd1JsTm9BMGdrM0lUZk9qamFzMmg5TmRDNDBiUi1Obk9SaGJjVXVJX3VfRDJn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SeXVMUDloNmxSU01fZmZocDVwSHNNeTFtelhENFNFZ2NkVmxtUWN3N2NfNVlxcGFDVk4xc3RNanIyRTdkRG82TzhXUWFfMzkxdENZ?oc=5"
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "this": 2,
+   "last": 2,
+   "top": {
+    "date": "2026-12-14",
+    "title": "MiniMax Adds Self-Hosted DeepSeek-V4.1-Flash to M Plan Subscription for All Tiers",
+    "source": "Pandaily",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted"
    }
   },
   {
@@ -230,16 +243,29 @@
    }
   },
   {
-   "name": "DeepSeek",
+   "name": "Apple",
    "this": 1,
-   "last": 2,
+   "last": 4,
    "top": {
-    "date": "2026-12-13",
-    "title": "DeepSeek Harness Releases v0.3.0-rc.1 Pre-Release With Code Review, Connectors and IM Plugin",
+    "date": "2026-12-14",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "source": "TechCrunch",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+   }
+  },
+  {
+   "name": "Huawei",
+   "this": 1,
+   "last": 0,
+   "top": {
+    "date": "2026-12-14",
+    "title": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
     "source": "Pandaily",
     "category": "Products",
     "coverage": 1,
-    "url": "https://pandaily.com/deepseek-harness-v0-3-0-rc-1-code-review-connectors-im-plugin"
+    "url": "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950"
    }
   },
   {
@@ -254,22 +280,35 @@
     "coverage": 3,
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
    }
-  },
-  {
-   "name": "Samsung",
-   "this": 1,
-   "last": 0,
-   "top": {
-    "date": "2026-12-13",
-    "title": "Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions",
-    "source": "China Labour Bulletin",
-    "category": "Business",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFQeGZwMkl1ZnRnT2pCQm50UGx5eG05SlplMHhpVzdDaU1qbHpNV2MxZkUyWVFHUmRtNGtEbGFCRkFTOFd1UjhlMVVlNjlLaUtUQ3VsR2JvMmc2X1ZMLVdjeF8xa0UtQXJjR1JhdWdTZTRzNG9iMFZwTWhraDczbTJaOFRxcGxiOS1jUktzbGs2TFFCLU1ZcUFuRWt0Z1NsVHZ1QlJPN3NxSXNiSm5JRWl3?oc=5"
-   }
   }
  ],
- "rising_words": [],
+ "rising_words": [
+  {
+   "word": "chinese",
+   "this": 9,
+   "last": 2
+  },
+  {
+   "word": "releases",
+   "this": 5,
+   "last": 0
+  },
+  {
+   "word": "tech",
+   "this": 7,
+   "last": 2
+  },
+  {
+   "word": "electric",
+   "this": 4,
+   "last": 0
+  },
+  {
+   "word": "era",
+   "this": 4,
+   "last": 0
+  }
+ ],
  "top_stories": [
   {
    "date": "2026-12-13",
@@ -296,6 +335,39 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
   },
   {
+   "date": "2026-12-14",
+   "title": "INSET โชว์ศักยภาพธุรกิจ Data Center-AI-Cloud เตรียมชิงงานใหม่ 1 หมื่นล้านบาท | ข่าวหุ้นธุรกิจ",
+   "source": "LINE TODAY",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53S1k3b0JTeEwxS0pTMGtqVjBFTnZBb3QxV0d0Zi1PNVRKZXJ2YnFmVkMtbjFLMkxIWlh2X3FYV0pNS0lGWjhjZUdnQUJOSkZ4OUoxeHVn?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "INSET โชว์ศักยภาพธุรกิจ Data Center-AI-Cloud เตรียมชิงงานใหม่ 1 หมื่นล้านบาท",
+   "source": "ข่าวหุ้นธุรกิจออนไลน์",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVHE4ZER6RWhZMlljMEJWem9hdWFPY21PZW93anlCTEFIc0pHdzZ2Uk12c29pYTJ3WDNSWDJWdmhmdkxuMWNMMVZKMA?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "INSET เปิดบ้านต้อนรับนักลงทุน ชูศักยภาพธุรกิจ Data Center – AI & Cloud โตแรง!",
+   "source": "Share2Trade",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOMDVJY3J5dUNZQkZpa0FsZHV4NjRkalhnTUxUVXVHTGJTaV9KbnN2dUlBOUFjaGFFS3REUmJHay0wd2VYZVFORElwQ2ROeGs3dDh4b2hqWDIxcVpmQzE5VDFTTTE3TGJ0ZFpsekt5Y1hYdUlMLVZQelEwOHFTclE2QVIwdWdzR0ZZY0JuVjduNWFaMUNsRzg3YXE5dkxRcUpNS2VXSjZwWnVKVnZEQlUtN1RhZk1OdzkxMExuRjBTZi1nWm9hajFZYk8xR0NZU3ZoVjdYTHFEU2R5STV6Snl2TzZodnNiMDM5cU9TOEsxXzg0MXVyS21vOFRaLXNaaVVISkMwSTY0YkNRMWRDU1o3WjFCMmlES05fanhFdDV5bnhTOEZVV1hSNzFGcEVDT0QtbGVzODB1eG4xT3otVExyV213Nlh6cUM5T2tZNUpQYmZjamdtU0FXQ0R3bFpPX3d4RlBWbTYtdnZtUW4yOWZfWnlRbDRGcTVjM3BsVk9mTGZDOFE2YTdDQXFtbDBFaE9FcG5KbWxTOE5jU0ZHSHFRYXpWdURWdU53SWNwNmd6WUVLTzhrRkNuMUZoc3VPbDlrQmxIaEFBV0JYbnNsTUZ0TlpxY2FEVUxsZGRhM2tWMmVON2otMVpmQnVnT2RaYmpBTXdqMEtZdlNkcFFUT3Q5VEUwVU1UUTM0ZWRjZVNQelRtaUk2dXloOEl3T2p4UDdrQnZCem01ZTg4M1FZclotclN6N3pWekpyUnV3eWVscUpMUE1HbjNaV0w4S0tPYWFXV0ZicEgzeG9HdU1KNWlkQWRuVVNJNmU4MzJRUFFfOUZSZUdyanBvdmh3Uk43QzJ3?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "South Korea seeks to build domestic AI demand with free chatbot rollout",
+   "source": "MLex",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTJnWWlHUm5Hb2hYdGlFYlhVZG5NdDA4MVowdW5sQ1RxRWd4Q050SEx6T3pmUEE4TnlsSFZna3lWUTA2eXJVbzB6Ymh2TWVOLWgwbFUtWndXYnF2cWxxSDJNYTM3M1BqZnozOEozcm9oN2xnaFVPS2V2Sl9hRjZkVE9NbWxURS1tY2xyV3N1cy1MUXcwbm1vc1hCbE5MdXVHTG5UaEtUZ2RJX3RWdXRGUEtNT0lrU25jZjlERnFPRFdVamZDMEZ5eHZLNVQyTk1CWWJoNtIBWkFVX3lxTFBjbnFUcFdMZWRkdUlBcmV1VWR0YU9XNmI4TE55cTh5b3NFVjM5N0E3QkhtUWRkVEhYZTdyRXNxcmRqWTZwYXpnUWFNdkZWSURTUmNHOTVsVUE4Zw?oc=5",
+   "title_th": "เกาหลีใต้เปิดตัวแชตบอต AI ฟรีของประเทศ หวังสร้างความต้องการใช้ AI ในประเทศ"
+  },
+  {
    "date": "2026-12-13",
    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
    "source": "TechCrunch",
@@ -312,68 +384,76 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
   },
   {
-   "date": "2026-12-13",
-   "title": "‘สภาพัฒน์’ เตือนปัจจัยเสี่ยงเศรษฐกิจปี 70 จับตาหนี้กลุ่มเทค-ฟองสบู่ AI-ภูมิรัฐศาสตร์ . นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือ สภาพัฒน์ เปิดเผยถึงแนวโน้มเศรษฐกิจไทยในปี 2570 ว่า คาดการณ์ว่าเศรษฐกิจจะยังขยายตัวได้ต่อเนื่องตามกรอบที่ประเมินไว้ที่ 2.0% ถึง 3.0%…",
-   "source": "Facebook",
+   "date": "2026-12-14",
+   "title": "เคทีซีเปิดเกมรุกปี 2570 ชูธง 'Leap Forward' ต่อยอดรากฐานเทคโนโลยี-AI",
+   "source": "springnews",
    "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
-   "title_th": "สภาพัฒน์เตือนความเสี่ยงเศรษฐกิจไทยปี 2570 ทั้งหนี้กลุ่มเทคและฟองสบู่ AI"
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42V2FQREFoQTdzXzVRc2tESm8xODludERrZFRmRU1ybmFoWkMtWDhWSEFza2ZZb0FiYk42SUw2OVpaNnpqaGhuM1ZmZWhWc0RyLTFjWEdCTFFiQWs2SXpN?oc=5"
   },
   {
-   "date": "2026-12-13",
-   "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
-   "source": "China Labour Bulletin",
-   "category": "Business",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
-   "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+   "date": "2026-12-14",
+   "title": "South Korea launches free domestic AI chatbot to reduce reliance on foreign platforms",
+   "source": "Türkiye Today",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDJKMGJtODZSSElqZWhtQXZlaFY2WlYzdGFZQ1ZSOHdqbGFvMF9fTVZWZkZJN0NFS2tSUjgxVlhhZmZNNFVqY190N2hMMUVabjF2UXpiSldHdU9GbExTV29qZzhPSlJRMWxYQTNEZTRnckdMNUdIV0trcUdjZk1KNlZVZU9VZ1VDbmt2OHNsTW92a2FGV1NObEUxSE1FMjZpUnJ4Q0JkcmlYZXl3WW00N3dOeTdXZE1xT29YYmU4WFEwSU92MlRNTEVDZw?oc=5"
   },
   {
-   "date": "2026-12-13",
-   "title": "Nvidia เปลี่ยนจากการขายชิป AI มาเป็นการให้เช่าชิป AI แทน",
-   "source": "Vietnam.vn",
+   "date": "2026-12-14",
+   "title": "KTC ชู ‘Leap Forward’ ขับเคลื่อนธุรกิจปี 2570 เร่ง Digital–AI ปลดล็อกเติบโต/ขยายฐานลูกค้า",
+   "source": "Thaipost.net",
    "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
-   "title_th": "Nvidia เปลี่ยนจากขายชิป AI มาเป็นให้เช่าชิป AI"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-   "source": "Wired",
-   "category": "Models & Research",
-   "coverage": 1,
-   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-   "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
-   "source": "Blognone",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
-   "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่เข้าใจโครงสร้างไฟล์ Canva ดีขึ้น"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "“เกาะสีชังโมเดล” แผลงฤทธิ์! ตร.ใช้ CCTV AI ตรวจจับใบหน้า รวบหนุ่มใหญ่บัญชีม้า หนีหมายจับศาลร้อยเอ็ด กบดานเกาะดัง",
-   "source": "COP'S Magazine",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12SVBscjRIdlp1c3NjMmhXeWtDUXI4NE5tOGtPRFM2SDZReENiaTBvd0NSVkJDQmx0SWZESEpxbXdQTmRObHpiSHFGbUY1NkZTV3N1aGlR?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "“การจ้างงาน รายได้ AI” เป้าหมายเศรษฐกิจจีนปี 2027 ตั้งเป้าเพิ่มรายได้ให้ประชาชน",
-   "source": "TNN Thailand",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5OTBrSlUxSmp6NjJIcGcycUpwN1RPT3pYeXRKNW5xWlNYNmRRUVFSelQ5dFozQlp3UWd6eG5fYUN6VGFPZHVNeVFDRE85dzhqc1pr?oc=5"
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEdTFrY1dZUEd1cnBNUVNIXzJ4ejBkWENCZnVNSFBHU3dNMm5QTm53ejBHdDh3UVBCM1dtbDB4UTc4TVVHZURRQjhEREZ6RTJhcWhxYlhDa3Bsdw?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-14",
+   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+   "source": "Wired",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "title_th": "บัญชีวิดีโอ AI ล้อเลียนผู้สนับสนุนทรัมป์ที่ไวรัล เบื้องหลังคือแบรนด์เสื้อผ้าขวาจัด"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "South Korea seeks to build domestic AI demand with free chatbot rollout",
+   "source": "MLex",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTJnWWlHUm5Hb2hYdGlFYlhVZG5NdDA4MVowdW5sQ1RxRWd4Q050SEx6T3pmUEE4TnlsSFZna3lWUTA2eXJVbzB6Ymh2TWVOLWgwbFUtWndXYnF2cWxxSDJNYTM3M1BqZnozOEozcm9oN2xnaFVPS2V2Sl9hRjZkVE9NbWxURS1tY2xyV3N1cy1MUXcwbm1vc1hCbE5MdXVHTG5UaEtUZ2RJX3RWdXRGUEtNT0lrU25jZjlERnFPRFdVamZDMEZ5eHZLNVQyTk1CWWJoNtIBWkFVX3lxTFBjbnFUcFdMZWRkdUlBcmV1VWR0YU9XNmI4TE55cTh5b3NFVjM5N0E3QkhtUWRkVEhYZTdyRXNxcmRqWTZwYXpnUWFNdkZWSURTUmNHOTVsVUE4Zw?oc=5",
+   "title_th": "เกาหลีใต้เปิดตัวแชตบอต AI ฟรีของประเทศ หวังสร้างความต้องการใช้ AI ในประเทศ"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+   "source": "Pandaily",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+   "title_th": "SERES เปิดตัว AIROB แบรนด์ Physical AI เตรียมออกหุ่นยนต์สี่ขาสำหรับผู้บริโภค 17 ธ.ค."
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+   "source": "Wired",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "title_th": "ตัวแทน AI ในที่ทำงานอาจต้องการคำชื่นชมมากกว่าพนักงานที่เป็นคน"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "source": "Ars Technica",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "title_th": "AI ‘แร้ง’ ฉกข้อมูลพนักงานจากบริษัทล้มละลาย ขณะ Google เตรียมซื้อข้อมูลของ Spirit"
+  },
   {
    "date": "2026-12-13",
    "title": "‘สภาพัฒน์’ เตือนปัจจัยเสี่ยงเศรษฐกิจปี 70 จับตาหนี้กลุ่มเทค-ฟองสบู่ AI-ภูมิรัฐศาสตร์ . นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือ สภาพัฒน์ เปิดเผยถึงแนวโน้มเศรษฐกิจไทยในปี 2570 ว่า คาดการณ์ว่าเศรษฐกิจจะยังขยายตัวได้ต่อเนื่องตามกรอบที่ประเมินไว้ที่ 2.0% ถึง 3.0%…",
@@ -421,9 +501,31 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 2,
-  "searches": 43,
-  "ai_touched": [],
+  "days_with_data": 3,
+  "searches": 50,
+  "ai_touched": [
+   {
+    "date": "2026-12-15",
+    "term": "ios 27.3",
+    "traffic": 500,
+    "news_title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
+    "news_url": "https://www.blognone.com/node/152419",
+    "ai_words": [
+     "ai"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "term": "skydive",
+    "traffic": 200,
+    "news_title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "news_url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "ai_words": [
+     "ai",
+     "openai"
+    ]
+   }
+  ],
   "top": [
    {
     "date": "2026-12-13",
@@ -442,17 +544,17 @@
    },
    {
     "date": "2026-12-14",
-    "term": "เฟสบุ๊คไอจีล่ม",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-14",
     "term": "ฝนดาวตกวันนี้",
     "traffic": 2000
    },
    {
     "date": "2026-12-14",
     "term": "ความหนาว เย็น",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-14",
+    "term": "เฟสบุ๊คไอจีล่ม",
     "traffic": 2000
    },
    {
@@ -466,14 +568,14 @@
     "traffic": 2000
    },
    {
-    "date": "2026-12-14",
-    "term": "ความหนาวเย็น",
-    "traffic": 1000
-   },
-   {
     "date": "2026-12-13",
     "term": "málaga vs barcelona",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-15",
+    "term": "apple tv",
+    "traffic": 500
    }
   ]
  }

@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "term": "apple tv",
+   "traffic": 500,
+   "news_title": "Idris Elba's 'Bola' With Wunmi Mosaku, Charlie Cox Sets Apple Release Date",
+   "news_url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+   "rank": 1
+  },
+  {
+   "term": "ios 27.3",
+   "traffic": 500,
+   "news_title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
+   "news_url": "https://www.blognone.com/node/152419",
+   "rank": 2
+  },
+  {
+   "term": "กริซลีส์ พบ วอร์ริเออส์",
+   "traffic": 500,
+   "news_title": "Memphis Grizzlies vs. Golden State Warriors - 2nd Half Highlights",
+   "news_url": "https://www.nba.com/watch/video/memphis-grizzlies-vs-golden-state-warriors-2nd-half-highlights-4?plsrc=nba&collection=steph-curry",
+   "rank": 3
+  },
+  {
+   "term": "เลเกอส์ พบ เพลิแกนส์",
+   "traffic": 200,
+   "news_title": "New Orleans Pelicans at Los Angeles Lakers - NBA Game Summary - Dec 14, 2026",
+   "news_url": "https://www.usatoday.com/sports/nba/event/2026/3018629/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
+   "rank": 4
+  },
+  {
+   "term": "skydive",
+   "traffic": 200,
+   "news_title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "news_url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "rank": 5
+  },
+  {
+   "term": "icloud+",
+   "traffic": 200,
+   "news_title": "Apple ปรับใหญ่ iCloud+ จ่ายเริ่มต้น 35 บาท ได้ Apple TV-Arcade ฟรี",
+   "news_url": "https://mgronline.com/cyberbiz/detail/9690000118097",
+   "rank": 6
+  },
+  {
+   "term": "การบินไทย",
+   "traffic": 200,
+   "news_title": "เบื้องหลังเคาะ 'วรางคณา' คุมการบินไทย จ่อรื้อฝูงบิน ชะลอสั่ง 35 ลำ",
+   "news_url": "https://www.bangkokbiznews.com/economics/1264788",
+   "rank": 7
+  },
+  {
+   "term": "หวยออมสินออกวันไหน",
+   "traffic": 200,
+   "news_title": "",
+   "news_url": "",
+   "rank": 8
+  },
+  {
+   "term": "lakers vs pelicans",
+   "traffic": 100,
+   "news_title": "Lakers Face Pelicans Without Luka Doncic at Crypto.com Arena",
+   "news_url": "https://cwibc.co.id/en/lakers-face-pelicans-without-doncic",
+   "rank": 9
+  },
+  {
+   "term": "ฤทธิ์กาไชย",
+   "traffic": 100,
+   "news_title": "“โนว” สาวร่วมเฟรม “ฤทธิ์ กาไชย” วอนชาวเน็ตมีสติ แค่สนิท - บังเอิญใส่เสื้อเหมือนกัน ชาวเน็ตจับผิดแอบเปลี่ยนเพลง",
+   "news_url": "https://mgronline.com/entertainment/detail/9690000118025",
+   "rank": 10
+  }
+ ]
+}
