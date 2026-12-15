@@ -3,6 +3,7 @@
     python pipeline/make_clip.py draft [--item 1] [--also URL]   write content/clips/<id>.json and fetch its images
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
     python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
+    python pipeline/make_clip.py english <id ...>                 clips/<id>/english.mp3 again, from say_en (render makes it too)
     python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
     python pipeline/make_clip.py add-image <id> <image> --prompt "..."
     python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
@@ -212,10 +213,14 @@ def split_english(text: str) -> list[tuple[bool, str]]:
     return [(bool(re.match(r"[A-Za-z0-9]", p)), p.strip()) for p in parts if p.strip(" ,")]
 
 
-def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz") -> None:
-    for _ in range(3):   # the service sometimes drops the connection; a retry usually works
-        run = subprocess.run(["uvx", "edge-tts", "--voice", VOICE["voice"], f"--rate={rate}", f"--pitch={pitch}",
-                              "--text", text, "--write-media", str(dest)], capture_output=True)
+def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz", voice: str | None = None) -> None:
+    for _ in range(6):   # the service sometimes drops the connection or hangs; a retry usually works
+        try:
+            run = subprocess.run(["uvx", "edge-tts", "--voice", voice or VOICE["voice"], f"--rate={rate}",
+                                  f"--pitch={pitch}", "--text", text, "--write-media", str(dest)],
+                                 capture_output=True, timeout=60)
+        except subprocess.TimeoutExpired:
+            continue
         if run.returncode == 0 and dest.is_file() and dest.stat().st_size:
             return
     raise SystemExit(f"edge-tts failed for: {text}")
@@ -360,6 +365,59 @@ def mix_audio(video: Path, voice: list[tuple[Path, float]], effects: list[tuple[
            + f"amix=inputs={len(tracks)}:normalize=0,alimiter=limit=0.84:level=0:latency=1[v]")
     subprocess.run(cmd + ["-filter_complex", chains + mix, "-map", "0:v", "-map", "[v]", "-c:v", "copy", "-c:a", "aac",
                           "-b:a", "160k", "-t", f"{seconds:.2f}", "-movflags", "+faststart", str(dest)], check=True)
+
+
+# The English track for YouTube Studio's Languages page (owner, 2026-12-15): Andrew reads spec["say_en"], one line per
+# slot of the Thai voiceover, so it fits the finished pictures. The slots can't grow, so a long line is read faster.
+EN_VOICE = "en-US-AndrewMultilingualNeural"
+EN_FROM = "2026-12-16"
+EN_LIMIT = 220
+EN_FAST = 1.3              # above this a line sounds rushed: shorten it
+
+
+def slot_keys(spec: dict) -> list[str]:
+    """Every spoken slot in the order it is heard."""
+    return ["hook", *(f"beat{i}" for i in range(len(spec.get("beats") or []))), *(f"card{i}" for i in range(CARDS)), "close"]
+
+
+def seconds_of(path: Path) -> float:
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                 str(path)], capture_output=True, text=True, check=True).stdout.strip())
+
+
+def english_track(spec: dict, folder: Path, t: dict, tts=None) -> Path:
+    """clips/<id>/english.mp3: as long as clip.mp4, each line at its Thai line's start, the same sound effects."""
+    import hashlib
+    tts = tts or (lambda text, dest: _edge(text, "+0%", dest, voice=EN_VOICE))
+    clip, starts, keys, voice = folder / "clip.mp4", voice_starts(spec, t), slot_keys(spec), []
+    total = seconds_of(clip)
+    if abs(total - scene_seconds(t)) > 0.1:
+        raise SystemExit(f"{spec['id']}: clip.mp4 runs {total:.1f} s but its spec gives {scene_seconds(t):.1f} s; render it again")
+    (folder / "voice").mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        for key, following in zip(keys, keys[1:] + [None]):
+            text = " ".join(spec["say_en"][key].split())
+            raw = folder / "voice" / f"en-{hashlib.sha1(f'{EN_VOICE}{text}'.encode()).hexdigest()[:12]}.mp3"
+            if not raw.is_file():
+                part = Path(tmp) / "part.mp3"   # a dropped connection must not leave a broken file in the cache
+                tts(text, part)
+                raw.write_bytes(part.read_bytes())
+            edge = "silenceremove=start_periods=1:start_threshold=-45dB"
+            trimmed, line = Path(tmp) / f"{key}-raw.wav", Path(tmp) / f"{key}.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"{edge},areverse,{edge},areverse",
+                            str(trimmed)], check=True)
+            slot = (starts[following] if following else total) - starts[key] - 0.1
+            tempo = max(1.0, seconds_of(trimmed) / slot)
+            if tempo > EN_FAST:
+                print(f"{spec['id']}: say_en {key} is read at {tempo:.2f}x to fit {slot:.1f} s; shorten it", file=sys.stderr)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(trimmed), "-af", f"atempo={tempo:.4f},{LEVEL}",
+                            "-ar", "44100", str(line)], check=True)
+            voice.append((line, starts[key]))
+        mixed = Path(tmp) / "mixed.mp4"
+        mix_audio(clip, voice, sound_effects(spec, t), total, mixed)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mixed), "-vn", "-af", f"apad=whole_dur={total}",
+                        "-t", f"{total}", "-b:a", "192k", str(folder / "english.mp3")], check=True)
+    return folder / "english.mp3"
 
 
 def load_dotenv(path: Path = ROOT / ".env") -> None:
@@ -900,6 +958,13 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             out.append(f"{name}: say keys must be among hook, card0-2, beat0-{len(beats) - 1}, close")
         else:
             texts += [_text(out, f"{name} say {k}", v, SAY_LIMIT) for k, v in say.items()]
+    say_en = spec.get("say_en")
+    if say_en is not None or (spec.get("voice") and str(spec.get("id", ""))[:10] >= EN_FROM):
+        if not isinstance(say_en, dict) or set(say_en) != set(slot_keys({"beats": beats})):
+            out.append(f"{name}: say_en needs one English line for each of hook, beat0-{len(beats) - 1}, card0-2 and close")
+        else:
+            texts += [_text(out, f"{name} say_en {k}", v, EN_LIMIT) for k, v in say_en.items()]
+            out += [f"{name}: say_en {k} has Thai in it" for k, v in say_en.items() if re.search("[\u0e00-\u0e7f]", str(v))]
     story = spec.get("story") or {}
     # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
     facts = story.get("facts") or []
@@ -1053,6 +1118,8 @@ def render(spec: dict) -> Path:
     # The cover shows the first picture, not the proof page that replaces it.
     proof = any(im.get("on") == "proof" for im in spec["images"])
     write_cover(folder, PROOF_AT - 0.1 if proof else t["hook"] - 0.5)
+    if lines and spec.get("say_en"):   # last, so a dropped connection costs only this file; `english` makes it again
+        english_track(spec, folder, t)
     return folder / "clip.mp4"
 
 
@@ -1139,7 +1206,7 @@ def main(argv: list[str]) -> int:
         print(add_image(a.clip_id, a.image, a.prompt))
         return 0
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=("draft", "check", "render"))
+    ap.add_argument("command", choices=("draft", "check", "render", "english"))
     ap.add_argument("files", nargs="*", type=Path)
     ap.add_argument("--item", type=int, default=1)
     ap.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
@@ -1148,6 +1215,10 @@ def main(argv: list[str]) -> int:
         load_dotenv()
         print(draft(a.item, a.also))
         return 0
+    if a.command == "english":   # clip ids, or spec files
+        if not a.files:
+            ap.error("english needs at least one clip id")
+        a.files = [p if p.suffix == ".json" else SPECS / f"{p}.json" for p in a.files]
     paths = a.files or sorted(SPECS.glob("*.json"))
     found = []
     for p in paths:
@@ -1159,6 +1230,13 @@ def main(argv: list[str]) -> int:
     if a.command == "render":
         for p in paths:
             print(render(read_json(p)))
+    elif a.command == "english":
+        for p in paths:
+            spec = read_json(p)
+            if not spec.get("say_en"):
+                raise SystemExit(f"{spec['id']}: has no say_en")
+            folder = OUT / spec["id"]
+            print(english_track(spec, folder, timing(spec, {k: d for k, _, d in speak(spec, folder)})))
     else:
         print(f"OK: {len(paths)} clip file(s) pass")
     return 0
