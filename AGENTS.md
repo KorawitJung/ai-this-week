@@ -1,6 +1,6 @@
 # Agent rules
 
-Read `README.md` for how the pipeline, the routine and the site fit together. Before writing a clip spec or changing `pipeline/clip.html`, read `docs/clip-style.md`.
+Read `README.md` for how the clips, the daily job and the site fit together. The weekly Top 5 stopped on 2026-12-14 (owner): don't draft one unless the owner asks. The Top 5 rules below apply if it comes back. Before writing a clip spec or changing `pipeline/clip.html`, read `docs/clip-style.md`.
 
 | Rule | What enforces it |
 |---|---|
@@ -14,7 +14,8 @@ Read `README.md` for how the pipeline, the routine and the site fit together. Be
 | Thai trending searches on a blocked topic never leave the repository. | `build_site.public_trends`. Test: `test_good_top5_passes_and_reaches_the_site`. |
 | A change to a data file's shape changes the readers in the same commit: `web/app.js`, `web/carousel.html`, and the README table (AI tool radar reads `headlines.json` and `thai-trends.json`). | Judgment. |
 | After a UI change, look at the page at 375, 820 and 1440 px wide, and render the carousel. | Judgment. |
-| Keep `routine/top5-prompt.md` in step with the routine on claude.ai. | Judgment. |
+| Keep `routine/top5-prompt.md` in step with the routine on claude.ai, which is off. |
+| A change to how clips are made or published updates the diagrams in `docs/*.svg`, `docs/clip-workflow.md` and the README in the same pull request. | Judgment. |
 
 Run before you push:
 

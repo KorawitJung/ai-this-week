@@ -1,6 +1,8 @@
 # Routine: AI สัปดาห์นี้ weekly Top 5 draft
 
-This is the prompt of the Claude Code routine **"AI สัปดาห์นี้ weekly Top 5 (draft PR)"**, which runs every Sunday at 10:00 Bangkok time. It is kept here so the routine can be rebuilt from the repository. If you change the routine on claude.ai, change this file in the same week.
+**Off since 2026-12-14.** The owner stopped the weekly Top 5. The routine is disabled, not deleted.
+
+This is the prompt of the Claude Code routine **"AI สัปดาห์นี้ weekly Top 5 (draft PR)"**, which ran every Sunday at about 10:00 Bangkok time. It is kept here so the routine can be rebuilt from the repository. If you change the routine on claude.ai, change this file in the same week.
 
 ---
 

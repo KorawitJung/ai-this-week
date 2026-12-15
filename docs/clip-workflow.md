@@ -1,6 +1,6 @@
 # Clip workflow: from news to a posted reel
 
-This is how clip 2026-12-09-1 was made, written as the steps a future skill should follow. "Ask" means the owner must answer in chat. "Auto" means the agent does it and shows the result.
+These are the steps the `/ai-news-clips` skill follows. "Ask" means the owner must answer in chat. "Auto" means the agent does it and shows the result.
 
 ![How a news clip is made](clip-workflow.svg)
 
@@ -15,25 +15,27 @@ This is how clip 2026-12-09-1 was made, written as the steps a future skill shou
 | Landscape sources | Shown whole on a blurred backdrop, never cropped | `is_landscape`, `backdrop()` |
 | On screen | Only the `สร้างด้วย AI` labels and one closing disclosure line. No ข่าว AI tag, AI สัปดาห์นี้ brand or length promise | test `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
 | References | Only in `comment.txt`, the pinned first comment. The caption has no references and doesn't point to them (owner, 2026-12-14) | `first_comment()` |
-| Publishing | Only after the owner merges the PR | AGENTS.md |
+| Length | 45 seconds or more, filled with sourced background | `MIN_SECONDS` |
+| Sound effects | Added by `render`, timed to the pictures. None in a gentle clip | `sound_effects()`, `pipeline/sfx/` |
+| Publishing | Only after the owner merges the PR. YouTube then follows by itself, and Instagram waits for the owner to name the clip | AGENTS.md |
 
 ## Steps for each new clip
 
 | # | Step | Ask or auto | What the owner decides |
 |---|---|---|---|
-| 1 | Pick the story from the AI Daily brief | **Ask** | Which story this clip covers |
-| 2 | Draft the spec: hook, 10 beats, 3 cards, takeaway, A/B question | Auto, from the brief and cited headlines only | (Reviewed later in the PR) |
+| 1 | Take all 5 stories of the Morning brief, and skip Thai politics and lottery | Auto | Nothing. The owner can name stories to leave out or add |
+| 2 | Read the sources for background, then write the hook, 4 to 10 beats, topics, 3 cards, takeaway and A/B question | Auto, from the brief and the pages the clip cites only | (Reviewed later in the PR) |
 | 3 | Collect at least 10 images from news pages, Wikimedia Commons and YouTube cuts | Auto | Nothing. The agent never asks the owner to draw Gemini pictures |
-| 4 | Pick and add YouTube cuts from the official channels (max 10 s each) | Auto | Nothing now. The owner sees the cuts at review |
+| 4 | Add the proof shot of a cited page, and YouTube cuts from the official channels where they fit (max 10 s each) | Auto | Nothing now. The owner sees them at review |
 | 5 | Write the spoken lines (`say`) in presenter style | Auto | Lines with `!` sound excited, a `แต่` line sounds serious |
 | 6 | Make the voiceover (costs ElevenLabs characters, about 1,000 a clip; unchanged lines are reused) | Auto | Only when the voice or tone should change |
-| 7 | Render clip, cover, caption, first comment | Auto | |
+| 7 | Render the clip with its sound effects, cover, caption and first comment | Auto | |
 | 8 | Check: `make_clip.py check`, pytest, voice starts match scene starts, look at frames | Auto | |
 | 9 | Push to the PR and send clip, cover, caption, comment | Auto | |
 | 10 | Review and approve | **Ask** | Watch and listen, then ask for changes or say "ผ่าน" in chat. That word is the go-ahead, and the agent merges the PR right away |
-| 11 | Post to IG: clip, cover, caption, then pin the first comment | Owner | The agent never posts |
-| 12 | The nightly queue uploads the clip to YouTube as a public Short | Auto, the night after the merge | Nothing before it goes up: "ผ่าน" at step 10 covers it. Look at the copyright notices in Studio the next morning. Details: `docs/youtube-upload.md` |
+| 11 | The nightly queue uploads the clip to YouTube as a public Short | Auto, the night after the merge | Nothing before it goes up: "ผ่าน" at step 10 covers it. Look at the copyright notices in Studio the next morning. Details: `docs/youtube-upload.md` |
+| 12 | Post to Instagram as a Reel with `post_instagram.py` | **Ask** | Which merged clips to post. A post is public at once. The owner adds the sources comment by hand unless they ask the agent to. Details: `docs/instagram-upload.md` |
 
 ## What the agent cannot check
 
-The agent cannot listen to audio. Pronunciation, emotion and pacing need the owner's ears at step 10. Timing is checked by measuring silences, not by listening.
+The agent cannot listen to audio. Pronunciation, emotion, pacing and how loud the sound effects feel need the owner's ears at step 10. Timing is checked by measuring silences, not by listening.
