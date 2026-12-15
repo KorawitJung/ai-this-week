@@ -1,0 +1,457 @@
+{
+ "id": "2026-12-15-2",
+ "story": {
+  "title_th": "OpenAI เปิดตัว Skydive ให้ ChatGPT บน macOS ควบคุมคอมพิวเตอร์แทนผู้ใช้",
+  "summary_th": "OpenAI อัปเกรดแอป ChatGPT บน macOS ให้ควบคุมเครื่องเพื่อทำงานแทนผู้ใช้ได้ และสั่งงานด้วยเสียงแบบเรียลไทม์",
+  "title_en": "OpenAI launches Skydive, letting ChatGPT on macOS control your computer",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "source": "The Verge",
+  "pages": [
+   "https://openai.com/index/meet-skydive/",
+   "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+  ],
+  "facts": [
+   {
+    "text": "Skydive เป็นโหมดใหม่ในแอป ChatGPT บน Mac สั่งด้วยเสียงหรือพิมพ์ แล้ว ChatGPT มองเห็นหน้าจอ คลิก พิมพ์ และเปิดแอปให้",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "แบบเดิมถ่ายภาพหน้าจอทีละภาพแล้วส่งไป ส่วน Skydive ส่งภาพหน้าจอเป็นวิดีโอสดต่อเนื่อง พร้อมเสียงพูด",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "OpenAI วัดเองว่าตอบสนองเร็วขึ้น 17 เท่าในระดับความเร็ว Default และ 26 เท่าในระดับ Fastest เทียบกับการคุมคอมพิวเตอร์แบบเดิมของ ChatGPT",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "ในแบบทดสอบ OSWorld 2.1 ที่ OpenAI วัดเอง ใช้เวลาราว 2 นาทีต่องาน จากเดิม 11 นาที ความแม่นยำใกล้เคียงเดิม",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "เริ่มทยอยเปิดให้ผู้ใช้ Pro ทุกคนนอกเขตเศรษฐกิจยุโรป สหราชอาณาจักร และสวิตเซอร์แลนด์ และผู้ใช้ Business Premium ทั่วโลก",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "ผู้ใช้ Free, Go และ Plus ยังใช้ไม่ได้",
+    "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+   },
+   {
+    "text": "ยังไม่รองรับ Windows โดย OpenAI บอกว่ากำลังตามมา",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "Skydive หยุดให้ผู้ใช้ตรวจก่อนส่งข้อความหรือลบไฟล์ถาวร",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "ขยับเมาส์เมื่อไร ผู้ใช้ได้สิทธิ์คุมก่อนเสมอ และกด Escape สองครั้งเพื่อหยุด Skydive ได้",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "OpenAI ระบุว่าไม่บันทึกภาพหน้าจอ วิดีโอ หรือเสียงไมค์ แต่อาจเก็บบทถอดเสียง สรุปหน้าจอเป็นข้อความ และบันทึกการกระทำ ถ้าระบบความปลอดภัยพบข้อน่าห่วง",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "ตัวอย่างงาน: เปิดแอป เขียนอีเมล จัดหน้าต่าง เลื่อนอ่านข้อความ และสอนใช้โปรแกรมแต่งภาพโดยวงจุดที่ต้องคลิก",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "text": "Skydive ยังต้องรอแอปและเว็บไซต์ตอบสนอง",
+    "url": "https://openai.com/index/meet-skydive/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-15T06:41:48+07:00",
+ "hook": "สั่ง ChatGPT *คุม Mac* แบบถ่ายทอดสด",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "OpenAI เปิดตัว *Skydive* ให้ ChatGPT บน Mac ดูจอสด"
+  },
+  {
+   "head": "ใครใช้ได้ก่อน",
+   "text": "ทยอยเปิดให้ *Pro* และ Business Premium"
+  },
+  {
+   "head": "ที่ควรรู้",
+   "text": "OpenAI วัดเอง เร็วขึ้น *17* หรือ 26 เท่า ตามระดับ"
+  }
+ ],
+ "beats": [
+  "โหมดใหม่ใน *ChatGPT บน Mac*",
+  "จาก *ภาพนิ่ง* ทีละใบ เป็นวิดีโอสด",
+  "#17# เท่า ที่ระดับ *Default*",
+  "#2# นาทีต่องาน เดิม 11 *OpenAI วัดเอง*",
+  "ทยอยเปิดให้ *Pro* และ Business Premium",
+  "Free, Go, Plus ยัง *ใช้ไม่ได้*",
+  "แต่มี *จุดหยุด* ให้ตรวจก่อน",
+  "ไม่เก็บ *ภาพจอ* แต่อาจเก็บบทถอดเสียง"
+ ],
+ "takeaway": "จากภาพนิ่งทีละใบ เป็น *ถ่ายทอดสด* บนจอ Mac",
+ "question": {
+  "text": "ให้ AI คุม Mac คุณอยากได้ *แบบไหน*?",
+  "a": "ถามทุกขั้นตอน",
+  "b": "หยุดแค่ก่อนส่งหรือลบ"
+ },
+ "images": [
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: macrumors.com",
+   "source_page": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+   "about": "Page headline: OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-4.webp",
+   "credit": "ภาพ: openai.com",
+   "source_page": "https://openai.com/index/meet-skydive/",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "source_page": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "title": "Meet Skydive in ChatGPT",
+   "cut": [
+    31.7,
+    34.9
+   ],
+   "about": "Skydive opens a music app on a MacBook while the calendar stays behind it; nobody touches the keyboard",
+   "seconds": 3.21,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-6.webp",
+   "credit": "ภาพ: openai.com",
+   "source_page": "https://openai.com/index/meet-skydive/",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "source_page": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "title": "Meet Skydive in ChatGPT",
+   "cut": [
+    110.0,
+    118.0
+   ],
+   "about": "Skydive edits code on a Mac and the animation beside it changes from one shape to four",
+   "seconds": 8.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-3.png",
+   "credit": "ภาพ: openai.com",
+   "source_page": "https://openai.com/index/meet-skydive/",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Seasider53",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IMac_M4_2024.jpg",
+   "commons_title": "File:IMac M4 2024.jpg",
+   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
+   "author": "Original: OpenAI Vector:  Zhing Za",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
+   "commons_title": "File:ChatGPT logo.svg",
+   "credit": "ภาพ: Original: OpenAI Vector:  Zhing Za / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "source_page": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+   "title": "Meet Skydive in ChatGPT",
+   "cut": [
+    83.6,
+    86.7
+   ],
+   "about": "Skydive types an email reply on the Mac screen, word by word",
+   "seconds": 3.13,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "AzureSaturn",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_(14-inch,_M5,_Space_Black).jpg",
+   "commons_title": "File:MacBook Pro (14-inch, M5, Space Black).jpg",
+   "credit": "ภาพ: AzureSaturn / Wikimedia Commons (CC0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-5.webp",
+   "credit": "ภาพ: openai.com",
+   "source_page": "https://openai.com/index/meet-skydive/",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png?w=3840&q=90&fm=webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+   "author": "OpenAI",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+   "commons_title": "File:OpenAI logo 2025 (symbol).svg",
+   "credit": "ภาพ: OpenAI / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.png",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-4.webp",
+   "credit": "ภาพ: openai.com",
+   "source_page": "https://openai.com/index/meet-skydive/",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-15T11:21:33+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Skydive คืออะไร"
+  },
+  {
+   "beat": 2,
+   "label": "เร็วแค่ไหน"
+  },
+  {
+   "beat": 4,
+   "label": "ใครใช้ได้"
+  },
+  {
+   "beat": 6,
+   "label": "ความปลอดภัย"
+  }
+ ],
+ "say": {
+  "hook": "สั่ง ChatGPT คุม Mac ด้วยเสียงได้แล้ว! มันเห็นจอแบบถ่ายทอดสด ไม่ใช่ภาพนิ่งทีละใบ!",
+  "beat0": "OpenAI เรียกโหมดนี้ว่า Skydive สั่งด้วยเสียงหรือพิมพ์ แล้ว ChatGPT คลิก พิมพ์ และเปิดแอปให้",
+  "beat1": "แบบเดิมส่งภาพหน้าจอทีละภาพ Skydive ส่งเป็นวิดีโอสด จากภาพนิ่งทีละใบเป็นถ่ายทอดสด!",
+  "beat2": "OpenAI วัดเองว่าเร็วขึ้น 17 เท่าที่ระดับ Default และ 26 เท่าที่ระดับ Fastest",
+  "beat3": "ยังไม่จบแค่นี้! ใน OSWorld ที่ OpenAI วัดเอง เหลือราว 2 นาทีต่องาน จากเดิม 11 นาที!",
+  "beat4": "เริ่มทยอยเปิดให้ Business Premium ทั่วโลก และ Pro ยกเว้นเขตเศรษฐกิจยุโรป สหราชอาณาจักร และสวิตเซอร์แลนด์",
+  "beat5": "Free, Go และ Plus ยังใช้ไม่ได้ และยังไม่รองรับ Windows OpenAI บอกว่ากำลังตามมา",
+  "beat6": "แต่ Skydive มีจุดหยุดให้ตรวจ ก่อนส่งข้อความหรือลบไฟล์ถาวร และถ้าขยับเมาส์ คุณได้คุมก่อนเสมอ",
+  "card0": "สรุปประเด็น! หนึ่ง Skydive ให้ ChatGPT บน Mac ดูจอแบบถ่ายทอดสด",
+  "card1": "สอง เริ่มทยอยเปิดให้ผู้ใช้ Pro และ Business Premium",
+  "card2": "สาม OpenAI วัดเองว่าเร็วขึ้น 17 หรือ 26 เท่า ตามระดับความเร็ว",
+  "close": "ให้ AI คุม Mac คุณอยากได้แบบไหน? A ถามทุกขั้นตอน หรือ B หยุดแค่ก่อนส่งหรือลบ comment มาคุยกัน!",
+  "beat7": "OpenAI ระบุว่าไม่บันทึกภาพจอ วิดีโอ เสียงไมค์ แต่อาจเก็บบทถอดเสียงและบันทึกการกระทำ ถ้าระบบพบข้อน่าห่วง"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "chat",
+   "ask": "ช่วยเขียนอีเมลให้หน่อย"
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "ภาพนิ่งทีละใบ"
+    },
+    {
+     "icon": "tv",
+     "label": "ถ่ายทอดสด"
+    }
+   ],
+   "cues": [
+    "ภาพนิ่ง",
+    "ถ่ายทอดสด"
+   ],
+   "hot": 1
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "Default 17 เท่า"
+    },
+    {
+     "icon": "tv",
+     "label": "Fastest 26 เท่า"
+    }
+   ],
+   "cues": [
+    "Default",
+    "Fastest"
+   ],
+   "hot": 1
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "ถ่ายทอดสด 2 นาที"
+    },
+    {
+     "icon": "doc",
+     "label": "ภาพนิ่ง 11 นาที"
+    }
+   ],
+   "cues": [
+    "2",
+    "11"
+   ],
+   "hot": 0
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Business Premium ทั่วโลก",
+    "Pro ยกเว้นบางประเทศ"
+   ],
+   "cues": [
+    "Business",
+    "Pro"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "Free ยังไม่ได้",
+    "Go ยังไม่ได้",
+    "Plus ยังไม่ได้",
+    "Windows ยังไม่รองรับ"
+   ],
+   "cues": [
+    "Free",
+    "Go",
+    "Plus",
+    "Windows"
+   ]
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "หยุดก่อนส่งข้อความ",
+    "หยุดก่อนลบไฟล์ถาวร",
+    "ขยับเมาส์ คุณคุมก่อน"
+   ],
+   "cues": [
+    "ส่งข้อความ",
+    "ลบไฟล์",
+    "ขยับเมาส์"
+   ]
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "ไม่บันทึกภาพจอ",
+    "ไม่บันทึกเสียงไมค์",
+    "อาจเก็บบทถอดเสียง"
+   ],
+   "cues": [
+    "ภาพจอ",
+    "เสียงไมค์",
+    "บทถอดเสียง"
+   ]
+  }
+ }
+}
