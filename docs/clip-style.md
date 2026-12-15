@@ -2,6 +2,16 @@
 
 What makes a short Thai news reel hold attention, learned from eight reference reels (December 2026), and how `pipeline/clip.html` applies each lesson. Read this before writing a clip spec or changing the template.
 
+## Languages
+
+From clip 2026-12-16 the words on screen are English and the main voice is Thai (owner, 2026-12-15). `english.mp3` goes to YouTube as a second audio track. The caption and the YouTube title stay Thai and come from `spec.caption_th`. Older clips keep their Thai screen, so the Thai examples below show what those clips said.
+
+| English | Thai |
+|---|---|
+| `title`, `hook`, `cards`, `beats`, `topics`, `takeaway`, `question`, the words in `graphics` | `say` (every slot), `cues`, `caption_th` |
+
+On screen the template's own words are `Recap`, `Next:`, `Comment A or B` and `Made with AI`. The turn gets its red card when the Thai `say` line starts with `แต่`; open the English beat with `But`. An English graphic label shrinks to fit its space, and the check refuses a `flow` label too long to read.
+
 ## Reference reels
 
 | Reel | Format | What to take |
@@ -71,7 +81,7 @@ Set `"tone": "gentle"` in the spec: every line is read softly, never excited. Wr
 
 The clip uses ElevenLabs (`"voice": "elevenlabs:<voice id>"`, model `eleven_v3`, Liam, chosen 2026-12-11). Each line starts with an emotion tag from its mood (`EL_TAGS`), which ElevenLabs acts out for real. The account is pay-as-you-go, and a line that hasn't changed reuses its file, so re-renders cost nothing. The edge-tts notes below apply only to edge voices.
 
-`"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot when it should differ from the screen text. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen keeps the Thai. AI is spoken เอไอ. English runs are spoken 20% slower than the Thai so they come out clear, and every part is trimmed of the silence edge-tts adds, so Thai and English run on without a gap. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and lines with `!` excited, `?` asking, a line starting with แต่ serious, the rest bright. End a `say` line with `!` to lift it.
+`"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot. It is required for every slot once the screen is English. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen text is not changed. AI is spoken เอไอ. English runs are spoken 20% slower than the Thai so they come out clear, and every part is trimmed of the silence edge-tts adds, so Thai and English run on without a gap. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and lines with `!` excited, `?` asking, a line starting with แต่ serious, the rest bright. End a `say` line with `!` to lift it.
 
 ## Landscape sources
 

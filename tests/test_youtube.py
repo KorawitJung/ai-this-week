@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 
 import upload_youtube as yt  # noqa: E402
 
-SPEC = {"id": "c1", "hook": "AI *เก่งขึ้น*"}
+SPEC = {"id": "2026-12-15-1", "hook": "AI *เก่งขึ้น*"}
 CAPTION = "หัวเรื่อง\n\nที่มาอยู่ในคอมเมนต์แรก\n\n#ข่าวAI #AI\n"
 
 
@@ -27,6 +27,11 @@ def test_the_description_has_only_licence_credits_and_the_default_is_private():
     assert "เครดิต" not in yt.metadata(SPEC, CAPTION, "ที่มา\n- https://news.example/n\n")["snippet"]["description"]
     assert m["snippet"]["tags"] == ["ข่าวAI", "AI"]
     assert m["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
+
+
+def test_the_title_stays_thai_when_the_screen_is_english():
+    spec = {"id": "2026-12-16-1", "hook": "AI gets better", "caption_th": {"hook": "AI *เก่งขึ้น*"}}
+    assert yt.metadata(spec, CAPTION, "")["snippet"]["title"] == "AI เก่งขึ้น"
 
 
 def test_too_long_a_description_is_refused():
