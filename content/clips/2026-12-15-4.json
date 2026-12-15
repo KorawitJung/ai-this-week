@@ -1,0 +1,440 @@
+{
+ "id": "2026-12-15-4",
+ "story": {
+  "title_th": "Apple เลื่อน Siri Recap และ Live Rewind ออกไป",
+  "summary_th": "ฟีเจอร์ที่จะทำให้ Apple Watch Series 12 และ Ultra 4 ฟังเสียงตลอดเวลาจะไม่มาพร้อมอัปเดตซอฟต์แวร์ล่าสุด Apple บอกว่ายังปรับปรุงฟีเจอร์ Audio Intelligence อยู่",
+  "title_en": "Apple delays Siri Recap and Live Rewind",
+  "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+  "source": "The Verge",
+  "pages": [
+   "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "https://www.macworld.com/article/3313114/apple-sidelines-siri-recap-and-live-rewind-from-latest-watchos-update.html",
+   "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+   "https://support.apple.com/148354"
+  ],
+  "facts": [
+   {
+    "text": "Apple แจ้งว่าเลื่อนการเปิด Siri Recap และ Live Rewind ให้คนทั่วไป ระหว่างปรับปรุงและรับฟังความเห็น แต่ทั้งสองยังอยู่ในรุ่นเบต้าสำหรับนักพัฒนาและเบต้าสาธารณะ",
+    "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+   },
+   {
+    "text": "Apple ประกาศฟีเจอร์นี้ในเดือนกันยายน เดิมบอกว่าจะมาภายในปีนี้",
+    "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+   },
+   {
+    "text": "watchOS 27.3 ออกแล้วโดยไม่มีสองฟีเจอร์นี้ และ Apple ไม่บอกวันใหม่",
+    "url": "https://www.macworld.com/article/3313114/apple-sidelines-siri-recap-and-live-rewind-from-latest-watchos-update.html"
+   },
+   {
+    "text": "Live Rewind: กดเม็ดมะยมสองครั้ง แล้วนาฬิกาแสดงข้อความของ 15 วินาทีที่เพิ่งผ่านไป",
+    "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+   },
+   {
+    "text": "ข้อความ Live Rewind หายถาวรราว 30 วินาทีหลังหน้าจอนาฬิกาหรี่ลง ถ้าไม่กดบันทึก",
+    "url": "https://support.apple.com/148354"
+   },
+   {
+    "text": "Siri Recap: สรุปบทสนทนาให้กลับมาอ่านในแอป Siri และตั้งให้ลบอัตโนมัติได้ภายในไม่เกิน 7 วัน",
+    "url": "https://support.apple.com/148354"
+   },
+   {
+    "text": "Apple ระบุว่าไม่บันทึกหรือเก็บเสียง และลบเสียงทันทีหลังประมวลผลในชิป S11 ของนาฬิกา",
+    "url": "https://support.apple.com/148354"
+   },
+   {
+    "text": "Live Rewind ต้องเปิดใช้เอง มีเสียงเตือนแม้ปิดเสียง และขึ้นสัญลักษณ์ไมโครโฟนบนจอ",
+    "url": "https://support.apple.com/148354"
+   },
+   {
+    "text": "Engadget เรียกว่าเป็นฟีเจอร์ที่จะทำให้นาฬิกาฟังตลอดเวลา และรายงานว่า Siri Recap อาจเข้าใจผิดว่าเสียงจากทีวีเป็นบทสนทนา",
+    "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+   },
+   {
+    "text": "Macworld มองว่าคำว่าฟังตลอดเวลาไม่ตรงความจริงทั้งหมด",
+    "url": "https://www.macworld.com/article/3313114/apple-sidelines-siri-recap-and-live-rewind-from-latest-watchos-update.html"
+   },
+   {
+    "text": "ฟีเจอร์จดจำเสียงรอบตัวและหาชื่อเพลงด้วย Shazam ใช้ได้บน Series 12 และ Ultra 4",
+    "url": "https://support.apple.com/148354"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-15T06:41:48+07:00",
+ "hook": "Apple เลื่อน *AI ฟังเสียง* บนนาฬิกา",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "Apple เลื่อนเปิด *Siri Recap* และ Live Rewind"
+  },
+  {
+   "head": "ตอนนี้อยู่ไหน",
+   "text": "ยังอยู่ใน *เบต้า* ไม่มีวันใหม่"
+  },
+  {
+   "head": "สื่อมองต่างกัน",
+   "text": "Engadget ว่า *ฟังตลอด* Macworld ว่าไม่จริงทั้งหมด"
+  }
+ ],
+ "beats": [
+  "Apple *เลื่อน* Siri Recap กับ Live Rewind",
+  "ยังอยู่ใน *เบต้า* ของนักพัฒนาและสาธารณะ",
+  "watchOS 27.3 ออกแล้ว *ไม่มี* สองฟีเจอร์",
+  "#15# วินาทีที่ผ่านไป ดูได้ใน *Live Rewind*",
+  "#30# วินาที ข้อความ *หายถาวร* ถ้าไม่บันทึก",
+  "Apple ระบุ *ไม่เก็บเสียง* ต้องเปิดใช้เอง",
+  "แต่สื่อ *เห็นต่าง* เรื่องฟังตลอดเวลา",
+  "อาจ *เข้าใจผิด* เสียงทีวีเป็นบทสนทนา"
+ ],
+ "takeaway": "ประตูยังไม่เปิดให้ทุกคน แต่ผู้ทดสอบ *เข้าไปแล้ว*",
+ "question": {
+  "text": "คุณอยากให้ Apple *ทำอย่างไร*?",
+  "a": "รีบเปิดให้ใช้",
+  "b": "ปรับให้พร้อมก่อน"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "about": "Page headline: Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nils Huenerfuerst",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+   "commons_title": "File:Apple Park aerial view, June 2024.jpg",
+   "credit": "ภาพ: Nils Huenerfuerst / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Piperpet",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AppleWatchSeries12.jpg",
+   "commons_title": "File:AppleWatchSeries12.jpg",
+   "credit": "ภาพ: Piperpet / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Two_Apple_Watch_Series_11_(cropped).png",
+   "commons_title": "File:Two Apple Watch Series 11 (cropped).png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-2.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_S10._(54037613714).jpg",
+   "commons_title": "File:Apple Watch S10. (54037613714).jpg",
+   "credit": "ภาพ: MIKI Yoshihito from Sapporo City,Hokkaid / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-3.jpg",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&strip=all&resize=1200,628",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-7.png",
+   "credit": "ภาพ: support.apple.com",
+   "source_page": "https://support.apple.com/148354",
+   "image_url": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/live-rewind.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/liverewind.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Pangalau",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_2.jpg",
+   "commons_title": "File:Apple Watch Ultra 2.jpg",
+   "credit": "ภาพ: Pangalau / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.jpg",
+   "credit": "ภาพ: macworld.com",
+   "source_page": "https://www.macworld.com/article/3313114/apple-sidelines-siri-recap-and-live-rewind-from-latest-watchos-update.html",
+   "image_url": "https://www.macworld.com/wp-content/uploads/2026/12/3313114-0-67274700-1797283033-Live-Rewind-3.jpg?quality=50&strip=all&w=1024",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nils Huenerfuerst",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+   "commons_title": "File:Apple Park aerial view, June 2024.jpg",
+   "credit": "ภาพ: Nils Huenerfuerst / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-3.jpg",
+   "credit": "ภาพ: 9to5mac.com",
+   "source_page": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&strip=all&resize=1200,628",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-15T11:21:42+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "เลื่อนเปิด"
+  },
+  {
+   "beat": 3,
+   "label": "ทำอะไรได้"
+  },
+  {
+   "beat": 5,
+   "label": "เรื่องเสียง"
+  },
+  {
+   "beat": 6,
+   "label": "สื่อมองต่าง"
+  }
+ ],
+ "say": {
+  "hook": "Apple เลื่อนฟีเจอร์ฟังเสียงบนนาฬิกาออกไป! ประตูยังปิดสำหรับคนทั่วไป แต่ผู้ทดสอบเบต้าเข้าไปแล้ว!",
+  "beat0": "Apple เลื่อนเปิด Siri Recap และ Live Rewind ให้คนทั่วไป ระหว่างปรับปรุงและรับฟังความเห็น",
+  "beat1": "ยังอยู่ในเบต้านักพัฒนาและเบต้าสาธารณะ เหมือนมีคนอยู่ข้างใน แต่ประตูหน้ายังปิด",
+  "card0": "สรุปประเด็น! หนึ่ง Apple เลื่อนเปิด Siri Recap และ Live Rewind ให้คนทั่วไป",
+  "card1": "สอง ยังอยู่ในเบต้า และ Apple ไม่บอกวันใหม่",
+  "card2": "สาม Engadget เรียกว่าฟังตลอดเวลา Macworld มองว่าไม่ตรงความจริงทั้งหมด",
+  "close": "คุณอยากให้ Apple ทำอย่างไร? A รีบเปิดให้ใช้ หรือ B ปรับให้พร้อมก่อน comment มาคุยกัน!",
+  "beat2": "watchOS 27.3 ออกแล้วโดยไม่มีสองฟีเจอร์นี้ และ Apple ยังไม่บอกวันใหม่",
+  "beat3": "ที่น่าสนใจกว่านั้นคือ Live Rewind กดเม็ดมะยมสองครั้งแล้วเห็นข้อความของ 15 วินาทีที่เพิ่งผ่านไป!",
+  "beat4": "ข้อความหายถาวรราว 30 วินาทีหลังจอหรี่ ถ้าไม่บันทึก ส่วน Siri Recap สรุปบทสนทนา ตั้งลบเองได้ไม่เกิน 7 วัน",
+  "beat5": "Apple ระบุว่าประมวลผลเสียงในชิป S11 แล้วลบทันที Live Rewind ต้องเปิดใช้เอง มีสัญลักษณ์ไมค์บนจอ",
+  "beat6": "แต่ Engadget เรียกว่าฟังตลอดเวลา ส่วน Macworld มองว่าไม่ตรงความจริงทั้งหมด",
+  "beat7": "Engadget รายงานด้วยว่า Siri Recap อาจเข้าใจผิดว่าเสียงจากทีวีเป็นบทสนทนา"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "คนทั่วไป"
+    },
+    {
+     "icon": "alert",
+     "label": "ประตูยังไม่เปิด"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "คนทั่วไป",
+    "ปรับปรุง"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "ผู้ทดสอบเบต้า"
+    },
+    {
+     "icon": "home",
+     "label": "ประตูหน้ายังปิด"
+    }
+   ],
+   "cues": [
+    "เบต้า",
+    "ประตู"
+   ],
+   "hot": 1
+  },
+  "beat2": {
+   "type": "stamp",
+   "text": "ยังไม่มีวันใหม่",
+   "note": "ประตูยังไม่เปิดให้ทุกคน"
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "กดเม็ดมะยมสองครั้ง"
+    },
+    {
+     "icon": "doc",
+     "label": "ข้อความ 15 วินาที"
+    }
+   ],
+   "cues": [
+    "เม็ดมะยม",
+    "ข้อความ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "drop",
+     "label": "หายถาวร 30 วินาที"
+    },
+    {
+     "icon": "doc",
+     "label": "Recap ไม่เกิน 7 วัน"
+    }
+   ],
+   "cues": [
+    "หายถาวร",
+    "Siri Recap"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "ประมวลผลในชิป S11",
+    "ลบเสียงทันที",
+    "ต้องเปิดใช้เอง",
+    "ไมค์ขึ้นบนจอ"
+   ],
+   "cues": [
+    "S11",
+    "ลบ",
+    "เปิดใช้เอง",
+    "ไมค์"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Engadget ฟังตลอด"
+    },
+    {
+     "icon": "shield",
+     "label": "Macworld ไม่ทั้งหมด"
+    }
+   ],
+   "cues": [
+    "Engadget",
+    "Macworld"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "เสียงจากทีวี"
+    },
+    {
+     "icon": "alert",
+     "label": "นึกว่าบทสนทนา"
+    }
+   ],
+   "cues": [
+    "ทีวี",
+    "บทสนทนา"
+   ]
+  }
+ }
+}

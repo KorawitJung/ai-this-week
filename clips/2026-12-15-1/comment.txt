@@ -1,0 +1,13 @@
+ที่มา
+- https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips
+- https://api-docs.deepseek.com/news/news261214/
+- https://api-docs.deepseek.com/updates
+- https://chipdispatch.com/articles/deepseek-trains-new-model-on-nvidia-and-huawei-chips-together
+- https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg (Will Buckner, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:HuaweiShenzhen.jpg (Raysonho @ Open Grid Scheduler / Grid Engine, CC0)
+- https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg (Jernej Furman from Slovenia, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg (Pokiiri, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Atlas_SuperPoD_02.jpg (Xuthoria, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg (Coolcaesar, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Atlas_SuperPoD_03.jpg (Xuthoria, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Nvidia_DGX_GB200.jpg (Pokiiri, CC BY-SA 4.0)

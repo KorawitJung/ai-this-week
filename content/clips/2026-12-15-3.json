@@ -1,0 +1,447 @@
+{
+ "id": "2026-12-15-3",
+ "story": {
+  "title_th": "Google เปิดตัว Gemini Agent ฟรี ตอบโจทย์ Muse ของ Meta",
+  "summary_th": "Gemini Agent ใช้ฟรีในเธรดต่อเนื่อง และเตือนผู้ใช้เชิงรุก เปิดให้ใช้ในสหรัฐฯ แคนาดา ออสเตรเลีย และเกาหลีใต้",
+  "title_en": "Google takes on Meta's Muse with free Gemini Agent",
+  "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+  "source": "Wired",
+  "pages": [
+   "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  ],
+  "facts": [
+   {
+    "text": "Gemini agent เริ่มทยอยเปิดในสหรัฐฯ แคนาดา ออสเตรเลีย และเกาหลีใต้ และจะเพิ่มประเทศอื่นช่วงต้นปีหน้า",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "ใช้ฟรีสำหรับผู้ใช้ที่มีสิทธิ์ บน Android, iOS, เว็บ, macOS และ Windows",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "อยู่ในแท็บใหม่ชื่อ Agent คุยต่อเนื่องในห้องเดียว และจำได้ว่าค้างไว้ตรงไหน",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "ทุกเช้าสรุปสิ่งสำคัญของวัน ตารางที่ชนกัน และความเคลื่อนไหวในอีเมลกับปฏิทิน",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "เตือนเองได้ เช่น ใบแจ้งหนี้ที่ยังไม่จ่ายก่อนโดนค่าปรับ นัดซ้อน อีเมลด่วน หรือจองโรงแรมแล้วแต่ยังไม่มีรถเช่า",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "ใส่กำหนดส่งลง Google Calendar ร่างคำตอบใน Gmail และเทียบราคาทั่วเว็บได้",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "โทรหาร้านในพื้นที่เพื่อขอราคาหรือนัดหมายได้ เฉพาะในสหรัฐฯ แคนาดา ออสเตรเลีย และนิวซีแลนด์",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "จ่ายเงินด้วย Google Pay ได้เฉพาะในสหรัฐฯ",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "ผู้ใช้ดูความคืบหน้าสดได้ เข้าคุมหน้าจอเองได้ และต้องอนุมัติขั้นตอนสำคัญก่อน เช่น ส่งข้อความหรือซื้อของ",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "text": "Google บอกว่าต่อไปแชตและ Tasks จะรวมเข้ามาอยู่ใน agent ตัวนี้",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-15T06:41:48+07:00",
+ "hook": "Gemini Agent *เคาะประตู* เตือนก่อนถาม",
+ "cards": [
+  {
+   "head": "เกิดอะไรขึ้น",
+   "text": "Google เปิด *Gemini agent* ใช้ฟรี"
+  },
+  {
+   "head": "เด่นที่อะไร",
+   "text": "*เตือนเอง* ก่อนคุณถาม"
+  },
+  {
+   "head": "ข้อจำกัด",
+   "text": "เริ่มที่ *สหรัฐฯ* แคนาดา ออสเตรเลีย เกาหลีใต้"
+  }
+ ],
+ "beats": [
+  "เปิดใน *สหรัฐฯ* แคนาดา ออสเตรเลีย เกาหลีใต้",
+  "ใช้ *ฟรี* ทั้งมือถือ เว็บ และคอม",
+  "แท็บ *Agent* คุยต่อเนื่องห้องเดียว",
+  "ทุกเช้า *สรุปวัน* ให้เอง",
+  "*เตือนเอง* ก่อนคุณถาม",
+  "โทรหา *ร้านในพื้นที่* ได้บางประเทศ",
+  "แต่จ่ายเงินได้ *เฉพาะสหรัฐฯ*",
+  "ขั้นตอนสำคัญ *ต้องอนุมัติ* ก่อน"
+ ],
+ "takeaway": "ผู้ช่วยที่ *มาเคาะประตู* ก่อน แต่เปิดแค่บางประเทศ",
+ "question": {
+  "text": "คุณอยากให้ AI *เคาะประตู* แบบไหน?",
+  "a": "เตือนเองก่อนเลย",
+  "b": "รอให้ฉันเรียกเอง"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: Wired",
+   "source_page": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "image_url": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/191:100/w_1280,c_limit/GettyImages-2266464544.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: blog.google",
+   "source_page": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "about": "Page headline: Meet the new Gemini agent, built to stay steps ahead",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Sikander",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_at_111_Richmond_Street_West_in_Toronto_(cropped).jpg",
+   "commons_title": "File:Google at 111 Richmond Street West in Toronto (cropped).jpg",
+   "credit": "ภาพ: Sikander / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Asoundd",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+   "commons_title": "File:Googleplex HQ (cropped).jpg",
+   "credit": "ภาพ: Asoundd / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-4.png",
+   "credit": "ภาพ: blog.google",
+   "source_page": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-3.jpg",
+   "credit": "ภาพ: Wired",
+   "source_page": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "image_url": "https://media.wired.com/photos/6b200bd30a0b8d2e7aabf885/master/w_1600%2Cc_limit/Screenshot%25202026-12-14%2520at%252010.22.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2026).svg",
+   "author": "Google",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2026).svg",
+   "commons_title": "File:Google Calendar icon (2026).svg",
+   "credit": "ภาพ: Google / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg",
+   "author": "Google",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg",
+   "commons_title": "File:Gmail icon (2026).svg",
+   "credit": "ภาพ: Google / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: Wired",
+   "source_page": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "image_url": "https://media.wired.com/photos/6b200ba1390736cb06b11cc0/master/w_1600%2Cc_limit/Screenshot%25202026-12-14%2520at%252010.18.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Google_Pay_Logo.svg",
+   "author": "Google",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Pay_Logo.svg",
+   "commons_title": "File:Google Pay Logo.svg",
+   "credit": "ภาพ: Google / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google Gemini",
+   "author": "Google Gemini",
+   "license_url": "https://www.youtube.com/watch?v=8olBU_vS62c",
+   "source_page": "https://www.youtube.com/watch?v=8olBU_vS62c",
+   "title": "Everything You Need to Know About the New Gemini Agent",
+   "cut": [
+    313.0,
+    322.5
+   ],
+   "about": "มือถือเปิด Gemini agent ตัวใหม่ กำลังดึงกล่องจดหมาย Gmail แล้วร่างอีเมลรอให้ผู้ใช้กดส่ง",
+   "seconds": 9.51,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg",
+   "author": "Google LLC",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg",
+   "commons_title": "File:Google Gemini logo 2025.svg",
+   "credit": "ภาพ: Google LLC / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.png",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google Gemini",
+   "author": "Google Gemini",
+   "license_url": "https://www.youtube.com/watch?v=8olBU_vS62c",
+   "source_page": "https://www.youtube.com/watch?v=8olBU_vS62c",
+   "title": "Everything You Need to Know About the New Gemini Agent",
+   "cut": [
+    353.2,
+    357.4
+   ],
+   "about": "การ์ดท้ายวิดีโอของ Google เขียนว่า Try the new Gemini agent พร้อมโลโก้ Gemini",
+   "seconds": 4.21,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://chromeunboxed.com/geminis-new-proactive-agent-remembers-your-day-and-runs-errands-for-free/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-15T11:21:37+07:00",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "ใช้ได้ที่ไหน"
+  },
+  {
+   "beat": 2,
+   "label": "ทำอะไรได้"
+  },
+  {
+   "beat": 4,
+   "label": "เตือนก่อน"
+  },
+  {
+   "beat": 5,
+   "label": "ข้อจำกัด"
+  }
+ ],
+ "say": {
+  "hook": "Google เปิดตัว Gemini agent ฟรี ผู้ช่วยที่เคาะประตูเตือนก่อนคุณถาม!",
+  "beat0": "เริ่มทยอยเปิดในสหรัฐฯ แคนาดา ออสเตรเลีย เกาหลีใต้ ไทยยังไม่อยู่ในรายชื่อแรก",
+  "beat1": "ใช้ฟรีสำหรับผู้ใช้ที่มีสิทธิ์ ทั้ง Android, iOS, เว็บ, macOS และ Windows",
+  "beat2": "อยู่ในแท็บ Agent คุยต่อเนื่องในห้องเดียว และจำได้ว่าค้างไว้ตรงไหน",
+  "beat3": "ทุกเช้าสรุปสิ่งสำคัญของวัน ตารางที่ชนกัน และความเคลื่อนไหวในอีเมลกับปฏิทิน",
+  "beat4": "ยังไม่จบแค่นี้! มันเตือนเองได้ ทั้งใบแจ้งหนี้ค้างจ่าย นัดซ้อน อีเมลด่วน และโรงแรมที่ยังไม่มีรถเช่า!",
+  "card0": "สรุปประเด็น! หนึ่ง Gemini agent ใช้ฟรี Wired พาดหัวว่าตอบโจทย์ Muse ของ Meta",
+  "card1": "สอง เตือนผู้ใช้เองได้ เหมือนผู้ช่วยที่มาเคาะประตูก่อน",
+  "card2": "สาม ไทยยังไม่อยู่ในรายชื่อแรก Google บอกว่าเพิ่มประเทศอื่นต้นปีหน้า",
+  "close": "คุณอยากให้ AI เคาะประตูแบบไหน? A เตือนเองก่อนเลย หรือ B รอให้ฉันเรียกเอง comment มาคุยกัน!",
+  "beat5": "โทรหาร้านในพื้นที่ขอราคาหรือนัดหมายได้ เฉพาะสหรัฐฯ แคนาดา ออสเตรเลีย นิวซีแลนด์",
+  "beat6": "แต่จ่ายเงินด้วย Google Pay ได้เฉพาะในสหรัฐฯ ไม่ใช่ทุกประเทศที่เปิดให้ใช้",
+  "beat7": "ดูความคืบหน้าสดและเข้าคุมจอเองได้ ต้องอนุมัติก่อนขั้นตอนสำคัญ เช่น ส่งข้อความหรือซื้อของ"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "graphics": {
+  "beat0": {
+   "type": "checklist",
+   "items": [
+    "สหรัฐฯ",
+    "แคนาดา",
+    "ออสเตรเลีย",
+    "เกาหลีใต้"
+   ],
+   "cues": [
+    "สหรัฐฯ",
+    "แคนาดา",
+    "ออสเตรเลีย",
+    "เกาหลีใต้"
+   ]
+  },
+  "beat1": {
+   "type": "checklist",
+   "items": [
+    "Android",
+    "iOS",
+    "เว็บ",
+    "macOS",
+    "Windows"
+   ],
+   "cues": [
+    "Android",
+    "iOS",
+    "เว็บ",
+    "macOS",
+    "Windows"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "แท็บ Agent"
+    },
+    {
+     "icon": "doc",
+     "label": "จำได้ว่าค้างตรงไหน"
+    }
+   ],
+   "cues": [
+    "Agent",
+    "ค้าง"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "เคาะประตูตอนเช้า"
+    },
+    {
+     "icon": "doc",
+     "label": "สรุปสิ่งสำคัญ"
+    }
+   ],
+   "cues": [
+    "ทุกเช้า",
+    "สิ่งสำคัญ"
+   ]
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "เคาะเตือน ใบแจ้งหนี้",
+    "เคาะเตือน นัดซ้อน",
+    "เคาะเตือน อีเมลด่วน",
+    "เคาะเตือน รถเช่า"
+   ],
+   "cues": [
+    "ใบแจ้งหนี้",
+    "นัดซ้อน",
+    "อีเมลด่วน",
+    "รถเช่า"
+   ]
+  },
+  "beat5": {
+   "type": "chat",
+   "ask": "โทรถามราคาร้านใกล้ฉัน"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "จ่ายด้วย Google Pay"
+    },
+    {
+     "icon": "home",
+     "label": "สหรัฐฯ เท่านั้น"
+    }
+   ],
+   "cues": [
+    "Google Pay",
+    "สหรัฐฯ"
+   ],
+   "hot": 1
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "เคาะ ขออนุมัติก่อน"
+    },
+    {
+     "icon": "shield",
+     "label": "ส่งข้อความ ซื้อของ"
+    }
+   ],
+   "cues": [
+    "อนุมัติ",
+    "ส่งข้อความ"
+   ]
+  }
+ }
+}
