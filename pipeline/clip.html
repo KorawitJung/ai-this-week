@@ -30,7 +30,7 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 #cards .title,#story .title{position:absolute;top:104px;left:40px;right:40px;font-size:33px;line-height:1.3;font-weight:700}
 #cards .pic{left:40px;right:40px;top:270px;height:430px}
 #cardrow{position:absolute;left:40px;right:40px;top:730px;display:flex;gap:16px}
-.card{flex:1;padding:18px 14px;min-height:310px;opacity:.25}
+.card{flex:1;min-width:0;overflow-wrap:anywhere;padding:18px 14px;min-height:310px;opacity:.25}
 .card.lit{opacity:1}
 .card h3{font:700 21px/1.25 var(--sans);display:inline-block;background:var(--lime);color:var(--ink);padding:5px 9px;margin-bottom:14px}
 .card p{font:700 24px/1.4 var(--sans)}
@@ -74,7 +74,7 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
   <svg class="art" viewBox="0 0 640 176"></svg>
 </section>
 <section id="cards" class="scene">
-  <div class="tags"><span class="tag">สรุปประเด็น</span></div>
+  <div class="tags"><span class="tag" id="recap"></span></div>
   <div class="title"></div>
   <div class="pic k" data-slot></div>
   <div id="cardrow"></div>
@@ -100,7 +100,13 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 const D = window.CLIP, T = D.timing, TOTAL = T.hook + T.cards + T.story + T.close;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const mark = s => esc(s).replace(/\*(.+?)\*/g, "<b>$1</b>");
-const t = D.story.title_th, cut = t.indexOf(" ");
+// The words the template adds itself. Clips from 2026-12-16 are English on screen (owner, 2026-12-15); the voice is Thai.
+const W = D.en
+  ? { recap: "Recap", next: "Next:", cta: "Comment A or B", ai: 'Pictures and video labelled "Made with AI" are not real footage of the event' }
+  : { recap: "สรุปประเด็น", next: "ต่อไป:", cta: "คอมเมนต์ A หรือ B มาคุยกัน", ai: 'ภาพและวิดีโอที่มีป้าย "สร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง' };
+document.documentElement.lang = D.en ? "en" : "th";
+recap.textContent = W.recap;
+const t = D.en ? D.title : D.story.title_th, cut = t.indexOf(" ");
 const head = cut > 0 ? `<mark>${esc(t.slice(0, cut))}</mark> ${esc(t.slice(cut + 1))}` : `<mark>${esc(t)}</mark>`;
 document.querySelectorAll(".title").forEach(e => e.innerHTML = head);
 hooktext.innerHTML = mark(D.hook);
@@ -116,17 +122,17 @@ const art = k => {
   return `<rect y="${168 - tall}" width="64" height="${tall}" fill="#c6f432"/><rect x="88" width="${232 * k}" height="80" fill="#121417"/>${dots.join("")}<rect x="576" y="104" width="64" height="64" fill="#ff5a36" opacity="${k >= 1 ? 1 : 0}"/>`;
 };
 const Q = D.question;
-ask.innerHTML = `<h2>${mark(Q.text)}</h2><p><span>A</span>${esc(Q.a)}</p><p><span>B</span>${esc(Q.b)}</p><div class="cta">คอมเมนต์ A หรือ B มาคุยกัน</div>`;
+ask.innerHTML = `<h2>${mark(Q.text)}</h2><p><span>A</span>${esc(Q.a)}</p><p><span>B</span>${esc(Q.b)}</p><div class="cta">${W.cta}</div>`;
 // Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
-note.textContent = D.images.some(i => AI.has(i.kind)) ? 'ภาพและวิดีโอที่มีป้าย "สร้างด้วย AI" ไม่ใช่ภาพเหตุการณ์จริง' : "";
+note.textContent = D.images.some(i => AI.has(i.kind)) ? W.ai : "";
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
 // A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
 const backdrop = (im, whole = im.wide) => whole ? `<img class="bg" src="${esc(/\.(mp4|webm|mov)$/i.test(im.file) ? (im.review_frames || [])[1] : im.file)}">` : "";
 const media = (im, whole) => backdrop(im, whole) + (/\.(mp4|webm|mov)$/i.test(im.file) ? `<video muted preload="auto"${wide(whole)} src="${esc(im.file)}"></video>` : `<img${wide(whole)} src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f5f1e8"' : ""}>`);   // a diagram is shown whole
 hookpic.innerHTML = backdrop(D.images[0]) + `<img${D.images[0].wide ? ' class="wide"' : ""} src="${esc(D.images[0].file)}">`;
 const picHtml = (im, whole) => media(im, whole)
-  + (AI.has(im.kind) ? `<span class="lab ai">${esc(im.label)}</span>` : "");
+  + (AI.has(im.kind) ? `<span class="lab ai">${esc(D.en ? "Made with AI" : im.label)}</span>` : "");
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
 function showPic(box, i, local, slotSeconds, short) {
   const im = D.images[i], whole = im.wide || (short && !im.focus), key = `${i}${short ? "s" : ""}`;   // the short picture shows a portrait whole too, unless `focus` names the part to keep
@@ -205,13 +211,13 @@ window.render = function (sec) {
   gfx.innerHTML = g && last && at < 0.45
     ? `<div class="pan" style="transform:translateX(${(-50 * ease(at, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[k - 1], T.beat_each[k - 1])}${now}</div>` : now;
   const fig = D.beats[k].match(/#(.+?)#/);
-  sub.innerHTML = fig ? `<span class="num">${esc(fig[1])}</span><span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `<span>${mark(D.beats[k])}</span>`;
+  sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${esc(fig[1])}</span><span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `<span>${mark(D.beats[k])}</span>`;
   sub.classList.toggle("fig", !!fig);
-  sub.classList.toggle("but", D.beats[k].startsWith("แต่"));
+  sub.classList.toggle("but", D.turns[k]);
   // Where we are, and what comes next: the reason to keep watching.
   if (D.topics) {
     const j = D.topics.findLastIndex(x => x.beat <= k), next = D.topics[j + 1];
-    topic.innerHTML = `<span>${esc(D.topics[j].label)}</span><span>ต่อไป: ${esc(next ? next.label : "สรุปประเด็น")}</span>`;
+    topic.innerHTML = `<span>${esc(D.topics[j].label)}</span><span>${W.next} ${esc(next ? next.label : W.recap)}</span>`;
   }
   steps.querySelectorAll("i").forEach((e, j) => e.classList.toggle("done", j <= k));
   sub.style.transform = `translateY(${Math.max(0, 14 - local * 120)}px)`;

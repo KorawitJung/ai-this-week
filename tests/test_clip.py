@@ -602,3 +602,60 @@ def test_the_english_track_is_as_long_as_the_clip_and_a_long_line_stays_in_its_s
     assert "beat1 is read at" in capsys.readouterr().err
     with pytest.raises(SystemExit, match="render it again"):
         make_clip.english_track(spec, tmp_path, {**t, "close": t["close"] + 2}, tts)
+
+
+def _english_screen():
+    """A clip from the day the screen turned English: English words on screen, Thai voice and Thai caption."""
+    th = {k: copy.deepcopy(GOOD[k]) for k in ("hook", "cards", "takeaway", "question")}
+    spec = {**copy.deepcopy(GOOD), "id": make_clip.SCREEN_EN_FROM + "-1", "voice": "x", "caption_th": th,
+            "title": "Google launches Nano Banana 3", "hook": "AI photo edits, now in *layers*",
+            "cards": [{"head": "What happened", "text": "Nano Banana 3 is out"}] * 3,
+            "beats": ["Google launches *Nano Banana 3*", "It splits a picture into layers", "But check what you see", "Edit again and again"],
+            "takeaway": "Look twice before you believe", "question": {"text": "Would you *use* it?", "a": "Yes", "b": "No"},
+            "topics": [{"beat": 0, "label": "The launch"}, {"beat": 2, "label": "The catch"}],
+            "graphics": {"beat0": {"type": "flow", "nodes": [{"icon": "doc", "label": "Photo"}], "cues": ["ภาพ"]}}}
+    spec["images"].append(_proof())
+    spec["say"] = {k: "ภาพไทย" for k in make_clip.slot_keys(spec)} | {"beat2": "แต่ต้องดูให้ดี"}
+    spec["say_en"] = _english(spec)
+    return spec
+
+
+def _room(tmp_path, spec):
+    setup(tmp_path)
+    (tmp_path / GOOD["id"]).rename(tmp_path / spec["id"])
+    return tmp_path
+
+
+def test_a_new_clip_is_english_on_screen_with_a_thai_voice_and_caption(tmp_path):
+    spec = _english_screen()
+    root = _room(tmp_path, spec)
+    assert problems(spec, "clip", root) == []
+    text = make_clip.caption(spec)
+    assert text.startswith("AI แต่งภาพแบบมี เลเยอร์ มาแล้ว") and "Would you" not in text and "Made with AI" in text
+
+    for change, message in (({"hook": "AI มาแล้ว"}, "hook has Thai"), ({"title": ""}, "title: empty"),
+                            ({"topics": [{"beat": 0, "label": "เปิดตัว"}, {"beat": 1, "label": "x"}]}, "topics has Thai"),
+                            ({"graphics": {"beat0": {"type": "stamp", "text": "จริง"}}}, "graphics has Thai"),
+                            ({"graphics": {"beat0": {"type": "flow", "nodes": [{"label": "Semiconductor plant"}] * 4}}}, "too long for 4 nodes"),
+                            ({"caption_th": None}, "caption_th hook: empty"),
+                            ({"caption_th": {**spec["caption_th"], "hook": "English"}}, "caption_th hook must be Thai"),
+                            ({"say": {k: v for k, v in spec["say"].items() if k != "beat1"}}, "say beat1 needs a Thai line"),
+                            ({"title": "Thai election news"}, "kept off the site")):
+        assert message in " ".join(problems({**spec, **change}, "clip", root)), message
+
+
+def test_the_turn_follows_the_thai_voice_once_the_screen_is_english():
+    spec = _english_screen()
+    assert [make_clip.is_turn(spec, i) for i in range(4)] == [False, False, True, False]
+    t = make_clip.timing(spec)
+    assert ("impact-medium-soft", make_clip.voice_starts(spec, t)["beat2"]) in make_clip.sound_effects(spec, t)
+    old = {**copy.deepcopy(GOOD), "beats": ["a", "แต่ยังไม่จบ"]}
+    assert make_clip.is_turn(old, 1) and not make_clip.is_turn(old, 0)
+
+
+def test_the_template_has_its_own_words_in_english_and_thai():
+    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    for word in ('"Recap"', '"Next:"', '"Comment A or B"', '"Made with AI"', "สรุปประเด็น", "ต่อไป:"):
+        assert word in page, word
+    assert "Mock-up, not a real screen" in js and "Illustration, not to scale" in js

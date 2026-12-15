@@ -12,9 +12,10 @@ These are the steps the `/ai-news-clips` skill follows. "Ask" means the owner mu
 | Standard YouTube licence | Allowed, the owner accepted the risk on 2026-12-11 | `YT_STANDARD`, AGENTS.md |
 | Voice | ElevenLabs `eleven_v3`, Liam, with an emotion tag per line. AI is read เอไอ, Thai and English run on with no gap | `spec.voice`, `EL_TAGS`, `MOODS` |
 | English track | Andrew (edge-tts, free) reads `say_en` in the Thai lines' slots into `english.mp3`. Every clip from 2026-12-16 (owner, 2026-12-15) | `english_track()`, `EN_VOICE` |
-| Scene order | Hook, story, recap cards (`สรุปประเด็น`, read at 1.5x; story and close 1.25x), close with an A/B question | `clip.html`, `voice_starts` |
+| Languages | English on screen, Thai main voice on Instagram and YouTube, English track on YouTube, Thai caption and title. Every clip from 2026-12-16 (owner, 2026-12-15) | `SCREEN_EN_FROM`, `screen_problems()`, `spec.title`, `spec.caption_th` |
+| Scene order | Hook, story, recap cards (`Recap`, read at 1.5x; story and close 1.25x), close with an A/B question | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on a blurred backdrop, never cropped | `is_landscape`, `backdrop()` |
-| On screen | Only the `สร้างด้วย AI` labels and one closing disclosure line. No ข่าว AI tag, AI สัปดาห์นี้ brand or length promise | test `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
+| On screen | Only the `Made with AI` labels and one closing disclosure line. No ข่าว AI tag, AI สัปดาห์นี้ brand or length promise | test `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
 | References | Only in `comment.txt`, the pinned first comment. The caption has no references and doesn't point to them (owner, 2026-12-14) | `first_comment()` |
 | Length | 45 seconds or more, filled with sourced background | `MIN_SECONDS` |
 | Sound effects | Added by `render`, timed to the pictures. None in a gentle clip | `sound_effects()`, `pipeline/sfx/` |

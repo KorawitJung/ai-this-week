@@ -1,4 +1,4 @@
-"""Make a 9:16 Thai news clip from one story in the AI Daily brief.
+"""Make a 9:16 news clip, Thai voice and English on screen, from one story in the AI Daily brief.
 
     python pipeline/make_clip.py draft [--item 1] [--also URL]   write content/clips/<id>.json and fetch its images
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
@@ -99,6 +99,11 @@ YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in comment.txt.
 LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "question": 40, "choice": 24, "topic": 16}
+# The words on screen are English, the main voice stays Thai, and the caption stays Thai (owner, 2026-12-15). The Thai
+# caption is written in spec["caption_th"], because the screen no longer holds it. Earlier clips keep their Thai screen.
+SCREEN_EN_FROM = "2026-12-16"
+LIMITS_EN = {**LIMITS, "title": 70}
+THAI_RE = re.compile("[\u0e00-\u0e7f]")
 BEATS = (4, 10)
 CARDS = 3
 MIN_IMAGES = 10
@@ -114,6 +119,16 @@ FPS = 24
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
 GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
                  "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
+
+
+def screen_en(spec: dict) -> bool:
+    return str(spec.get("id", ""))[:10] >= SCREEN_EN_FROM
+
+
+def is_turn(spec: dict, i: int) -> bool:
+    """Whether beat i is the story's turn. The Thai line says so: the spoken one once the screen is English."""
+    line = (spec.get("say") or {}).get(f"beat{i}", "") if screen_en(spec) else spec["beats"][i]
+    return line.startswith("แต่")
 
 
 def timing(spec: dict, said: dict[str, float] | None = None) -> dict:
@@ -327,7 +342,7 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
     for i, beat in enumerate(spec["beats"]):
         at, length, g = starts[f"beat{i}"], t["beat_each"][i], graphics.get(f"beat{i}") or {}
         # the turn lands, a figure lands, any other beat slides in
-        out.append(("impact-medium-soft", at) if beat.startswith("แต่") else ("data-number-land", at) if "#" in beat
+        out.append(("impact-medium-soft", at) if is_turn(spec, i) else ("data-number-land", at) if "#" in beat
                    else ("whoosh-fast-soft", at + 0.1))
         kind, parts = g.get("type"), []
         if kind == "flow":
@@ -593,6 +608,9 @@ def draft(item_no: int, also: list[str]) -> Path:
         "written_by": "make_clip.py draft",
         "written_at": datetime.now(BKK).isoformat(timespec="seconds"),
     }
+    if screen_en(spec):   # the Thai first draft is the caption's; check refuses the screen until it is rewritten in English
+        spec["title"] = "แก้ในไฟล์นี้ก่อน render"
+        spec["caption_th"] = {k: spec[k] for k in ("hook", "cards", "takeaway", "question")}
     path = SPECS / f"{clip_id}.json"
     write_json(path, spec)
     return path
@@ -930,27 +948,65 @@ def _text(out: list[str], where: str, value: object, limit: int) -> str:
     return text
 
 
+def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
+    """English on screen, Thai in the voice and the caption. Adds the words it reads to `texts` for the topic filters."""
+    out: list[str] = []
+    texts.append(_text(out, f"{name} title", spec.get("title"), LIMITS_EN["title"]))
+    q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
+    shown = {"title": spec.get("title"), "hook": spec.get("hook"), "takeaway": spec.get("takeaway"),
+             **{f"question {k}": q.get(k) for k in ("text", "a", "b")},
+             "cards": spec.get("cards"), "beats": spec.get("beats"), "topics": spec.get("topics"),
+             "graphics": {k: {f: v for f, v in g.items() if f != "cues"} if isinstance(g, dict) else g
+                          for k, g in (spec.get("graphics") or {}).items()}}   # cues are words of the Thai voice
+    out += [f"{name}: {k} has Thai in it; the words on screen are English" for k, v in shown.items()
+            if THAI_RE.search(json.dumps(v, ensure_ascii=False))]
+    for slot, g in (spec.get("graphics") or {}).items():
+        nodes = [n for n in (g.get("nodes") if isinstance(g, dict) else None) or [] if isinstance(n, dict)]
+        most = int((640 / len(nodes) - 14) / (0.6 * 18)) if nodes else 0   # an English label shrinks to fit; under 18 px it can't be read
+        out += [f"{name} graphic {slot}: {n['label']!r} is too long for {len(nodes)} nodes, {most} characters at most"
+                for n in nodes if len(str(n.get("label", ""))) > most]
+    if spec.get("voice"):   # a slot with no `say` would read the English screen text in the Thai voice
+        say = spec.get("say") if isinstance(spec.get("say"), dict) else {}
+        out += [f"{name}: say {k} needs a Thai line" for k in slot_keys(spec) if not THAI_RE.search(str(say.get(k, "")))]
+    th = spec.get("caption_th") if isinstance(spec.get("caption_th"), dict) else {}
+    q = th.get("question") if isinstance(th.get("question"), dict) else {}
+    cards = th.get("cards") if isinstance(th.get("cards"), list) else []
+    if len(cards) != CARDS:
+        out.append(f"{name}: caption_th.cards must be a list of exactly {CARDS}")
+    lines = [("hook", th.get("hook"), "hook"), ("takeaway", th.get("takeaway"), "takeaway"),
+             ("question", q.get("text"), "question"), ("choice a", q.get("a"), "choice"), ("choice b", q.get("b"), "choice")]
+    for i, c in enumerate(cards, 1):
+        c = c if isinstance(c, dict) else {}
+        lines += [(f"card {i} head", c.get("head"), "card_head"), (f"card {i} text", c.get("text"), "card_text")]
+    for where, value, kind in lines:
+        texts.append(_text(out, f"{name} caption_th {where}", value, LIMITS[kind]))
+    if not THAI_RE.search(str(th.get("hook", ""))):   # it is also the YouTube title
+        out.append(f"{name}: caption_th hook must be Thai")
+    return out
+
+
 def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     out: list[str] = []
-    texts = [_text(out, f"{name} hook", spec.get("hook"), LIMITS["hook"]),
-             _text(out, f"{name} takeaway", spec.get("takeaway"), LIMITS["takeaway"])]
+    limits = LIMITS_EN if screen_en(spec) else LIMITS
+    texts = [_text(out, f"{name} hook", spec.get("hook"), limits["hook"]),
+             _text(out, f"{name} takeaway", spec.get("takeaway"), limits["takeaway"])]
     q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
-    texts += [_text(out, f"{name} question", q.get("text"), LIMITS["question"]),
-              _text(out, f"{name} question choice a", q.get("a"), LIMITS["choice"]),
-              _text(out, f"{name} question choice b", q.get("b"), LIMITS["choice"])]
+    texts += [_text(out, f"{name} question", q.get("text"), limits["question"]),
+              _text(out, f"{name} question choice a", q.get("a"), limits["choice"]),
+              _text(out, f"{name} question choice b", q.get("b"), limits["choice"])]
     cards = spec.get("cards")
     if not isinstance(cards, list) or len(cards) != CARDS:
         out.append(f"{name}: cards must be a list of exactly {CARDS}")
         cards = []
     for i, c in enumerate(cards, 1):
         c = c if isinstance(c, dict) else {}
-        texts.append(_text(out, f"{name} card {i} head", c.get("head"), LIMITS["card_head"]))
-        texts.append(_text(out, f"{name} card {i} text", c.get("text"), LIMITS["card_text"]))
+        texts.append(_text(out, f"{name} card {i} head", c.get("head"), limits["card_head"]))
+        texts.append(_text(out, f"{name} card {i} text", c.get("text"), limits["card_text"]))
     beats = spec.get("beats")
     if not isinstance(beats, list) or not BEATS[0] <= len(beats) <= BEATS[1]:
         out.append(f"{name}: beats must be a list of {BEATS[0]} to {BEATS[1]} lines")
         beats = []
-    texts += [_text(out, f"{name} beat {i}", b, LIMITS["beat"]) for i, b in enumerate(beats, 1)]
+    texts += [_text(out, f"{name} beat {i}", b, limits["beat"]) for i, b in enumerate(beats, 1)]
     say = spec.get("say")
     if say is not None:
         slots = {"hook", "close", *(f"card{i}" for i in range(CARDS)), *(f"beat{i}" for i in range(len(beats)))}
@@ -958,13 +1014,15 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
             out.append(f"{name}: say keys must be among hook, card0-2, beat0-{len(beats) - 1}, close")
         else:
             texts += [_text(out, f"{name} say {k}", v, SAY_LIMIT) for k, v in say.items()]
+    if screen_en(spec):
+        out += screen_problems(spec, name, texts)
     say_en = spec.get("say_en")
     if say_en is not None or (spec.get("voice") and str(spec.get("id", ""))[:10] >= EN_FROM):
         if not isinstance(say_en, dict) or set(say_en) != set(slot_keys({"beats": beats})):
             out.append(f"{name}: say_en needs one English line for each of hook, beat0-{len(beats) - 1}, card0-2 and close")
         else:
             texts += [_text(out, f"{name} say_en {k}", v, EN_LIMIT) for k, v in say_en.items()]
-            out += [f"{name}: say_en {k} has Thai in it" for k, v in say_en.items() if re.search("[\u0e00-\u0e7f]", str(v))]
+            out += [f"{name}: say_en {k} has Thai in it" for k, v in say_en.items() if THAI_RE.search(str(v))]
     story = spec.get("story") or {}
     # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
     facts = story.get("facts") or []
@@ -1048,18 +1106,25 @@ def gemini_prompts(spec: dict) -> list[str]:
     return out
 
 
+def thai_text(spec: dict) -> dict:
+    """The Thai hook, cards, takeaway and question for a post: the screen's own on clips made before SCREEN_EN_FROM."""
+    return spec["caption_th"] if screen_en(spec) else spec
+
+
 def caption(spec: dict) -> str:
     """The post caption. It carries no references and no line pointing to them (owner, 2026-12-14)."""
-    lines = [spec["hook"].replace("*", ""), ""]
-    lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in spec["cards"]]
-    q = spec["question"]
-    lines += ["", spec["takeaway"].replace("*", ""), "",
+    th = thai_text(spec)
+    lines = [th["hook"].replace("*", ""), ""]
+    lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in th["cards"]]
+    q = th["question"]
+    lines += ["", th["takeaway"].replace("*", ""), "",
               f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", "")]
     if spec.get("caption_note"):
         lines.append("")
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
     if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
-        lines.append("ภาพและวิดีโอที่มีป้าย \"สร้างด้วย AI\" ไม่ใช่ภาพเหตุการณ์จริง")
+        label = "Made with AI" if screen_en(spec) else "สร้างด้วย AI"
+        lines.append(f"ภาพและวิดีโอที่มีป้าย \"{label}\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", spec.get("hashtags") or HASHTAGS]
     return "\n".join(lines) + "\n"
 
@@ -1093,7 +1158,8 @@ def render(spec: dict) -> Path:
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
             wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "graphics": cued_graphics(spec, t), "images": wide, "timing": t, "proof_at": PROOF_AT}, ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**spec, "graphics": cued_graphics(spec, t), "images": wide, "timing": t, "en": screen_en(spec),
+                                  "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")

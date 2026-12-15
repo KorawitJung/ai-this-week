@@ -2,7 +2,7 @@
 
 This repository makes two things:
 
-- **News clips.** 9:16 Thai reels of the day's AI stories, for the owner's channel **Prompts with facts** on YouTube Shorts and Instagram.
+- **News clips.** 9:16 reels of the day's AI stories, with a Thai voice, English on screen and an English audio track for YouTube, for the owner's channel **Prompts with facts** on YouTube Shorts and Instagram.
 - **A website** in Thai and English that counts how much AI was in the news each week, who made it, and whether AI turned up in what Thailand searched on Google.
 
 **Site:** https://korawitjung.github.io/ai-this-week/

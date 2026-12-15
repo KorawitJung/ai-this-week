@@ -31,7 +31,7 @@ import webbrowser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_clip import OUT, ROOT, SPECS, load_dotenv  # noqa: E402
+from make_clip import OUT, ROOT, SPECS, load_dotenv, thai_text  # noqa: E402
 
 AUTH = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN = "https://oauth2.googleapis.com/token"
@@ -48,7 +48,7 @@ TRIES = 6
 def metadata(spec: dict, caption: str, sources: str, privacy: str = "private") -> dict:
     """The video resource for videos.insert. YouTube refuses < and > in the title and description."""
     clean = lambda s: s.replace("<", "").replace(">", "").strip()   # noqa: E731
-    title = clean(spec["hook"].replace("*", ""))
+    title = clean(thai_text(spec)["hook"].replace("*", ""))
     # The owner wants no references here (2026-12-14). CC BY and CC BY-SA require naming the author, so only those stay.
     credits = [line for line in sources.splitlines() if ", CC BY" in line]
     text = caption.replace(f"{IN_COMMENT}\n\n", "").replace(IN_COMMENT, "").strip()

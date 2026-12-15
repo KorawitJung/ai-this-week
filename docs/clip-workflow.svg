@@ -61,7 +61,7 @@ text{fill:#121417}
 <text x="340" y="630" class="sub" text-anchor="middle">timed from the voice</text>
 <rect x="200" y="696" width="280" height="64" rx="6" fill="#fbf8f2" stroke="#121417" stroke-width="1"/>
 <text x="340" y="725" class="name" text-anchor="middle">Render and open a PR</text>
-<text x="340" y="743" class="sub" text-anchor="middle">Thai + English voice, cover</text>
+<text x="340" y="743" class="sub" text-anchor="middle">English text, Thai + English voice</text>
 <polygon points="340,792 500,844 340,896 180,844" fill="#c6f432" stroke="#121417" stroke-width="1.6"/>
 <text x="340" y="844" class="name" text-anchor="middle">Owner approves?</text>
 <text x="340" y="862" class="sub ink" text-anchor="middle">watches and listens</text>
