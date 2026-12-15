@@ -5,7 +5,7 @@ description: Make the Thai 9:16 AI-news reels for ai-this-week from the 5 storie
 
 # AI news clips
 
-The owner's job is three things: watch each clip, say ผ่าน (which means merge that PR now), and post to IG. Everything else runs without asking. The full step table and the reason for each settled rule are in `docs/clip-workflow.md`. The rules the check enforces are in `AGENTS.md`. Read both once per session.
+The owner's job is three things: watch each clip, say ผ่าน (which means merge that PR now), and name the clips to post on Instagram. Everything else runs without asking. The full step table and the reason for each settled rule are in `docs/clip-workflow.md`. The rules the check enforces are in `AGENTS.md`. Read both once per session.
 
 ## Settled. Never ask about these again
 
@@ -42,6 +42,7 @@ The owner's job is three things: watch each clip, say ผ่าน (which means 
 8. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, the thread, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4 and cover.jpg with SendUserFile.
 9. **Owner says ผ่าน** → merge that PR. Any other feedback → fix only those lines. Re-render; the voice is cached.
 10. **YouTube, after the merge.** Do nothing: the nightly queue on the owner's computer uploads every merged clip as public, oldest first. Never upload one by hand as well. When you send a clip for review, say that ผ่าน also publishes it on YouTube, and name the clips over one minute, because a copyright claim blocks those. Upload by hand only when the owner asks, following `docs/youtube-upload.md`.
+11. **Instagram, only when the owner names the clips.** Run `post_instagram.py post <id>` from the main checkout, following `docs/instagram-upload.md`. Add `--no-sources` unless the owner asks for the sources comment, because they write it by hand. A post is public at once and the API can't delete it.
 
 ## Length
 

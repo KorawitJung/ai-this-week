@@ -1,81 +1,79 @@
 # AI สัปดาห์นี้ · AI This Week
 
-A weekly AI explainer for beginners, in Thai and English. Every week it shows the five AI stories worth knowing in plain language, how much AI was in the news and who made it, and whether AI turned up in what Thailand searched on Google. It also makes Instagram / TikTok carousel slides from the same Top 5.
+This repository makes two things:
 
-**Site:** https://korawitjung.github.io/ai-this-week/ (after the repository is public and Pages is on, see below)
-**Studio (slides and captions, not linked from the site):** https://korawitjung.github.io/ai-this-week/studio.html
+- **News clips.** 9:16 Thai reels of the day's AI stories, for the owner's channel **Prompts with facts** on YouTube Shorts and Instagram.
+- **A website** in Thai and English that counts how much AI was in the news each week, who made it, and whether AI turned up in what Thailand searched on Google.
 
-No server, no API bill. GitHub Actions does the daily work, and a Claude Code routine on the owner's Claude plan writes the weekly draft.
+**Site:** https://korawitjung.github.io/ai-this-week/
+**Studio (carousel slides and captions of past Top 5s, not linked from the site):** https://korawitjung.github.io/ai-this-week/studio.html
+
+GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with a paid ElevenLabs voice.
 
 ## How it works
 
-![System design: sources, drafts, one approval gate, and the two ways out](docs/system-design.svg)
+![System design: sources, the clip maker, one approval gate, and the three places work is published](docs/system-design.svg)
 
-The numbers on the site are counted and published by the daily job. A Top 5 or a clip is published only after the owner merges its pull request.
-
-```
-AI Daily archive ─┐                      ┌─ data/weeks/<sunday>.json  (numbers, counted, never written by AI)
-Google Trends TH ─┼─ collect.py ─ weekly.py ┤
-trends history  ─┘                      └─ site/ (+ data/headlines.json, data/thai-trends.json)
-                                                 ▲
-content/top5/<sunday>.json ── merged PR ─────────┘── render_carousel.py ─ carousel/<sunday>/*.png
-         ▲
-Sunday routine opens a draft PR ── owner reads, edits, merges = approval
-```
+The daily job counts and publishes the site's numbers on its own. A clip is published only after the owner merges its pull request.
 
 | When | Who | What |
 |---|---|---|
-| Every day 06:30 and 19:30 | `daily.yml` | Reads the last 35 days of the [AI news archive](https://korawitjung.github.io/ai-news-archive-site/), today's Google Trending searches for Thailand, and the [thai-trends-dashboard](https://github.com/KorawitJung/thai-trends-dashboard) history. Counts this week and last week, builds the site, renders slides for any new Top 5, commits the trend snapshots and slides, and publishes. |
-| Sunday 10:00 | Claude routine | Writes the Top 5 for the week that just ended, checks it with `check_top5.py`, and opens a pull request `top5/<sunday>`. The prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md). |
-| Sunday, whenever you like | You | Open the pull request. The **Review a Top 5 draft** check shows the text in its summary and attaches the slides (artifact *preview-site-and-slides*). Edit the file on GitHub if needed, then **Merge**. The site and slides go live within minutes. Not merging means nothing is published. |
+| Every day 06:30 and 19:30 | `daily.yml` on GitHub | Reads the last 35 days of the [AI news archive](https://korawitjung.github.io/ai-news-archive-site/), today's Google Trending searches for Thailand, and the [thai-trends-dashboard](https://github.com/KorawitJung/thai-trends-dashboard) history. Counts the weeks, builds and publishes the site, and commits the day's data. |
+| When the owner asks | Claude Code on the owner's computer | Makes clips from the Morning brief and opens a pull request. The **Review** check runs the tests and the clip rules. |
+| After watching the clips | The owner | Types `ผ่าน`, and the agent merges the pull request. |
+| Every night at about 23:45 | Scheduled task on the owner's computer | Uploads merged clips to YouTube as public Shorts, oldest first. |
+| When the owner names a clip | `post_instagram.py` on the owner's computer | Posts that merged clip to Instagram as a public Reel. |
 
-### News clips
+**The weekly Top 5 has stopped** (owner, 2026-12-14), and its Sunday routine is off. The published Top 5 for the week of 29 November stays on the site. The code that checks and shows a Top 5 is still here, and its prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md).
 
-A 9:16 Thai clip of one story from the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) brief, for Reels and TikTok:
-
-```bash
-python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>
-# edit content/clips/<id>.json: hook, three cards, 4-10 beats and a takeaway; *word* highlights a word
-python pipeline/make_clip.py prompts <id>      # Gemini prompts when the news pages gave fewer than 10 images
-python pipeline/make_clip.py add-image <id> picture.png --prompt "what you asked Gemini for"
-python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
-python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
-python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
-python pipeline/make_clip.py add-infographic <id> diagram.png --about "the fact it shows"
-python pipeline/make_clip.py add-video <id> veo.mp4 --prompt "abstract ..., no people"   # made in the Gemini app; it is landscape only, so ask for 16:9 with the subject in the centre third
-python pipeline/make_clip.py check
-python pipeline/make_clip.py render      # clips/<id>/clip.mp4, sources.json and caption.txt
-```
-
-`add-image` takes a picture you made in the Gemini app (a Gemini Pro plan covers that; the API needs its own billing). It is labelled `ภาพสร้างด้วย AI` like every Gemini image, and your prompt is kept in `sources.json`. Adding the same picture twice changes nothing.
-
-The clip runs like the reference reels: a hook, three cards (what happened, what it does, why it matters), the story line by line over one picture at a time, and a takeaway. Ten lines run about 49 seconds. The sources go in `comment.txt`, for the first comment; `caption.txt` has none.
-
-Open a pull request with both folders. Merging is the approval. The text is the brief's own Thai summary. Images are the news pages' share images, credited, and, when `GEMINI_API_KEY` is set, Gemini illustrations labelled `ภาพสร้างด้วย AI` (model: `GEMINI_IMAGE_MODEL`). Put the key in `.env` at the repository root, which git ignores, or in the environment. Rendering needs Playwright's Chromium and `ffmpeg`.
-
-### What keeps it honest
-
-- Every number on the site is counted by code from real headlines. The AI only writes the Top 5 text.
-- `check_top5.py` refuses a Top 5 whose links aren't headlines from that week, that is too long for a slide, that mentions Thai politics or the lottery, or that talks about stocks or crypto without `"money": true` (which shows a warning on the site and the slide).
-- If the news archive can't be read, the run stops and nothing changes. If the trending feed fails, the run warns and keeps the days it already has. Nothing is ever filled in with made-up data.
-- Thai trending searches on a blocked topic stay in the repository and never reach the site.
-
-## News clips (Instagram reels)
+## News clips
 
 ![How a news clip is made, with each check and where a failed one goes back to](docs/clip-workflow.svg)
 
+Each story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a reel of 45 seconds or more. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
+
+- **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
+- **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
+- **`pipeline/make_clip.py`** voices each line with ElevenLabs, adds sound effects, and renders the clip, cover, caption and first comment into `clips/<id>/`.
+- **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue.
+
+A clip opens with a hook that shows a screenshot of the source, tells the story line by line with a motion graphic on each, recaps it in three cards, and ends on an A or B question. Sources go in `comment.txt`, for the first comment. They are never on screen or in `caption.txt`. A Thai politics or lottery story is skipped, because `make_clip.py check` refuses it.
+
+Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
+
+### Where clips go
+
 ![How merged clips reach YouTube each night](docs/youtube-queue.svg)
 
-The nightly queue runs on the owner's computer, and its script is not in this repository. It uploads each clip as public, the owner's choice of 2026-12-13. `upload_youtube.py` run by hand still uploads as private unless told otherwise.
+- **YouTube.** The nightly queue needs the computer and the Claude app on, and its script is not in this repository. It uploads each clip as public, the owner's choice of 2026-12-13. `upload_youtube.py` run by hand still uploads as private unless told otherwise. Details: `docs/youtube-upload.md`.
+- **Instagram.** `pipeline/post_instagram.py` posts only the clips the owner names. A post is public at once, and the script can't delete it. Details: `docs/instagram-upload.md`.
 
-Each news story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a 9:16 Thai reel. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
+### Commands
 
-- **Claude Sonnet** writes each script, using only facts from the brief.
-- **Claude Opus** finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
-- **`pipeline/make_clip.py`** voices each line with ElevenLabs and renders the clip, cover, caption and first comment into `clips/<id>/`.
-- **The owner** watches the clips and types `ผ่าน`. That merges the pull request. Then the owner posts to Instagram, by hand or with `pipeline/post_instagram.py` (`docs/instagram-upload.md`).
+The skill runs these for you:
 
-A Thai politics story is skipped, because `make_clip.py check` refuses it. Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
+```bash
+python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>   # repeat --also for each page
+# edit content/clips/<id>.json: hook, 4-10 beats, three cards, a takeaway and a question; *word* highlights a word
+python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
+python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "what it shows"   # official channels only, 10 s at most
+python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
+python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
+python pipeline/make_clip.py check
+python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: clip.mp4, cover.jpg, caption.txt, comment.txt, sources.json
+```
+
+Rendering needs Playwright's Chromium, `ffmpeg`, and the ElevenLabs key in `.env` at the repository root, which git ignores, or in the environment.
+
+The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
+
+## What keeps it honest
+
+- Every number on the site is counted by code from real headlines, never written by AI.
+- If the news archive can't be read, the run stops and nothing changes. If the trending feed fails, the run warns and keeps the days it already has. Nothing is ever filled in with made-up data.
+- Thai trending searches on a blocked topic stay in the repository and never reach the site.
+- `make_clip.py check` refuses a clip that breaks the rules on topics, text, images or sources. It runs on every pull request.
+- The upload scripts send only files identical to the ones on `main`.
 
 ## Turn on the site (once)
 
@@ -89,7 +87,7 @@ A Thai politics story is skipped, because `make_clip.py check` refuses it. Step 
 |---|---|
 | `data/headlines.json` | Every AI Daily headline of the last 35 days, one entry per link: `date` (Bangkok), `title`, `source`, `category`, `coverage`, `url`, and `brief` with Thai/English summaries when it was in a morning brief. |
 | `data/thai-trends.json` | Thai Google trending searches: `date`, `term`, `traffic`, `news_title`, `news_url`, `ai_words`. |
-| `data/weeks/<sunday>.json` | One week's numbers and, once approved, its Top 5. |
+| `data/weeks/<sunday>.json` | One week's numbers and its Top 5 if one was approved. |
 | `data/index.json` | The weeks the site has. |
 
 ## Run it locally
@@ -109,4 +107,5 @@ Offline, point the sources at local copies: `AITW_ARCHIVE_API=../ai-news-archive
 
 - Word lists (companies counted, AI words, blocked topics, money words): `pipeline/config.py`.
 - Slide design: `web/carousel.html`. Text limits that keep slides readable: `pipeline/check_top5.py`.
+- Clip look: `pipeline/clip.html` and `pipeline/graphics.js`. Clip sounds: `pipeline/sfx/`.
 - Site text in both languages: `web/i18n.js`.
