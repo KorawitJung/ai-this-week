@@ -502,7 +502,7 @@
  ],
  "thai_trends": {
   "days_with_data": 3,
-  "searches": 63,
+  "searches": 58,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -512,6 +512,17 @@
     "news_url": "https://www.blognone.com/node/152419",
     "ai_words": [
      "ai"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "term": "skydive",
+    "traffic": 100,
+    "news_title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "news_url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "ai_words": [
+     "ai",
+     "openai"
     ]
    }
   ],
@@ -557,14 +568,14 @@
     "traffic": 2000
    },
    {
-    "date": "2026-12-15",
-    "term": "แคมป์สรรวัชญ์",
-    "traffic": 1000
-   },
-   {
     "date": "2026-12-13",
     "term": "málaga vs barcelona",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-15",
+    "term": "กริซลีส์ พบ วอร์ริเออส์",
+    "traffic": 500
    }
   ]
  }
