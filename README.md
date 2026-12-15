@@ -34,7 +34,7 @@ Each story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) M
 
 - **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
 - **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
-- **`pipeline/make_clip.py`** voices each line with ElevenLabs, adds sound effects, and renders the clip, cover, caption and first comment into `clips/<id>/`.
+- **`pipeline/make_clip.py`** voices each line with ElevenLabs, adds sound effects, and renders the clip, an English audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue.
 
 A clip opens with a hook that shows a screenshot of the source, tells the story line by line with a motion graphic on each, recaps it in three cards, and ends on an A or B question. Sources go in `comment.txt`, for the first comment. They are never on screen or in `caption.txt`. A Thai politics or lottery story is skipped, because `make_clip.py check` refuses it.
@@ -60,7 +60,8 @@ python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --abou
 python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
 python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
 python pipeline/make_clip.py check
-python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: clip.mp4, cover.jpg, caption.txt, comment.txt, sources.json
+python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: clip.mp4, english.mp3, cover.jpg, caption.txt, comment.txt, sources.json
+python pipeline/make_clip.py english <id>                      # english.mp3 again, without rendering the video
 ```
 
 Rendering needs Playwright's Chromium, `ffmpeg`, and the ElevenLabs key in `.env` at the repository root, which git ignores, or in the environment.

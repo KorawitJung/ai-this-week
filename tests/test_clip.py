@@ -568,3 +568,37 @@ def test_mix_audio_puts_the_effect_on_its_second(tmp_path):
     wave = array.array("h", raw)
     peak = max(range(len(wave)), key=lambda i: abs(wave[i])) / 8000
     assert abs(peak - 1.5) < 0.05
+
+
+def _english(spec):
+    return {k: "One short line." for k in make_clip.slot_keys(spec)}
+
+
+def test_a_new_voiced_clip_needs_an_english_line_for_every_slot(tmp_path):
+    root = setup(tmp_path)
+    old = {**copy.deepcopy(GOOD), "voice": "x"}
+    assert "say_en" not in " ".join(problems(old, "clip", root))
+    assert "say_en needs" in " ".join(problems({**old, "id": make_clip.EN_FROM + "-1"}, "clip", root))
+    good = {**old, "say_en": _english(old)}
+    assert problems(good, "clip", root) == []
+    good["say_en"]["beat1"] = "แก้ภาพ"
+    assert "has Thai" in " ".join(problems(good, "clip", root))
+    del good["say_en"]["beat1"]
+    assert "say_en needs" in " ".join(problems(good, "clip", root))
+
+
+def test_the_english_track_is_as_long_as_the_clip_and_a_long_line_stays_in_its_slot(tmp_path, capsys):
+    spec = {**copy.deepcopy(GOOD), "tone": "gentle"}
+    spec["say_en"] = {**_english(spec), "beat1": "A long line."}
+    t = make_clip.timing(spec)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    f"color=black:s=64x64:r=24:d={make_clip.scene_seconds(t)}", str(tmp_path / "clip.mp4")], check=True)
+
+    def tts(text, dest):
+        d = 6 if "long" in text else 1
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"sine=d={d}", str(dest)], check=True)
+    track = make_clip.english_track(spec, tmp_path, t, tts)
+    assert abs(make_clip.seconds_of(track) - make_clip.seconds_of(tmp_path / "clip.mp4")) < 0.1
+    assert "beat1 is read at" in capsys.readouterr().err
+    with pytest.raises(SystemExit, match="render it again"):
+        make_clip.english_track(spec, tmp_path, {**t, "close": t["close"] + 2}, tts)

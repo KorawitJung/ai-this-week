@@ -59,6 +59,17 @@ For a private upload, open the Studio link it prints, wait for the copyright che
 
 [YouTube blocks a Short over one minute worldwide](https://support.google.com/youtube/answer/15424877) while it has any active copyright claim. The clips use news footage, and the queue publishes without waiting for the check, so look at the notices in Studio the next morning. For a manual upload, wait for the check before you make it public. A clip under one minute doesn't have this rule, but a claim can still limit it.
 
+## Add the English track
+
+`clips/<id>/english.mp3` is the clip read in English, as long as the video. YouTube's API doesn't offer this, so attach it by hand, on a computer, after the clip is up:
+
+1. In [YouTube Studio](https://studio.youtube.com), open **Languages** and pick the clip.
+2. Click **Add Language** and choose English.
+3. Next to **Dub**, click **Add**, then **Select file**, and choose the MP3.
+4. Click **Publish**.
+
+The channel needs [Advanced features](https://support.google.com/youtube/answer/13338784). If YouTube already made an automatic English dub, delete it first.
+
 ## Not included
 
 - The cover. Pick a frame in the YouTube app.
