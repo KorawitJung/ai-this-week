@@ -502,7 +502,7 @@
  ],
  "thai_trends": {
   "days_with_data": 3,
-  "searches": 50,
+  "searches": 56,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -568,14 +568,14 @@
     "traffic": 2000
    },
    {
-    "date": "2026-12-13",
-    "term": "málaga vs barcelona",
+    "date": "2026-12-15",
+    "term": "แคมป์สรรวัชญ์",
     "traffic": 1000
    },
    {
-    "date": "2026-12-15",
-    "term": "apple tv",
-    "traffic": 500
+    "date": "2026-12-13",
+    "term": "málaga vs barcelona",
+    "traffic": 1000
    }
   ]
  }
