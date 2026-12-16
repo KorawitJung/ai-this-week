@@ -2,73 +2,73 @@
  "date": "2026-12-16",
  "items": [
   {
-   "term": "เปลี่ยนโรงพยาบาลประกันสังคม",
-   "traffic": 500,
-   "news_title": "เช็กช่องทาง ผู้ประกันตน ม.33 ม.39 ยื่นเปลี่ยนสิทธิ รพ.ได้ตั้งแต่ 16 ธ.ค.",
-   "news_url": "https://www.thaipbs.or.th/news/content/574278",
+   "term": "เลขเด็ดงวดนี้",
+   "traffic": 200,
+   "news_title": "10 อันดับ \"เลขเด็ด\" ขายดี 17/12/69 คอหวยกว้านซื้อ \"เลขดังส่งท้ายปี 2569\" เกลี้ยงแผง",
+   "news_url": "https://www.thairath.co.th/lottery/news/2978507",
    "rank": 1
-  },
-  {
-   "term": "วัยสูงอายุ",
-   "traffic": 500,
-   "news_title": "มากกว่าหน้าที่ คือความห่วงใย ช่วยอำนวยความสะดวกผู้สูงอายุขณะเดินทาง",
-   "news_url": "https://fm91bkk.com/newsarticle/83749",
-   "rank": 2
   },
   {
    "term": "เทศกาลทูมอร์โรว์แลนด์",
    "traffic": 200,
    "news_title": "\"ทยา-ณัฐพล\" ในอาณาจักร Wisdom Valley เบื้องหลังความสำเร็จ Tomorrowland",
    "news_url": "https://www.thaipbs.or.th/news/content/574287",
-   "rank": 3
+   "rank": 2
   },
   {
    "term": "ทหารเสือราชินี",
    "traffic": 200,
    "news_title": "ครั้งแรกในประวัติศาสตร์ \"ในหลวง - ราชินี\" ทรงฉลองพระองค์เครื่องแบบทหารเสือราชินีเต็มยศ",
    "news_url": "https://www.thaipbs.or.th/news/content/574338",
+   "rank": 3
+  },
+  {
+   "term": "ศาลฎีกา",
+   "traffic": 100,
+   "news_title": "โพสต์ทั้งหมด | รู้ผลแล้ว! เปิดคำสั่งศาลฯ ชี้ขาด คดีฟ้องแย่งที่วัดป่าอดุลยาราม",
+   "news_url": "https://today.line.me/th/v3/posts/list/article/JPLk12M",
    "rank": 4
   },
   {
-   "term": "ไฟฟ้า",
-   "traffic": 200,
-   "news_title": "Lang Son เสริมสร้างการบริหารจัดการสถานีชาร์จรถยนต์ไฟฟ้าและเสาชาร์จให้มีประสิทธิภาพยิ่งขึ้น",
-   "news_url": "https://www.vietnam.vn/th/lang-son-tang-cuong-quan-ly-cac-tram-sac-tru-sac-xe-dien",
+   "term": "icloud apple tv",
+   "traffic": 100,
+   "news_title": "iCloud+ ในไทยขยายให้ดู Apple TV, Apple Arcade และ Apple Music Select ได้ฟรี ไม่ต้องจ่ายเพิ่ม เริ่มต้นแค่ 35 บาท/เดือน",
+   "news_url": "https://droidsans.com/icloud-plus-now-include-apple-tv-and-apple-arcade/",
    "rank": 5
   },
   {
-   "term": "สภาพอากาศลมหนาว",
-   "traffic": 200,
-   "news_title": "สภาพอากาศวันนี้ เหนือ-อีสาน อากาศเย็นตอนเช้า ใต้ฝนฟ้าคะนองบางแห่ง",
-   "news_url": "https://www.thaipbs.or.th/news/content/574320",
+   "term": "พิธีลักพระสบพระพันปี",
+   "traffic": 100,
+   "news_title": "ชาวเน็ตตกใจ! เพจดังเผย “ลักพระศพ” พระพันปีหลวง ก่อนเฉลยเป็นขั้นตอนตามราชประเพณี",
+   "news_url": "https://mgronline.com/onlinesection/detail/9690000118385",
    "rank": 6
+  },
+  {
+   "term": "จินเจียหยู",
+   "traffic": 100,
+   "news_title": "ช็อกแฟนคลับ! “เบส คำสิงห์” ประกาศไม่รับงานคู่ “จินเจียหยู” แล้ว!",
+   "news_url": "https://mgronline.com/entertainment/detail/9690000118466",
+   "rank": 7
+  },
+  {
+   "term": "สุพล จุลใส",
+   "traffic": 100,
+   "news_title": "ป.ป.ช.ยืนมติฟันจริยธรรม ‘สุพล จุลใส’ ปมที่ดินเกาะเต่า ส่งศาลฎีกาวินิจฉัย",
+   "news_url": "https://www.thaipost.net/x-cite-news/1129160/",
+   "rank": 8
+  },
+  {
+   "term": "trail blazers vs nuggets",
+   "traffic": 100,
+   "news_title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
+   "news_url": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
+   "rank": 9
   },
   {
    "term": "สวรรคาลัย",
    "traffic": 100,
    "news_title": "“เสด็จสู่สวรรคาลัย” คำราชาศัพท์ที่หลายคนใช้ผิด ควรเขียนอย่างไรให้ถูกต้องเหมาะสม",
    "news_url": "https://www.sanook.com/news/9915526/",
-   "rank": 7
-  },
-  {
-   "term": "ตรวจรางวัลใหญ่และเลขท้ายประเภท 1 ปี และ 5 ปี ได้แล้วผ่านช่องทางออนไลน์",
-   "traffic": 100,
-   "news_title": "สถิติหวยออมสิน 15 ธันวาคม 2569 ผลสลากออมสิน 15/12/69 วันนี้",
-   "news_url": "https://www.sanook.com/money/962987/",
-   "rank": 8
-  },
-  {
-   "term": "cavaliers vs spurs",
-   "traffic": 100,
-   "news_title": "Wembanyama's late-scoring magic steers Spurs past Cavaliers",
-   "news_url": "https://www.rfi.fr/en/sports/20261216-wembanyama-s-late-scoring-magic-steers-spurs-past-cavaliers",
-   "rank": 9
-  },
-  {
-   "term": "taser",
-   "traffic": 100,
-   "news_title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "news_url": "https://www.bbc.com/news/articles/cm5y15nqgyx4o",
    "rank": 10
   }
  ]
