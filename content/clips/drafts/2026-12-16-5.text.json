@@ -1,0 +1,277 @@
+{
+ "title": "Google Flow's new creative agent plans and edits 60-second videos",
+ "hook": "A whole *film crew* in one chat",
+ "cards": [
+  {
+   "head": "What's new",
+   "text": "A Flow agent that *plans, makes and edits* video in one chat"
+  },
+  {
+   "head": "Who gets it",
+   "text": "*Ultra* users first; wider rollout in early 2027"
+  },
+  {
+   "head": "The cost",
+   "text": "Generated media still uses *credits*"
+  }
+ ],
+ "beats": [
+  "Flow's redesigned agent *launches* Dec 15",
+  "Plans, makes, adds music and *edits*",
+  "#60# seconds, many shots, in *one chat*",
+  "Add a *logo*, voiceover and Lyria music",
+  "Fix one *spot* without remaking the clip",
+  "But for now only *Ultra* users get it",
+  "Wider rollout planned for *early 2027*",
+  "Generated media still costs *credits*",
+  "By default it *asks first* before credits",
+  "Export as *16:9*, 9:16 or 1:1"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The agent"
+  },
+  {
+   "beat": 2,
+   "label": "What it makes"
+  },
+  {
+   "beat": 5,
+   "label": "Who gets it"
+  },
+  {
+   "beat": 7,
+   "label": "Credits"
+  },
+  {
+   "beat": 9,
+   "label": "Export"
+  }
+ ],
+ "takeaway": "A *film crew* in one chat, for Ultra users first",
+ "question": {
+  "text": "Which crew job do you want *first*?",
+  "a": "Planning shots",
+  "b": "Editing"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Film crew agent"
+    },
+    {
+     "icon": "star",
+     "label": "Google Flow"
+    }
+   ],
+   "cues": [
+    "เอเจนต์",
+    "Flow"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Plans shots"
+    },
+    {
+     "icon": "tv",
+     "label": "Makes video"
+    },
+    {
+     "icon": "star",
+     "label": "Adds music"
+    },
+    {
+     "icon": "bolt",
+     "label": "Edits"
+    }
+   ],
+   "cues": [
+    "วางแผน",
+    "สร้าง",
+    "เพลง",
+    "ตัดต่อ"
+   ]
+  },
+  "beat2": {
+   "type": "chat",
+   "ask": "Plan a 60-second video"
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Shot list + references",
+    "Your logo",
+    "Voiceover",
+    "Lyria music",
+    "Motion graphics"
+   ],
+   "cues": [
+    "รายการช็อต",
+    "โลโก้",
+    "เสียงบรรยาย",
+    "Lyria",
+    "โมชันกราฟิก"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Title text"
+    },
+    {
+     "icon": "bolt",
+     "label": "Voice timing"
+    },
+    {
+     "icon": "tv",
+     "label": "Not whole clip"
+    }
+   ],
+   "cues": [
+    "ไตเติล",
+    "จังหวะ",
+    "ทั้งคลิป"
+   ]
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "Ultra first",
+   "note": "Eligible, 18+, web desktop"
+  },
+  "beat6": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 2026",
+     "label": "Ultra first"
+    },
+    {
+     "date": "Early 2027",
+     "label": "Wider rollout"
+    }
+   ],
+   "at": 0
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Crew planning: free"
+    },
+    {
+     "icon": "tv",
+     "label": "Video: credits"
+    }
+   ],
+   "cues": [
+    "วางแผน",
+    "เครดิต"
+   ],
+   "hot": 1
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Crew asks first"
+    },
+    {
+     "icon": "star",
+     "label": "Before credits"
+    }
+   ],
+   "cues": [
+    "ถาม",
+    "เครดิต"
+   ]
+  },
+  "beat9": {
+   "type": "checklist",
+   "items": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "cues": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "Google Flow มีกองถ่ายในแชตเดียว",
+  "cards": [
+   {
+    "head": "มีอะไรใหม่",
+    "text": "เอเจนต์ใน Flow วางแผน สร้าง และตัดต่อวิดีโอในแชตเดียว"
+   },
+   {
+    "head": "ใครใช้ได้",
+    "text": "ผู้ใช้ Ultra ก่อน ขยายวงกว้างต้นปี 2027"
+   },
+   {
+    "head": "ค่าใช้จ่าย",
+    "text": "ภาพและวิดีโอที่สร้างยังใช้เครดิต"
+   }
+  ],
+  "takeaway": "กองถ่ายในแชตเดียว เปิดให้ผู้ใช้ Ultra ก่อน",
+  "question": {
+   "text": "อยากให้ช่วยงานไหนก่อน?",
+   "a": "วางแผนช็อต",
+   "b": "ตัดต่อ"
+  }
+ },
+ "say": {
+  "hook": "Google Flow มีเอเจนต์ที่วางแผน สร้าง ใส่เพลง และตัดต่อวิดีโอให้ในแชตเดียว เหมือนมีกองถ่ายทั้งทีม!",
+  "beat0": "Google เปิดตัวเอเจนต์ที่ออกแบบใหม่ใน Google Flow เมื่อ 15 ธันวาคม 2026 ในรุ่นพรีวิว",
+  "beat1": "เอเจนต์วางแผน สร้าง ใส่เพลง และตัดต่อวิดีโอ เหมือนกองถ่ายในแชตเดียว มีโหมด Standard กับ Deep Thinking",
+  "beat2": "ทำวิดีโอหลายช็อตยาวสูงสุด 60 วินาที ได้ในแชตเดียว",
+  "beat3": "ทำรายการช็อตพร้อมภาพอ้างอิง ใส่โลโก้ เสียงบรรยาย เพลงจาก Lyria และโมชันกราฟิก",
+  "beat4": "แก้เฉพาะจุดได้ เช่นข้อความบนไตเติลหรือจังหวะเสียงบรรยาย โดยไม่ต้องทำใหม่ทั้งคลิป",
+  "beat5": "แต่ตอนนี้ยังไม่ใช่ทุกคน เริ่มเปิดเฉพาะผู้ใช้ Google AI Ultra ที่เข้าเกณฑ์ อายุ 18 ปีขึ้นไป บนเว็บเดสก์ท็อป",
+  "beat6": "Google วางแผนขยายวงกว้างขึ้นในต้นปี 2027",
+  "beat7": "ช่วงพรีวิว การวางแผนของเอเจนต์ไม่คิดเงิน ส่วนภาพและวิดีโอที่สร้างใช้เครดิต Flow ตามปกติ",
+  "beat8": "ค่าเริ่มต้นของเอเจนต์จะถามก่อนทำอะไรที่ใช้เครดิต",
+  "beat9": "ส่งออกได้ทั้งแบบ 16:9, 9:16 และ 1:1 และสลับกลับไปใช้ Flow แบบเดิมได้",
+  "card0": "สรุปประเด็น! หนึ่ง เอเจนต์ใน Flow ทำวิดีโอสูงสุด 60 วินาทีในแชตเดียว",
+  "card1": "สอง ตอนนี้เปิดเฉพาะผู้ใช้ Ultra ขยายวงกว้างต้นปี 2027",
+  "card2": "สาม ภาพและวิดีโอที่สร้างยังใช้เครดิต Flow ตามปกติ",
+  "close": "กองถ่ายทั้งทีมในแชตเดียว! อยากให้ช่วยงานไหนก่อน A วางแผนช็อต หรือ B ตัดต่อ comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "Google Flow has an agent that plans, makes, scores and edits video in one chat, like a whole film crew!",
+  "beat0": "Google launched a redesigned agent in Google Flow on December 15, in preview.",
+  "beat1": "It plans, creates, adds music and edits, like a crew in one chat. There are two modes.",
+  "beat2": "Multi-shot videos, up to 60 seconds, in one chat.",
+  "beat3": "It adds a shot list, your logo, voiceover, Lyria music and motion graphics.",
+  "beat4": "You can fix just the title text or voice timing, not the whole clip.",
+  "beat5": "But it starts with eligible Google AI Ultra users, 18 and up, on desktop web.",
+  "beat6": "Google plans to widen the rollout in early 2027.",
+  "beat7": "Planning is free in preview, but generated images and video use Flow credits.",
+  "beat8": "By default, it asks before using credits.",
+  "beat9": "Export in 16:9, 9:16 or 1:1, or switch back to classic Flow.",
+  "card0": "Recap! One: the Flow agent makes up to 60-second video in one chat.",
+  "card1": "Two: Ultra users first, more in early 2027.",
+  "card2": "Three: generated media still uses credits.",
+  "close": "A whole film crew in one chat! Which job first, A planning shots or B editing? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,274 @@
+{
+ "title": "NYT signs multi-year AI licensing deal with Google",
+ "hook": "Google gets a *library card* to the NYT",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "The NYT signs a *multi-year* AI deal with Google"
+  },
+  {
+   "head": "What Google gets",
+   "text": "Sources say it can *train* on Times text and quote it"
+  },
+  {
+   "head": "Still in court",
+   "text": "The Times is *suing* OpenAI, Microsoft and others"
+  }
+ ],
+ "beats": [
+  "NYT announces a *multi-year* Google deal",
+  "Google can *train* models on Times text",
+  "And show *live summaries* and short excerpts",
+  "Builds on a *partnership* already in place",
+  "#400+# news outlets in Google's AI program",
+  "But the Times is *suing* other AI firms",
+  "*OpenAI* and Microsoft: sued in Dec 2023",
+  "*Perplexity* and Grok's maker sued too",
+  "#34%# fewer Google Search visits to news"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The deal"
+  },
+  {
+   "beat": 1,
+   "label": "What Google gets"
+  },
+  {
+   "beat": 4,
+   "label": "Bigger picture"
+  },
+  {
+   "beat": 5,
+   "label": "The lawsuits"
+  },
+  {
+   "beat": 8,
+   "label": "Search traffic"
+  }
+ ],
+ "takeaway": "A *library card* for Google, lawsuits for others",
+ "question": {
+  "text": "Which route works *better*?",
+  "a": "Licence deals",
+  "b": "Lawsuits"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "NYT articles"
+    },
+    {
+     "icon": "book",
+     "label": "Library card"
+    },
+    {
+     "icon": "search",
+     "label": "Google"
+    }
+   ],
+   "cues": [
+    "ไทมส์",
+    "ข้อตกลง",
+    "Google"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Google"
+    },
+    {
+     "icon": "chip",
+     "label": "Trains models"
+    },
+    {
+     "icon": "doc",
+     "label": "Times text"
+    }
+   ],
+   "cues": [
+    "Google",
+    "ฝึก",
+    "ข้อความ"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Times text",
+    "Live summaries",
+    "Short excerpts"
+   ],
+   "cues": [
+    "ข้อความ",
+    "สรุป",
+    "ตัดตอน"
+   ]
+  },
+  "beat3": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "May 2025",
+     "label": "Amazon deal"
+    },
+    {
+     "date": "Dec 2026",
+     "label": "Google deal"
+    }
+   ],
+   "at": 1
+  },
+  "beat4": {
+   "type": "spread",
+   "from": "Google",
+   "label": "AI news program",
+   "to": "400+ outlets"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Library card: Google"
+    },
+    {
+     "icon": "gavel",
+     "label": "Court: others"
+    }
+   ],
+   "hot": 1
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Court"
+    },
+    {
+     "icon": "users",
+     "label": "OpenAI"
+    },
+    {
+     "icon": "users",
+     "label": "Microsoft"
+    }
+   ],
+   "cues": [
+    "ศาล",
+    "OpenAI",
+    "Microsoft"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Perplexity"
+    },
+    {
+     "icon": "gavel",
+     "label": "Grok's maker"
+    },
+    {
+     "icon": "book",
+     "label": "Google: has card"
+    }
+   ],
+   "cues": [
+    "Perplexity",
+    "Grok",
+    "Google"
+   ],
+   "hot": 2
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Google Search"
+    },
+    {
+     "icon": "doc",
+     "label": "News: down 34%"
+    }
+   ],
+   "cues": [
+    "Google",
+    "สำนักข่าว"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "NYT ให้ Google อ่านบทความไปฝึก AI",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "NYT ทำข้อตกลงหลายปีกับ Google เรื่องเนื้อหากับ AI"
+   },
+   {
+    "head": "Google ได้อะไร",
+    "text": "ตามแหล่งข่าว ฝึกโมเดลและแสดงสรุปกับข้อความตัดตอนได้"
+   },
+   {
+    "head": "ยังมีคดีอยู่",
+    "text": "ไทมส์ยังฟ้อง OpenAI, Microsoft และรายอื่น"
+   }
+  ],
+  "takeaway": "บัตรห้องสมุดของ Google แต่รายอื่นยังถูกฟ้อง",
+  "question": {
+   "text": "แบบไหนได้ผลกว่ากัน?",
+   "a": "ข้อตกลงอนุญาต",
+   "b": "การฟ้องร้อง"
+  }
+ },
+ "say": {
+  "hook": "นิวยอร์กไทมส์ให้ Google อ่านบทความไปฝึก AI ได้แล้ว เหมือนออกบัตรห้องสมุดให้!",
+  "beat0": "ไทมส์ประกาศข้อตกลงหลายปีกับ Google ไม่เปิดเผยเงื่อนไขทางการเงิน",
+  "beat1": "ตามแหล่งข่าวที่ TheWrap อ้าง Google ฝึกโมเดลจากข้อความของไทมส์ได้ เหมือนมีบัตรห้องสมุด",
+  "beat2": "ข้อความของไทมส์โชว์ในผลิตภัณฑ์ AI ของ Google ได้ทั้งสรุปแบบเรียลไทม์ และข้อความตัดตอนสั้นๆ",
+  "beat3": "ข้อตกลงนี้ต่อยอดความร่วมมือเดิม ส่วนข้อตกลง AI แรกของไทมส์ทำกับ Amazon เดือนพฤษภาคม 2025",
+  "beat4": "Google ระบุว่ามีสำนักข่าวกว่า 400 แห่งในโครงการข่าวกับ AI ที่ Google จ่ายค่าเนื้อหาให้",
+  "beat5": "แต่ไทมส์ไม่ได้ตกลงกับทุกค่าย บางรายถูกฟ้องอยู่ ฝั่งนั้นอยู่ในศาล ไม่ได้อยู่ในห้องสมุด",
+  "beat6": "ฝั่งศาล ไทมส์ฟ้อง OpenAI และ Microsoft ตั้งแต่ธันวาคม 2023 นี่คือการฟ้อง ไม่ใช่คำตัดสิน",
+  "beat7": "ไทมส์ยังฟ้อง Perplexity และบริษัทผู้สร้าง Grok ด้วย ส่วน Google มีบัตรห้องสมุดแล้ว",
+  "beat8": "Engadget อ้างข้อมูล Chartbeat ว่ายอดเปิดอ่านที่ Google Search ส่งให้สำนักข่าวลดลง 34% จากปีก่อน",
+  "card0": "สรุปประเด็น! หนึ่ง ไทมส์ทำข้อตกลงหลายปีให้ Google ใช้เนื้อหากับ AI",
+  "card1": "สอง ตามแหล่งข่าว Google ฝึกโมเดลและแสดงสรุปได้",
+  "card2": "สาม ไทมส์ยังฟ้อง OpenAI, Microsoft, Perplexity และผู้สร้าง Grok",
+  "close": "บัตรห้องสมุดใบเดียว แต่ยังมีคดี! แบบไหนได้ผลกว่า A ข้อตกลงอนุญาต หรือ B การฟ้อง comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "The New York Times just gave Google a library card to read its articles for AI!",
+  "beat0": "It's a multi-year deal. The money terms are undisclosed.",
+  "beat1": "Sources cited by TheWrap say Google can train models on the Times' text, like a library card.",
+  "beat2": "Google's AI products can show live summaries and short excerpts of that text.",
+  "beat3": "It extends an existing partnership. The Times' first AI deal was Amazon, in May 2025.",
+  "beat4": "Google says over 400 news outlets are in its AI news program, where it pays for content.",
+  "beat5": "But the Times did not sign with everyone. Some AI firms it sues are in court, not the library.",
+  "beat6": "In court, the Times sued OpenAI and Microsoft in December 2023. That's a lawsuit, not a verdict.",
+  "beat7": "The Times has also sued Perplexity and the maker of Grok. Google has its library card.",
+  "beat8": "Engadget cites Chartbeat: visits from Google Search to news outlets are down 34% on last year.",
+  "card0": "Recap! One: the Times signed a multi-year AI deal with Google.",
+  "card1": "Two: sources say Google can train on it.",
+  "card2": "Three: the Times is still suing other AI firms.",
+  "close": "One library card, but lawsuits remain! Which works better, A licence deals or B lawsuits? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
