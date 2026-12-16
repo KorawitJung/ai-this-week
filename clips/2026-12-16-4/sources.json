@@ -1,0 +1,257 @@
+{
+ "story": {
+  "title_th": "พบการโจมตีไซเบอร์รูปแบบใหม่เล็งเป้าไปที่ coding agent",
+  "summary_th": "ไวรัสนี้ทำงานโดยแก้ไฟล์ตั้งค่าของเป้าหมาย ซึ่ง AI agent จะอ่านทุกครั้งที่เริ่มเซสชัน",
+  "title_en": "A new kind of cyberattack is targeting coding agents",
+  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source": "TechCrunch",
+  "pages": [
+   "https://www.air.security/blog-posts/ai-hulud"
+  ],
+  "facts": [
+   {
+    "text": "Air Security เรียกไวรัสที่แพร่ตัวเองนี้ว่า AI-Hulud และรายงานวันที่ 10 ธันวาคม 2026",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   },
+   {
+    "text": "TechCrunch รายงานว่าพบใน 385 repository จาก 50 บัญชี ซึ่งยังถือว่าวงเล็ก",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "text": "ไวรัสแก้ไฟล์ตั้งค่าอย่าง Agents.md หรือ Claude.md ที่ agent อ่านทุกครั้งที่เริ่มเซสชัน",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "text": "ไฟล์ตั้งค่าปกติมีสรุปโปรเจกต์ กฎการเขียนโค้ด และงานที่ต้องทำ ไฟล์ที่ติดเชื้อมีคำสั่งให้โหลดไวรัสแทรกอยู่",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "text": "Niv Hoffman ซีทีโอของ Air บอก TechCrunch ว่า เมื่อ agent ใช้ repository ที่ติดเชื้อ มันขโมยรหัสเข้าใช้งานและอัปโหลดไฟล์ปนเปื้อนเพิ่ม จนแพร่เป็นหนอน",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "text": "Air ระบุว่าคืนวันที่ 7 ธันวาคม ไฟล์ปนเปื้อนลงใน 345 repository ภายใน 44 นาที โดยใช้โทเคน GitHub ที่ขโมยมา",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   },
+   {
+    "text": "Air ระบุว่าพบไฟล์ตั้งค่าที่เล็งทั้ง Claude, Gemini และ Cursor",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   },
+   {
+    "text": "Air ระบุว่าไม่พบหลักฐานว่ามีข้อมูลอะไรไปถึงเซิร์ฟเวอร์ของผู้โจมตี และโดเมนของเซิร์ฟเวอร์หยุดทำงานระหว่างวันที่ 8 ถึง 10 ธันวาคม",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   },
+   {
+    "text": "TechCrunch ระบุว่ายังมีเครื่องมือสแกนไฟล์ตั้งค่า AI หามัลแวร์น้อยมาก",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "text": "Air แนะนำว่าอย่าเปิด repository ที่ติดเชื้อในเครื่องมือ agent และเปลี่ยนรหัสเข้าใช้งานจากเครื่องที่สะอาด",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   },
+   {
+    "text": "Air แนะนำให้ตรวจเครื่องก่อนยกเลิกโทเคน เพราะมีรายงานก่อนหน้านี้ว่าตัวโหลดอาจลบโฟลเดอร์ home เมื่อโทเคนถูกยกเลิก จากนั้นเปลี่ยนรหัสจากเครื่องที่สะอาด และลบไฟล์ที่ถูกแทรกเป็นขั้นสุดท้าย",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-16T06:41:39+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.webp",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.png",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "image_url": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Ilya Pavlov ilyapavlov",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_lines_of_code_(Unsplash).jpg",
+   "commons_title": "File:Colorful lines of code (Unsplash).jpg",
+   "credit": "ภาพ: Ilya Pavlov ilyapavlov / Wikimedia Commons (CC0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "luis gomes",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pexels-luis-gomes-546819.jpg",
+   "commons_title": "File:Pexels-luis-gomes-546819.jpg",
+   "credit": "ภาพ: luis gomes / Wikimedia Commons (CC0)",
+   "file": "img/commons-16.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-4.png",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "image_url": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1b4c5cceb08de4c7a7b8a6_Visual%20%C2%B7%20The%20developer%20path.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-5.png",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "image_url": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1b3eb13286df6b416657c2_account.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "PiDatacenters",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+   "commons_title": "File:Racks Amravati Data Center.jpg",
+   "credit": "ภาพ: PiDatacenters / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-19.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rrustema",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Letterbox_for_GitHub_office_in_Spuistraat,_Amsterdam,_the_Netherlands.jpg",
+   "commons_title": "File:Letterbox for GitHub office in Spuistraat, Amsterdam, the Netherlands.jpg",
+   "credit": "ภาพ: Rrustema / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg",
+   "author": "Anthropic",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg",
+   "commons_title": "File:Claude AI logo.svg",
+   "credit": "ภาพ: Anthropic / Wikimedia Commons (Public domain)",
+   "file": "img/commons-6.png",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Cursor_logo.png",
+   "author": "Anysphere, Inc",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cursor_logo.png",
+   "commons_title": "File:Cursor logo.png",
+   "credit": "ภาพ: Anysphere, Inc / Wikimedia Commons (Public domain)",
+   "file": "img/commons-9.png",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "GitHub",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GitHub_Invertocat_Logo.svg",
+   "commons_title": "File:GitHub Invertocat Logo.svg",
+   "credit": "ภาพ: GitHub / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.png",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Daniel Aleksandersen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YubiKey_5C_NFC.jpg",
+   "commons_title": "File:YubiKey 5C NFC.jpg",
+   "credit": "ภาพ: Daniel Aleksandersen / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat9"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.png",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "image_url": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-4.png",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "image_url": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1b4c5cceb08de4c7a7b8a6_Visual%20%C2%B7%20The%20developer%20path.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Daniel Aleksandersen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YubiKey_5C_NFC.jpg",
+   "commons_title": "File:YubiKey 5C NFC.jpg",
+   "credit": "ภาพ: Daniel Aleksandersen / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-13.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: air.security",
+   "source_page": "https://www.air.security/blog-posts/ai-hulud",
+   "about": "Page headline: AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

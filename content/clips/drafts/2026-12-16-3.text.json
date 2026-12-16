@@ -1,0 +1,289 @@
+{
+ "title": "PixVerse V7 adds a 60-second audio-video beta mode",
+ "hook": "One *60-second* take, the company says",
+ "cards": [
+  {
+   "head": "What launched",
+   "text": "PixVerse V7 adds a *60-second* beta, the company says"
+  },
+  {
+   "head": "Fine control",
+   "text": "Timing down to *0.1* s for shots, lines and music"
+  },
+  {
+   "head": "Check this",
+   "text": "Speed and ranking come from the *company*; no outside tests yet"
+  }
+ ],
+ "beats": [
+  "V7 launches Dec 15 for *pro* and commercial use",
+  "#60 sec# beta: one *long take* with sound",
+  "Company: *characters*, light, camera hold",
+  "#0.1 sec# timing for shots, lines, music",
+  "Start from *text*, image, audio or video",
+  "But these are the *company's own* claims",
+  "#70 sec# to make a 15-second clip at 480P",
+  "About *one-fifth* the time of similar models",
+  "*No. 1* in text-to-video, PixVerse says",
+  "Image-to-video: *tied* for the top score"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The launch"
+  },
+  {
+   "beat": 1,
+   "label": "The long take"
+  },
+  {
+   "beat": 5,
+   "label": "Speed claims"
+  },
+  {
+   "beat": 8,
+   "label": "The ranking"
+  }
+ ],
+ "takeaway": "One *long take*, but the numbers are the company's own",
+ "question": {
+  "text": "What would you check *first*?",
+  "a": "Independent tests",
+  "b": "Real sample clips"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "AIsphere API"
+    },
+    {
+     "icon": "tv",
+     "label": "PixVerse V7"
+    }
+   ],
+   "cues": [
+    "AIsphere",
+    "PixVerse"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "One long take"
+    },
+    {
+     "icon": "star",
+     "label": "Beta: 60 s"
+    }
+   ],
+   "cues": [
+    "เบต้า",
+    "60"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Characters",
+    "Scene",
+    "Light",
+    "Motion",
+    "Camera angle"
+   ],
+   "cues": [
+    "ตัวละคร",
+    "ฉาก",
+    "แสง",
+    "การเคลื่อนไหว",
+    "มุมกล้อง"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Shot changes",
+    "Actions",
+    "Dialogue",
+    "Music beats",
+    "Effects"
+   ],
+   "cues": [
+    "เปลี่ยนช็อต",
+    "การกระทำ",
+    "บทพูด",
+    "จังหวะเพลง",
+    "เอฟเฟกต์"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Text"
+    },
+    {
+     "icon": "star",
+     "label": "Image"
+    },
+    {
+     "icon": "bolt",
+     "label": "Audio"
+    },
+    {
+     "icon": "tv",
+     "label": "Video"
+    }
+   ],
+   "cues": [
+    "ข้อความ",
+    "ภาพ",
+    "เสียง",
+    "วิดีโอ"
+   ]
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "Self-reported",
+   "note": "The company's own numbers"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "15 s take"
+    },
+    {
+     "icon": "bolt",
+     "label": "About 70 s"
+    }
+   ],
+   "cues": [
+    "15",
+    "70"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "V7 (company)"
+    },
+    {
+     "icon": "server",
+     "label": "Similar flagships"
+    }
+   ],
+   "cues": [
+    "เวลาสร้าง",
+    "เรือธง"
+   ]
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "PixVerse says"
+    },
+    {
+     "icon": "star",
+     "label": "Text-to-video: No. 1"
+    }
+   ],
+   "cues": [
+    "PixVerse",
+    "อันดับ"
+   ]
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "Image-to-video: tie"
+    },
+    {
+     "icon": "search",
+     "label": "No outside tests yet"
+    }
+   ],
+   "cues": [
+    "ภาพเป็นวิดีโอ",
+    "ทดสอบอิสระ"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "PixVerse V7 ทำวิดีโอ 60 วินาที (เบต้า)",
+  "cards": [
+   {
+    "head": "เปิดตัวอะไร",
+    "text": "บริษัทระบุว่า V7 มีโหมดเบต้าวิดีโอพร้อมเสียง 60 วินาที"
+   },
+   {
+    "head": "คุมละเอียด",
+    "text": "สั่งเวลาละเอียด 0.1 วินาที ทั้งช็อตและจังหวะเพลง"
+   },
+   {
+    "head": "ต้องระวัง",
+    "text": "ความเร็วและอันดับมาจากบริษัทเอง ยังไม่มีผลทดสอบอิสระ"
+   }
+  ],
+  "takeaway": "เทคเดียวยาว แต่ตัวเลขเป็นของบริษัทเอง",
+  "question": {
+   "text": "จะตรวจอะไรก่อน?",
+   "a": "ทดสอบอิสระ",
+   "b": "คลิปตัวอย่างจริง"
+  }
+ },
+ "say": {
+  "hook": "บริษัทระบุว่า PixVerse V7 สร้างวิดีโอพร้อมเสียงเทคเดียวยาวถึง 60 วินาที ในโหมดเบต้า!",
+  "beat0": "AIsphere ออก PixVerse V7 เมื่อ 15 ธันวาคม 2026 เน้นงานมืออาชีพและเชิงพาณิชย์ ใช้ผ่าน API ได้",
+  "beat1": "บริษัทระบุว่าโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที เหมือนถ่ายเทคเดียวยาว",
+  "beat2": "บริษัทระบุว่าคุมตัวละคร ฉาก แสง การเคลื่อนไหว และมุมกล้องให้ต่อเนื่อง",
+  "beat3": "สั่งเวลาละเอียด 0.1 วินาที ทั้งเปลี่ยนช็อต การกระทำ บทพูด จังหวะเพลง และเอฟเฟกต์",
+  "beat4": "รับข้อความ ภาพ เสียง และวิดีโอเป็นต้นแบบ แล้วเปลี่ยนคน สินค้า ฉาก หรือเสียงได้",
+  "beat5": "แต่ตัวเลขความเร็วต่อจากนี้ บริษัททดสอบและระบุเองทั้งหมด",
+  "beat6": "แปลงภาพเป็นวิดีโอที่ 480P คลิป 15 วินาทีใช้เวลาราว 70 วินาที คลิป 30 วินาทีใช้ราว 100 วินาที",
+  "beat7": "บริษัทระบุว่าใช้เวลาสร้างราวหนึ่งในห้าของโมเดลเรือธงระดับใกล้เคียงกัน",
+  "beat8": "PixVerse ประกาศเองว่า V7 ได้อันดับ 1 บน Artificial Analysis ในหมวดข้อความเป็นวิดีโอ",
+  "beat9": "ส่วนหมวดภาพเป็นวิดีโอ คะแนนเท่ากับโมเดลอื่นที่อยู่บนสุด และยังไม่มีผลทดสอบอิสระ",
+  "card0": "สรุปประเด็น! หนึ่ง บริษัทระบุว่าโหมดเบต้าทำวิดีโอพร้อมเสียงเทคเดียว 60 วินาที",
+  "card1": "สอง คุมเวลาละเอียด 0.1 วินาที ทั้งช็อตและจังหวะเพลง",
+  "card2": "สาม ตัวเลขความเร็วและอันดับมาจากบริษัทเอง ยังไม่มีผลทดสอบอิสระ",
+  "close": "เทคเดียว 60 วินาที แต่ตัวเลขเป็นของบริษัทเอง! จะตรวจอะไรก่อน A ทดสอบอิสระ หรือ B คลิปตัวอย่างจริง comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "The company says PixVerse V7 can make sound-and-video in one 60-second take, in beta!",
+  "beat0": "AIsphere released V7 on December 15 for pro and commercial work, with an API.",
+  "beat1": "The company says the beta mode makes video with sound for up to 60 seconds, like one long take.",
+  "beat2": "It says characters, scenes, light and camera stay consistent.",
+  "beat3": "You direct in 0.1-second steps: shots, actions, dialogue, music.",
+  "beat4": "Start from text, images, audio or video, then swap parts.",
+  "beat5": "But the speed numbers are the company's own.",
+  "beat6": "Image to video at 480P: a 15-second clip takes about 70 seconds, a 30-second clip about 100.",
+  "beat7": "The company says it takes about one-fifth of the time of comparable flagship models.",
+  "beat8": "PixVerse itself says V7 ranks No. 1 on Artificial Analysis for text-to-video.",
+  "beat9": "In image-to-video it ties for the top score, and no independent tests are out yet.",
+  "card0": "Recap! One: the company says the beta makes 60-second video with sound.",
+  "card1": "Two: 0.1-second control over shots and music beats.",
+  "card2": "Three: the numbers come from the company itself.",
+  "close": "One 60-second take, but the numbers are the company's own! Check what first, A independent tests or B real samples? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

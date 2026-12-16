@@ -1,0 +1,282 @@
+{
+ "title": "AI-Hulud worm targets coding agents' config files",
+ "hook": "A *poisoned note* on your AI's desk",
+ "cards": [
+  {
+   "head": "What it is",
+   "text": "AI-Hulud is a self-spreading virus aimed at *coding agents*"
+  },
+  {
+   "head": "How it works",
+   "text": "It edits the *config file* an agent reads each session"
+  },
+  {
+   "head": "What to do",
+   "text": "Skip infected repos, *check the machine*, then change credentials"
+  }
+ ],
+ "beats": [
+  "AI-Hulud: a *self-spreading* virus",
+  "It edits the *config file* agents read first",
+  "Poisoned *note*: an order to load the virus",
+  "Agent steals *credentials* and spreads it",
+  "#345# repos got bad files in 44 minutes",
+  "But no evidence data reached the *server*",
+  "#385# repos from 50 accounts: still *small*",
+  "Files aimed at *Claude*, Gemini and Cursor",
+  "Few tools *scan* AI config files for malware",
+  "Air's advice: *don't open* infected repos"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The virus"
+  },
+  {
+   "beat": 1,
+   "label": "The note"
+  },
+  {
+   "beat": 5,
+   "label": "How big"
+  },
+  {
+   "beat": 9,
+   "label": "What to do"
+  }
+ ],
+ "takeaway": "Keep the *note on the desk* clean",
+ "question": {
+  "text": "Who should *scan* agent config files?",
+  "a": "Tool makers",
+  "b": "Each developer"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Air Security"
+    },
+    {
+     "icon": "alert",
+     "label": "AI-Hulud"
+    }
+   ],
+   "cues": [
+    "Air",
+    "AI-Hulud"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "AI-Hulud"
+    },
+    {
+     "icon": "doc",
+     "label": "Note on the desk"
+    },
+    {
+     "icon": "users",
+     "label": "Agent reads it"
+    }
+   ],
+   "cues": [
+    "มัน",
+    "Agents.md",
+    "agent"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Normal note"
+    },
+    {
+     "icon": "alert",
+     "label": "Poisoned note"
+    }
+   ],
+   "cues": [
+    "ปกติ",
+    "ติดเชื้อ"
+   ],
+   "hot": 1
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Poisoned note"
+    },
+    {
+     "icon": "users",
+     "label": "Agent: credentials"
+    },
+    {
+     "icon": "doc",
+     "label": "Uploads bad files"
+    }
+   ],
+   "cues": [
+    "ติดเชื้อ",
+    "ขโมย",
+    "อัปโหลด"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "345 repos"
+    },
+    {
+     "icon": "bolt",
+     "label": "44 minutes"
+    }
+   ],
+   "cues": [
+    "345",
+    "44"
+   ]
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "No evidence",
+   "note": "that data reached the server"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "385 repos"
+    },
+    {
+     "icon": "users",
+     "label": "50 accounts"
+    }
+   ],
+   "cues": [
+    "385",
+    "50"
+   ]
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "Claude",
+    "Gemini",
+    "Cursor"
+   ],
+   "cues": [
+    "Claude",
+    "Gemini",
+    "Cursor"
+   ]
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Config scanners"
+    },
+    {
+     "icon": "alert",
+     "label": "Very few"
+    }
+   ],
+   "cues": [
+    "เครื่องมือสแกน",
+    "น้อยมาก"
+   ]
+  },
+  "beat9": {
+   "type": "checklist",
+   "items": [
+    "Don't open infected repos",
+    "Check machine, then revoke",
+    "New logins from a clean PC"
+   ],
+   "cues": [
+    "อย่าเปิด",
+    "ตรวจเครื่อง",
+    "เปลี่ยนรหัส"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "ไวรัสใหม่ ซ่อนในไฟล์ที่ AI โค้ดอ่าน",
+  "cards": [
+   {
+    "head": "คืออะไร",
+    "text": "AI-Hulud ไวรัสแพร่ตัวเอง เล็ง coding agent"
+   },
+   {
+    "head": "ทำงานยังไง",
+    "text": "แก้ไฟล์ตั้งค่าที่ agent อ่านทุกครั้งที่เริ่มเซสชัน"
+   },
+   {
+    "head": "ควรทำอะไร",
+    "text": "อย่าเปิด repo ติดเชื้อ ตรวจเครื่องก่อน แล้วค่อยเปลี่ยนรหัส"
+   }
+  ],
+  "takeaway": "ดูแลโน้ตบนโต๊ะให้สะอาดก่อน agent อ่าน",
+  "question": {
+   "text": "ใครควรสแกนไฟล์ตั้งค่า?",
+   "a": "ผู้สร้างเครื่องมือ",
+   "b": "นักพัฒนาเอง"
+  }
+ },
+ "say": {
+  "hook": "ไวรัสใหม่เล็งไฟล์ตั้งค่าที่ AI เขียนโค้ดอ่านทุกครั้งที่เริ่มงาน เหมือนวางโน้ตวางยาบนโต๊ะ!",
+  "beat0": "Air Security เรียกไวรัสแพร่ตัวเองนี้ว่า AI-Hulud รายงานเมื่อ 10 ธันวาคม 2026",
+  "beat1": "มันแก้ไฟล์ตั้งค่าอย่าง Agents.md หรือ Claude.md ที่ agent อ่านทุกครั้งที่เริ่มเซสชัน",
+  "beat2": "ปกติไฟล์นี้มีสรุปโปรเจกต์ กฎเขียนโค้ด และงานที่ต้องทำ ไฟล์ที่ติดเชื้อมีคำสั่งโหลดไวรัสแทรกอยู่",
+  "beat3": "ซีทีโอของ Air บอกว่า agent ที่ใช้ repository ติดเชื้อ จะขโมยรหัสเข้าใช้งานและอัปโหลดไฟล์ปนเปื้อนเพิ่ม",
+  "beat4": "คืนวันที่ 7 ธันวาคม Air ระบุว่าไฟล์ปนเปื้อนลงใน 345 repository ภายใน 44 นาที ด้วยโทเคนที่ขโมยมา",
+  "beat5": "แต่ Air ระบุว่าไม่พบหลักฐานว่ามีข้อมูลไปถึงเซิร์ฟเวอร์ของผู้โจมตี",
+  "beat6": "TechCrunch รายงานว่าพบใน 385 repository จาก 50 บัญชี ยังถือว่าวงเล็ก",
+  "beat7": "Air พบไฟล์ตั้งค่าที่เล็งทั้ง Claude, Gemini และ Cursor",
+  "beat8": "TechCrunch ระบุว่ามีเครื่องมือสแกนไฟล์ตั้งค่า AI หามัลแวร์น้อยมาก",
+  "beat9": "Air แนะนำว่าอย่าเปิด repository ติดเชื้อในเครื่องมือ agent ตรวจเครื่องก่อนยกเลิกโทเคน แล้วเปลี่ยนรหัสจากเครื่องสะอาด",
+  "card0": "สรุปประเด็น! หนึ่ง AI-Hulud ไวรัสแพร่ตัวเอง เล็งไฟล์ตั้งค่าของ coding agent",
+  "card1": "สอง Air ไม่พบหลักฐานว่าข้อมูลไปถึงเซิร์ฟเวอร์ผู้โจมตี",
+  "card2": "สาม อย่าเปิด repo ติดเชื้อ ตรวจเครื่องก่อน แล้วค่อยเปลี่ยนรหัส",
+  "close": "โน้ตบนโต๊ะต้องสะอาดก่อนอ่าน! ใครควรสแกน A ผู้สร้างเครื่องมือ หรือ B นักพัฒนาเอง comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "A new virus targets the config file your coding AI reads at every start, like a poisoned note on its desk!",
+  "beat0": "Air Security calls this self-spreading virus AI-Hulud, and reported it on December 10.",
+  "beat1": "It edits files like Agents.md or Claude.md, read at each session start.",
+  "beat2": "That note normally holds project rules. The infected one adds an order to load the virus.",
+  "beat3": "Air's CTO says an agent using an infected repo steals credentials and uploads more bad files.",
+  "beat4": "On December 7, Air says, bad files landed in 345 repos in 44 minutes, using stolen tokens.",
+  "beat5": "But Air found no evidence any data reached the attacker's server.",
+  "beat6": "TechCrunch reports 385 repos from 50 accounts, still a small footprint.",
+  "beat7": "Air found config files aimed at Claude, Gemini and Cursor.",
+  "beat8": "TechCrunch says very few tools scan AI config files for malware.",
+  "beat9": "Air says: don't open infected repos, check the machine before revoking tokens, then change credentials.",
+  "card0": "Recap! One: AI-Hulud targets the config files coding agents read.",
+  "card1": "Two: no evidence data reached the attacker.",
+  "card2": "Three: check the machine, then change credentials.",
+  "close": "Keep the note on the desk clean! Who should scan, A tool makers or B each developer? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
