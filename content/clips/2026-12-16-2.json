@@ -1,0 +1,566 @@
+{
+ "id": "2026-12-16-2",
+ "story": {
+  "title_th": "Gemini บน Mac ใช้งาน computer use ได้ฟรีแล้ว",
+  "summary_th": "Google เปิดให้ใช้ computer use ในแอป Gemini บน macOS ฟรี ให้ Gemini ทำงานซ้ำซากบนเดสก์ท็อปในหน้าต่างเบื้องหลัง พร้อมพรีวิวสดที่ดูได้จากแชต",
+  "title_en": "Gemini’s computer use is now free on Mac",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source": "The Verge",
+  "pages": [
+   "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+   "https://gemini.google/release-notes/",
+   "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+   "https://chromeunboxed.com/gemini-for-mac-can-now-click-type-and-run-your-desktop-apps-in-the-background/"
+  ],
+  "facts": [
+   {
+    "text": "Google ระบุในบันทึกอัปเดตวันที่ 15 ธันวาคม 2026 ว่าทยอยเปิดให้ใช้ฟรี เป็นภาษาอังกฤษ สำหรับบัญชี Google ส่วนตัว อายุ 18 ปีขึ้นไป ในสหรัฐฯ อินเดีย ญี่ปุ่น และเกาหลีใต้ รวม 4 ประเทศ ไม่มีไทยในรายชื่อ",
+    "url": "https://gemini.google/release-notes/"
+   },
+   {
+    "text": "เปิดตัววันที่ 19 พฤศจิกายน 2026 เฉพาะผู้ใช้แบบจ่ายเงิน Google AI Plus, Pro และ Ultra ภาษาอังกฤษในสหรัฐฯ",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   },
+   {
+    "text": "Gemini คลิก พิมพ์ ใช้เมนูและกรอกฟอร์มให้ ในหน้าต่างเบื้องหลังที่แยกต่างหาก พร้อมพรีวิวสด",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   },
+   {
+    "text": "ผู้ใช้เลือกได้ว่าให้ใช้แอปไหน ดูสด หยุดชั่วคราว และอนุมัติการกระทำสำคัญก่อน",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   },
+   {
+    "text": "ตัวอย่างงานของ Google: ปรับสีภาพเป็นชุด ดึงน้ำหนักจาก PDF ไปทำใบเสนอราคาค่าส่ง ทำสไลด์ใน Google Slides และเตรียมประกาศขายของมือสอง",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   },
+   {
+    "text": "ตอนเปิดตัวต้องใช้ Mac ชิป Apple Silicon และ macOS Sequoia 15.0 ขึ้นไป",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   },
+   {
+    "text": "เรียกใช้ด้วยการพิมพ์ @Computer use ในคำสั่ง",
+    "url": "https://chromeunboxed.com/gemini-for-mac-can-now-click-type-and-run-your-desktop-apps-in-the-background/"
+   },
+   {
+    "text": "กดหยุดได้ในคลิกเดียว และ Gemini หยุดรอเมื่อต้องล็อกอิน จ่ายเงิน หรือยืนยัน",
+    "url": "https://chromeunboxed.com/gemini-for-mac-can-now-click-type-and-run-your-desktop-apps-in-the-background/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-16T06:41:39+07:00",
+ "hook": "*Free* Mac helper, but only 4 countries",
+ "cards": [
+  {
+   "head": "What's new",
+   "text": "Gemini's *computer use* on Mac is free, in 4 countries"
+  },
+  {
+   "head": "How it works",
+   "text": "A helper at a *second desk*, in a background window"
+  },
+  {
+   "head": "The limits",
+   "text": "*English* only, personal accounts, 18+, Apple Silicon"
+  }
+ ],
+ "beats": [
+  "A free *rollout* of computer use on Mac",
+  "Works in a *background window* of its own",
+  "It clicks, types and *fills forms*",
+  "Live *preview* in chat; type @Computer use",
+  "You pick apps, *pause*, approve key steps",
+  "But *English* only, personal accounts, 18+",
+  "#4# countries: US, India, Japan, S. Korea",
+  "Needs *Apple Silicon* and macOS 15.0+",
+  "*Paid plans* got it first, on Nov 19",
+  "One-click *stop*; waits at login or payment"
+ ],
+ "takeaway": "A *second desk* helper, free in only 4 countries",
+ "question": {
+  "text": "Which job goes to the *helper* first?",
+  "a": "Batch photo edits",
+  "b": "Slide decks"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-3.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+   "image_url": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all&crop=14.998751831055%2C0%2C85.001248168945%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-5.png",
+   "credit": "ภาพ: blog.google",
+   "source_page": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_header_CU_copy.width-1300.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all&crop=14.998751831055%2C0%2C85.001248168945%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google Gemini",
+   "author": "Google Gemini",
+   "license_url": "https://www.youtube.com/watch?v=dp9x8EMAE9I",
+   "source_page": "https://www.youtube.com/watch?v=dp9x8EMAE9I",
+   "title": "Turn a Sketch Into a Rigged 3D Model With Computer Use in the Gemini App for Mac",
+   "cut": [
+    23.2,
+    28.8
+   ],
+   "about": "Gemini's live preview in chat while it builds a butterfly model in Blender on a Mac",
+   "seconds": 5.6,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google Gemini",
+   "author": "Google Gemini",
+   "license_url": "https://www.youtube.com/watch?v=dp9x8EMAE9I",
+   "source_page": "https://www.youtube.com/watch?v=dp9x8EMAE9I",
+   "title": "Turn a Sketch Into a Rigged 3D Model With Computer Use in the Gemini App for Mac",
+   "cut": [
+    13.8,
+    17.8
+   ],
+   "about": "The user types @Computer use in the Gemini app's task box and presses send",
+   "seconds": 4.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all&crop=14.998751831055%2C0%2C85.001248168945%2C100&w=2400",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Asoundd",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+   "commons_title": "File:Googleplex HQ (cropped).jpg",
+   "credit": "ภาพ: Asoundd / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "KKPCW（Kyu3）",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_1.jpg",
+   "commons_title": "File:Macbook Air 15 inch - 1.jpg",
+   "credit": "ภาพ: KKPCW（Kyu3） / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Henriok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apple_M1.jpg",
+   "commons_title": "File:Apple M1.jpg",
+   "credit": "ภาพ: Henriok / Wikimedia Commons (CC0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Seasider53",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IMac_M4_2024.jpg",
+   "commons_title": "File:IMac M4 2024.jpg",
+   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "AzureSaturn",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(13-inch,_M4,_Silver).jpg",
+   "commons_title": "File:MacBook Air (13-inch, M4, Silver).jpg",
+   "credit": "ภาพ: AzureSaturn / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Seasider53",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mac_mini_2024_M4.jpg",
+   "commons_title": "File:Mac mini 2024 M4.jpg",
+   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat9"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-3.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+   "image_url": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-5.png",
+   "credit": "ภาพ: blog.google",
+   "source_page": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_header_CU_copy.width-1300.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+   "about": "Page headline: Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-16T12:07:05+07:00",
+ "title": "Gemini's computer use on Mac is free in 4 countries",
+ "caption_th": {
+  "hook": "Gemini บน Mac ฟรีใน 4 ประเทศ ไม่มีไทย",
+  "cards": [
+   {
+    "head": "มีอะไรใหม่",
+    "text": "computer use ของ Gemini บน Mac ใช้ฟรีใน 4 ประเทศ"
+   },
+   {
+    "head": "ทำงานยังไง",
+    "text": "ผู้ช่วยทำงานที่โต๊ะที่สองในหน้าต่างเบื้องหลัง"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "ภาษาอังกฤษ บัญชีส่วนตัว อายุ 18 ปีขึ้นไป ชิป Apple Silicon"
+   }
+  ],
+  "takeaway": "ผู้ช่วยโต๊ะที่สอง ฟรีเฉพาะ 4 ประเทศ",
+  "question": {
+   "text": "งานแรกที่อยากให้ช่วย?",
+   "a": "ปรับภาพเป็นชุด",
+   "b": "ทำสไลด์"
+  }
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "What's new"
+  },
+  {
+   "beat": 2,
+   "label": "What it does"
+  },
+  {
+   "beat": 5,
+   "label": "The limits"
+  },
+  {
+   "beat": 8,
+   "label": "Good to know"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Computer use"
+    },
+    {
+     "icon": "star",
+     "label": "Gemini app"
+    },
+    {
+     "icon": "tv",
+     "label": "Mac"
+    }
+   ],
+   "cues": [
+    "computer",
+    "Gemini",
+    "Mac"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Second-desk helper"
+    },
+    {
+     "icon": "tv",
+     "label": "Your own desk"
+    }
+   ],
+   "cues": [
+    "โต๊ะที่สอง",
+    "โต๊ะตัวเอง"
+   ],
+   "hot": 0
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Click",
+    "Type",
+    "Use menus",
+    "Fill forms"
+   ],
+   "cues": [
+    "คลิก",
+    "พิมพ์",
+    "เมนู",
+    "กรอกฟอร์ม"
+   ]
+  },
+  "beat3": {
+   "type": "chat",
+   "ask": "@Computer use make slides"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Pick the apps",
+    "Watch second desk live",
+    "Pause",
+    "Approve key steps"
+   ],
+   "cues": [
+    "เลือกแอป",
+    "ดูสด",
+    "หยุดชั่วคราว",
+    "อนุมัติ"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "English",
+    "Personal account",
+    "Ages 18+"
+   ],
+   "cues": [
+    "ภาษาอังกฤษ",
+    "บัญชี",
+    "18"
+   ]
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "US",
+    "India",
+    "Japan",
+    "South Korea"
+   ],
+   "cues": [
+    "สหรัฐฯ",
+    "อินเดีย",
+    "ญี่ปุ่น",
+    "เกาหลีใต้"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "Mac"
+    },
+    {
+     "icon": "chip",
+     "label": "Apple Silicon"
+    },
+    {
+     "icon": "doc",
+     "label": "macOS 15.0+"
+    }
+   ],
+   "cues": [
+    "Mac",
+    "Apple",
+    "macOS"
+   ]
+  },
+  "beat8": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Nov 19",
+     "label": "Paid plans"
+    },
+    {
+     "date": "Dec 15",
+     "label": "Free rollout"
+    }
+   ],
+   "at": 1
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "One-click stop"
+    },
+    {
+     "icon": "alert",
+     "label": "Login or pay"
+    },
+    {
+     "icon": "shield",
+     "label": "Waits for you"
+    }
+   ],
+   "cues": [
+    "หยุด",
+    "ล็อกอิน",
+    "ยืนยัน"
+   ]
+  }
+ },
+ "say": {
+  "hook": "Gemini คุม Mac ทำงานแทนคุณได้ฟรีแล้ว เหมือนมีผู้ช่วยนั่งอีกโต๊ะ แต่ฟรีแค่ 4 ประเทศ ไม่มีไทย!",
+  "beat0": "Google ระบุเมื่อ 15 ธันวาคม 2026 ว่าทยอยเปิด computer use ในแอป Gemini บน Mac ให้ใช้ฟรี",
+  "beat1": "Gemini ทำงานในหน้าต่างเบื้องหลัง เหมือนผู้ช่วยที่นั่งโต๊ะที่สอง ส่วนคุณใช้โต๊ะตัวเองต่อได้",
+  "beat2": "มันคลิก พิมพ์ ใช้เมนู กรอกฟอร์มให้ ตัวอย่างของ Google คือปรับสีภาพเป็นชุด และทำสไลด์",
+  "beat3": "ดูพรีวิวสดได้ในแชต เรียกใช้ด้วยการพิมพ์ @Computer use ในคำสั่ง",
+  "beat4": "คุณเลือกแอป ดูสด หยุดชั่วคราว และอนุมัติการกระทำสำคัญก่อนได้ เหมือนเดินไปดูโต๊ะที่สอง",
+  "beat5": "แต่ฟรีมีขอบเขต ต้องใช้ภาษาอังกฤษ บัญชี Google ส่วนตัว และอายุ 18 ปีขึ้นไป",
+  "beat6": "ฟรีเฉพาะสหรัฐฯ อินเดีย ญี่ปุ่น และเกาหลีใต้ รวม 4 ประเทศ ไม่มีไทยในรายชื่อ",
+  "beat7": "ตอนเปิดตัวต้องใช้ Mac ชิป Apple Silicon และ macOS Sequoia 15.0 ขึ้นไป",
+  "beat8": "ก่อนหน้านี้ วันที่ 19 พฤศจิกายน เปิดเฉพาะแผนจ่ายเงิน AI Plus, Pro และ Ultra ในสหรัฐฯ",
+  "beat9": "กดหยุดได้ในคลิกเดียว และ Gemini หยุดรอเมื่อต้องล็อกอิน จ่ายเงิน หรือยืนยัน",
+  "card0": "สรุปประเด็น! หนึ่ง computer use ของ Gemini บน Mac ใช้ฟรีใน 4 ประเทศ",
+  "card1": "สอง ผู้ช่วยทำงานที่โต๊ะที่สอง ส่วนคุณหยุดและอนุมัติได้",
+  "card2": "สาม ต้องใช้ภาษาอังกฤษ อายุ 18 ปีขึ้นไป และ Mac ชิป Apple Silicon",
+  "close": "โต๊ะที่สองยังมีเงื่อนไข! งานแรกที่อยากให้ช่วย A ปรับภาพเป็นชุด หรือ B ทำสไลด์ comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "Gemini can now run your Mac for free, like a helper at a second desk, but only in 4 countries, not Thailand!",
+  "beat0": "Google said on December 15 it is rolling out computer use in the Gemini Mac app, free.",
+  "beat1": "Gemini works in a background window, like a helper at a second desk while you keep yours.",
+  "beat2": "It clicks, types and fills forms. Google's examples: batch photo edits and slides.",
+  "beat3": "You watch a live preview in chat, and call it by typing at Computer use.",
+  "beat4": "You pick the apps, watch live, pause, and approve key actions first.",
+  "beat5": "But the free version has limits: English, personal Google accounts, and ages 18 and up.",
+  "beat6": "Free only in the US, India, Japan and South Korea. Not Thailand.",
+  "beat7": "At launch it needed a Mac with Apple Silicon and macOS Sequoia 15.0 or later.",
+  "beat8": "Before that, on November 19, it was only for paid AI Plus, Pro and Ultra users in the US.",
+  "beat9": "One click stops it, and Gemini waits when it needs a login, a payment or a confirmation.",
+  "card0": "Recap! One: computer use is free in 4 countries.",
+  "card1": "Two: the helper works at a second desk, and you can pause and approve.",
+  "card2": "Three: English, 18 and up, and an Apple Silicon Mac.",
+  "close": "The second desk has conditions! Which job first, A batch photo edits or B slide decks? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

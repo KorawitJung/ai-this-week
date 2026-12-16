@@ -1,0 +1,263 @@
+{
+ "story": {
+  "title_th": "AIsphere เปิดตัวโมเดลวิดีโอ PixVerse V7 สร้างภาพพร้อมเสียงต่อเนื่องได้ถึง 60 วินาที",
+  "summary_th": "AIsphere ออก PixVerse V7 เพิ่มโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที ควบคุมเวลาละเอียด 0.1 วินาที และสร้างได้เร็วขึ้น",
+  "title_en": "AIsphere releases PixVerse V7 video model with 60-second audio-video beta",
+  "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+  "source": "Pandaily",
+  "facts": [
+   {
+    "text": "PixVerse V7 ออกวันที่ 15 ธันวาคม 2026 เน้นงานระดับมืออาชีพและเชิงพาณิชย์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าโหมดเบต้า 60 วินาทีคุมตัวละคร ฉาก แสง การเคลื่อนไหว และมุมกล้องให้ต่อเนื่อง",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "สั่งเป็นช่วงเวลาได้ละเอียด 0.1 วินาที ทั้งการเปลี่ยนช็อต การกระทำ บทพูด จังหวะเพลง และเอฟเฟกต์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "รับข้อความ ภาพ เสียง และวิดีโอเป็นต้นแบบ และใช้โครงวิดีโอเดิมโดยเปลี่ยนคน สินค้า ฉาก หรือเสียงได้",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าทดสอบแปลงภาพเป็นวิดีโอที่ 480P คลิป 15 วินาทีใช้เวลาราว 70 วินาที คลิป 30 วินาทีใช้ราว 100 วินาที (ค่ามัธยฐาน)",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าใช้เวลาสร้างราวหนึ่งในห้าของโมเดลเรือธงที่เทียบกัน",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "สร้างบน PixVerse OmniCore สถาปัตยกรรมเดียวที่รวมข้อความ ภาพ วิดีโอ และเสียง",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทยกตัวอย่างการใช้งาน เช่น ละครสั้น AI โฆษณาเล่าเรื่อง เดโมสินค้า และพรีวิวภาพยนตร์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "ใช้ได้บนแพลตฟอร์ม API ของ AIsphere",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "PixVerse ประกาศเองว่า ณ วันที่ 15 ธันวาคม V7 ได้อันดับ 1 ในหมวดข้อความเป็นวิดีโอ และคะแนนเท่ากับอันดับสูงสุดในหมวดภาพเป็นวิดีโอ บน Artificial Analysis ซึ่งจัดอันดับจากการโหวตของคน ยังไม่มีผลทดสอบอิสระเผยแพร่",
+    "url": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en"
+   }
+  ],
+  "pages": [
+   "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en"
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-16T06:41:39+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Pandaily",
+   "source_page": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+   "image_url": "https://cms-image.pandaily.com/1/pixverse_39c62de8d7.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Photograph:  Frank C. Müller, Baden-Baden",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dolly_(fcm).jpg",
+   "commons_title": "File:Dolly (fcm).jpg",
+   "credit": "ภาพ: Photograph:  Frank C. Müller, Baden-Bade / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Sean P. Anderson from Dallas, TX, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg",
+   "commons_title": "File:Arri Alexa camera.jpg",
+   "credit": "ภาพ: Sean P. Anderson from Dallas, TX, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Fylip22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olive_video_editor_Alpha_0.1.0_2019-10_1e3cf533-fr.png",
+   "commons_title": "File:Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png",
+   "credit": "ภาพ: Fylip22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Mattbr",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg",
+   "commons_title": "File:Clapperboard, O2 film, September 2008.jpg",
+   "credit": "ภาพ: Mattbr / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Irakli Metreveli",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Decoupage1.jpg",
+   "commons_title": "File:Decoupage1.jpg",
+   "credit": "ภาพ: Irakli Metreveli / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "NadiaMalion",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Product_Photography_example.jpg",
+   "commons_title": "File:Product Photography example.jpg",
+   "credit": "ภาพ: NadiaMalion / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Hubertl",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Studioarrangement_for_product_photography_and_video_2296.jpg",
+   "commons_title": "File:Studioarrangement for product photography and video 2296.jpg",
+   "credit": "ภาพ: Hubertl / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Nullcron",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Videowisconsinstudio.jpg",
+   "commons_title": "File:Videowisconsinstudio.jpg",
+   "credit": "ภาพ: Nullcron / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "mannyisdead on Deviantart",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moviola_Steenbeck,_flatbed_editing_machine_close-up.jpg",
+   "commons_title": "File:Moviola Steenbeck, flatbed editing machine close-up.jpg",
+   "credit": "ภาพ: mannyisdead on Deviantart / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat9"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Photograph:  Frank C. Müller, Baden-Baden",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dolly_(fcm).jpg",
+   "commons_title": "File:Dolly (fcm).jpg",
+   "credit": "ภาพ: Photograph:  Frank C. Müller, Baden-Bade / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Fylip22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olive_video_editor_Alpha_0.1.0_2019-10_1e3cf533-fr.png",
+   "commons_title": "File:Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png",
+   "credit": "ภาพ: Fylip22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.png",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "B'art homme",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Early_Morphing_with_motion_control_storyboard_c._1991_Barry_Thomas_director_and_producer_with_animator_Stephen_Regelous_doing_Fresh_food_TVC_for_NZ_Caner_society..._sandwiches_etcy.jpg",
+   "commons_title": "File:Early Morphing with motion control storyboard c. 1991 Barry Thomas director and producer with animator Stephen Regelous doing Fresh food TVC for NZ Caner society... sandwiches etcy.jpg",
+   "credit": "ภาพ: B'art homme / Wikimedia Commons (CC0)",
+   "file": "img/commons-14.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+   "about": "Page headline: AIsphere Releases PixVerse V7 Video Model With 60-Second Audio-Video Beta and Faster Generation",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

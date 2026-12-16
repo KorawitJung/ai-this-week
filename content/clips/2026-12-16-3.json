@@ -1,0 +1,558 @@
+{
+ "id": "2026-12-16-3",
+ "story": {
+  "title_th": "AIsphere เปิดตัวโมเดลวิดีโอ PixVerse V7 สร้างภาพพร้อมเสียงต่อเนื่องได้ถึง 60 วินาที",
+  "summary_th": "AIsphere ออก PixVerse V7 เพิ่มโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที ควบคุมเวลาละเอียด 0.1 วินาที และสร้างได้เร็วขึ้น",
+  "title_en": "AIsphere releases PixVerse V7 video model with 60-second audio-video beta",
+  "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+  "source": "Pandaily",
+  "facts": [
+   {
+    "text": "PixVerse V7 ออกวันที่ 15 ธันวาคม 2026 เน้นงานระดับมืออาชีพและเชิงพาณิชย์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าโหมดเบต้า 60 วินาทีคุมตัวละคร ฉาก แสง การเคลื่อนไหว และมุมกล้องให้ต่อเนื่อง",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "สั่งเป็นช่วงเวลาได้ละเอียด 0.1 วินาที ทั้งการเปลี่ยนช็อต การกระทำ บทพูด จังหวะเพลง และเอฟเฟกต์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "รับข้อความ ภาพ เสียง และวิดีโอเป็นต้นแบบ และใช้โครงวิดีโอเดิมโดยเปลี่ยนคน สินค้า ฉาก หรือเสียงได้",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าทดสอบแปลงภาพเป็นวิดีโอที่ 480P คลิป 15 วินาทีใช้เวลาราว 70 วินาที คลิป 30 วินาทีใช้ราว 100 วินาที (ค่ามัธยฐาน)",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทระบุว่าใช้เวลาสร้างราวหนึ่งในห้าของโมเดลเรือธงที่เทียบกัน",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "สร้างบน PixVerse OmniCore สถาปัตยกรรมเดียวที่รวมข้อความ ภาพ วิดีโอ และเสียง",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "บริษัทยกตัวอย่างการใช้งาน เช่น ละครสั้น AI โฆษณาเล่าเรื่อง เดโมสินค้า และพรีวิวภาพยนตร์",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "ใช้ได้บนแพลตฟอร์ม API ของ AIsphere",
+    "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta"
+   },
+   {
+    "text": "PixVerse ประกาศเองว่า ณ วันที่ 15 ธันวาคม V7 ได้อันดับ 1 ในหมวดข้อความเป็นวิดีโอ และคะแนนเท่ากับอันดับสูงสุดในหมวดภาพเป็นวิดีโอ บน Artificial Analysis ซึ่งจัดอันดับจากการโหวตของคน ยังไม่มีผลทดสอบอิสระเผยแพร่",
+    "url": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en"
+   }
+  ],
+  "pages": [
+   "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en"
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-16T06:41:39+07:00",
+ "hook": "One *60-second* take, the company says",
+ "cards": [
+  {
+   "head": "What launched",
+   "text": "PixVerse V7 adds a *60-second* beta, the company says"
+  },
+  {
+   "head": "Fine control",
+   "text": "Timing down to *0.1* s for shots, lines and music"
+  },
+  {
+   "head": "Check this",
+   "text": "Speed and ranking come from the *company*; no outside tests yet"
+  }
+ ],
+ "beats": [
+  "V7 launches Dec 15 for *pro* and commercial use",
+  "#60 sec# beta: one *long take* with sound",
+  "Company: *characters*, light, camera hold",
+  "#0.1 sec# timing for shots, lines, music",
+  "Start from *text*, image, audio or video",
+  "But these are the *company's own* claims",
+  "#70 sec# to make a 15-second clip at 480P",
+  "About *one-fifth* the time of similar models",
+  "*No. 1* in text-to-video, PixVerse says",
+  "Image-to-video: *tied* for the top score"
+ ],
+ "takeaway": "One *long take*, but the numbers are the company's own",
+ "question": {
+  "text": "What would you check *first*?",
+  "a": "Independent tests",
+  "b": "Real sample clips"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Pandaily",
+   "source_page": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+   "image_url": "https://cms-image.pandaily.com/1/pixverse_39c62de8d7.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Photograph:  Frank C. Müller, Baden-Baden",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dolly_(fcm).jpg",
+   "commons_title": "File:Dolly (fcm).jpg",
+   "credit": "ภาพ: Photograph:  Frank C. Müller, Baden-Bade / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Sean P. Anderson from Dallas, TX, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg",
+   "commons_title": "File:Arri Alexa camera.jpg",
+   "credit": "ภาพ: Sean P. Anderson from Dallas, TX, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Fylip22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olive_video_editor_Alpha_0.1.0_2019-10_1e3cf533-fr.png",
+   "commons_title": "File:Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png",
+   "credit": "ภาพ: Fylip22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Mattbr",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg",
+   "commons_title": "File:Clapperboard, O2 film, September 2008.jpg",
+   "credit": "ภาพ: Mattbr / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Irakli Metreveli",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Decoupage1.jpg",
+   "commons_title": "File:Decoupage1.jpg",
+   "credit": "ภาพ: Irakli Metreveli / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "NadiaMalion",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Product_Photography_example.jpg",
+   "commons_title": "File:Product Photography example.jpg",
+   "credit": "ภาพ: NadiaMalion / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Hubertl",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Studioarrangement_for_product_photography_and_video_2296.jpg",
+   "commons_title": "File:Studioarrangement for product photography and video 2296.jpg",
+   "credit": "ภาพ: Hubertl / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Nullcron",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Videowisconsinstudio.jpg",
+   "commons_title": "File:Videowisconsinstudio.jpg",
+   "credit": "ภาพ: Nullcron / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "mannyisdead on Deviantart",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moviola_Steenbeck,_flatbed_editing_machine_close-up.jpg",
+   "commons_title": "File:Moviola Steenbeck, flatbed editing machine close-up.jpg",
+   "credit": "ภาพ: mannyisdead on Deviantart / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.png",
+   "credit": "ภาพ: geekiki.com",
+   "source_page": "https://geekiki.com/blog/pixverse-v7-60-segundos-video-audio-nativo-2k?lang=en",
+   "image_url": "https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat9"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Photograph:  Frank C. Müller, Baden-Baden",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dolly_(fcm).jpg",
+   "commons_title": "File:Dolly (fcm).jpg",
+   "credit": "ภาพ: Photograph:  Frank C. Müller, Baden-Bade / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Fylip22",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olive_video_editor_Alpha_0.1.0_2019-10_1e3cf533-fr.png",
+   "commons_title": "File:Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png",
+   "credit": "ภาพ: Fylip22 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.png",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "B'art homme",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Early_Morphing_with_motion_control_storyboard_c._1991_Barry_Thomas_director_and_producer_with_animator_Stephen_Regelous_doing_Fresh_food_TVC_for_NZ_Caner_society..._sandwiches_etcy.jpg",
+   "commons_title": "File:Early Morphing with motion control storyboard c. 1991 Barry Thomas director and producer with animator Stephen Regelous doing Fresh food TVC for NZ Caner society... sandwiches etcy.jpg",
+   "credit": "ภาพ: B'art homme / Wikimedia Commons (CC0)",
+   "file": "img/commons-14.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+   "about": "Page headline: AIsphere Releases PixVerse V7 Video Model With 60-Second Audio-Video Beta and Faster Generation",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://aithority.com/wp-content/uploads/2026/12/MarTech-Series-8.jpg": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>",
+  "https://aithority.com/video/pixverse-unveils-v7-frontier-ai-video-model-with-greater-speed-precision-and-lower-cost/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-16T12:07:43+07:00",
+ "title": "PixVerse V7 adds a 60-second audio-video beta mode",
+ "caption_th": {
+  "hook": "PixVerse V7 ทำวิดีโอ 60 วินาที (เบต้า)",
+  "cards": [
+   {
+    "head": "เปิดตัวอะไร",
+    "text": "บริษัทระบุว่า V7 มีโหมดเบต้าวิดีโอพร้อมเสียง 60 วินาที"
+   },
+   {
+    "head": "คุมละเอียด",
+    "text": "สั่งเวลาละเอียด 0.1 วินาที ทั้งช็อตและจังหวะเพลง"
+   },
+   {
+    "head": "ต้องระวัง",
+    "text": "ความเร็วและอันดับมาจากบริษัทเอง ยังไม่มีผลทดสอบอิสระ"
+   }
+  ],
+  "takeaway": "เทคเดียวยาว แต่ตัวเลขเป็นของบริษัทเอง",
+  "question": {
+   "text": "จะตรวจอะไรก่อน?",
+   "a": "ทดสอบอิสระ",
+   "b": "คลิปตัวอย่างจริง"
+  }
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The launch"
+  },
+  {
+   "beat": 1,
+   "label": "The long take"
+  },
+  {
+   "beat": 5,
+   "label": "Speed claims"
+  },
+  {
+   "beat": 8,
+   "label": "The ranking"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "AIsphere API"
+    },
+    {
+     "icon": "tv",
+     "label": "PixVerse V7"
+    }
+   ],
+   "cues": [
+    "AIsphere",
+    "PixVerse"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "One long take"
+    },
+    {
+     "icon": "star",
+     "label": "Beta: 60 s"
+    }
+   ],
+   "cues": [
+    "เบต้า",
+    "60"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Characters",
+    "Scene",
+    "Light",
+    "Motion",
+    "Camera angle"
+   ],
+   "cues": [
+    "ตัวละคร",
+    "ฉาก",
+    "แสง",
+    "การเคลื่อนไหว",
+    "มุมกล้อง"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Shot changes",
+    "Actions",
+    "Dialogue",
+    "Music beats",
+    "Effects"
+   ],
+   "cues": [
+    "เปลี่ยนช็อต",
+    "การกระทำ",
+    "บทพูด",
+    "จังหวะเพลง",
+    "เอฟเฟกต์"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Text"
+    },
+    {
+     "icon": "star",
+     "label": "Image"
+    },
+    {
+     "icon": "bolt",
+     "label": "Audio"
+    },
+    {
+     "icon": "tv",
+     "label": "Video"
+    }
+   ],
+   "cues": [
+    "ข้อความ",
+    "ภาพ",
+    "เสียง",
+    "วิดีโอ"
+   ]
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "Self-reported",
+   "note": "The company's own numbers"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "15 s take"
+    },
+    {
+     "icon": "bolt",
+     "label": "About 70 s"
+    }
+   ],
+   "cues": [
+    "15",
+    "70"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "V7 (company)"
+    },
+    {
+     "icon": "server",
+     "label": "Similar flagships"
+    }
+   ],
+   "cues": [
+    "เวลาสร้าง",
+    "เรือธง"
+   ]
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "PixVerse says"
+    },
+    {
+     "icon": "star",
+     "label": "Text-to-video: No. 1"
+    }
+   ],
+   "cues": [
+    "PixVerse",
+    "อันดับ"
+   ]
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "Image-to-video: tie"
+    },
+    {
+     "icon": "search",
+     "label": "No outside tests yet"
+    }
+   ],
+   "cues": [
+    "ภาพเป็นวิดีโอ",
+    "ทดสอบอิสระ"
+   ]
+  }
+ },
+ "say": {
+  "hook": "บริษัทระบุว่า PixVerse V7 สร้างวิดีโอพร้อมเสียงเทคเดียวยาวถึง 60 วินาที ในโหมดเบต้า!",
+  "beat0": "AIsphere ออก PixVerse V7 เมื่อ 15 ธันวาคม 2026 เน้นงานมืออาชีพและเชิงพาณิชย์ ใช้ผ่าน API ได้",
+  "beat1": "บริษัทระบุว่าโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที เหมือนถ่ายเทคเดียวยาว",
+  "beat2": "บริษัทระบุว่าคุมตัวละคร ฉาก แสง การเคลื่อนไหว และมุมกล้องให้ต่อเนื่อง",
+  "beat3": "สั่งเวลาละเอียด 0.1 วินาที ทั้งเปลี่ยนช็อต การกระทำ บทพูด จังหวะเพลง และเอฟเฟกต์",
+  "beat4": "รับข้อความ ภาพ เสียง และวิดีโอเป็นต้นแบบ แล้วเปลี่ยนคน สินค้า ฉาก หรือเสียงได้",
+  "beat5": "แต่ตัวเลขความเร็วต่อจากนี้ บริษัททดสอบและระบุเองทั้งหมด",
+  "beat6": "แปลงภาพเป็นวิดีโอที่ 480P คลิป 15 วินาทีใช้เวลาราว 70 วินาที คลิป 30 วินาทีใช้ราว 100 วินาที",
+  "beat7": "บริษัทระบุว่าใช้เวลาสร้างราวหนึ่งในห้าของโมเดลเรือธงระดับใกล้เคียงกัน",
+  "beat8": "PixVerse ประกาศเองว่า V7 ได้อันดับ 1 บน Artificial Analysis ในหมวดข้อความเป็นวิดีโอ",
+  "beat9": "ส่วนหมวดภาพเป็นวิดีโอ คะแนนเท่ากับโมเดลอื่นที่อยู่บนสุด และยังไม่มีผลทดสอบอิสระ",
+  "card0": "สรุปประเด็น! หนึ่ง บริษัทระบุว่าโหมดเบต้าทำวิดีโอพร้อมเสียงเทคเดียว 60 วินาที",
+  "card1": "สอง คุมเวลาละเอียด 0.1 วินาที ทั้งช็อตและจังหวะเพลง",
+  "card2": "สาม ตัวเลขความเร็วและอันดับมาจากบริษัทเอง ยังไม่มีผลทดสอบอิสระ",
+  "close": "เทคเดียว 60 วินาที แต่ตัวเลขเป็นของบริษัทเอง! จะตรวจอะไรก่อน A ทดสอบอิสระ หรือ B คลิปตัวอย่างจริง comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "The company says PixVerse V7 can make sound-and-video in one 60-second take, in beta!",
+  "beat0": "AIsphere released V7 on December 15 for pro and commercial work, with an API.",
+  "beat1": "The company says the beta mode makes video with sound for up to 60 seconds, like one long take.",
+  "beat2": "It says characters, scenes, light and camera stay consistent.",
+  "beat3": "You direct in 0.1-second steps: shots, actions, dialogue, music.",
+  "beat4": "Start from text, images, audio or video, then swap parts.",
+  "beat5": "But the speed numbers are the company's own.",
+  "beat6": "Image to video at 480P: a 15-second clip takes about 70 seconds, a 30-second clip about 100.",
+  "beat7": "The company says it takes about one-fifth of the time of comparable flagship models.",
+  "beat8": "PixVerse itself says V7 ranks No. 1 on Artificial Analysis for text-to-video.",
+  "beat9": "In image-to-video it ties for the top score, and no independent tests are out yet.",
+  "card0": "Recap! One: the company says the beta makes 60-second video with sound.",
+  "card1": "Two: 0.1-second control over shots and music beats.",
+  "card2": "Three: the numbers come from the company itself.",
+  "close": "One 60-second take, but the numbers are the company's own! Check what first, A independent tests or B real samples? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,522 @@
+{
+ "id": "2026-12-16-1",
+ "story": {
+  "title_th": "นิวยอร์กไทมส์ทำข้อตกลงอนุญาตใช้เนื้อหากับ Google สำหรับ AI",
+  "summary_th": "นิวยอร์กไทมส์ประกาศข้อตกลงหลายปีกับ Google ให้ Google ฝึกโมเดล AI จากบทความของ NYT และแสดงสรุปกับข้อความตัดตอนในผลิตภัณฑ์ AI ของ Google ได้",
+  "title_en": "The New York Times reaches AI licensing deal with Google",
+  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "source": "The Verge",
+  "pages": [
+   "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+   "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+  ],
+  "facts": [
+   {
+    "text": "นิวยอร์กไทมส์ประกาศข้อตกลงวันอังคารที่ 15 ธันวาคม 2026 เป็นข้อตกลงหลายปี และไม่เปิดเผยเงื่อนไขทางการเงิน",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "ตามแหล่งข่าวที่รู้เรื่องข้อตกลงซึ่ง TheWrap อ้าง Google แสดงสรุปแบบเรียลไทม์และข้อความตัดตอนสั้นๆ ในผลิตภัณฑ์ AI ได้ และฝึกโมเดลพื้นฐานจากเนื้อหาที่เป็นข้อความได้",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "ข้อตกลงนี้ขยายความร่วมมือทางธุรกิจเดิมที่ทั้งสองบริษัทมีอยู่แล้ว",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "Google ระบุว่ามีสำนักข่าวทั่วโลกมากกว่า 400 แห่งในโครงการข่าวกับ AI ที่ Google จ่ายค่าเนื้อหาให้",
+    "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/"
+   },
+   {
+    "text": "ข้อตกลง AI แบบสร้างเนื้อหาครั้งแรกของนิวยอร์กไทมส์ทำกับ Amazon ในเดือนพฤษภาคม 2025",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "นิวยอร์กไทมส์ฟ้อง OpenAI และ Microsoft ในเดือนธันวาคม 2023 และฟ้อง Perplexity กับบริษัทผู้สร้าง Grok ด้วย",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "CNN ทำข้อตกลง AI กับ Google ในเดือนตุลาคม ส่วน Axios และ Financial Times ก็อยู่ในโครงการของ Google",
+    "url": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   },
+   {
+    "text": "Engadget อ้างข้อมูล Chartbeat ว่ายอดเปิดอ่านที่ Google Search ส่งให้สำนักข่าวลดลง 34% เมื่อเทียบกับปีก่อน",
+    "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-16T06:41:39+07:00",
+ "hook": "Google gets a *library card* to the NYT",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "The NYT signs a *multi-year* AI deal with Google"
+  },
+  {
+   "head": "What Google gets",
+   "text": "Sources say it can *train* on Times text and quote it"
+  },
+  {
+   "head": "Still in court",
+   "text": "The Times is *suing* OpenAI, Microsoft and others"
+  }
+ ],
+ "beats": [
+  "NYT announces a *multi-year* Google deal",
+  "Google can *train* models on Times text",
+  "And show *live summaries* and short excerpts",
+  "Builds on a *partnership* already in place",
+  "#400+# news outlets in Google's AI program",
+  "But the Times is *suing* other AI firms",
+  "*OpenAI* and Microsoft: sued in Dec 2023",
+  "*Perplexity* and Grok's maker sued too",
+  "#34%# fewer Google Search visits to news"
+ ],
+ "takeaway": "A *library card* for Google, lawsuits for others",
+ "question": {
+  "text": "Which route works *better*?",
+  "a": "Licence deals",
+  "b": "Lawsuits"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/3-4.jpg",
+   "credit": "ภาพ: sg.finance.yahoo.com",
+   "source_page": "https://sg.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html",
+   "image_url": "https://s.yimg.com/lo/mysterio/api/087653a5e6bfe774565be483dc643e60e2477b600d87863ddc19c977ce6ba1c7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F78a753622a557d30fbe767b2ad09ca5b.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Asoundd",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+   "commons_title": "File:Googleplex HQ (cropped).jpg",
+   "credit": "ภาพ: Asoundd / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:New_York_Times_newsroom.jpg",
+   "author": "Bpaulh (talk)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_newsroom.jpg",
+   "commons_title": "File:New York Times newsroom.jpg",
+   "credit": "ภาพ: Bpaulh (talk) / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "SounderBruce",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+   "commons_title": "File:Amazon Spheres from 6th Avenue, April 2020.jpg",
+   "credit": "ภาพ: SounderBruce / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Michael Barera",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlanta_August_2016_18_(CNN_Center).jpg",
+   "commons_title": "File:Atlanta August 2016 18 (CNN Center).jpg",
+   "credit": "ภาพ: Michael Barera / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Ajay Suresh from New York, NY, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_-_New_York_Times_Logo_(48193455772).jpg",
+   "commons_title": "File:New York Times Building - New York Times Logo (48193455772).jpg",
+   "credit": "ภาพ: Ajay Suresh from New York, NY, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+   "commons_title": "File:1515 Third Street.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Jiaqian AirplaneFan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+   "commons_title": "File:Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "credit": "ภาพ: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Jdforrester",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_Building_at_sunset,_2021-09-30.jpg",
+   "commons_title": "File:The New York Times Building at sunset, 2021-09-30.jpg",
+   "credit": "ภาพ: Jdforrester / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+   "image_url": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Asoundd",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+   "commons_title": "File:Googleplex HQ (cropped).jpg",
+   "credit": "ภาพ: Asoundd / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Ajay Suresh from New York, NY, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_-_New_York_Times_Logo_(48193455772).jpg",
+   "commons_title": "File:New York Times Building - New York Times Logo (48193455772).jpg",
+   "credit": "ภาพ: Ajay Suresh from New York, NY, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+   "about": "Page headline: New York Times enters AI content partnership with Google",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-16T12:06:57+07:00",
+ "title": "NYT signs multi-year AI licensing deal with Google",
+ "caption_th": {
+  "hook": "NYT ให้ Google อ่านบทความไปฝึก AI",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "NYT ทำข้อตกลงหลายปีกับ Google เรื่องเนื้อหากับ AI"
+   },
+   {
+    "head": "Google ได้อะไร",
+    "text": "ตามแหล่งข่าว ฝึกโมเดลและแสดงสรุปกับข้อความตัดตอนได้"
+   },
+   {
+    "head": "ยังมีคดีอยู่",
+    "text": "ไทมส์ยังฟ้อง OpenAI, Microsoft และรายอื่น"
+   }
+  ],
+  "takeaway": "บัตรห้องสมุดของ Google แต่รายอื่นยังถูกฟ้อง",
+  "question": {
+   "text": "แบบไหนได้ผลกว่ากัน?",
+   "a": "ข้อตกลงอนุญาต",
+   "b": "การฟ้องร้อง"
+  }
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The deal"
+  },
+  {
+   "beat": 1,
+   "label": "What Google gets"
+  },
+  {
+   "beat": 4,
+   "label": "Bigger picture"
+  },
+  {
+   "beat": 5,
+   "label": "The lawsuits"
+  },
+  {
+   "beat": 8,
+   "label": "Search traffic"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "NYT articles"
+    },
+    {
+     "icon": "book",
+     "label": "Library card"
+    },
+    {
+     "icon": "search",
+     "label": "Google"
+    }
+   ],
+   "cues": [
+    "ไทมส์",
+    "ข้อตกลง",
+    "Google"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Google"
+    },
+    {
+     "icon": "chip",
+     "label": "Trains models"
+    },
+    {
+     "icon": "doc",
+     "label": "Times text"
+    }
+   ],
+   "cues": [
+    "Google",
+    "ฝึก",
+    "ข้อความ"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Times text",
+    "Live summaries",
+    "Short excerpts"
+   ],
+   "cues": [
+    "ข้อความ",
+    "สรุป",
+    "ตัดตอน"
+   ]
+  },
+  "beat3": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "May 2025",
+     "label": "Amazon deal"
+    },
+    {
+     "date": "Dec 2026",
+     "label": "Google deal"
+    }
+   ],
+   "at": 1
+  },
+  "beat4": {
+   "type": "spread",
+   "from": "Google",
+   "label": "AI news program",
+   "to": "400+ outlets"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Library card: Google"
+    },
+    {
+     "icon": "gavel",
+     "label": "Court: others"
+    }
+   ],
+   "hot": 1
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Court"
+    },
+    {
+     "icon": "users",
+     "label": "OpenAI"
+    },
+    {
+     "icon": "users",
+     "label": "Microsoft"
+    }
+   ],
+   "cues": [
+    "ศาล",
+    "OpenAI",
+    "Microsoft"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Perplexity"
+    },
+    {
+     "icon": "gavel",
+     "label": "Grok's maker"
+    },
+    {
+     "icon": "book",
+     "label": "Google: has card"
+    }
+   ],
+   "cues": [
+    "Perplexity",
+    "Grok",
+    "Google"
+   ],
+   "hot": 2
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Google Search"
+    },
+    {
+     "icon": "doc",
+     "label": "News: down 34%"
+    }
+   ],
+   "cues": [
+    "Google",
+    "สำนักข่าว"
+   ]
+  }
+ },
+ "say": {
+  "hook": "นิวยอร์กไทมส์ให้ Google อ่านบทความไปฝึก AI ได้แล้ว เหมือนออกบัตรห้องสมุดให้!",
+  "beat0": "ไทมส์ประกาศข้อตกลงหลายปีกับ Google ไม่เปิดเผยเงื่อนไขทางการเงิน",
+  "beat1": "ตามแหล่งข่าวที่ TheWrap อ้าง Google ฝึกโมเดลจากข้อความของไทมส์ได้ เหมือนมีบัตรห้องสมุด",
+  "beat2": "ข้อความของไทมส์โชว์ในผลิตภัณฑ์ AI ของ Google ได้ทั้งสรุปแบบเรียลไทม์ และข้อความตัดตอนสั้นๆ",
+  "beat3": "ข้อตกลงนี้ต่อยอดความร่วมมือเดิม ส่วนข้อตกลง AI แรกของไทมส์ทำกับ Amazon เดือนพฤษภาคม 2025",
+  "beat4": "Google ระบุว่ามีสำนักข่าวกว่า 400 แห่งในโครงการข่าวกับ AI ที่ Google จ่ายค่าเนื้อหาให้",
+  "beat5": "แต่ไทมส์ไม่ได้ตกลงกับทุกค่าย บางรายถูกฟ้องอยู่ ฝั่งนั้นอยู่ในศาล ไม่ได้อยู่ในห้องสมุด",
+  "beat6": "ฝั่งศาล ไทมส์ฟ้อง OpenAI และ Microsoft ตั้งแต่ธันวาคม 2023 นี่คือการฟ้อง ไม่ใช่คำตัดสิน",
+  "beat7": "ไทมส์ยังฟ้อง Perplexity และบริษัทผู้สร้าง Grok ด้วย ส่วน Google มีบัตรห้องสมุดแล้ว",
+  "beat8": "Engadget อ้างข้อมูล Chartbeat ว่ายอดเปิดอ่านที่ Google Search ส่งให้สำนักข่าวลดลง 34% จากปีก่อน",
+  "card0": "สรุปประเด็น! หนึ่ง ไทมส์ทำข้อตกลงหลายปีให้ Google ใช้เนื้อหากับ AI",
+  "card1": "สอง ตามแหล่งข่าว Google ฝึกโมเดลและแสดงสรุปได้",
+  "card2": "สาม ไทมส์ยังฟ้อง OpenAI, Microsoft, Perplexity และผู้สร้าง Grok",
+  "close": "บัตรห้องสมุดใบเดียว แต่ยังมีคดี! แบบไหนได้ผลกว่า A ข้อตกลงอนุญาต หรือ B การฟ้อง comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "The New York Times just gave Google a library card to read its articles for AI!",
+  "beat0": "It's a multi-year deal. The money terms are undisclosed.",
+  "beat1": "Sources cited by TheWrap say Google can train models on the Times' text, like a library card.",
+  "beat2": "Google's AI products can show live summaries and short excerpts of that text.",
+  "beat3": "It extends an existing partnership. The Times' first AI deal was Amazon, in May 2025.",
+  "beat4": "Google says over 400 news outlets are in its AI news program, where it pays for content.",
+  "beat5": "But the Times did not sign with everyone. Some AI firms it sues are in court, not the library.",
+  "beat6": "In court, the Times sued OpenAI and Microsoft in December 2023. That's a lawsuit, not a verdict.",
+  "beat7": "The Times has also sued Perplexity and the maker of Grok. Google has its library card.",
+  "beat8": "Engadget cites Chartbeat: visits from Google Search to news outlets are down 34% on last year.",
+  "card0": "Recap! One: the Times signed a multi-year AI deal with Google.",
+  "card1": "Two: sources say Google can train on it.",
+  "card2": "Three: the Times is still suing other AI firms.",
+  "close": "One library card, but lawsuits remain! Which works better, A licence deals or B lawsuits? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,542 @@
+{
+ "id": "2026-12-16-5",
+ "story": {
+  "title_th": "Google Flow เพิ่มเอเจนต์สร้างสรรค์ที่ช่วยงานได้มากขึ้น",
+  "summary_th": "Google เปิดตัวเอเจนต์สร้างสรรค์ใหม่ใน Google Flow ในรุ่นพรีวิว",
+  "title_en": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source": "Google AI",
+  "pages": [
+   "https://support.google.com/flow/answer/17093911?hl=en"
+  ],
+  "facts": [
+   {
+    "text": "Google เปิดตัวเอเจนต์ที่ออกแบบใหม่ใน Google Flow วันที่ 15 ธันวาคม 2026 วางแผน สร้าง ใส่เพลง และตัดต่อวิดีโอหลายช็อตยาวสูงสุด 60 วินาทีในแชตเดียว",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "มีสองโหมด Standard และ Deep Thinking",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "เริ่มเปิดให้ผู้ใช้ Google AI Ultra ที่เข้าเกณฑ์ อายุ 18 ปีขึ้นไป บนเว็บเดสก์ท็อป และสลับกลับไปใช้ Flow แบบเดิมได้ในการตั้งค่า",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "Google วางแผนขยายวงกว้างขึ้นต้นปี 2027",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "ทำรายการช็อตพร้อมภาพอ้างอิง ใส่โลโก้ที่อัปโหลด เสียงบรรยาย และเพลงจาก Lyria ได้",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "ใส่โมชันกราฟิกและตัวหนังสือเคลื่อนไหวได้",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "แก้เฉพาะจุดได้ เช่น ข้อความบนไตเติลหรือจังหวะเสียงบรรยาย โดยไม่ต้องทำใหม่ทั้งคลิป",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "ส่งออกได้แบบ 16:9, 9:16 และ 1:1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "ช่วงพรีวิว การวางแผนของเอเจนต์ไม่คิดเงิน แต่ภาพและวิดีโอที่สร้างใช้เครดิต Flow ตามปกติ",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   },
+   {
+    "text": "ค่าเริ่มต้นของเอเจนต์ใน Flow จะถามก่อนทำอะไรที่ใช้เครดิต",
+    "url": "https://support.google.com/flow/answer/17093911?hl=en"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-16T06:41:39+07:00",
+ "hook": "A whole *film crew* in one chat",
+ "cards": [
+  {
+   "head": "What's new",
+   "text": "A Flow agent that *plans, makes and edits* video in one chat"
+  },
+  {
+   "head": "Who gets it",
+   "text": "*Ultra* users first; wider rollout in early 2027"
+  },
+  {
+   "head": "The cost",
+   "text": "Generated media still uses *credits*"
+  }
+ ],
+ "beats": [
+  "Flow's redesigned agent *launches* Dec 15",
+  "Plans, makes, adds music and *edits*",
+  "#60# seconds, many shots, in *one chat*",
+  "Add a *logo*, voiceover and Lyria music",
+  "Fix one *spot* without remaking the clip",
+  "But for now only *Ultra* users get it",
+  "Wider rollout planned for *early 2027*",
+  "Generated media still costs *credits*",
+  "By default it *asks first* before credits",
+  "Export as *16:9*, 9:16 or 1:1"
+ ],
+ "takeaway": "A *film crew* in one chat, for Ultra users first",
+ "question": {
+  "text": "Which crew job do you want *first*?",
+  "a": "Planning shots",
+  "b": "Editing"
+ },
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Google AI",
+   "source_page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Cecimercy Wanza(Ceci)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Real_Strike_Studios_Film_crew_on_set_(2024).jpg",
+   "commons_title": "File:Real Strike Studios Film crew on set (2024).jpg",
+   "credit": "ภาพ: Cecimercy Wanza(Ceci) / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Google AI",
+   "source_page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Drivethru70",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Storyboard_tool_in_Celtx.png",
+   "commons_title": "File:The Storyboard tool in Celtx.png",
+   "credit": "ภาพ: Drivethru70 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Binksternet",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EV_RE20_voiceover_booth.jpg",
+   "commons_title": "File:EV RE20 voiceover booth.jpg",
+   "credit": "ภาพ: Binksternet / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "author": "Nullcron",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Videowisconsinstudio.tif",
+   "commons_title": "File:Videowisconsinstudio.tif",
+   "credit": "ภาพ: Nullcron / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Mattbr",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg",
+   "commons_title": "File:Clapperboard, O2 film, September 2008.jpg",
+   "credit": "ภาพ: Mattbr / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-13.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dietmar Rabich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+   "commons_title": "File:Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg",
+   "credit": "ภาพ: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Cashlee69",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neve_81_Series_Mixing_Console.jpg",
+   "commons_title": "File:Neve 81 Series Mixing Console.jpg",
+   "credit": "ภาพ: Cashlee69 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Nirvana Studios - Custom Circus",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camera_set-up_for_the_indoor_filming.jpg",
+   "commons_title": "File:Camera set-up for the indoor filming.jpg",
+   "credit": "ภาพ: Nirvana Studios - Custom Circus / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google",
+   "author": "Google",
+   "license_url": "https://www.youtube.com/watch?v=JJTdXTf12oQ",
+   "source_page": "https://www.youtube.com/watch?v=JJTdXTf12oQ",
+   "title": "How to use Agent in Google Flow | Find Your Flow",
+   "cut": [
+    79.4,
+    88.5
+   ],
+   "about": "General view of Google Flow with its EARLIER agent (Google video of 24 June 2026, not the agent announced 15 December 2026): media grid and a chat prompt asking for ten scenes of a betta fish",
+   "seconds": 9.11,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat9"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Iván López Fuente",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg",
+   "commons_title": "File:Storyboard - Iván López Fuente.jpg",
+   "credit": "ภาพ: Iván López Fuente / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "James Larrison",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Filming_of_Chicago_Fire_by_the_Chicago_River.jpg",
+   "commons_title": "File:Filming of Chicago Fire by the Chicago River.jpg",
+   "credit": "ภาพ: James Larrison / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Dayron Villaverde from Miami, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Recording_studio_console_for_DAW_work_(2016-03-23_15.01.29_by_DayronV_@pixabay_1290090).jpg",
+   "commons_title": "File:Recording studio console for DAW work (2016-03-23 15.01.29 by DayronV @pixabay 1290090).jpg",
+   "credit": "ภาพ: Dayron Villaverde from Miami, USA / Wikimedia Commons (CC0)",
+   "file": "img/commons-11.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: blog.google",
+   "source_page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "about": "Page headline: A more helpful creative agent in Google Flow",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://support.google.com/flow/answer/17093911?hl=en": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-16T12:07:48+07:00",
+ "title": "Google Flow's new creative agent plans and edits 60-second videos",
+ "caption_th": {
+  "hook": "Google Flow มีกองถ่ายในแชตเดียว",
+  "cards": [
+   {
+    "head": "มีอะไรใหม่",
+    "text": "เอเจนต์ใน Flow วางแผน สร้าง และตัดต่อวิดีโอในแชตเดียว"
+   },
+   {
+    "head": "ใครใช้ได้",
+    "text": "ผู้ใช้ Ultra ก่อน ขยายวงกว้างต้นปี 2027"
+   },
+   {
+    "head": "ค่าใช้จ่าย",
+    "text": "ภาพและวิดีโอที่สร้างยังใช้เครดิต"
+   }
+  ],
+  "takeaway": "กองถ่ายในแชตเดียว เปิดให้ผู้ใช้ Ultra ก่อน",
+  "question": {
+   "text": "อยากให้ช่วยงานไหนก่อน?",
+   "a": "วางแผนช็อต",
+   "b": "ตัดต่อ"
+  }
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The agent"
+  },
+  {
+   "beat": 2,
+   "label": "What it makes"
+  },
+  {
+   "beat": 5,
+   "label": "Who gets it"
+  },
+  {
+   "beat": 7,
+   "label": "Credits"
+  },
+  {
+   "beat": 9,
+   "label": "Export"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Film crew agent"
+    },
+    {
+     "icon": "star",
+     "label": "Google Flow"
+    }
+   ],
+   "cues": [
+    "เอเจนต์",
+    "Flow"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Plans shots"
+    },
+    {
+     "icon": "tv",
+     "label": "Makes video"
+    },
+    {
+     "icon": "star",
+     "label": "Adds music"
+    },
+    {
+     "icon": "bolt",
+     "label": "Edits"
+    }
+   ],
+   "cues": [
+    "วางแผน",
+    "สร้าง",
+    "เพลง",
+    "ตัดต่อ"
+   ]
+  },
+  "beat2": {
+   "type": "chat",
+   "ask": "Plan a 60-second video"
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Shot list + references",
+    "Your logo",
+    "Voiceover",
+    "Lyria music",
+    "Motion graphics"
+   ],
+   "cues": [
+    "รายการช็อต",
+    "โลโก้",
+    "เสียงบรรยาย",
+    "Lyria",
+    "โมชันกราฟิก"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Title text"
+    },
+    {
+     "icon": "bolt",
+     "label": "Voice timing"
+    },
+    {
+     "icon": "tv",
+     "label": "Not whole clip"
+    }
+   ],
+   "cues": [
+    "ไตเติล",
+    "จังหวะ",
+    "ทั้งคลิป"
+   ]
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "Ultra first",
+   "note": "Eligible, 18+, web desktop"
+  },
+  "beat6": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 2026",
+     "label": "Ultra first"
+    },
+    {
+     "date": "Early 2027",
+     "label": "Wider rollout"
+    }
+   ],
+   "at": 0
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Crew planning: free"
+    },
+    {
+     "icon": "tv",
+     "label": "Video: credits"
+    }
+   ],
+   "cues": [
+    "วางแผน",
+    "เครดิต"
+   ],
+   "hot": 1
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Crew asks first"
+    },
+    {
+     "icon": "star",
+     "label": "Before credits"
+    }
+   ],
+   "cues": [
+    "ถาม",
+    "เครดิต"
+   ]
+  },
+  "beat9": {
+   "type": "checklist",
+   "items": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "cues": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ]
+  }
+ },
+ "say": {
+  "hook": "Google Flow มีเอเจนต์ที่วางแผน สร้าง ใส่เพลง และตัดต่อวิดีโอให้ในแชตเดียว เหมือนมีกองถ่ายทั้งทีม!",
+  "beat0": "Google เปิดตัวเอเจนต์ที่ออกแบบใหม่ใน Google Flow เมื่อ 15 ธันวาคม 2026 ในรุ่นพรีวิว",
+  "beat1": "เอเจนต์วางแผน สร้าง ใส่เพลง และตัดต่อวิดีโอ เหมือนกองถ่ายในแชตเดียว มีโหมด Standard กับ Deep Thinking",
+  "beat2": "ทำวิดีโอหลายช็อตยาวสูงสุด 60 วินาที ได้ในแชตเดียว",
+  "beat3": "ทำรายการช็อตพร้อมภาพอ้างอิง ใส่โลโก้ เสียงบรรยาย เพลงจาก Lyria และโมชันกราฟิก",
+  "beat4": "แก้เฉพาะจุดได้ เช่นข้อความบนไตเติลหรือจังหวะเสียงบรรยาย โดยไม่ต้องทำใหม่ทั้งคลิป",
+  "beat5": "แต่ตอนนี้ยังไม่ใช่ทุกคน เริ่มเปิดเฉพาะผู้ใช้ Google AI Ultra ที่เข้าเกณฑ์ อายุ 18 ปีขึ้นไป บนเว็บเดสก์ท็อป",
+  "beat6": "Google วางแผนขยายวงกว้างขึ้นในต้นปี 2027",
+  "beat7": "ช่วงพรีวิว การวางแผนของเอเจนต์ไม่คิดเงิน ส่วนภาพและวิดีโอที่สร้างใช้เครดิต Flow ตามปกติ",
+  "beat8": "ค่าเริ่มต้นของเอเจนต์จะถามก่อนทำอะไรที่ใช้เครดิต",
+  "beat9": "ส่งออกได้ทั้งแบบ 16:9, 9:16 และ 1:1 และสลับกลับไปใช้ Flow แบบเดิมได้",
+  "card0": "สรุปประเด็น! หนึ่ง เอเจนต์ใน Flow ทำวิดีโอสูงสุด 60 วินาทีในแชตเดียว",
+  "card1": "สอง ตอนนี้เปิดเฉพาะผู้ใช้ Ultra ขยายวงกว้างต้นปี 2027",
+  "card2": "สาม ภาพและวิดีโอที่สร้างยังใช้เครดิต Flow ตามปกติ",
+  "close": "กองถ่ายทั้งทีมในแชตเดียว! อยากให้ช่วยงานไหนก่อน A วางแผนช็อต หรือ B ตัดต่อ comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "Google Flow has an agent that plans, makes, scores and edits video in one chat, like a whole film crew!",
+  "beat0": "Google launched a redesigned agent in Google Flow on December 15, in preview.",
+  "beat1": "It plans, creates, adds music and edits, like a crew in one chat. There are two modes.",
+  "beat2": "Multi-shot videos, up to 60 seconds, in one chat.",
+  "beat3": "It adds a shot list, your logo, voiceover, Lyria music and motion graphics.",
+  "beat4": "You can fix just the title text or voice timing, not the whole clip.",
+  "beat5": "But it starts with eligible Google AI Ultra users, 18 and up, on desktop web.",
+  "beat6": "Google plans to widen the rollout in early 2027.",
+  "beat7": "Planning is free in preview, but generated images and video use Flow credits.",
+  "beat8": "By default, it asks before using credits.",
+  "beat9": "Export in 16:9, 9:16 or 1:1, or switch back to classic Flow.",
+  "card0": "Recap! One: the Flow agent makes up to 60-second video in one chat.",
+  "card1": "Two: Ultra users first, more in early 2027.",
+  "card2": "Three: generated media still uses credits.",
+  "close": "A whole film crew in one chat! Which job first, A planning shots or B editing? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
