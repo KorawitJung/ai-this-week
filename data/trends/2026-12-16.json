@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "term": "เปลี่ยนโรงพยาบาลประกันสังคม",
+   "traffic": 500,
+   "news_title": "เช็กช่องทาง ผู้ประกันตน ม.33 ม.39 ยื่นเปลี่ยนสิทธิ รพ.ได้ตั้งแต่ 16 ธ.ค.",
+   "news_url": "https://www.thaipbs.or.th/news/content/574278",
+   "rank": 1
+  },
+  {
+   "term": "วัยสูงอายุ",
+   "traffic": 500,
+   "news_title": "มากกว่าหน้าที่ คือความห่วงใย ช่วยอำนวยความสะดวกผู้สูงอายุขณะเดินทาง",
+   "news_url": "https://fm91bkk.com/newsarticle/83749",
+   "rank": 2
+  },
+  {
+   "term": "เทศกาลทูมอร์โรว์แลนด์",
+   "traffic": 200,
+   "news_title": "\"ทยา-ณัฐพล\" ในอาณาจักร Wisdom Valley เบื้องหลังความสำเร็จ Tomorrowland",
+   "news_url": "https://www.thaipbs.or.th/news/content/574287",
+   "rank": 3
+  },
+  {
+   "term": "ทหารเสือราชินี",
+   "traffic": 200,
+   "news_title": "ครั้งแรกในประวัติศาสตร์ \"ในหลวง - ราชินี\" ทรงฉลองพระองค์เครื่องแบบทหารเสือราชินีเต็มยศ",
+   "news_url": "https://www.thaipbs.or.th/news/content/574338",
+   "rank": 4
+  },
+  {
+   "term": "ไฟฟ้า",
+   "traffic": 200,
+   "news_title": "Lang Son เสริมสร้างการบริหารจัดการสถานีชาร์จรถยนต์ไฟฟ้าและเสาชาร์จให้มีประสิทธิภาพยิ่งขึ้น",
+   "news_url": "https://www.vietnam.vn/th/lang-son-tang-cuong-quan-ly-cac-tram-sac-tru-sac-xe-dien",
+   "rank": 5
+  },
+  {
+   "term": "สภาพอากาศลมหนาว",
+   "traffic": 200,
+   "news_title": "สภาพอากาศวันนี้ เหนือ-อีสาน อากาศเย็นตอนเช้า ใต้ฝนฟ้าคะนองบางแห่ง",
+   "news_url": "https://www.thaipbs.or.th/news/content/574320",
+   "rank": 6
+  },
+  {
+   "term": "สวรรคาลัย",
+   "traffic": 100,
+   "news_title": "“เสด็จสู่สวรรคาลัย” คำราชาศัพท์ที่หลายคนใช้ผิด ควรเขียนอย่างไรให้ถูกต้องเหมาะสม",
+   "news_url": "https://www.sanook.com/news/9915526/",
+   "rank": 7
+  },
+  {
+   "term": "ตรวจรางวัลใหญ่และเลขท้ายประเภท 1 ปี และ 5 ปี ได้แล้วผ่านช่องทางออนไลน์",
+   "traffic": 100,
+   "news_title": "สถิติหวยออมสิน 15 ธันวาคม 2569 ผลสลากออมสิน 15/12/69 วันนี้",
+   "news_url": "https://www.sanook.com/money/962987/",
+   "rank": 8
+  },
+  {
+   "term": "cavaliers vs spurs",
+   "traffic": 100,
+   "news_title": "Wembanyama's late-scoring magic steers Spurs past Cavaliers",
+   "news_url": "https://www.rfi.fr/en/sports/20261216-wembanyama-s-late-scoring-magic-steers-spurs-past-cavaliers",
+   "rank": 9
+  },
+  {
+   "term": "taser",
+   "traffic": 100,
+   "news_title": "Oklahoma town reels after police force quits following violent traffic stop",
+   "news_url": "https://www.bbc.com/news/articles/cm5y15nqgyx4o",
+   "rank": 10
+  }
+ ]
+}
