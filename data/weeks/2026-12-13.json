@@ -573,7 +573,7 @@
  ],
  "thai_trends": {
   "days_with_data": 4,
-  "searches": 74,
+  "searches": 79,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -619,6 +619,11 @@
     "traffic": 2000
    },
    {
+    "date": "2026-12-16",
+    "term": "tomorrowland",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-14",
     "term": "ฝนดาวตกวันนี้",
     "traffic": 2000
@@ -642,11 +647,6 @@
     "date": "2026-12-13",
     "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
     "traffic": 2000
-   },
-   {
-    "date": "2026-12-13",
-    "term": "málaga vs barcelona",
-    "traffic": 1000
    }
   ]
  }
