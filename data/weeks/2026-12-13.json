@@ -2,11 +2,11 @@
  "week_start": "2026-12-13",
  "week_end": "2026-12-19",
  "complete": false,
- "computed": "2026-12-17",
- "days_with_headlines": 4,
- "total": 440,
+ "computed": "2026-12-18",
+ "days_with_headlines": 5,
+ "total": 662,
  "total_last": 858,
- "sources": 214,
+ "sources": 301,
  "by_day": [
   {
    "date": "2026-12-13",
@@ -52,30 +52,30 @@
   },
   {
    "date": "2026-12-16",
-   "total": 45,
+   "total": 222,
    "counts": {
-    "Business": 7,
-    "Models & Research": 8,
-    "Policy & Society": 4,
-    "Products": 6,
+    "Business": 23,
+    "Models & Research": 19,
+    "Policy & Society": 24,
+    "Products": 33,
     "Health & Science": 2,
-    "Chips & Hardware": 3,
-    "Thailand": 3,
-    "General": 12
+    "Chips & Hardware": 7,
+    "Thailand": 58,
+    "General": 56
    }
   },
   {
    "date": "2026-12-17",
-   "total": 0,
+   "total": 45,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 5,
+    "Models & Research": 2,
+    "Policy & Society": 9,
+    "Products": 8,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 2,
+    "Thailand": 10,
+    "General": 9
    }
   },
   {
@@ -110,22 +110,22 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 46,
+   "this": 67,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 41,
+   "this": 54,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 50,
+   "this": 79,
    "last": 112
   },
   {
    "name": "Products",
-   "this": 45,
+   "this": 80,
    "last": 66
   },
   {
@@ -135,37 +135,24 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 30,
+   "this": 36,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 130,
+   "this": 195,
    "last": 292
   },
   {
    "name": "General",
-   "this": 89,
+   "this": 142,
    "last": 209
   }
  ],
  "players": [
   {
-   "name": "Anthropic",
-   "this": 21,
-   "last": 26,
-   "top": {
-    "date": "2026-12-13",
-    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-    "source": "Yahoo Finance",
-    "category": "Business",
-    "coverage": 3,
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
-   }
-  },
-  {
    "name": "Google",
-   "this": 18,
+   "this": 32,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -177,8 +164,34 @@
    }
   },
   {
+   "name": "Anthropic",
+   "this": 26,
+   "last": 26,
+   "top": {
+    "date": "2026-12-13",
+    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+    "source": "Yahoo Finance",
+    "category": "Business",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 22,
+   "last": 29,
+   "top": {
+    "date": "2026-12-17",
+    "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+    "source": "The Washington Post",
+    "category": "Policy & Society",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+   }
+  },
+  {
    "name": "Nvidia",
-   "this": 14,
+   "this": 19,
    "last": 34,
    "top": {
     "date": "2026-12-16",
@@ -190,17 +203,55 @@
    }
   },
   {
-   "name": "OpenAI",
-   "this": 10,
-   "last": 29,
+   "name": "Meta",
+   "this": 11,
+   "last": 8,
    "top": {
     "date": "2026-12-13",
-    "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
-    "source": "China Labour Bulletin",
+    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "source": "Nasdaq",
     "category": "Business",
+    "coverage": 3,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 5,
+   "last": 21,
+   "top": {
+    "date": "2026-12-17",
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "source": "Amazon Web Services",
+    "category": "Policy & Society",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
-    "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjB5THh1a3AyZVB0d2VnRXZ2QTZCaWFia3I5MHpzWlBsX1ZiS0tIZnRiR25fdURtM2RIaDNPazFXOS1BVXBiS21EZDVFbzBWSlBoRzNoMDBmSWM4akNZQ0xnc0RsOTZGMm0zRGJHRHVVY2IzS00tSmJWc2J0M2xKMXJuM1YxS0c4OVpMd2NhZzdzQjgwbk9sTXRwX2F1eEJmVlpqcjlkcXZhT3h4Sk9zNl9DdVRUdw?oc=5"
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "this": 4,
+   "last": 2,
+   "top": {
+    "date": "2026-12-16",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "source": "Hacker News",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+   }
+  },
+  {
+   "name": "Huawei",
+   "this": 4,
+   "last": 0,
+   "top": {
+    "date": "2026-12-16",
+    "title": "AITO’s New M7 Opens at RMB 289,800 With Huawei ADS 5 Standard Across the Range",
+    "source": "Pandaily",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://pandaily.com/aito-new-m7-rmb-289800-huawei-ads-5-standard"
    }
   },
   {
@@ -217,224 +268,197 @@
    }
   },
   {
-   "name": "DeepSeek",
-   "this": 3,
-   "last": 2,
-   "top": {
-    "date": "2026-12-15",
-    "title": "Qingcheng.ai Releases DeepSeek Inference Solution on Huawei Ascend 950DT",
-    "source": "Pandaily",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://pandaily.com/qingcheng-ai-deepseek-inference-huawei-ascend-950dt"
-   }
-  },
-  {
-   "name": "Huawei",
-   "this": 3,
-   "last": 0,
-   "top": {
-    "date": "2026-12-15",
-    "title": "Qingcheng.ai Releases DeepSeek Inference Solution on Huawei Ascend 950DT",
-    "source": "Pandaily",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://pandaily.com/qingcheng-ai-deepseek-inference-huawei-ascend-950dt"
-   }
-  },
-  {
-   "name": "Meta",
-   "this": 3,
-   "last": 8,
-   "top": {
-    "date": "2026-12-13",
-    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-    "source": "Nasdaq",
-    "category": "Business",
-    "coverage": 3,
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
-   }
-  },
-  {
-   "name": "Amazon",
+   "name": "Alibaba / Qwen",
    "this": 2,
-   "last": 21,
+   "last": 1,
    "top": {
-    "date": "2026-12-15",
-    "title": "Generative AI Platform on AWS",
-    "source": "Amazon Web Services (AWS)",
-    "category": "General",
+    "date": "2026-12-16",
+    "title": "Alibaba Releases HappyOyster 1.5 World Model With Real-Time Text Control and 720p Generation",
+    "source": "Pandaily",
+    "category": "Models & Research",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fY1NFcEhlVzl6MmowajY4SGxNalV0OVc5STRjeE5xRXZrb2dpalJfSjRicDAzLTNhNm82bVZOR2tEalZfYTY1Zkh0dlJXRHpiR2RVbEJBUjE1LUJqVEw0?oc=5"
-   }
-  },
-  {
-   "name": "Apple",
-   "this": 1,
-   "last": 4,
-   "top": {
-    "date": "2026-12-14",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "source": "TechCrunch",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    "url": "https://pandaily.com/alibaba-happyoyster-1-5-world-model-real-time-text-control"
    }
   }
  ],
  "rising_words": [
   {
    "word": "china",
-   "this": 31,
+   "this": 45,
    "last": 10
   },
   {
    "word": "chinese",
-   "this": 15,
+   "this": 21,
    "last": 2
   },
   {
    "word": "battery",
-   "this": 12,
+   "this": 17,
    "last": 0
   },
   {
-   "word": "releases",
-   "this": 8,
+   "word": "photoshop",
+   "this": 16,
    "last": 0
   },
   {
-   "word": "tech",
-   "this": 9,
-   "last": 2
+   "word": "adobe",
+   "this": 15,
+   "last": 1
   },
   {
-   "word": "era",
-   "this": 6,
+   "word": "lightroom",
+   "this": 13,
    "last": 0
   },
   {
    "word": "g20",
-   "this": 6,
+   "this": 12,
    "last": 0
   },
   {
-   "word": "china's",
-   "this": 8,
+   "word": "safety",
+   "this": 13,
    "last": 3
   },
   {
-   "word": "humanoid",
-   "this": 5,
-   "last": 0
+   "word": "tech",
+   "this": 12,
+   "last": 2
   },
   {
-   "word": "open-sources",
-   "this": 5,
-   "last": 0
+   "word": "all",
+   "this": 11,
+   "last": 2
   }
  ],
  "top_stories": [
   {
-   "date": "2026-12-13",
-   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-   "source": "Yahoo Finance",
-   "category": "Business",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "source": "The Motley Fool",
-   "category": "Chips & Hardware",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "source": "Nasdaq",
-   "category": "Business",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "INSET โชว์ศักยภาพธุรกิจ Data Center-AI-Cloud เตรียมชิงงานใหม่ 1 หมื่นล้านบาท | ข่าวหุ้นธุรกิจ",
-   "source": "LINE TODAY",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53S1k3b0JTeEwxS0pTMGtqVjBFTnZBb3QxV0d0Zi1PNVRKZXJ2YnFmVkMtbjFLMkxIWlh2X3FYV0pNS0lGWjhjZUdnQUJOSkZ4OUoxeHVn?oc=5"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "INSET โชว์ศักยภาพธุรกิจ Data Center-AI-Cloud เตรียมชิงงานใหม่ 1 หมื่นล้านบาท",
-   "source": "ข่าวหุ้นธุรกิจออนไลน์",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVHE4ZER6RWhZMlljMEJWem9hdWFPY21PZW93anlCTEFIc0pHdzZ2Uk12c29pYTJ3WDNSWDJWdmhmdkxuMWNMMVZKMA?oc=5"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "INSET เปิดบ้านต้อนรับนักลงทุน ชูศักยภาพธุรกิจ Data Center – AI & Cloud โตแรง!",
-   "source": "Share2Trade",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOMDVJY3J5dUNZQkZpa0FsZHV4NjRkalhnTUxUVXVHTGJTaV9KbnN2dUlBOUFjaGFFS3REUmJHay0wd2VYZVFORElwQ2ROeGs3dDh4b2hqWDIxcVpmQzE5VDFTTTE3TGJ0ZFpsekt5Y1hYdUlMLVZQelEwOHFTclE2QVIwdWdzR0ZZY0JuVjduNWFaMUNsRzg3YXE5dkxRcUpNS2VXSjZwWnVKVnZEQlUtN1RhZk1OdzkxMExuRjBTZi1nWm9hajFZYk8xR0NZU3ZoVjdYTHFEU2R5STV6Snl2TzZodnNiMDM5cU9TOEsxXzg0MXVyS21vOFRaLXNaaVVISkMwSTY0YkNRMWRDU1o3WjFCMmlES05fanhFdDV5bnhTOEZVV1hSNzFGcEVDT0QtbGVzODB1eG4xT3otVExyV213Nlh6cUM5T2tZNUpQYmZjamdtU0FXQ0R3bFpPX3d4RlBWbTYtdnZtUW4yOWZfWnlRbDRGcTVjM3BsVk9mTGZDOFE2YTdDQXFtbDBFaE9FcG5KbWxTOE5jU0ZHSHFRYXpWdURWdU53SWNwNmd6WUVLTzhrRkNuMUZoc3VPbDlrQmxIaEFBV0JYbnNsTUZ0TlpxY2FEVUxsZGRhM2tWMmVON2otMVpmQnVnT2RaYmpBTXdqMEtZdlNkcFFUT3Q5VEUwVU1UUTM0ZWRjZVNQelRtaUk2dXloOEl3T2p4UDdrQnZCem01ZTg4M1FZclotclN6N3pWekpyUnV3eWVscUpMUE1HbjNaV0w4S0tPYWFXV0ZicEgzeG9HdU1KNWlkQWRuVVNJNmU4MzJRUFFfOUZSZUdyanBvdmh3Uk43QzJ3?oc=5"
+   "date": "2026-12-16",
+   "title": "Adobe Adds a Switch to Disable Generative AI Features in Photoshop and Lightroom",
+   "source": "Imaging Resource",
+   "category": "Products",
+   "coverage": 14,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanBud2F5Tm1WYk03cGhlT3lobldJV3YyUk9RUGVlNDRRSTNXOHZqOGhRdEw2LWxoSUNYbm5zQThCeG5SQ3F3b1VkNm9fVkdubFp2S29vaEZuY19CLUh2cF9GMXpvTUl2STdsZjFCVGcyT2dlN1EwdUJOcldkSmxobmdVVFVrdXZwM0pSdWp6ZTR6RlB2VlAzUm5DTG1QbGZRX1hWdC1jTXpTY0syeU14a1J4RlZPOUR6T2RN?oc=5"
   },
   {
    "date": "2026-12-16",
-   "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-   "source": "Yahoo Finance",
-   "category": "Chips & Hardware",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "South Korea seeks to build domestic AI demand with free chatbot rollout",
-   "source": "MLex",
-   "category": "Products",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTJnWWlHUm5Hb2hYdGlFYlhVZG5NdDA4MVowdW5sQ1RxRWd4Q050SEx6T3pmUEE4TnlsSFZna3lWUTA2eXJVbzB6Ymh2TWVOLWgwbFUtWndXYnF2cWxxSDJNYTM3M1BqZnozOEozcm9oN2xnaFVPS2V2Sl9hRjZkVE9NbWxURS1tY2xyV3N1cy1MUXcwbm1vc1hCbE5MdXVHTG5UaEtUZ2RJX3RWdXRGUEtNT0lrU25jZjlERnFPRFdVamZDMEZ5eHZLNVQyTk1CWWJoNtIBWkFVX3lxTFBjbnFUcFdMZWRkdUlBcmV1VWR0YU9XNmI4TE55cTh5b3NFVjM5N0E3QkhtUWRkVEhYZTdyRXNxcmRqWTZwYXpnUWFNdkZWSURTUmNHOTVsVUE4Zw?oc=5",
-   "title_th": "เกาหลีใต้เปิดตัวแชตบอต AI ฟรีของประเทศ หวังสร้างความต้องการใช้ AI ในประเทศ"
+   "title": "Turn Off AI in Photoshop and Lightroom: Adobe Adds a Switch",
+   "source": "Digital Boom",
+   "category": "General",
+   "coverage": 13,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VbVZCOHY1Yl9HZEJkQXJJc0lHZVZnR19fR3BGTG45MHFjZWo2ckcxemJ1SWJIMDZ2cGdWS2FITXk1Yll6Y1FHTHBXQWJqWlBYMUNKMU5jS3BLQjRZbHkweEpGUDdDNDhHaHRjX3R3czM?oc=5"
   },
   {
    "date": "2026-12-16",
-   "title": "A more helpful creative agent in Google Flow",
-   "source": "Google AI",
-   "category": "Products",
-   "coverage": 2,
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "title_th": "Google Flow เพิ่มเอเจนต์สร้างสรรค์ที่ช่วยงานได้มากขึ้น"
+   "title": "Adobe adds a one-click switch to turn off generative AI in Photoshop and Lightroom",
+   "source": "Startup Fortune",
+   "category": "General",
+   "coverage": 13,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnNvblhENjdBZ0FzdmM2MEw4RTBFQkIwNG51blpjQnBBYjgzREtVam9pdEpTNFV3V0dvaXRqNXhCZWdKaWltaDlVN2NtNTBRa0ZPN09zX0c1WjNTVDA0bHJ2MklXM2JpOVNlbjI1RkJvdmdmWGItWDhkV21sWlZHaXJMMTlJckdTcDNFemJnUGtSX2N1Mm50X2l1QUZMUDVHQTFRVVNaRGx1VFdSSFd3?oc=5"
   },
   {
-   "date": "2026-12-13",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "date": "2026-12-16",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "source": "TechCrunch",
-   "category": "Models & Research",
-   "coverage": 2,
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   "category": "Products",
+   "coverage": 12,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5"
   },
   {
-   "date": "2026-12-13",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "source": "The Verge",
-   "category": "Policy & Society",
-   "coverage": 2,
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   "date": "2026-12-16",
+   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+   "source": "PetaPixel",
+   "category": "General",
+   "coverage": 11,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjBVNTBvVk9SY3lITVZ2NENUeXVCTjlsRHotVUx0NGpGX3IyR2g0bUF0YzdpQnpxLWo4NG5FYlFKRlRkb1M4dDc4eE5FNlEteWVQVGd3eklUWmRXa1dveVJMSm91MGNsUUplR2lnUVBjU0s4TDFRWVZkX3Q2Q2hrMVU0anRMb2o2UkJVRkJWanJzNzlteUZ1M0o0V0t5dw?oc=5"
   },
   {
-   "date": "2026-12-14",
-   "title": "เคทีซีเปิดเกมรุกปี 2570 ชูธง 'Leap Forward' ต่อยอดรากฐานเทคโนโลยี-AI",
-   "source": "springnews",
-   "category": "Thailand",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42V2FQREFoQTdzXzVRc2tESm8xODludERrZFRmRU1ybmFoWkMtWDhWSEFza2ZZb0FiYk42SUw2OVpaNnpqaGhuM1ZmZWhWc0RyLTFjWEdCTFFiQWs2SXpN?oc=5"
+   "date": "2026-12-16",
+   "title": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
+   "source": "Yahoo Tech",
+   "category": "Products",
+   "coverage": 10,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ09QMG8tNW9rNVo0WU5UYTJCcDM3NmNKeF9HN2IzbjBiVlBiZktfSHJZUkNpUFpmYnEyczJaTFFKRkFYaTRtSjhSSlRfc2VRTEZCWkRFbWxnenVqYm1SWGp5U0tpR1VqZFZrcDk0OG5OM3lzSGxRWjZMZ2tESWRoOHdqMkw?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Adobe adds an off switch for generative AI in Photoshop",
+   "source": "Creative Boom",
+   "category": "General",
+   "coverage": 10,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNExmQjN2WWFrOW8taHpxV0F2QTdmUmxCcVJtODNrVG1CMTBWWFEwTERBZ3Rac0doQ1RjRnhnQVFmaGZsS2wzeVJLekZOMnlBeDRWY3FFaVItNXpBazNSRF85d1kzOWc3ZkdNeUVseS1oZldwS0lkQzBFTkNzTW1CazhDWVI0NWJqTXNRMTZUdDE3amZORVNZ?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Adobe Adds Generative AI Opt-Outs to Photoshop and Lightroom Classic",
+   "source": "Unite.AI",
+   "category": "General",
+   "coverage": 9,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlotWDFGTEJJcFQwNDVYckxTTWE1eWdwMkNUSWpRQkdoRUNtcUl3UWd2UXlyb043bk1tSFB5MkdNNTN6dVpCRjkyRnJQZ0lZUGQ2aTV3QjFmZm1VMUpubzQ3aXpTN3lkRjhxd3EtWTJXczhhTEtDTWs4dWM1MmxNNW00ZlBucDN2clJpSVpaR19IMmVB?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Adobe is finally letting you turn off ALL generative AI features in Photoshop and Lightroom with a single switch",
+   "source": "Amateur Photographer",
+   "category": "Products",
+   "coverage": 9,
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS1l1aFpuTDF6VnRpcURlbGlXaHRFWnNscUdHOU55d1FlZXpyYjJFOVRlT25Ncm9QeFVQZ0xpdFNiSU1idUk4UmF4c2lncURJSG05dnZqMTA4MmR6SERGT2IzajdFTGFvbHZUTHgtSkxiejlxZ1pueWlaTFd1UHZaaHQ0b01kWWhIa051YTdlTnJnbGlYbmFfaDdvMHAtWENQdU5nT1Q2a2ZsTzNKTlh6Q2VsUlV3QzVGbGRXSlR5Vlp1UmJrUjlJSVlFclU5Sk9UX21oQ0dKUVpKWkpwWG9tb0JDSTNTY0RRVThKM2VOU01TY1o5Q2c?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Adobe Adds Option to Turn Off Generative AI in Photoshop",
+   "source": "Gizmodo",
+   "category": "General",
+   "coverage": 9,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmNiTVoxNlFwNXRrZ2RtSFo3RTJpaFE0MjAtWjVSYUROT09ZcjFmcVY2Y0JiTUUteFlUb2RMU01xSWtlM2psMDVkMnN3Zkc1UndkRzVyNXNxMGRvTHpfWmNjTTZyWmI5WlQ2dmUtSWlJNnBjZTEyRGZBcTZBUG53OG5QZ0lwdEpWWTFXZzNkRkVBOUk?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Adobe adds an off switch for generative AI in Photoshop and Lightroom by Scott Simmons - ProVideo Coalition",
+   "source": "ProVideo Coalition",
+   "category": "General",
+   "coverage": 8,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNjNaZEg1M0ZYNW9lWGJYZEVBNjNzc2dFbUlEc3E1NXdrVk9EWFNSYV9rbmdjSGd6MktLZ0tlTzN0NEp6ZzZhNHhtS0NPa0g2N3pjd1NxWlNweVNUbVR2TURtbWh5QXZvaXJmLXdqVkkyQlcxVm40aHAwRG5ZQUVieTN3OFF4eEdnd1pXcDVaUGVOQ25HX2lfd3hPNjM2N3ZNYTdubmstUdIBrAFBVV95cUxNa0dnOUJHWnZPWlBuWjlaRFpKdjh5TV9sWjk0a2RHSU16bHl2cm5YUUJXdnZVcW5kcjVfUjNzUlR3WEpQWGR6VEZISVloSVd3aWduTEF6MVhvRDJ5bjZHemFLZDNrTk5ieFhfUDl6U1M4TUhTNFcwQmpSeUV6NDJQaUNUOWlScEd4UVkxS01KbS1iamZ2ZU13SW1rbzM0WUNEaFdNNTZ2a1pNcVli?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Adobe caves on generative AI with off switch in Photoshop and more",
+   "source": "Notebookcheck",
+   "category": "General",
+   "coverage": 8,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemdFeXFfQkxJVGI1WFZyckt6X3J4QUZocjM3eXJQSTdhWGpYRUVtaTd0NTYxRFRxOGU5R0o0NGd2TWg2MlRmSmQzVzNLUFRGbzBqcU1WbXdDRDBRcnBKQTlQSW9zaHUyVzluOHBzdGJpdmtqVDJWRm0xak9kRWs2RHd4dE5tVGViSjdXTHFoa1o4clpyNXFIQko5S1R1b1M4RDl0czFzY2Y4Y2w0MktlbQ?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-17",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "source": "TechCrunch",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "title_th": "Meta เริ่มปล่อย Muse บนแว่น AI ในสหรัฐฯ แบบเบต้า"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "title_th": "Google จ่าย 1 พันล้านดอลลาร์ ยอมให้โรงเรียนปิด AI ใน Search"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "title_th": "Google เปิดตัว Titanium โมเดลด้านความมั่นคงไซเบอร์ตัวแรกของบริษัท"
+  },
   {
    "date": "2026-12-16",
    "title": "The New York Times reaches AI licensing deal with Google",
@@ -446,12 +470,30 @@
   },
   {
    "date": "2026-12-16",
+   "title": "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+   "source": "Pandaily",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client",
+   "title_th": "Meituan เปิดตัว Tabbit 2.0 เบราว์เซอร์ AI พร้อมโหมดงานในเครื่อง"
+  },
+  {
+   "date": "2026-12-16",
    "title": "Gemini’s computer use is now free on Mac",
    "source": "The Verge",
    "category": "Models & Research",
    "coverage": 1,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "title_th": "Gemini บน Mac ใช้งาน computer use ได้ฟรีแล้ว"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "title_th": "ซีอีโอ ByteDance ปัดข่าวละครสั้น AI ใช้พลังประมวลผลเกือบหมด"
   },
   {
    "date": "2026-12-16",
@@ -572,8 +614,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 5,
-  "searches": 90,
+  "days_with_data": 6,
+  "searches": 100,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -602,11 +644,6 @@
     "date": "2026-12-13",
     "term": "แมนซิตี พบ เชลซี",
     "traffic": 20000
-   },
-   {
-    "date": "2026-12-17",
-    "term": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
-    "traffic": 5000
    },
    {
     "date": "2026-12-13",
@@ -646,6 +683,11 @@
    {
     "date": "2026-12-13",
     "term": "ลำดับของ โบรุสซีอาดอร์ทมุนท์ พบ เอาก์สบวร์ก",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-13",
+    "term": "ฮ็อฟเฟินไฮม์ พบ ไบเอิร์น",
     "traffic": 2000
    }
   ]
