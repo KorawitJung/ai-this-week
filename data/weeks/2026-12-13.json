@@ -2,11 +2,11 @@
  "week_start": "2026-12-13",
  "week_end": "2026-12-19",
  "complete": false,
- "computed": "2026-12-18",
- "days_with_headlines": 5,
- "total": 662,
+ "computed": "2026-12-19",
+ "days_with_headlines": 6,
+ "total": 837,
  "total_last": 858,
- "sources": 301,
+ "sources": 358,
  "by_day": [
   {
    "date": "2026-12-13",
@@ -66,30 +66,30 @@
   },
   {
    "date": "2026-12-17",
-   "total": 45,
+   "total": 168,
    "counts": {
-    "Business": 5,
-    "Models & Research": 2,
-    "Policy & Society": 9,
-    "Products": 8,
-    "Health & Science": 0,
-    "Chips & Hardware": 2,
-    "Thailand": 10,
-    "General": 9
+    "Business": 16,
+    "Models & Research": 9,
+    "Policy & Society": 20,
+    "Products": 28,
+    "Health & Science": 3,
+    "Chips & Hardware": 6,
+    "Thailand": 47,
+    "General": 39
    }
   },
   {
    "date": "2026-12-18",
-   "total": 0,
+   "total": 52,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 5,
+    "Models & Research": 8,
+    "Policy & Society": 5,
+    "Products": 10,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 5,
+    "Thailand": 6,
+    "General": 13
    }
   },
   {
@@ -110,49 +110,49 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 67,
+   "this": 83,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 54,
+   "this": 69,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 79,
+   "this": 95,
    "last": 112
   },
   {
    "name": "Products",
-   "this": 80,
+   "this": 110,
    "last": 66
   },
   {
    "name": "Health & Science",
-   "this": 9,
+   "this": 12,
    "last": 14
   },
   {
    "name": "Chips & Hardware",
-   "this": 36,
+   "this": 45,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 195,
+   "this": 238,
    "last": 292
   },
   {
    "name": "General",
-   "this": 142,
+   "this": 185,
    "last": 209
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 32,
+   "this": 39,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -165,7 +165,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 26,
+   "this": 32,
    "last": 26,
    "top": {
     "date": "2026-12-13",
@@ -177,21 +177,8 @@
    }
   },
   {
-   "name": "OpenAI",
-   "this": 22,
-   "last": 29,
-   "top": {
-    "date": "2026-12-17",
-    "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
-    "source": "The Washington Post",
-    "category": "Policy & Society",
-    "coverage": 2,
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
-   }
-  },
-  {
    "name": "Nvidia",
-   "this": 19,
+   "this": 26,
    "last": 34,
    "top": {
     "date": "2026-12-16",
@@ -203,8 +190,21 @@
    }
   },
   {
+   "name": "OpenAI",
+   "this": 24,
+   "last": 29,
+   "top": {
+    "date": "2026-12-17",
+    "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+    "source": "The Washington Post",
+    "category": "Policy & Society",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+   }
+  },
+  {
    "name": "Meta",
-   "this": 11,
+   "this": 14,
    "last": 8,
    "top": {
     "date": "2026-12-13",
@@ -269,67 +269,67 @@
   },
   {
    "name": "Alibaba / Qwen",
-   "this": 2,
+   "this": 3,
    "last": 1,
    "top": {
-    "date": "2026-12-16",
-    "title": "Alibaba Releases HappyOyster 1.5 World Model With Real-Time Text Control and 720p Generation",
+    "date": "2026-12-17",
+    "title": "Alibaba HappyWan Adds Native 4K and 4K HDR Modes for Film and Advertising Video",
     "source": "Pandaily",
     "category": "Models & Research",
     "coverage": 1,
-    "url": "https://pandaily.com/alibaba-happyoyster-1-5-world-model-real-time-text-control"
+    "url": "https://pandaily.com/alibaba-happywan-4k-hdr-video-generation-modes"
    }
   }
  ],
  "rising_words": [
   {
    "word": "china",
-   "this": 45,
+   "this": 65,
    "last": 10
   },
   {
-   "word": "chinese",
-   "this": 21,
-   "last": 2
-  },
-  {
-   "word": "battery",
-   "this": 17,
-   "last": 0
-  },
-  {
    "word": "photoshop",
-   "this": 16,
+   "this": 26,
    "last": 0
   },
   {
    "word": "adobe",
-   "this": 15,
+   "this": 24,
    "last": 1
   },
   {
    "word": "lightroom",
-   "this": 13,
+   "this": 22,
    "last": 0
   },
   {
-   "word": "g20",
-   "this": 12,
+   "word": "battery",
+   "this": 21,
    "last": 0
   },
   {
-   "word": "safety",
-   "this": 13,
-   "last": 3
-  },
-  {
-   "word": "tech",
-   "this": 12,
+   "word": "chinese",
+   "this": 22,
    "last": 2
   },
   {
-   "word": "all",
-   "this": 11,
+   "word": "switch",
+   "this": 16,
+   "last": 1
+  },
+  {
+   "word": "agent",
+   "this": 23,
+   "last": 9
+  },
+  {
+   "word": "g20",
+   "this": 13,
+   "last": 0
+  },
+  {
+   "word": "tech",
+   "this": 15,
    "last": 2
   }
  ],
@@ -433,6 +433,42 @@
  ],
  "briefed": [
   {
+   "date": "2026-12-18",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "source": "Ars Technica",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "title_th": "OpenAI เลื่อนเปิดตัวลำโพงอัจฉริยะ หันพิจารณาใช้งานเชิงธุรกิจ"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 2,
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "title_th": "Mistral เปิดตัวโมเดล open-weight ขนาดเล็ก 2 รุ่น หวังชิงตลาดจากโมเดลเปิดของจีน"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "title_th": "ครอบครัวฟ้อง xAI อ้าง Grok ให้คำแนะนำเรื่องการฆ่าตัวตายแก่ชายที่เสียพนันจนหมดตัว"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "source": "The Verge",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "title_th": "Lutnick ถูกวุฒิสภาซักเรื่องชิป Nvidia รั่วไหลเข้าจีน เตรียมสั่งผู้ผลิตใส่ซอฟต์แวร์ทำให้ชิปใช้ไม่ได้"
+  },
+  {
    "date": "2026-12-17",
    "title": "Muse arrives on Meta AI glasses in the US",
    "source": "TechCrunch",
@@ -458,6 +494,15 @@
    "coverage": 2,
    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "title_th": "Google เปิดตัว Titanium โมเดลด้านความมั่นคงไซเบอร์ตัวแรกของบริษัท"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ByteDance's TRAE Reveals Anonymous Model Kuka-T Is Volcano Ark's Coze-2.2-Turbo",
+   "source": "Pandaily",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "title_th": "ByteDance เผยโมเดลปริศนา Kuka-T คือ Coze-2.2-Turbo ของ Volcano Ark"
   },
   {
    "date": "2026-12-16",
@@ -614,8 +659,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 6,
-  "searches": 109,
+  "days_with_data": 7,
+  "searches": 112,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -625,6 +670,26 @@
     "news_url": "https://www.blognone.com/node/152419",
     "ai_words": [
      "ai"
+    ]
+   },
+   {
+    "date": "2026-12-19",
+    "term": "gemini helium",
+    "traffic": 100,
+    "news_title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+    "news_url": "https://9to5google.com/2026/12/18/gemini-helium/",
+    "ai_words": [
+     "gemini"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "term": "nvda",
+    "traffic": 100,
+    "news_title": "AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD)",
+    "news_url": "https://seekingalpha.com/article/4977777-amd-everything-wrong-with-nvidia-but-worse",
+    "ai_words": [
+     "nvidia"
     ]
    },
    {
@@ -657,6 +722,11 @@
    },
    {
     "date": "2026-12-18",
+    "term": "ค่าฝุ่นวันนี้",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-18",
     "term": "ค่าฝุ่น pm วันนี้",
     "traffic": 2000
    },
@@ -683,11 +753,6 @@
    {
     "date": "2026-12-14",
     "term": "เฟสบุ๊คไอจีล่ม",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-13",
-    "term": "ลำดับของ โบรุสซีอาดอร์ทมุนท์ พบ เอาก์สบวร์ก",
     "traffic": 2000
    }
   ]
