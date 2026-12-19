@@ -1,0 +1,213 @@
+{
+ "week_start": "2026-12-20",
+ "week_end": "2026-12-26",
+ "complete": false,
+ "computed": "2026-12-20",
+ "days_with_headlines": 0,
+ "total": 0,
+ "total_last": 1012,
+ "sources": 0,
+ "by_day": [
+  {
+   "date": "2026-12-20",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "total": 0,
+   "counts": {
+    "Business": 0,
+    "Models & Research": 0,
+    "Policy & Society": 0,
+    "Products": 0,
+    "Health & Science": 0,
+    "Chips & Hardware": 0,
+    "Thailand": 0,
+    "General": 0
+   }
+  }
+ ],
+ "by_category": [
+  {
+   "name": "Business",
+   "this": 0,
+   "last": 93
+  },
+  {
+   "name": "Models & Research",
+   "this": 0,
+   "last": 86
+  },
+  {
+   "name": "Policy & Society",
+   "this": 0,
+   "last": 110
+  },
+  {
+   "name": "Products",
+   "this": 0,
+   "last": 133
+  },
+  {
+   "name": "Health & Science",
+   "this": 0,
+   "last": 16
+  },
+  {
+   "name": "Chips & Hardware",
+   "this": 0,
+   "last": 59
+  },
+  {
+   "name": "Thailand",
+   "this": 0,
+   "last": 282
+  },
+  {
+   "name": "General",
+   "this": 0,
+   "last": 233
+  }
+ ],
+ "players": [],
+ "rising_words": [],
+ "top_stories": [],
+ "briefed": [],
+ "thai_trends": {
+  "days_with_data": 1,
+  "searches": 10,
+  "ai_touched": [],
+  "top": [
+   {
+    "date": "2026-12-20",
+    "term": "ลิเวอร์พูล พบ สเปอร์ส",
+    "traffic": 10000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "liverpool vs spurs",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "มิลาน พบ โกโม",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "สโมสรฟุตบอลแมนเชสเตอร์ซิตี",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-20",
+    "term": "vanessa kirby",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-20",
+    "term": "honor",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-20",
+    "term": "เบิร์นลีย์ พบ สโตก",
+    "traffic": 200
+   },
+   {
+    "date": "2026-12-20",
+    "term": "ลีดส์ vs ฟูลัม",
+    "traffic": 100
+   },
+   {
+    "date": "2026-12-20",
+    "term": "thunderbolts",
+    "traffic": 100
+   },
+   {
+    "date": "2026-12-20",
+    "term": "black clover season 2",
+    "traffic": 100
+   }
+  ]
+ }
+}

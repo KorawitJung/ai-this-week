@@ -1,12 +1,12 @@
 {
  "week_start": "2026-12-13",
  "week_end": "2026-12-19",
- "complete": false,
- "computed": "2026-12-19",
- "days_with_headlines": 6,
- "total": 837,
+ "complete": true,
+ "computed": "2026-12-20",
+ "days_with_headlines": 7,
+ "total": 1012,
  "total_last": 858,
- "sources": 358,
+ "sources": 421,
  "by_day": [
   {
    "date": "2026-12-13",
@@ -80,79 +80,79 @@
   },
   {
    "date": "2026-12-18",
-   "total": 52,
+   "total": 183,
    "counts": {
-    "Business": 5,
-    "Models & Research": 8,
-    "Policy & Society": 5,
-    "Products": 10,
-    "Health & Science": 0,
-    "Chips & Hardware": 5,
-    "Thailand": 6,
-    "General": 13
+    "Business": 12,
+    "Models & Research": 24,
+    "Policy & Society": 15,
+    "Products": 27,
+    "Health & Science": 3,
+    "Chips & Hardware": 16,
+    "Thailand": 42,
+    "General": 44
    }
   },
   {
    "date": "2026-12-19",
-   "total": 0,
+   "total": 44,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 3,
+    "Models & Research": 1,
+    "Policy & Society": 5,
+    "Products": 6,
+    "Health & Science": 1,
+    "Chips & Hardware": 3,
+    "Thailand": 8,
+    "General": 17
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 83,
+   "this": 93,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 69,
+   "this": 86,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 95,
+   "this": 110,
    "last": 112
   },
   {
    "name": "Products",
-   "this": 110,
+   "this": 133,
    "last": 66
   },
   {
    "name": "Health & Science",
-   "this": 12,
+   "this": 16,
    "last": 14
   },
   {
    "name": "Chips & Hardware",
-   "this": 45,
+   "this": 59,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 238,
+   "this": 282,
    "last": 292
   },
   {
    "name": "General",
-   "this": 185,
+   "this": 233,
    "last": 209
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 39,
+   "this": 48,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -165,7 +165,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 32,
+   "this": 35,
    "last": 26,
    "top": {
     "date": "2026-12-13",
@@ -178,7 +178,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 26,
+   "this": 27,
    "last": 34,
    "top": {
     "date": "2026-12-16",
@@ -191,7 +191,7 @@
   },
   {
    "name": "OpenAI",
-   "this": 24,
+   "this": 27,
    "last": 29,
    "top": {
     "date": "2026-12-17",
@@ -204,7 +204,7 @@
   },
   {
    "name": "Meta",
-   "this": 14,
+   "this": 15,
    "last": 8,
    "top": {
     "date": "2026-12-13",
@@ -217,28 +217,41 @@
   },
   {
    "name": "Amazon",
-   "this": 5,
+   "this": 9,
    "last": 21,
    "top": {
-    "date": "2026-12-17",
-    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "date": "2026-12-19",
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations | Amazon Web Services",
     "source": "Amazon Web Services",
-    "category": "Policy & Society",
+    "category": "General",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjB5THh1a3AyZVB0d2VnRXZ2QTZCaWFia3I5MHpzWlBsX1ZiS0tIZnRiR25fdURtM2RIaDNPazFXOS1BVXBiS21EZDVFbzBWSlBoRzNoMDBmSWM4akNZQ0xnc0RsOTZGMm0zRGJHRHVVY2IzS00tSmJWc2J0M2xKMXJuM1YxS0c4OVpMd2NhZzdzQjgwbk9sTXRwX2F1eEJmVlpqcjlkcXZhT3h4Sk9zNl9DdVRUdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXM5aEM0dWRQcm1Dc0RzSWVfa3l4alZGYm9iNHdUZEZOTVFIZ0FHNFdDWThfUlhSVmlPVG9YVWVnRmFVS3NWdjk2NjlFLTVVSWFFVV9XTjYwbHRkcXVxTnQxOGs1LVlfcHdfN1dlaUw0bFdRbHRjVzItcmRpaDFRTHJuS181QzFtNGc1MGw4R05ZWkpDN2tpQmk2anoxM2JEVEVKdzM1NVBZckxjV3pYcmJNQzRPZw?oc=5"
    }
   },
   {
    "name": "DeepSeek",
-   "this": 4,
+   "this": 6,
    "last": 2,
    "top": {
-    "date": "2026-12-16",
-    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "source": "Hacker News",
+    "date": "2026-12-18",
+    "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+    "source": "SCMP Tech",
     "category": "Models & Research",
     "coverage": 1,
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist"
+   }
+  },
+  {
+   "name": "Alibaba / Qwen",
+   "this": 4,
+   "last": 1,
+   "top": {
+    "date": "2026-12-18",
+    "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+    "source": "SCMP Tech",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
    }
   },
   {
@@ -266,71 +279,58 @@
     "coverage": 1,
     "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
    }
-  },
-  {
-   "name": "Alibaba / Qwen",
-   "this": 3,
-   "last": 1,
-   "top": {
-    "date": "2026-12-17",
-    "title": "Alibaba HappyWan Adds Native 4K and 4K HDR Modes for Film and Advertising Video",
-    "source": "Pandaily",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://pandaily.com/alibaba-happywan-4k-hdr-video-generation-modes"
-   }
   }
  ],
  "rising_words": [
   {
    "word": "china",
-   "this": 65,
+   "this": 78,
    "last": 10
   },
   {
    "word": "photoshop",
-   "this": 26,
-   "last": 0
-  },
-  {
-   "word": "adobe",
-   "this": 24,
-   "last": 1
-  },
-  {
-   "word": "lightroom",
-   "this": 22,
+   "this": 32,
    "last": 0
   },
   {
    "word": "battery",
-   "this": 21,
+   "this": 31,
    "last": 0
   },
   {
    "word": "chinese",
-   "this": 22,
+   "this": 32,
    "last": 2
   },
   {
-   "word": "switch",
-   "this": 16,
+   "word": "adobe",
+   "this": 28,
    "last": 1
   },
   {
-   "word": "agent",
-   "this": 23,
-   "last": 9
-  },
-  {
-   "word": "g20",
-   "this": 13,
+   "word": "lightroom",
+   "this": 27,
    "last": 0
   },
   {
    "word": "tech",
-   "this": 15,
+   "this": 22,
    "last": 2
+  },
+  {
+   "word": "agent",
+   "this": 26,
+   "last": 9
+  },
+  {
+   "word": "switch",
+   "this": 17,
+   "last": 1
+  },
+  {
+   "word": "turn",
+   "this": 16,
+   "last": 0
   }
  ],
  "top_stories": [
@@ -433,6 +433,42 @@
  ],
  "briefed": [
   {
+   "date": "2026-12-19",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "source": "The Verge",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "title_th": "FTC และ DOJ ระบุว่าดีลแบบ reverse acquihire ต้องผ่านการตรวจสอบด้านการผูกขาด"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "title_th": "OpenAI ขยายโหมดควบคุมด้วยเสียง Skydive ไปยัง ChatGPT บน Windows และเปิดให้แผนราคาถูกลง"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "title_th": "Anthropic อยากชะลอการพัฒนา AI แต่วอลล์สตรีทเดิมพันว่าจะเร่งขึ้น"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+   "source": "GamesIndustry.biz",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3Y4Vm43VFp3Q3B1MzdmY2dNTlNvMEJPM0JsV3ViemVuLXhnR3d2NVNjbkotMkxHM25LSlNjQ1J0VV9kN0dRb1VGVW5GLTRsNlhZTHpWYnByekVUU1d6WksxNC1mcUxQRkpRMFBxaFoyQ2N5clZDOENtT0ZLR3VyVzItRWFzampFS3M5NEFQVGZLMHhOLXBTNVR1ak9FZDM4OWtUd0hMdHRoblpoa3VndzVqbFh5WDdwbTE5c1QzU3h1RWhKT1N5VGV4am9FTl9sdkd4RHlQZWxtemNGOWhObHFJUlFzclBuZ0prNQ?oc=5",
+   "title_th": "Paradox Interactive รายงานว่าบังคับให้พนักงานใช้ generative AI เป็นนโยบายของบริษัท"
+  },
+  {
    "date": "2026-12-18",
    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
    "source": "Ars Technica",
@@ -449,6 +485,15 @@
    "coverage": 2,
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "title_th": "Mistral เปิดตัวโมเดล open-weight ขนาดเล็ก 2 รุ่น หวังชิงตลาดจากโมเดลเปิดของจีน"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "MOSI Releases MOSS-Live 1.1 Full-Duplex AI With Always On Standby Mode and Proactive Vision",
+   "source": "Pandaily",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision",
+   "title_th": "MOSI เปิดตัว MOSS-Live 1.1 โมเดล AI สนทนาแบบ full-duplex จากจีน เพิ่มโหมดสแตนด์บายตลอดเวลา"
   },
   {
    "date": "2026-12-18",
@@ -660,7 +705,7 @@
  ],
  "thai_trends": {
   "days_with_data": 7,
-  "searches": 122,
+  "searches": 112,
   "ai_touched": [
    {
     "date": "2026-12-15",
@@ -670,16 +715,6 @@
     "news_url": "https://www.blognone.com/node/152419",
     "ai_words": [
      "ai"
-    ]
-   },
-   {
-    "date": "2026-12-19",
-    "term": "gemini helium",
-    "traffic": 100,
-    "news_title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-    "news_url": "https://9to5google.com/2026/12/18/gemini-helium/",
-    "ai_words": [
-     "gemini"
     ]
    },
    {
