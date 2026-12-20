@@ -2,73 +2,73 @@
  "date": "2026-12-20",
  "items": [
   {
-   "term": "บุรีรัมย์ พบ ลำพูน",
+   "term": "weather tomorrow",
    "traffic": 5000,
-   "news_title": "วิเคราะห์บอล บุรีรัมย์ พบ ลำพูน (20 ธ.ค.69) : บุรีรัมย์คว้า 3 แต้ม",
-   "news_url": "https://www.siamsport.co.th/football-thailand/thaileague-1/113500/",
+   "news_title": "NCM forecasts rain, further drop in temperatures",
+   "news_url": "https://www.wam.ae/en/article/c3tba3v-ncm-forecasts-rain-further-drop-temperatures",
    "rank": 1
   },
   {
-   "term": "ฟีออเรนตีนา พบ โบโลญญา",
+   "term": "ไทยลีก2",
    "traffic": 1000,
-   "news_title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
-   "news_url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
+   "news_title": "ผลบอล : เมืองทองฮึดแซงดับเกษตรศาสตร์ 3-2 ตามสองครั้งก่อนพลิกคว้าชัย",
+   "news_url": "https://www.siamsport.co.th/football-thailand/thaileague-2/113543/",
    "rank": 2
   },
   {
-   "term": "วอลเลย์บอล",
-   "traffic": 500,
-   "news_title": "“โค้ชยะ” มั่นใจพา \"นางฟ้าฮารุดอท\" ลุ้นคว้าแชมป์เลกแรก ศึกวอลเลย์บอลลีก",
-   "news_url": "https://www.khaosod.co.th/sports/news_10507437",
+   "term": "sunderland vs palace",
+   "traffic": 1000,
+   "news_title": "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
+   "news_url": "https://www.skysports.com/football/live-blog/13610658/sunderland-vs-crystal-palace-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
    "rank": 3
   },
   {
-   "term": "sec ปิด กิจการ",
+   "term": "เซลตา พบ อัตเลติโกมาดริด",
    "traffic": 500,
-   "news_title": "ปิดโรงงาน ‘ซัมมิท อีเล็คโทรนิค’ ตระกูลจึงรุ่งเรืองกิจ 31 ธ.ค. 69 สิ้นสุดตำนาน 39 ปี",
-   "news_url": "https://www.thansettakij.com/economy/676232",
+   "news_title": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
+   "news_url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
    "rank": 4
   },
   {
-   "term": "ดวงชะตา",
-   "traffic": 200,
-   "news_title": "หมอช้าง เปิด 3 ราศี รับปีทองเสน่ห์แรง การเงินคล่อง ราศีมีเกณฑ์รับทรัพย์ใหญ่ ราศีวาจาพารุ่ง",
-   "news_url": "https://www.khaosod.co.th/horoscope/news_10507871",
+   "term": "brighton vs ipswich town",
+   "traffic": 500,
+   "news_title": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
    "rank": 5
   },
   {
-   "term": "โรคเมอร์สจีน",
-   "traffic": 200,
-   "news_title": "จีน พบ “ไวรัสเมอร์ส” ครั้งแรกในรอบ 11 ปี ติดเชื้อ 3 ราย เสียชีวิต 1 ราย ยังไม่ทราบต้นตอ",
-   "news_url": "https://today.line.me/th/v3/article/3NXqgGW",
+   "term": "nottm forest vs everton",
+   "traffic": 500,
+   "news_title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+   "news_url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
    "rank": 6
   },
   {
-   "term": "โตริโน่",
-   "traffic": 100,
-   "news_title": "Atalanta vs Napoli Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
-   "news_url": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-napoli-prediction-lineups-odds-2026-12-20/",
+   "term": "เอ็สเซ ไฟรบวร์ค พบ ชตุทการ์ท",
+   "traffic": 200,
+   "news_title": "Freiburg vs Stuttgart: German Bundesliga stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/ckjwjeyvz462t",
    "rank": 7
   },
   {
-   "term": "คริสตัลพาเลซ vs ซันเดอร์แลนด์",
-   "traffic": 100,
-   "news_title": "วิเคราะห์บอล ซันเดอร์แลนด์ พบ คริสตัล พาเลซ 20 ธ.ค. 69 แมวดำวัดอีเกิลส์ตัดแต้มหนีตกชั้น",
-   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113522/",
+   "term": "โตรีโน พบ คัลยารี",
+   "traffic": 200,
+   "news_title": "✅ Confirmed: Torino-Cagliari, Venezia-Monza | Perri, Mina, Adorante, Thiam",
+   "news_url": "https://sports.yahoo.com/soccer/articles/confirmed-torino-cagliari-venezia-monza-131000559.html",
    "rank": 8
   },
   {
-   "term": "หวยฮานอยวันนี้ออกอะไร",
-   "traffic": 100,
-   "news_title": "\"ผลหวยฮานอยวันนี้\" 20/12/69 ตรวจหวยฮานอยสด ฮานอยวันนี้ แม่น ครบ",
-   "news_url": "https://www.tnews.co.th/lotto-horo-belief/665978",
+   "term": "มอนซ่า",
+   "traffic": 200,
+   "news_title": "Venezia - Monza LIVE. Serie A latest updates",
+   "news_url": "https://www.marca.com/en/soccer/serie-a/venezia-monza/2026/12/20/01_0107_20261220_137_742-live.html",
    "rank": 9
   },
   {
-   "term": "eileen gu",
-   "traffic": 100,
-   "news_title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
-   "news_url": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
+   "term": "หลวงพี่จัสติน",
+   "traffic": 200,
+   "news_title": "ตำรวจไซเบอร์ขยายผลกลุ่มลับ “หลวงพี่จัสติน JWDYM” ค้นบ้านหรูกลางกรุง เจออีก 2 กลุ่มลับ",
+   "news_url": "https://www.thairath.co.th/news/crime/2979344",
    "rank": 10
   }
  ]

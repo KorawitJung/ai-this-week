@@ -314,7 +314,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 27,
+  "searches": 29,
   "ai_touched": [],
   "top": [
    {
@@ -324,12 +324,22 @@
    },
    {
     "date": "2026-12-20",
-    "term": "บาซ่า",
-    "traffic": 2000
+    "term": "weather tomorrow",
+    "traffic": 5000
    },
    {
     "date": "2026-12-20",
     "term": "ฟีออเรนตีนา พบ โบโลญญา",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "ไทยลีก2",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "sunderland vs palace",
     "traffic": 1000
    },
    {
@@ -355,16 +365,6 @@
    {
     "date": "2026-12-20",
     "term": "นักเก็ตส์ พบ เลเกอส์",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "날씨",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "บุนเดสลีกา",
     "traffic": 500
    }
   ]
