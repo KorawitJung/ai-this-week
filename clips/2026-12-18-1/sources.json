@@ -1,0 +1,298 @@
+{
+ "story": {
+  "title_th": "Mistral เปิดตัวโมเดล open-weight ขนาดเล็ก 2 รุ่น หวังชิงตลาดจากโมเดลเปิดของจีน",
+  "summary_th": "Mistral สตาร์ทอัพ AI จากฝรั่งเศสปล่อยโมเดล open-weight ขนาดเล็กสองรุ่นที่ว่ากันว่าแข่งกับคู่แข่งจีนได้ด้านประสิทธิภาพ แม้ยังไม่แรงเท่าโมเดลจีน แต่บริษัทชูราคาที่ถูกกว่าเป็นจุดขาย",
+  "title_en": "Mistral releases two small open-weight models aimed at China's open AI lead",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "source": "TechCrunch",
+  "facts": [
+   {
+    "text": "Mistral released two open-weight models on Thursday, Mistral Nano and Mistral Flash 5.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Mistral's VP of Science Pierre Stock says Flash 5 is on par with DeepSeek's latest model, released earlier the same week.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "The release comes four months after Mistral launched its latest flagship, Mistral Flash 4.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Nano is about a tenth the size of standard frontier models and is on par with Anthropic's Claude Haiku 5.5.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Nano beats Thinking Machines' Inkling 2 Small by a good margin with six times fewer parameters.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Flash 5 is on par with DeepSeek's V4.1 Flash but not yet as capable as Moonshot's Kimi K3.1; Stock says Flash 5 has 422 billion parameters, seven times smaller than Kimi.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Both models were pre-trained from scratch in collaboration with Nvidia, with heavy emphasis on the attention mechanism for long and agentic sequences.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Nano can run on a single Nvidia H100 GPU, which makes it attractive to small labs and academics.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Flash 5 needs about eight H100s, four H200s or two B200/B300 GPUs, and suits finance, agentic engineering and cyber defense.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says most Mistral customers want on-prem deployment so their data stays in their own ecosystem, and says European companies now have no reason to bother with Chinese open models. This is his claim, as reported.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Mistral announced earlier that week a 229 million euro (about 250 million dollars) debt financing to expand data centers in France.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Mistral's ambition is to dictate the pace of the frontier on its own terms by 2027.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis, and that the smaller the model, the cheaper the cost and the faster the generation.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "According to an evaluation from Artificial Analysis, Flash 5 beats Amazon's new Ergo model on the intelligence index.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says that being open source does not make a model safe; he says Mistral's models are trained with its own data or Nvidia's and post-trained on its own infrastructure in Europe, so lineage and traceability are clear.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "text": "Stock says Mistral's internal tests found its model refuses malicious requests far more than open-source competitors. This is his claim, as reported.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-18T06:42:07+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Mistral_AI_logo_(2025%E2%80%93).svg",
+   "author": "Original: Mistral AI Vector:  Pantarch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mistral_AI_logo_(2025%E2%80%93).svg",
+   "commons_title": "File:Mistral AI logo (2025–).svg",
+   "credit": "ภาพ: Original: Mistral AI Vector:  Pantarch / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Le_Chat.png",
+   "author": "Oprogramowanie: Mistral AI\n\nZrzut ekranu: Vfg5",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chat.png",
+   "commons_title": "File:Le Chat.png",
+   "credit": "ภาพ: Oprogramowanie: Mistral AI\n\nZrzut ekranu / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_002.png",
+   "commons_title": "File:NVIDIA H100 (极客湾Geekerwan) 002.png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-3.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Usertoop",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deepseek-logo-icon.png",
+   "commons_title": "File:Deepseek-logo-icon.png",
+   "credit": "ภาพ: Usertoop / Wikimedia Commons (CC0)",
+   "file": "img/commons-4.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Kimi_K2_chatbot_example_screenshot.webp",
+   "author": "Software: Moonshot AIScreenshot: VulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kimi_K2_chatbot_example_screenshot.webp",
+   "commons_title": "File:Kimi K2 chatbot example screenshot.webp",
+   "credit": "ภาพ: Software: Moonshot AIScreenshot: VulcanS / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.webp"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Exemple_Mistral_Le_Chat.png",
+   "author": "Mistral le Chat",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exemple_Mistral_Le_Chat.png",
+   "commons_title": "File:Exemple Mistral Le Chat.png",
+   "credit": "ภาพ: Mistral le Chat / Wikimedia Commons (Public domain)",
+   "file": "img/commons-6.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_004.png",
+   "commons_title": "File:NVIDIA H100 (极客湾Geekerwan) 004.png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-7.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Rodrigo Padula",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kimi-Screenshot-Rodrigo-Padula.png",
+   "commons_title": "File:Kimi-Screenshot-Rodrigo-Padula.png",
+   "credit": "ภาพ: Rodrigo Padula / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-10.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "RoadMaster19",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DeepSeek_purple.png",
+   "commons_title": "File:DeepSeek purple.png",
+   "credit": "ภาพ: RoadMaster19 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-11.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Le_Chat_chatbot_example_screenshot.webp",
+   "author": "Software: Mistral AIScreenshot: VulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chat_chatbot_example_screenshot.webp",
+   "commons_title": "File:Le Chat chatbot example screenshot.webp",
+   "credit": "ภาพ: Software: Mistral AIScreenshot: VulcanSp / Wikimedia Commons (Public domain)",
+   "file": "img/commons-12.webp"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "about": "Page headline: Mistral takes aim at China’s open AI dominance with two new models",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "source_page": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "title": "China's DeepSeek previews new model adapted for Huawei chip tech",
+   "cut": [
+    0.7,
+    10.0
+   ],
+   "about": "Reuters report on DeepSeek's V4 model preview adapted for Huawei chips (DeepSeek logo and app footage)",
+   "seconds": 9.31,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=RkbY9kI60Y0",
+   "source_page": "https://www.youtube.com/watch?v=RkbY9kI60Y0",
+   "title": "Europe's AI firms challenge US calls for slowdown",
+   "cut": [
+    29.0,
+    31.5
+   ],
+   "about": "Reuters report on European AI firms: Mistral AI logo sign in a station",
+   "seconds": 2.5,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=e5XtFfJqHLQ",
+   "source_page": "https://www.youtube.com/watch?v=e5XtFfJqHLQ",
+   "title": "Chinese AI startup Moonshot files for IPO: sources",
+   "cut": [
+    0.0,
+    4.5
+   ],
+   "about": "Reuters graphic on Moonshot AI, maker of Kimi, with the Kimi app on a phone",
+   "seconds": 4.5,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=UpcDKzZh-Do",
+   "source_page": "https://www.youtube.com/watch?v=UpcDKzZh-Do",
+   "title": "Chinese tech giants are buying Nvidia gaming chips for AI. Here's why.",
+   "cut": [
+    0.0,
+    3.5
+   ],
+   "about": "Reuters shot of AI server racks and cabling, under a title about Chinese tech giants buying Nvidia gaming chips for AI",
+   "seconds": 3.5,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "beats": [
+  "#3# hours of Senate questions for Lutnick",
+  "Suspected *smuggling* of Nvidia chips to China",
+  "NYT: Blackwell chips *reached* Chinese firms",
+  "Commerce and DOJ probe *Megaspeed*",
+  "Nvidia's *private list* named Megaspeed",
+  "BIS lists it *publicly* in Nov 2026",
+  "Sen. Rounds: June *date* clashes with testimony",
+  "But Lutnick blames the *trade team* for delay",
+  "*Private*: one firm. *Public*: every US supplier",
+  "Lutnick: Nvidia's own block is *the same*",
+  "He says *some smuggling* can't be prevented",
+  "Plan: chips *disabled* in banned areas",
+  "Senators may *compel* Nvidia and BIS officials"
+ ],
+ "beats_th": [
+  "Lutnick ถูกซัก *3 ชั่วโมง* ในวุฒิสภา",
+  "สงสัยลักลอบส่งชิป Nvidia *เข้าจีน*",
+  "NYT: ชิป Blackwell *ไปถึง* บริษัทจีน",
+  "Commerce กับ DOJ สอบ *Megaspeed*",
+  "*รายชื่อส่วนตัว* ของ Nvidia มี Megaspeed",
+  "BIS ขึ้นบัญชี *ทางการ* พ.ย. 2026",
+  "วุฒิสมาชิก: วันที่ *มิถุนายน* ขัดคำให้การ",
+  "แต่ Lutnick โทษ *ทีมการค้า* ว่าถ่วง",
+  "*ส่วนตัว*: บริษัทเดียว *ทางการ*: ทุกราย",
+  "Lutnick: การบล็อกของ Nvidia *ผลเท่ากัน*",
+  "เขาว่า *การลักลอบบางส่วน* ป้องกันไม่ได้",
+  "แผน: ชิปถูก *ปิดใช้งาน* ในพื้นที่ต้องห้าม",
+  "วุฒิสมาชิกอาจ *บังคับ* Nvidia และ BIS มาชี้แจง"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The hearing",
+   "label_th": "การซักถาม"
+  },
+  {
+   "beat": 3,
+   "label": "Megaspeed",
+   "label_th": "บริษัท Megaspeed"
+  },
+  {
+   "beat": 4,
+   "label": "Two lists",
+   "label_th": "สองรายชื่อ"
+  },
+  {
+   "beat": 11,
+   "label": "The plan",
+   "label_th": "แผนรับมือ"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Lutnick"
+    },
+    {
+     "icon": "gavel",
+     "label": "Senate panel"
+    },
+    {
+     "icon": "alert",
+     "label": "3 hours"
+    }
+   ],
+   "cues": [
+    "Lutnick",
+    "วุฒิสมาชิก",
+    "ชั่วโมง"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nvidia chips"
+    },
+    {
+     "icon": "alert",
+     "label": "Smuggled?"
+    },
+    {
+     "icon": "home",
+     "label": "China"
+    }
+   ],
+   "cues": [
+    "Nvidia",
+    "ลักลอบ",
+    "จีน"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "NYT report"
+    },
+    {
+     "icon": "chip",
+     "label": "Blackwell chips"
+    },
+    {
+     "icon": "alert",
+     "label": "Chinese firms"
+    }
+   ],
+   "cues": [
+    "Times",
+    "Blackwell",
+    "จีน"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Commerce + DOJ"
+    },
+    {
+     "icon": "alert",
+     "label": "Megaspeed"
+    },
+    {
+     "icon": "users",
+     "label": "Alice Huang"
+    }
+   ],
+   "cues": [
+    "Commerce",
+    "Megaspeed",
+    "Alice"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nvidia"
+    },
+    {
+     "icon": "alert",
+     "label": "Megaspeed"
+    },
+    {
+     "icon": "doc",
+     "label": "Private guest list"
+    }
+   ],
+   "cues": [
+    "Nvidia",
+    "Megaspeed",
+    "รายชื่อแขก"
+   ]
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Jun 2025",
+     "label": "Private list"
+    },
+    {
+     "date": "Nov",
+     "label": "Public list"
+    }
+   ],
+   "at": 1
+  },
+  "beat6": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "June",
+     "label": "Nvidia's list"
+    },
+    {
+     "date": "October",
+     "label": "Testimony"
+    }
+   ],
+   "at": 1
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Lutnick"
+    },
+    {
+     "icon": "users",
+     "label": "Trade team"
+    },
+    {
+     "icon": "alert",
+     "label": "Listing held"
+    }
+   ],
+   "cues": [
+    "Lutnick",
+    "ทีมการค้า",
+    "ถ่วง"
+   ]
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Private: one firm"
+    },
+    {
+     "icon": "shield",
+     "label": "Public: US suppliers"
+    }
+   ],
+   "cues": [
+    "ส่วนตัว",
+    "สาธารณะ"
+   ],
+   "hot": 1
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Nvidia's own block"
+    },
+    {
+     "icon": "alert",
+     "label": "Commerce can't see"
+    }
+   ],
+   "cues": [
+    "หยุดขาย",
+    "มองไม่เห็น"
+   ],
+   "hot": 1
+  },
+  "beat10": {
+   "type": "stamp",
+   "text": "Can't stop all smuggling"
+  },
+  "beat11": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Export chip"
+    },
+    {
+     "icon": "alert",
+     "label": "Banned area"
+    },
+    {
+     "icon": "shield",
+     "label": "Disabled"
+    }
+   ],
+   "cues": [
+    "ชิป",
+    "พื้นที่ต้องห้าม",
+    "ใช้งานไม่ได้"
+   ]
+  },
+  "beat12": {
+   "type": "checklist",
+   "items": [
+    "Nvidia board members",
+    "Nvidia general counsel",
+    "BIS under secretary"
+   ],
+   "cues": [
+    "กรรมการ",
+    "กฎหมาย",
+    "Kessler"
+   ]
+  }
+ },
+ "say": {
+  "hook": "ตามหน่วยงานรัฐ Nvidia ขึ้นชื่อ Megaspeed ในรายชื่อห้ามขายของตัวเองปี 2025 แต่บัญชีดำทางการตามมาปี 2026 เหมือนรายชื่อแขกมาก่อนป้ายหน้าประตู!",
+  "beat0": "Howard Lutnick รัฐมนตรีพาณิชย์สหรัฐฯ ถูกวุฒิสมาชิกจากทั้งสองฝ่ายซักนาน 3 ชั่วโมง เรื่องข้อสงสัยลักลอบส่งชิป Nvidia ขั้นสูงเข้าจีน",
+  "beat1": "ประเด็นคือชิป Nvidia ขั้นสูงที่ถูกสงสัยว่าลักลอบส่งเข้าจีน ซึ่งเจ้าหน้าที่สหรัฐฯ เตือนว่าอาจช่วยให้จีนไล่ทันในการแข่งขัน AI",
+  "beat2": "The New York Times รายงานว่าแม้แต่ชิป Blackwell ขั้นสูงสุดของ Nvidia ก็ไปถึงบริษัทจีนที่ตามกฎหมายไม่ควรเข้าถึง",
+  "beat3": "Commerce กับกระทรวงยุติธรรมสอบ Megaspeed บริษัทที่เกี่ยวข้องกับ Alice Huang สัปดาห์ก่อนมีการเปิดเผยคำฟ้องสามคน และ Lutnick คาดว่า Huang จะถูกฟ้องเร็ว ๆ นี้",
+  "beat4": "Nvidia ขึ้นชื่อ Megaspeed ในรายชื่อห้ามขายส่วนตัวของตัวเองเมื่อมิถุนายน 2025 เหมือนรายชื่อแขกที่เจ้าของงานถือไว้เอง",
+  "beat5": "ยังไม่จบแค่นี้! สำนักงาน BIS เพิ่ม Megaspeed ในรายชื่อ Entity List ทางการเมื่อพฤศจิกายน 2026 ซึ่งเหมือนป้ายหน้าประตูที่ทุกบริษัทสหรัฐฯ ต้องเคารพ",
+  "beat6": "วุฒิสมาชิก Mike Rounds ชี้ว่าวันที่มิถุนายนดูขัดกับคำให้การของ Tim Teter ที่ปรึกษากฎหมาย Nvidia ว่าบล็อก Megaspeed ในเดือนตุลาคม",
+  "beat7": "แต่ Lutnick โทษทีมการค้าสหรัฐฯ คือ Scott Bessent กับ Jamieson Greer ว่าถ่วงการขึ้นบัญชี ระหว่างเจรจากับจีน",
+  "beat8": "วุฒิสมาชิก Katie Britt ชี้ว่ารายชื่อส่วนตัวมีผลกับบริษัทเดียว ส่วนรายชื่อสาธารณะมีผลกับซัพพลายเออร์สหรัฐฯ ทุกราย",
+  "beat9": "Lutnick แย้งว่าการที่ Nvidia หยุดขายเองให้ผลเท่ากัน จึงไม่เร่งด่วน แต่เขายอมรับว่า Commerce มองไม่เห็นรายชื่อภายในของบริษัท",
+  "beat10": "Lutnick ยอมรับว่าการลักลอบบางส่วนป้องกันไม่ได้ โดยเฉพาะกับงบประมาณปัจจุบันของหน่วยงาน",
+  "beat11": "หากชิปส่งออกควบคุมไปอยู่ในพื้นที่ต้องห้าม ต้องมีซอฟต์แวร์ทำให้ชิปใช้งานไม่ได้ Lutnick บอกว่าจะสั่งผู้ผลิตทำเช่นนี้",
+  "beat12": "Tim Scott ประธานคณะกรรมาธิการ ขอให้กรรมการ Nvidia ที่ปรึกษากฎหมาย และ Jeffrey Kessler จาก BIS มาชี้แจง และจะบังคับหากจำเป็น",
+  "card0": "สรุปประเด็น! หนึ่ง Lutnick ถูกวุฒิสมาชิกซัก 3 ชั่วโมงเรื่องชิปรั่วไหลเข้าจีน",
+  "card1": "สอง รายชื่อห้ามขายส่วนตัวของ Nvidia มาก่อนรายชื่อทางการของรัฐ",
+  "card2": "สาม Lutnick จะสั่งให้ชิปถูกทำให้ใช้ไม่ได้ในพื้นที่ต้องห้าม",
+  "close": "รายชื่อแขกมาก่อนป้ายหน้าประตู และตอนนี้วุฒิสมาชิกอยากได้คำตอบจาก Nvidia กับ BIS"
+ },
+ "say_en": {
+  "hook": "Per the departments, Nvidia put Megaspeed on its own no-sell list in 2025, but the official blacklist came in 2026, like a guest list before the door sign!",
+  "beat0": "Commerce Secretary Howard Lutnick faced a bipartisan Senate panel for three hours over suspected smuggling of advanced Nvidia chips into China.",
+  "beat1": "At issue: advanced Nvidia chips suspected of being smuggled into China. US officials warn it could help China catch up in AI.",
+  "beat2": "The New York Times found that even Nvidia's most advanced Blackwell chips reached Chinese companies that legally shouldn't have them.",
+  "beat3": "Commerce and the Justice Department are probing Megaspeed, linked to Alice Huang. Three people were indicted last week. Lutnick expects Huang to be indicted soon.",
+  "beat4": "The departments say Nvidia put Megaspeed on its own private no-sell list in June 2025, like a host's private guest list.",
+  "beat5": "It doesn't stop there! BIS only added Megaspeed to the official Entity List in November 2026, the sign on the door every US firm must respect.",
+  "beat6": "Sen. Mike Rounds noted the June date seems to clash with Nvidia's general counsel, who testified Nvidia blocked Megaspeed in October.",
+  "beat7": "But Lutnick blamed the trade team, Scott Bessent and Jamieson Greer, for holding up the listing during talks with China.",
+  "beat8": "Senator Katie Britt said a private list applies to one company, while the public list applies to every US supplier.",
+  "beat9": "Lutnick argued Nvidia's own block was the same in effect, so listing wasn't urgent. He admitted Commerce can't see companies' private lists.",
+  "beat10": "Lutnick said some smuggling cannot be prevented, especially on the agency's current budget.",
+  "beat11": "Controlled chips in banned areas must be disabled by software. Lutnick says he'll require manufacturers to do it.",
+  "beat12": "Chair Tim Scott asked Nvidia's board, its general counsel and BIS's Jeffrey Kessler to appear, and would compel them if needed.",
+  "card0": "Recap! One: three hours of Senate questions for Lutnick.",
+  "card1": "Two: Nvidia's private list came first.",
+  "card2": "Three: Lutnick plans to have banned-area chips disabled by software.",
+  "close": "The guest list came before the door sign; senators now want answers from Nvidia and BIS."
+ },
+ "say_zh": {
+  "hook": "据两部门称，Nvidia 2025年自设禁售名单，官方黑名单2026年才有，像先有宾客名单后挂门牌！",
+  "beat0": "商务部长Lutnick就Nvidia芯片涉嫌走私中国，被参议员质询三小时。",
+  "beat1": "焦点是涉嫌走私到中国的先进Nvidia芯片，美官员警告或助其追赶AI。",
+  "beat2": "NYT称Blackwell芯片流到了不该拿到的中国公司。",
+  "beat3": "两部门调查与Alice Huang有关的Megaspeed，上周三人被起诉。",
+  "beat4": "Nvidia 2025年6月把Megaspeed列入自家禁售名单。",
+  "beat5": "还没完！BIS直到2026年11月才把Megaspeed正式列入实体清单，像门牌。",
+  "beat6": "参议员Rounds指出，6月与Nvidia法务总顾问所称10月封禁矛盾。",
+  "beat7": "但Lutnick指责贸易团队Bessent和Greer拖延列入。",
+  "beat8": "Britt：私人名单限一家公司，公开名单管所有美国供应商。",
+  "beat9": "Lutnick称Nvidia自停售等效，但承认商务部看不到内部名单。",
+  "beat10": "他说有些走私无法杜绝，尤其预算有限。",
+  "beat11": "芯片入禁区须由软件停用。Lutnick称将要求厂商照办。",
+  "beat12": "Scott请Nvidia董事、法务和Kessler出席，必要时强制。",
+  "card0": "总结一下！第一，三小时质询。",
+  "card1": "第二，私下名单在先。",
+  "card2": "第三，禁区芯片将被停用。",
+  "close": "名单先于门牌，参议员想听Nvidia和BIS的解释。"
+ },
+ "facts_added": [
+  {
+   "text": "Reporting from The New York Times found that even Nvidia's most advanced Blackwell AI chips ended up with Chinese companies that legally should not have had access to them.",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  },
+  {
+   "text": "Sen. Mike Rounds noted that the June date seems to conflict with a statement from Nvidia general counsel Tim Teter, who testified that Nvidia blocked Megaspeed in October.",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  },
+  {
+   "text": "Lutnick's defense included that an Entity List designation was not as urgent as lawmakers believe, because Nvidia blocking sales to Megaspeed was functionally the same thing; he admitted his agency would not have insight into which entities were on a company's internal no-sell list, so other chip companies could keep selling to such a company without knowing.",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  }
+ ]
+}

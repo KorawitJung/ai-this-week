@@ -1,0 +1,323 @@
+{
+ "beats": [
+  "#2026# unveil is off, Fortune reports",
+  "Sales not expected before *2027*",
+  "Reportedly a *screenless* household speaker",
+  "Reportedly built with ex-Apple's *Jony Ive*",
+  "Design was *final* by July, Fortune says",
+  "Jan 2026: *on track* for a 2026 debut",
+  "But OpenAI hasn't *explained* the delay",
+  "OpenAI alleges a supplier left over *Apple*",
+  "Altman: *let us surprise you*",
+  "Sources: *Pro* users likely get it first",
+  "#9.6%# fall expected in 2026 speaker market",
+  "Analyst: speakers aren't a *premium* category",
+  "No *price* reported; business use, reportedly"
+ ],
+ "beats_th": [
+  "ยกเลิกเปิดตัวปี *2026* ตามรายงาน Fortune",
+  "ยังไม่คาดว่าจะขายก่อนปี *2027*",
+  "มีรายงานว่าเป็นลำโพง *ไม่มีหน้าจอ*",
+  "มีรายงานว่าสร้างกับ *Jony Ive*",
+  "ดีไซน์ *นิ่งแล้ว* ตั้งแต่อย่างน้อยกรกฎาคม",
+  "มกราคม 2026: *เป็นไปตามแผน* เปิดตัวปีนี้",
+  "แต่ OpenAI ยัง *ไม่อธิบาย* สาเหตุที่เลื่อน",
+  "OpenAI อ้างซัพพลายเออร์ถอยเพราะ *Apple*",
+  "Altman ขอให้ *เซอร์ไพรส์* ไม่ลงข่าวหลุด",
+  "แหล่งข่าว: ผู้ใช้ *Pro* น่าจะได้ก่อน",
+  "ตลาดลำโพงคาดลดลง *9.6%* ในปี 2026",
+  "นักวิเคราะห์: ลำโพง *ไม่ใช่พรีเมียม*",
+  "ยังไม่มี *ราคา* รายงานว่าพิจารณาใช้ในธุรกิจ"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The delay",
+   "label_th": "การเลื่อน"
+  },
+  {
+   "beat": 2,
+   "label": "The device",
+   "label_th": "ตัวเครื่อง"
+  },
+  {
+   "beat": 5,
+   "label": "Old plans",
+   "label_th": "แผนเดิม"
+  },
+  {
+   "beat": 6,
+   "label": "Why? Unclear",
+   "label_th": "สาเหตุยังไม่ชัด"
+  },
+  {
+   "beat": 10,
+   "label": "The market",
+   "label_th": "ตลาด"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "2026",
+     "label": "Unveil: off"
+    },
+    {
+     "date": "Next year",
+     "label": "Earliest sales"
+    }
+   ],
+   "at": 0
+  },
+  "beat1": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "2026",
+     "label": "Unveil: off"
+    },
+    {
+     "date": "Next year",
+     "label": "Earliest sales"
+    }
+   ],
+   "at": 1
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Bloomberg"
+    },
+    {
+     "icon": "home",
+     "label": "Home speaker"
+    },
+    {
+     "icon": "tv",
+     "label": "No screen"
+    }
+   ],
+   "cues": [
+    "Bloomberg",
+    "ลำโพง",
+    "หน้าจอ"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "Jony Ive"
+    },
+    {
+     "icon": "bolt",
+     "label": "OpenAI"
+    },
+    {
+     "icon": "home",
+     "label": "Family of devices"
+    }
+   ],
+   "cues": [
+    "Jony",
+    "OpenAI",
+    "กลุ่ม"
+   ]
+  },
+  "beat4": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Jul 2026",
+     "label": "Design final"
+    },
+    {
+     "date": "Dec 2026",
+     "label": "No unveil"
+    }
+   ],
+   "at": 1
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Jan 2026",
+     "label": "On track"
+    },
+    {
+     "date": "Jul 2026",
+     "label": "Unveil in 2026"
+    },
+    {
+     "date": "Dec 2026",
+     "label": "Plan dropped"
+    }
+   ],
+   "at": 2
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "Delay: unexplained"
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "OpenAI claims"
+    },
+    {
+     "icon": "server",
+     "label": "Supplier left"
+    },
+    {
+     "icon": "alert",
+     "label": "Apple fear"
+    }
+   ],
+   "cues": [
+    "OpenAI",
+    "ซัพพลายเออร์",
+    "Apple"
+   ]
+  },
+  "beat8": {
+   "type": "stamp",
+   "text": "No leaks, please",
+   "note": "Altman, press call"
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Compute plans"
+    },
+    {
+     "icon": "star",
+     "label": "Pro users first"
+    }
+   ],
+   "cues": [
+    "compute",
+    "Pro"
+   ],
+   "hot": 1
+  },
+  "beat10": {
+   "type": "gauge",
+   "from": "Speaker market",
+   "to": "Down"
+  },
+  "beat11": {
+   "type": "checklist",
+   "items": [
+    "Not a premium category",
+    "Low-cost sold best",
+    "High price: a hard sell"
+   ],
+   "cues": [
+    "พรีเมียม",
+    "ต่ำกว่า",
+    "300"
+   ]
+  },
+  "beat12": {
+   "type": "checklist",
+   "items": [
+    "No price reported",
+    "Sales: not before next year",
+    "Business use, reportedly"
+   ],
+   "cues": [
+    "ราคา",
+    "2027",
+    "ธุรกิจ"
+   ]
+  }
+ },
+ "say": {
+  "hook": "OpenAI ยืนยันว่าจะไม่เปิดตัวอุปกรณ์ชิ้นแรกในปี 2026 และยังไม่คาดว่าจะขายก่อนปี 2027 เหมือนปฏิทินที่พลิกหน้าไปแล้ว!",
+  "beat0": "Fortune รายงานว่า OpenAI ยืนยันว่าไม่มีแผนเปิดตัวอุปกรณ์ผู้บริโภคชิ้นแรกในปี 2026 และปฏิเสธให้ความเห็นเพิ่มเติม",
+  "beat1": "ส่วนการขาย ไม่ได้คาดว่าจะเกิดก่อนปี 2027 ตามรายงานของ Fortune",
+  "beat2": "Bloomberg รายงานว่าอุปกรณ์ชิ้นแรกเป็นลำโพงในบ้านที่ไม่มีหน้าจอ และ Fortune บอกว่ามีรายงานว่าสร้างบน Dots เอเจนต์ของ OpenAI",
+  "beat3": "มีรายงานว่าพัฒนาร่วมกับ Jony Ive อดีตดีไซเนอร์ของ Apple และ OpenAI มีรายงานว่าวางแผนทำเป็นกลุ่มอุปกรณ์ต่อไป",
+  "beat4": "Fortune เคยรายงานว่าดีไซน์ของอุปกรณ์ชิ้นแรกนิ่งแล้วตั้งแต่อย่างน้อยกรกฎาคม 2026 และการผลิตมีกรอบเวลายาวกว่าและยืดหยุ่นน้อยกว่าซอฟต์แวร์",
+  "beat5": "ที่น่าสนใจกว่านั้นคือ มกราคม 2026 Chris Lehane ของ OpenAI บอก Axios ว่าเป็นไปตามแผนเปิดตัวปี 2026 และ Bloomberg รายงานเดือนกรกฎาคมว่าตั้งเป้าเปิดตัวปี 2026",
+  "beat6": "แต่ OpenAI ยังไม่ได้อธิบายสาเหตุที่เลื่อน Fortune เองก็บอกว่ายังไม่มีคำอธิบาย",
+  "beat7": "Fortune ชี้ไปที่เอกสารศาล 27 พฤศจิกายนในคดีกับ Apple ที่ OpenAI กล่าวหาว่าซัพพลายเออร์เลิกทำงานด้วยเพราะกลัวเสียธุรกิจของ Apple นี่เป็นข้อกล่าวหาของ OpenAI",
+  "beat8": "ในงานแถลงข่าววันศุกร์ Sam Altman พูดถึงอุปกรณ์สั้น ๆ และขอให้สื่อไม่เขียนข่าวหลุดที่อาจเริ่มมีออกมา Fortune มองว่าอาจแปลว่าใกล้ช่วงทดสอบท้าย ๆ",
+  "beat9": "แหล่งข่าวบอก Fortune ว่า OpenAI วางแผนจัดสรร compute ให้อุปกรณ์ และน่าจะปล่อยให้ผู้ใช้ Pro ก่อน ทั้งตัวเครื่องหรือบางฟีเจอร์",
+  "beat10": "Engadget อ้างนักวิเคราะห์ IDC ว่าตลาดลำโพงอัจฉริยะหดตัว คาดลดลง 9.6% ในปี 2026",
+  "beat11": "Ubrani จาก IDC บอกว่าไม่มีใครมองลำโพงอัจฉริยะเป็นหมวดพรีเมียม รุ่นที่ขายดีเคยราคาต่ำกว่า 100 ดอลลาร์ และหลายคนลังเลที่จะจ่ายราว 300 ดอลลาร์",
+  "beat12": "ยังไม่มีรายงานราคา ตามรายงานก็ยังไม่ขายก่อนปี 2027 และมีรายงานว่า OpenAI พิจารณาการใช้งานเชิงธุรกิจด้วย",
+  "card0": "สรุปประเด็น! หนึ่ง OpenAI ยืนยันว่าไม่เปิดตัวอุปกรณ์ชิ้นแรกในปี 2026",
+  "card1": "สอง มีรายงานว่าเป็นลำโพงในบ้านที่ไม่มีหน้าจอ",
+  "card2": "สาม ยังไม่คาดว่าจะขายก่อนปี 2027 และยังไม่อธิบายสาเหตุที่เลื่อน",
+  "close": "ปฏิทินพลิกหน้าไปแล้ว ลำโพงยังไม่มา และการขายยังไม่คาดว่าจะเกิดก่อนปี 2027"
+ },
+ "say_en": {
+  "hook": "OpenAI confirms its first device won't be unveiled in 2026, and sales aren't expected before 2027, like a calendar page turning!",
+  "beat0": "Fortune reports OpenAI confirmed it no longer plans to unveil its first consumer device in 2026. It declined to comment further.",
+  "beat1": "As for sales, they weren't expected before 2027, according to Fortune.",
+  "beat2": "Bloomberg reportedly described the first device as a screenless household speaker, reportedly built around OpenAI's Dots agent.",
+  "beat3": "It is reportedly being developed with former Apple designer Jony Ive, and OpenAI reportedly plans a family of devices over time.",
+  "beat4": "Fortune earlier reported the first device's design has been final since at least July, and manufacturing timelines are longer and less flexible than software.",
+  "beat5": "More interesting: in January 2026 OpenAI's Chris Lehane told Axios it was on track for 2026, and Bloomberg reported in July the aim was a 2026 unveil.",
+  "beat6": "But OpenAI hasn't explained the delay, and Fortune calls it unexplained.",
+  "beat7": "Fortune points to OpenAI's November 27 court filing in its trade secrets case against Apple, alleging a supplier backed off fearing Apple. That's OpenAI's allegation.",
+  "beat8": "On a Friday call, Altman asked reporters not to write about possible leaks. Fortune says that could mean late-stage testing.",
+  "beat9": "Sources told Fortune OpenAI is planning compute for the device and will likely release it, or some features, to Pro users first.",
+  "beat10": "Engadget cites an IDC analyst: the smart speaker market is shrinking, with a 9.6% decline estimated in 2026.",
+  "beat11": "IDC's Jitesh Ubrani says no one sees smart speakers as premium. The best sellers were low-cost, and many would balk at spending 300 dollars on one.",
+  "beat12": "No price is reported, sales aren't expected before 2027, and OpenAI is reportedly considering business use too.",
+  "card0": "Recap! One: OpenAI confirms no 2026 unveil of its first device.",
+  "card1": "Two: it's reportedly a screenless household speaker.",
+  "card2": "Three: sales aren't expected before 2027, and the delay is unexplained.",
+  "close": "The calendar page has turned and the speaker isn't here yet. Sales aren't expected before 2027."
+ },
+ "say_zh": {
+  "hook": "OpenAI确认首款设备不在2026年发布，2027年前也不开卖，像日历翻页！",
+  "beat0": "Fortune称OpenAI确认2026年不发布首款设备，拒绝置评。",
+  "beat1": "据Fortune，2027年前不会开卖。",
+  "beat2": "据报道，首款是无屏幕家用音箱，围绕OpenAI的Dots打造。",
+  "beat3": "据报道与前Apple设计师Jony Ive合作，计划推出系列。",
+  "beat4": "Fortune此前报道，首款设计至少7月起已定稿，制造周期比软件长且不灵活。",
+  "beat5": "更妙的是：1月OpenAI的Lehane对Axios说按计划，7月Bloomberg称2026年发布。",
+  "beat6": "但OpenAI没解释推迟的原因。",
+  "beat7": "OpenAI在11月27日文件中称，有供应商因怕Apple而退出。这是其指控。",
+  "beat8": "周五Altman请记者别报道可能的设备泄露，Fortune称或在测试后期。",
+  "beat9": "消息人士称OpenAI在规划算力，很可能先向Pro用户发布。",
+  "beat10": "IDC称智能音箱市场萎缩，2026年预计降9.6%。",
+  "beat11": "IDC分析师说没人视音箱为高端，卖得最好的是低价款，很多人不愿花300美元。",
+  "beat12": "暂无价格报道，2027年前不开卖，据报道OpenAI也考虑企业用途。",
+  "card0": "总结一下！第一，2026年不发布设备。",
+  "card1": "第二，据称无屏音箱。",
+  "card2": "第三，2027年前不卖，原因未明。",
+  "close": "日历翻页，音箱未到，2027年前也不会开卖。"
+ },
+ "facts_added": [
+  {
+   "text": "Fortune previously reported that the design for the first device has been finalized since at least July 2026, and notes that manufacturing timelines are longer and more inflexible than software releases.",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+  },
+  {
+   "text": "On a Friday press call about GPT-6.3 Astra, CEO Sam Altman briefly spoke about the device and asked the press not to report potential leaks, which he said may start to happen; Fortune says that could suggest the device may be in the later stages of testing and finalization.",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+  },
+  {
+   "text": "IDC's Jitesh Ubrani says smart speakers for many years were very low-cost devices, under 100 dollars, and those sold best; he says no one views the category as premium and many people would balk at spending 300 dollars on a speaker.",
+   "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+  }
+ ]
+}

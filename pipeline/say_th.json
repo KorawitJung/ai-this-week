@@ -1,0 +1,19 @@
+{
+  "_note": "How the Thai voice says English words (owner, 2026-12-18): each word, in Thai letters. Whole words only, any case. Add a word here when `check` lists it. Letters of an acronym and digits are spelled by thai_accent.py.",
+  "agents": "เอเจนต์ส", "alice": "อลิซ", "altman": "อัลต์แมน", "amazon": "อเมซอน", "analysis": "อะนาลิซิส",
+  "apple": "แอปเปิล", "ark": "อาร์ก", "artificial": "อาร์ทิฟิเชียล", "attention": "แอตเทนชัน", "axios": "แอกซิออส",
+  "bessent": "เบสเซนต์", "blackwell": "แบล็กเวลล์", "bloomberg": "บลูมเบิร์ก", "britt": "บริตต์", "bytedance": "ไบต์แดนซ์",
+  "character": "แคแรกเตอร์", "chris": "คริส", "claude": "คล็อด", "commerce": "คอมเมิร์ซ", "compute": "คอมพิวต์",
+  "coze": "โคเซ", "deepseek": "ดีปซีก", "dots": "ดอทส์", "engadget": "เอ็นแกดเจ็ต", "engine": "เอนจิน",
+  "entity": "เอนทิตี้", "ergo": "เออร์โก", "flash": "แฟลช", "force": "ฟอร์ซ", "fortune": "ฟอร์จูน", "google": "กูเกิล",
+  "greer": "กรีเออร์", "grok": "กร็อก", "haiku": "ไฮกุ", "home": "โฮม", "howard": "ฮาวเวิร์ด", "huang": "หวง",
+  "inkling": "อิงก์ลิง", "ive": "ไอฟ์", "jamieson": "เจมีสัน", "jeffrey": "เจฟฟรีย์", "jony": "โจนี", "katie": "เคที",
+  "kessler": "เคสเลอร์", "kimi": "คิมิ", "kuka": "คูกะ", "lehane": "เลเฮน", "list": "ลิสต์", "lutnick": "ลัตนิก",
+  "machines": "แมชชีนส์", "managed": "แมเนจด์", "megaspeed": "เมกะสปีด", "mike": "ไมค์", "mistral": "มิสทรัล",
+  "moonshot": "มูนช็อต", "nano": "นาโน", "new": "นิว", "nvidia": "เอ็นวิเดีย", "on": "ออน", "open": "โอเพน",
+  "openai": "โอเพนเอไอ", "pandaily": "แพนเดลี", "polymarket": "โพลีมาร์เก็ต", "prem": "พรีม", "pro": "โปร",
+  "richard": "ริชาร์ด", "rounds": "ราวด์ส", "sam": "แซม", "scott": "สกอตต์", "seed": "ซีด", "small": "สมอลล์",
+  "spacexai": "สเปซเอ็กซ์เอไอ", "teter": "ทีเทอร์", "the": "เดอะ", "thinking": "ธิงกิง", "tim": "ทิม", "times": "ไทมส์",
+  "trae": "เทร", "turbo": "เทอร์โบ", "ubrani": "อูบรานี", "volcano": "วอลเคโน", "webb": "เวบบ์", "weight": "เวต",
+  "xai": "เอ็กซ์เอไอ", "york": "ยอร์ก", "it": "ไอที"
+}

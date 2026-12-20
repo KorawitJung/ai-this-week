@@ -1,0 +1,270 @@
+{
+ "title": "OpenAI says its first device won't be unveiled in 2026",
+ "hook": "No unveil on the *2026* calendar page",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "OpenAI says no unveil of its first device in *2026*"
+  },
+  {
+   "head": "What we know",
+   "text": "*Reportedly* a screenless household speaker"
+  },
+  {
+   "head": "What's missing",
+   "text": "Sales not expected before *2027*; delay unexplained"
+  }
+ ],
+ "beats": [
+  "#2026# unveil is off, Fortune reports",
+  "Sales not expected before *2027*",
+  "Reportedly a *screenless* household speaker",
+  "Reportedly built with ex-Apple's *Jony Ive*",
+  "Jan 2026: *on track* for a 2026 debut",
+  "But OpenAI hasn't *explained* the delay",
+  "OpenAI alleges a supplier left over *Apple*",
+  "Sources: *Pro* users likely get it first",
+  "#9.6%# fall expected in 2026 speaker market",
+  "No *price* reported; business use, reportedly"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The delay"
+  },
+  {
+   "beat": 2,
+   "label": "The device"
+  },
+  {
+   "beat": 4,
+   "label": "Old plans"
+  },
+  {
+   "beat": 6,
+   "label": "Why? Unclear"
+  }
+ ],
+ "takeaway": "The *2026* page turns; sales wait for *2027*",
+ "question": {
+  "text": "Screenless AI speaker: *buy* it?",
+  "a": "Yes, I'm curious",
+  "b": "No, I'd wait"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "2026",
+     "label": "Unveil: off"
+    },
+    {
+     "date": "Next year",
+     "label": "Earliest sales"
+    }
+   ],
+   "at": 0
+  },
+  "beat1": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "2026",
+     "label": "Unveil: off"
+    },
+    {
+     "date": "Next year",
+     "label": "Earliest sales"
+    }
+   ],
+   "at": 1
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Bloomberg"
+    },
+    {
+     "icon": "home",
+     "label": "Home speaker"
+    },
+    {
+     "icon": "tv",
+     "label": "No screen"
+    }
+   ],
+   "cues": [
+    "Bloomberg",
+    "ลำโพง",
+    "หน้าจอ"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "Jony Ive"
+    },
+    {
+     "icon": "bolt",
+     "label": "OpenAI"
+    },
+    {
+     "icon": "home",
+     "label": "Family of devices"
+    }
+   ],
+   "cues": [
+    "Jony",
+    "OpenAI",
+    "กลุ่ม"
+   ]
+  },
+  "beat4": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Jan 2026",
+     "label": "On track"
+    },
+    {
+     "date": "Jul 2026",
+     "label": "Unveil in 2026"
+    },
+    {
+     "date": "Dec 2026",
+     "label": "Plan dropped"
+    }
+   ],
+   "at": 2
+  },
+  "beat5": {
+   "type": "stamp",
+   "text": "Delay: unexplained"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "OpenAI claims"
+    },
+    {
+     "icon": "server",
+     "label": "Supplier left"
+    },
+    {
+     "icon": "alert",
+     "label": "Apple fear"
+    }
+   ],
+   "cues": [
+    "OpenAI",
+    "ซัพพลายเออร์",
+    "Apple"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Compute plans"
+    },
+    {
+     "icon": "star",
+     "label": "Pro users first"
+    }
+   ],
+   "cues": [
+    "compute",
+    "Pro"
+   ],
+   "hot": 1
+  },
+  "beat8": {
+   "type": "gauge",
+   "from": "Speaker market",
+   "to": "Down"
+  },
+  "beat9": {
+   "type": "checklist",
+   "items": [
+    "No price reported",
+    "Sales: not before next year",
+    "Business use, reportedly"
+   ],
+   "cues": [
+    "ราคา",
+    "2027",
+    "ธุรกิจ"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "ลำโพง OpenAI ไม่เปิดตัวในปี 2026",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "OpenAI ยืนยันว่าไม่เปิดตัวอุปกรณ์ชิ้นแรกในปี 2026"
+   },
+   {
+    "head": "สิ่งที่รู้",
+    "text": "มีรายงานว่าเป็นลำโพงในบ้านที่ไม่มีหน้าจอ"
+   },
+   {
+    "head": "สิ่งที่ยังไม่รู้",
+    "text": "ยังไม่คาดว่าจะขายก่อนปี 2027 และยังไม่อธิบายสาเหตุที่เลื่อน"
+   }
+  ],
+  "takeaway": "ปฏิทิน 2026 พลิกไปแล้ว การขายรอถึง 2027",
+  "question": {
+   "text": "ลำโพงเอไอไม่มีจอ จะซื้อไหม?",
+   "a": "ซื้อ อยากลอง",
+   "b": "ไม่ รอก่อน"
+  }
+ },
+ "say": {
+  "hook": "OpenAI ยืนยันว่าจะไม่เปิดตัวอุปกรณ์ชิ้นแรกในปี 2026 และยังไม่คาดว่าจะขายก่อนปี 2027 เหมือนปฏิทินที่พลิกหน้าไปแล้ว!",
+  "beat0": "Fortune รายงานว่า OpenAI ยืนยันว่าไม่มีแผนเปิดตัวอุปกรณ์ผู้บริโภคชิ้นแรกในปี 2026 และปฏิเสธให้ความเห็นเพิ่มเติม",
+  "beat1": "ส่วนการขาย ไม่ได้คาดว่าจะเกิดก่อนปี 2027 ตามรายงานของ Fortune",
+  "beat2": "Bloomberg รายงานว่าอุปกรณ์ชิ้นแรกเป็นลำโพงในบ้านที่ไม่มีหน้าจอ และ Fortune บอกว่ามีรายงานว่าสร้างบน Dots เอเจนต์ของ OpenAI",
+  "beat3": "มีรายงานว่าพัฒนาร่วมกับ Jony Ive อดีตดีไซเนอร์ของ Apple และ OpenAI มีรายงานว่าวางแผนทำเป็นกลุ่มอุปกรณ์ต่อไป",
+  "beat4": "ที่น่าสนใจกว่านั้นคือ มกราคม 2026 Chris Lehane ของ OpenAI บอก Axios ว่าเป็นไปตามแผนเปิดตัวปี 2026 และ Bloomberg รายงานเดือนกรกฎาคมว่าตั้งเป้าเปิดตัวปี 2026",
+  "beat5": "แต่ OpenAI ยังไม่ได้อธิบายสาเหตุที่เลื่อน Fortune เองก็บอกว่ายังไม่มีคำอธิบาย",
+  "beat6": "Fortune ชี้ไปที่เอกสารศาล 27 พฤศจิกายนในคดีกับ Apple ที่ OpenAI กล่าวหาว่าซัพพลายเออร์เลิกทำงานด้วยเพราะกลัวเสียธุรกิจของ Apple นี่เป็นข้อกล่าวหาของ OpenAI",
+  "beat7": "แหล่งข่าวบอก Fortune ว่า OpenAI วางแผนจัดสรร compute ให้อุปกรณ์ และน่าจะปล่อยให้ผู้ใช้ Pro ก่อน ทั้งตัวเครื่องหรือบางฟีเจอร์",
+  "beat8": "Engadget อ้างนักวิเคราะห์ IDC ว่าตลาดลำโพงอัจฉริยะหดตัว คาดลดลง 9.6% ในปี 2026 และไม่มีใครมองว่าเป็นหมวดพรีเมียม",
+  "beat9": "ยังไม่มีรายงานราคา ตามรายงานก็ยังไม่ขายก่อนปี 2027 และมีรายงานว่า OpenAI พิจารณาการใช้งานเชิงธุรกิจด้วย",
+  "card0": "สรุปประเด็น! หนึ่ง OpenAI ยืนยันว่าไม่เปิดตัวอุปกรณ์ชิ้นแรกในปี 2026",
+  "card1": "สอง มีรายงานว่าเป็นลำโพงในบ้านที่ไม่มีหน้าจอ",
+  "card2": "สาม ยังไม่คาดว่าจะขายก่อนปี 2027 และยังไม่อธิบายสาเหตุที่เลื่อน",
+  "close": "ปฏิทินพลิกหน้าแล้ว ลำโพงยังไม่มา! ถ้ามีลำโพงเอไอไม่มีจอ จะซื้อไหม A ซื้อ อยากลอง หรือ B ไม่ รอก่อน comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "OpenAI confirms its first device won't be unveiled in 2026, and sales aren't expected before 2027, like a calendar page turning!",
+  "beat0": "Fortune reports OpenAI confirmed it no longer plans to unveil its first consumer device in 2026. It declined to comment further.",
+  "beat1": "As for sales, they weren't expected before 2027, according to Fortune.",
+  "beat2": "Bloomberg reportedly described the first device as a screenless household speaker, reportedly built around OpenAI's Dots agent.",
+  "beat3": "It is reportedly being developed with former Apple designer Jony Ive, and OpenAI reportedly plans a family of devices over time.",
+  "beat4": "More interesting: in January 2026 OpenAI's Chris Lehane told Axios it was on track for 2026, and Bloomberg reported in July the aim was a 2026 unveil.",
+  "beat5": "But OpenAI hasn't explained the delay, and Fortune calls it unexplained.",
+  "beat6": "Fortune points to OpenAI's November 27 court filing in its trade secrets case against Apple, alleging a supplier backed off fearing Apple. That's OpenAI's allegation.",
+  "beat7": "Sources told Fortune OpenAI is planning compute for the device and will likely release it, or some features, to Pro users first.",
+  "beat8": "Engadget cites IDC: the smart speaker market is shrinking, with a 9.6% decline estimated in 2026, and nobody sees it as premium.",
+  "beat9": "No price is reported, sales aren't expected before 2027, and OpenAI is reportedly considering business use too.",
+  "card0": "Recap! One: OpenAI confirms no 2026 unveil of its first device.",
+  "card1": "Two: it's reportedly a screenless household speaker.",
+  "card2": "Three: sales aren't expected before 2027, and the delay is unexplained.",
+  "close": "The calendar page turned, the speaker's not here! Would you buy a screenless AI speaker, A yes, curious or B no, I'd wait? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

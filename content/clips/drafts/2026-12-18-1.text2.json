@@ -1,0 +1,364 @@
+{
+ "beats": [
+  "Mistral drops *two* small open-weight models",
+  "Nano: about *a tenth* the size of top models",
+  "Nano beats Inkling 2 Small, *six times* leaner",
+  "Nano runs on *one GPU*, an Nvidia H100",
+  "Nano suits *high-volume* work like documents",
+  "#422# billion parameters in Flash 5",
+  "Flash 5 *edges* Amazon's Ergo on one index",
+  "But Flash 5 *trails* Kimi K3.1 for now",
+  "Flash 5 needs about *eight* H100 GPUs",
+  "Both were trained *from scratch* with Nvidia",
+  "Mistral pitches *traceable*, European training",
+  "Claim: Europe needs *no* Chinese open models",
+  "#229# million euro debt for French data centers"
+ ],
+ "beats_th": [
+  "Mistral ปล่อยโมเดลเปิดขนาดเล็ก *สองรุ่น*",
+  "Nano เล็กกว่าโมเดลแนวหน้า *ราวหนึ่งในสิบ*",
+  "Nano ชนะ Inkling 2 Small ที่ใหญ่กว่า *หกเท่า*",
+  "Nano รันบน *GPU ใบเดียว* คือ H100",
+  "Nano เหมาะกับงาน *ปริมาณมาก* เช่นเอกสาร",
+  "Flash 5 มีพารามิเตอร์ *422* พันล้านตัว",
+  "Flash 5 *เหนือกว่า* Ergo ของ Amazon",
+  "แต่ตอนนี้ Flash 5 ยัง *ตามหลัง* Kimi K3.1",
+  "Flash 5 ใช้ H100 ราว *แปดใบ*",
+  "ฝึกทั้งสองรุ่น *ตั้งแต่ต้น* ร่วมกับ Nvidia",
+  "Mistral ชู *การฝึกที่ตรวจสอบได้* ในยุโรป",
+  "คำอ้าง: ยุโรป *ไม่ต้องใช้* โมเดลเปิดจีน",
+  "กู้หนี้ *229* ล้านยูโรขยายดาต้าเซ็นเตอร์"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Two new models",
+   "label_th": "สองโมเดลใหม่"
+  },
+  {
+   "beat": 1,
+   "label": "Nano",
+   "label_th": "รุ่น Nano"
+  },
+  {
+   "beat": 5,
+   "label": "Flash 5",
+   "label_th": "รุ่น Flash 5"
+  },
+  {
+   "beat": 9,
+   "label": "Why it matters",
+   "label_th": "ทำไมสำคัญ"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Mistral"
+    },
+    {
+     "icon": "chip",
+     "label": "Nano"
+    },
+    {
+     "icon": "server",
+     "label": "Flash 5"
+    }
+   ],
+   "cues": [
+    "Mistral",
+    "Nano",
+    "Flash 5"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Small car: Nano"
+    },
+    {
+     "icon": "bolt",
+     "label": "Keeps pace"
+    },
+    {
+     "icon": "star",
+     "label": "Claude Haiku"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "พอ",
+    "Haiku"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nano"
+    },
+    {
+     "icon": "star",
+     "label": "Beats by margin"
+    },
+    {
+     "icon": "users",
+     "label": "Inkling 2 Small"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "ชนะ",
+    "Inkling"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Small car: Nano"
+    },
+    {
+     "icon": "server",
+     "label": "One H100 GPU"
+    },
+    {
+     "icon": "home",
+     "label": "Small labs"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "H100",
+    "แล็บ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Long documents"
+    },
+    {
+     "icon": "chip",
+     "label": "Small car: Nano"
+    },
+    {
+     "icon": "bolt",
+     "label": "Cheap, fast"
+    }
+   ],
+   "cues": [
+    "เอกสาร",
+    "Nano",
+    "เร็ว"
+   ]
+  },
+  "beat5": {
+   "type": "balance",
+   "light": "Flash 5: 422B",
+   "heavy": "Kimi K3.1"
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Flash 5"
+    },
+    {
+     "icon": "star",
+     "label": "Higher score"
+    },
+    {
+     "icon": "users",
+     "label": "Amazon Ergo"
+    }
+   ],
+   "cues": [
+    "Flash",
+    "คะแนน",
+    "Ergo"
+   ]
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "Keeps pace: DeepSeek V4.1",
+    "Still behind: Kimi K3.1"
+   ],
+   "cues": [
+    "DeepSeek",
+    "Kimi"
+   ]
+  },
+  "beat8": {
+   "type": "checklist",
+   "items": [
+    "Finance",
+    "Agentic engineering",
+    "Cyber defense"
+   ],
+   "cues": [
+    "การเงิน",
+    "เอเจนต์",
+    "ไซเบอร์"
+   ]
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Mistral"
+    },
+    {
+     "icon": "chip",
+     "label": "Nvidia"
+    },
+    {
+     "icon": "doc",
+     "label": "Long agent tasks"
+    }
+   ],
+   "cues": [
+    "Mistral",
+    "Nvidia",
+    "เอเจนต์"
+   ]
+  },
+  "beat10": {
+   "type": "checklist",
+   "items": [
+    "Own or Nvidia data",
+    "Post-trained in Europe",
+    "Claim: refuses more"
+   ],
+   "cues": [
+    "ข้อมูล",
+    "ยุโรป",
+    "ปฏิเสธ"
+   ]
+  },
+  "beat11": {
+   "type": "checklist",
+   "items": [
+    "On-prem deployment",
+    "Data stays in-house",
+    "Claim: skip Chinese models"
+   ],
+   "cues": [
+    "ติดตั้ง",
+    "ข้อมูล",
+    "จีน"
+   ]
+  },
+  "beat12": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Same week",
+     "label": "229M euro debt"
+    },
+    {
+     "date": "Goal",
+     "label": "Own the pace"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "say": {
+  "hook": "Mistral ปล่อยโมเดลเล็กสองรุ่นที่บอกว่าสู้โมเดลใหญ่ได้ เหมือนรถคันเล็กวิ่งตามรถบรรทุกทัน!",
+  "beat0": "Mistral ปล่อยโมเดล open-weight สองรุ่นวันพฤหัสบดี คือ Nano กับ Flash 5 ห่างจากรุ่นเรือธงล่าสุด Flash 4 ราวสี่เดือน",
+  "beat1": "ผู้บริหารฝ่ายวิทยาศาสตร์ของ Mistral บอกว่า Nano เล็กกว่าโมเดลระดับแนวหน้าทั่วไปราวหนึ่งในสิบ แต่สมรรถนะพอ ๆ กับ Claude Haiku 5.5",
+  "beat2": "เขาบอกด้วยว่า Nano ชนะ Inkling 2 Small ของ Thinking Machines ได้ค่อนข้างขาด ทั้งที่มีพารามิเตอร์น้อยกว่าหกเท่า",
+  "beat3": "Nano รันได้บนการ์ด Nvidia H100 ใบเดียว ห้องแล็บเล็กและนักวิชาการจึงเข้าถึงได้ เหมือนรถคันเล็กที่ไม่ต้องใช้โรงจอดใหญ่",
+  "beat4": "งานวิเคราะห์เอกสารที่ใช้โทเคนเยอะและทำถี่ ๆ เหมาะกับ Nano ตามที่ผู้บริหารบอก เพราะโมเดลยิ่งเล็กก็ยิ่งถูกและเร็ว",
+  "beat5": "ยังไม่จบแค่นี้! Flash 5 มีพารามิเตอร์ 422 พันล้านตัว เขาบอกว่าเล็กกว่า Kimi ของ Moonshot ราวเจ็ดเท่า",
+  "beat6": "Flash 5 ได้คะแนนวัดความฉลาดของ Artificial Analysis สูงกว่า Ergo โมเดลใหม่ของ Amazon",
+  "beat7": "แต่ Flash 5 ได้แค่พอ ๆ กับ DeepSeek V4.1 Flash ที่ออกมาไม่กี่วันก่อน ยังไม่เก่งเท่า Kimi K3.1",
+  "beat8": "Flash 5 ต้องใช้ H100 ราวแปดใบ หรือ H200 สี่ใบ เขาชี้ว่าเหมาะกับงานการเงิน วิศวกรรมแบบเอเจนต์ และป้องกันไซเบอร์",
+  "beat9": "Mistral ฝึกทั้งสองรุ่นตั้งแต่ต้นร่วมกับ Nvidia โดยเน้นกลไก attention สำหรับลำดับข้อมูลยาวและงานแบบเอเจนต์",
+  "beat10": "ผู้บริหารเตือนว่าโมเดลเปิดไม่ได้แปลว่าปลอดภัย เขาบอกว่าฝึกด้วยข้อมูลของ Mistral หรือ Nvidia แล้วปรับต่อในยุโรป และอ้างว่าปฏิเสธคำขอร้ายได้มากกว่า",
+  "beat11": "เขาบอกว่าลูกค้าส่วนใหญ่อยากติดตั้งในองค์กรเอง ให้ข้อมูลอยู่ในระบบตัวเอง และอ้างว่าบริษัทยุโรปไม่มีเหตุผลต้องใช้โมเดลเปิดของจีน นี่เป็นคำอ้างของเขา",
+  "beat12": "ต้นสัปดาห์เดียวกัน Mistral ประกาศกู้หนี้ 229 ล้านยูโรขยายดาต้าเซ็นเตอร์ในฝรั่งเศส และตั้งเป้ากำหนดจังหวะแนวหน้าเองภายในปี 2027",
+  "card0": "สรุปประเด็น! หนึ่ง Mistral ปล่อยโมเดลเปิดขนาดเล็กสองรุ่น Nano กับ Flash 5",
+  "card1": "สอง Mistral บอกว่า Nano สู้ Haiku 5.5 ได้ และรันบน GPU ใบเดียว",
+  "card2": "สาม Flash 5 ยังตามหลัง Kimi K3.1 อยู่",
+  "close": "รถคันเล็กวิ่งตามรถบรรทุกทัน ยังไม่แซงทุกคัน และ Mistral บอกว่าตั้งเป้านำจังหวะแนวหน้าเองภายในปี 2027"
+ },
+ "say_en": {
+  "hook": "Mistral's two small models say they rival bigger ones, like a small car keeping pace with trucks!",
+  "beat0": "Mistral released open-weight Nano and Flash 5 on Thursday, four months after its flagship Flash 4.",
+  "beat1": "Mistral's science chief says Nano is about a tenth the size of frontier models, yet on par with Claude Haiku 5.5.",
+  "beat2": "He also says Nano beats Thinking Machines' Inkling 2 Small by a good margin, with six times fewer parameters.",
+  "beat3": "Nano runs on one Nvidia H100, so small labs can use it. A small car needs a small garage.",
+  "beat4": "He says Nano suits high-volume, token-heavy work like document analysis. The smaller the model, the cheaper and faster it runs.",
+  "beat5": "It doesn't stop there! Flash 5 has 422 billion parameters, which he says is seven times smaller than Kimi.",
+  "beat6": "On Artificial Analysis's intelligence index, Flash 5 even beats Amazon's new Ergo model.",
+  "beat7": "But Flash 5 only matches DeepSeek's V4.1 Flash, and isn't yet as capable as Kimi K3.1.",
+  "beat8": "Flash 5 needs about eight H100s. He points to finance, engineering and cyber defense.",
+  "beat9": "Mistral pre-trained both models from scratch with Nvidia, focusing on attention for long, agentic sequences.",
+  "beat10": "He warns open doesn't mean safe. He says it trains on Mistral's or Nvidia's data, post-trains in Europe, and claims it refuses malicious requests more.",
+  "beat11": "He says most customers want on-prem deployment, and claims Europe has no reason to use Chinese open models. That is his claim.",
+  "beat12": "Earlier that week Mistral announced 229 million euros of debt for French data centers, aiming to set the frontier's pace by 2027.",
+  "card0": "Recap! One: Mistral released Nano and Flash 5.",
+  "card1": "Two: Nano matches Haiku on one GPU.",
+  "card2": "Three: Flash 5 trails Kimi.",
+  "close": "A small car keeping pace with trucks, not passing yet. Mistral aims to set the frontier's pace by 2027."
+ },
+ "say_zh": {
+  "hook": "Mistral两款小模型称能追上大模型，像小车追上卡车！",
+  "beat0": "Mistral周四发布开放权重模型Nano和Flash 5。",
+  "beat1": "他说Nano约为前沿模型的十分之一，却与Claude Haiku 5.5相当。",
+  "beat2": "Nano胜过Inkling 2 Small，参数少六倍。",
+  "beat3": "Nano一张Nvidia H100就能跑，小实验室也用得起。",
+  "beat4": "Nano适合文档分析这类高频任务，模型越小越便宜越快。",
+  "beat5": "还没完！Flash 5参数4220亿，称比Kimi小七倍。",
+  "beat6": "Flash 5智能指数超Amazon Ergo。",
+  "beat7": "但仅平DeepSeek V4.1 Flash，不及Kimi K3.1。",
+  "beat8": "Flash 5约需八张H100，他提到金融、工程和网络防御。",
+  "beat9": "两款模型由Mistral联合Nvidia从零预训练。",
+  "beat10": "他说开源不等于安全，称在欧洲后训练，还说更常拒绝恶意请求。",
+  "beat11": "他说多数客户要本地部署，还称欧洲没理由用中国开源模型。这是他的说法。",
+  "beat12": "Mistral宣布2.29亿欧元债务扩建法国数据中心，目标2027年引领前沿。",
+  "card0": "总结一下！第一，发布两款小模型。",
+  "card1": "第二，Nano一张GPU追平Haiku。",
+  "card2": "第三，Kimi更强。",
+  "close": "小车追上卡车但没超过。Mistral称目标2027年前引领前沿。"
+ },
+ "facts_added": [
+  {
+   "text": "Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis, and that the smaller the model, the cheaper the cost and the faster the generation.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "text": "According to an evaluation from Artificial Analysis, Flash 5 beats Amazon's new Ergo model on the intelligence index.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "text": "Stock says that being open source does not make a model safe; he says Mistral's models are trained with its own data or Nvidia's and post-trained on its own infrastructure in Europe, so lineage and traceability are clear.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "text": "Stock says Mistral's internal tests found its model refuses malicious requests far more than open-source competitors. This is his claim, as reported.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  }
+ ]
+}

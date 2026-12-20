@@ -1,0 +1,249 @@
+{
+ "story": {
+  "title_th": "ByteDance เผยโมเดลปริศนา Kuka-T คือ Coze-2.2-Turbo ของ Volcano Ark",
+  "summary_th": "TRAE ของ ByteDance ยืนยันว่าโมเดลเขียนโค้ดนิรนาม Kuka-T ที่เปิดใช้เมื่อ 3 ธันวาคม คือ Coze-2.2-Turbo จาก Volcano Ark ปรับมาสำหรับงานโค้ดและเอเจนต์ และตอนนี้เปิดให้ใช้บน Volcano Ark แล้ว",
+  "title_en": "ByteDance's TRAE reveals anonymous model Kuka-T is Volcano Ark's Coze-2.2-Turbo",
+  "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+  "source": "Pandaily",
+  "facts": [
+   {
+    "text": "On December 16 ByteDance's AI coding product TRAE identified the anonymous model Kuka-T as Coze-2.2-Turbo from Volcano Ark.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Kuka-T had been available inside TRAE since December 3 as a two-week free trial for all TRAE users.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "The model is built on Seed models and tuned for coding and agent workloads.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "It is now listed on Volcano Ark under the model ID coze-2-2-turbo, matching the anonymous label TRAE users saw.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "TRAE's documentation says the free window ends at 12:00 Beijing time on December 17.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Daily usage caps reset at midnight Beijing time, are shared across devices for the same account, and unused counts do not roll over.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "IT Home said Coze-2.2-Turbo targets enterprise production scenarios, with claimed gains in data analysis, code development and agent task execution and more efficient token use.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Official materials say it has been checked in customer settings such as full-stack development, game development and chip development.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Developers who tried Kuka-T in TRAE can treat Coze-2.2-Turbo as the same model when they call it through Volcano Ark.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "TRAE remains the surface where many developers first met the model; Volcano Ark is now the catalog name for the same Coze-2.2-Turbo checkpoint.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Pandaily says context-window figures circulating on Chinese social posts were not confirmed on the TRAE documentation page it reviewed, and leaves them out.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Volcano Engine formally unveiled Managed Agents, a full-hosted agent service, on December 16 at its 2026 FORCE conference in Shanghai; the service entered public beta in September.",
+    "url": "https://pandaily.com/volcano-engine-managed-agents-full-hosted-agent-service-force"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-18T06:42:07+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Pandaily",
+   "source_page": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "image_url": "https://cms-image.pandaily.com/1/kuka_t_8c04ca0376.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg",
+   "author": "ByteDance",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg",
+   "commons_title": "File:ByteDance logo English.svg",
+   "credit": "ภาพ: ByteDance / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AVIC_Plaza_A2_(20220411155409).jpg",
+   "commons_title": "File:AVIC Plaza A2 (20220411155409).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_Dazhongsi_Plaza_No._2_(20240322133432).jpg",
+   "commons_title": "File:ByteDance Dazhongsi Plaza No. 2 (20240322133432).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_1733_Commercial_Space_(20240731145554).jpg",
+   "commons_title": "File:ByteDance 1733 Commercial Space (20240731145554).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fangheng_Fashion_Center_with_ByteDance_markings_(20220728154237).jpg",
+   "commons_title": "File:Fangheng Fashion Center with ByteDance markings (20220728154237).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "向史公哲曰",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%8E%A6%E9%97%A8%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC.jpg",
+   "commons_title": "File:字节跳动厦门总部大楼.jpg",
+   "credit": "ภาพ: 向史公哲曰 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "TurnOnTheNight",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Douyin_Group_and_Feishu_logos_on_Fashion_Vanke_Center_20260620143040.jpg",
+   "commons_title": "File:Douyin Group and Feishu logos on Fashion Vanke Center 20260620143040.jpg",
+   "credit": "ภาพ: TurnOnTheNight / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:East_gate_of_AVIC_Plaza_(20220411153919).jpg",
+   "commons_title": "File:East gate of AVIC Plaza (20220411153919).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:South_gate_of_AVIC_Plaza_(20220411154344).jpg",
+   "commons_title": "File:South gate of AVIC Plaza (20220411154344).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "about": "Page headline: ByteDance's TRAE Reveals Anonymous Model Kuka-T Is Volcano Ark's Coze-2.2-Turbo",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=mT2nZOG6Xzs",
+   "source_page": "https://www.youtube.com/watch?v=mT2nZOG6Xzs",
+   "title": "ByteDance tightens IP safeguards on AI video generator",
+   "cut": [
+    1.5,
+    10.0
+   ],
+   "about": "Reuters report on ByteDance's Seedance 2.0 AI video generator model and its IP safeguards",
+   "seconds": 8.51,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=Ng6EFIcLzto",
+   "source_page": "https://www.youtube.com/watch?v=Ng6EFIcLzto",
+   "title": "ByteDance making custom CPU chips to support AI rollout",
+   "cut": [
+    1.0,
+    9.0
+   ],
+   "about": "Reuters report that ByteDance is developing its own CPUs to support its growing AI and agent infrastructure",
+   "seconds": 8.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=4jrQ46vL5hA",
+   "source_page": "https://www.youtube.com/watch?v=4jrQ46vL5hA",
+   "title": "ByteDance's TikTok cuts hundreds of jobs in AI shift | REUTERS",
+   "cut": [
+    33.0,
+    40.0
+   ],
+   "about": "ByteDance's own office: a wide shot of the building, the blue ByteDance sign on the facade, and people walking outside",
+   "seconds": 7.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  }
+ ]
+}

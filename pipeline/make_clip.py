@@ -4,6 +4,8 @@
     python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
     python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
     python pipeline/make_clip.py english <id ...>                 clips/<id>/english.mp3 again, from say_en (render makes it too)
+    python pipeline/make_clip.py fit <spec.json ...>              seconds, English words and Mandarin characters that fit each slot
+    python pipeline/make_clip.py mandarin <id ...>                clips/<id>/mandarin.mp3 again, from say_zh (render makes it too)
     python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
     python pipeline/make_clip.py add-image <id> <image> --prompt "..."
     python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
@@ -40,6 +42,7 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
+import thai_accent
 from common import compile_words, fetch_json, find_words, read_json, write_json
 from config import BKK, BLOCKED_WORDS, MONEY_WORDS, ROOT, USER_AGENT
 
@@ -104,12 +107,13 @@ LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 
 SCREEN_EN_FROM = "2026-12-16"
 LIMITS_EN = {**LIMITS, "title": 70}
 THAI_RE = re.compile("[\u0e00-\u0e7f]")
-BEATS = (4, 10)
+BEATS = (4, 14)
 CARDS = 3
 MIN_IMAGES = 10
 MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 MIN_SECONDS = 45           # owner, 2026-12-13: a short story gets its background told, never padding
+MAX_SECONDS, MAX_FROM = 90, "2026-12-18"   # owner, 2026-12-18: a clip is never over 1 minute 30 seconds
 # Taken from the JooJhome reel Dg2l1hXztv_ (owner, 2026-12-13): the hook shows the source page early, and a line
 # above the progress bar names the topic and the next one. Clips made before that date keep their old look.
 PROOF_AT = 1.5             # seconds into the hook when the source page replaces the first picture; at least half the hook is left
@@ -147,14 +151,17 @@ def scene_seconds(t: dict) -> float:
 
 
 def require_length(clip_id: str, t: dict) -> None:
+    if clip_id[:10] >= MAX_FROM and scene_seconds(t) > MAX_SECONDS:
+        raise SystemExit(f"{clip_id}: {scene_seconds(t):.1f} s, the most is {MAX_SECONDS} s; cut the least useful beats "
+                         "(beats, beats_th, graphics, say, say_en, say_zh and their keys together)")
     if scene_seconds(t) < MIN_SECONDS:
         raise SystemExit(f"{clip_id}: {scene_seconds(t):.1f} s, the least is {MIN_SECONDS} s; "
                          "add beats on the story's background, each from a fact in story.facts")
 
 
-# Voiceover through edge-tts (no key). The owner chose Thalita, a multilingual voice, at normal speed (2026-12-11):
-# it reads Latin text in English, so English words and Thai loanwords (spelled in English below) sound English.
-VOICE = {"voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%", "english_rate": "-20%"}   # English slower, clearer
+# Voiceover through edge-tts (no key). From 2026-12-18 (owner) every track is Andrew, a multilingual voice: Thai main,
+# English and Mandarin extras. It reads Latin text in English, so English words and Thai loanwords sound English.
+VOICE = {"voice": "en-US-AndrewMultilingualNeural", "rate": "+0%", "english_rate": "+0%"}
 SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไตล์": "style", "คอมเมนต์": "comment", "โพสต์": "post",
           "อินโฟกราฟิก": "infographic", "ฟีเจอร์": "feature", "แอป": "app", "ออนไลน์": "online", "เวอร์ชัน": "version"}
 SAY_LIMIT = 160
@@ -164,17 +171,21 @@ def spoken(text: str) -> str:
     for th, en in SAY_EN.items():
         text = text.replace(th, f" {en} ")
     text = re.sub(r"\bAI\b", "เอไอ", text)   # Thai viewers say เอไอ, so the voice does too
-    return " ".join(text.split())
+    return thai_accent.accent(" ".join(text.split()))   # names and figures in Thai letters (owner, 2026-12-18)
+
+
+def has_question(spec: dict) -> bool:
+    return str(spec.get("id", ""))[:10] < NO_QUESTION_FROM
 
 
 def voice_lines(spec: dict) -> list[tuple[str, str]]:
     """What is read in each slot: the hook, each card, each beat, then the takeaway and the question."""
     plain = lambda s: s.replace("*", "").replace("#", "")  # noqa: E731
-    q = spec["question"]
     lines = ([("hook", plain(spec["hook"]))]
             + [(f"card{i}", plain(f"{c['head']} {c['text']}")) for i, c in enumerate(spec["cards"])]
             + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
-            + [("close", plain(f"{spec['takeaway']} {q['text']} A {q['a']} หรือ B {q['b']} คอมเมนต์มาคุยกัน"))])
+            + [("close", plain(f"{spec['takeaway']} {spec['question']['text']} A {spec['question']['a']} หรือ B {spec['question']['b']} คอมเมนต์มาคุยกัน"
+                                if has_question(spec) else spec["takeaway"]))])
     say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
     return [(key, spoken(say.get(key, text))) for key, text in lines]
 
@@ -290,7 +301,9 @@ def elevenlabs_tts(voice_id: str):
 # Read speed per part (owner, 2026-12-11): the hook at normal speed, the story and close brisk, the recap fast.
 LEVEL = "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=6,dynaudnorm=f=100:g=5:m=8,loudnorm=I=-16:TP=-1.5:LRA=4"
 LEVEL_TAG = "lv2"
-TEMPO = {"hook": 1.0, "beat": 1.25, "card": 1.5, "close": 1.25}
+# From 2026-12-18 every part is read at 1.5x, one smooth pace for the whole clip and all three tracks (owner, 2026-12-18).
+VOICE_SPEED = 1.5
+TEMPO = {"hook": VOICE_SPEED, "beat": VOICE_SPEED, "card": VOICE_SPEED, "close": VOICE_SPEED}
 
 
 def speak(spec: dict, folder: Path, tts=None) -> list[tuple[str, Path, float]]:
@@ -360,7 +373,8 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
             parts = [("keyboard-typing-steady-medium", begin), ("click-button-medium", begin + typing + 0.6)]
         out += [(name, at + s) for name, s in parts if s < length]
     out += [(f"tone-step-{i + 1}", starts[f"card{i}"]) for i in range(len(t["card_each"]))]
-    out.append(("pop-medium-in", starts["close"] + 0.55))   # the A or B question rises
+    if has_question(spec):
+        out.append(("pop-medium-in", starts["close"] + 0.55))   # the A or B question rises
     return [(name, round(s, 3)) for name, s in out]
 
 
@@ -386,8 +400,16 @@ def mix_audio(video: Path, voice: list[tuple[Path, float]], effects: list[tuple[
 # slot of the Thai voiceover, so it fits the finished pictures. The slots can't grow, so a long line is read faster.
 EN_VOICE = "en-US-AndrewMultilingualNeural"
 EN_FROM = "2026-12-16"
+NO_QUESTION_FROM = "2026-12-18"   # from here a clip has no closing A or B question; the close reads the takeaway (owner, 2026-12-18)
+BILINGUAL_FROM = "2026-12-18"   # from here the screen shows headings in English then Thai and the information in Thai then English (owner, 2026-12-18)
+SUBS_FROM = "2026-12-18"   # from here the clip burns in Thai and English subtitles (owner, 2026-12-18)
+ZH_FROM = "2026-12-18"     # from here a voiced clip also has say_zh, a Mandarin track for YouTube (owner, 2026-12-18)
+ZH_LIMIT = 120
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+# language -> (spec key, file written, cache prefix)
+TRACKS = {"en": ("say_en", "english.mp3", "en-"), "zh": ("say_zh", "mandarin.mp3", "zh-")}
 EN_LIMIT = 220
-EN_FAST = 1.3              # above this a line sounds rushed: shorten it
+EN_FAST = 1.3              # above this a line sounds rushed: shorten it (times VOICE_SPEED, the pace of the whole track)
 
 
 def slot_keys(spec: dict) -> list[str]:
@@ -401,8 +423,17 @@ def seconds_of(path: Path) -> float:
 
 
 def english_track(spec: dict, folder: Path, t: dict, tts=None) -> Path:
-    """clips/<id>/english.mp3: as long as clip.mp4, each line at its Thai line's start, the same sound effects."""
+    return dub_track(spec, folder, t, "en", tts)
+
+
+def mandarin_track(spec: dict, folder: Path, t: dict, tts=None) -> Path:
+    return dub_track(spec, folder, t, "zh", tts)
+
+
+def dub_track(spec: dict, folder: Path, t: dict, lang: str, tts=None) -> Path:
+    """clips/<id>/english.mp3 or mandarin.mp3: as long as clip.mp4, each line at its Thai line's start, the same sound effects."""
     import hashlib
+    key_name, filename, prefix = TRACKS[lang]
     tts = tts or (lambda text, dest: _edge(text, "+0%", dest, voice=EN_VOICE))
     clip, starts, keys, voice = folder / "clip.mp4", voice_starts(spec, t), slot_keys(spec), []
     total = seconds_of(clip)
@@ -411,8 +442,8 @@ def english_track(spec: dict, folder: Path, t: dict, tts=None) -> Path:
     (folder / "voice").mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         for key, following in zip(keys, keys[1:] + [None]):
-            text = " ".join(spec["say_en"][key].split())
-            raw = folder / "voice" / f"en-{hashlib.sha1(f'{EN_VOICE}{text}'.encode()).hexdigest()[:12]}.mp3"
+            text = " ".join(spec[key_name][key].split())
+            raw = folder / "voice" / f"{prefix}{hashlib.sha1(f'{EN_VOICE}{text}'.encode()).hexdigest()[:12]}.mp3"
             if not raw.is_file():
                 part = Path(tmp) / "part.mp3"   # a dropped connection must not leave a broken file in the cache
                 tts(text, part)
@@ -422,17 +453,34 @@ def english_track(spec: dict, folder: Path, t: dict, tts=None) -> Path:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"{edge},areverse,{edge},areverse",
                             str(trimmed)], check=True)
             slot = (starts[following] if following else total) - starts[key] - 0.1
-            tempo = max(1.0, seconds_of(trimmed) / slot)
-            if tempo > EN_FAST:
-                print(f"{spec['id']}: say_en {key} is read at {tempo:.2f}x to fit {slot:.1f} s; shorten it", file=sys.stderr)
+            tempo = max(VOICE_SPEED, seconds_of(trimmed) / slot)
+            if tempo > EN_FAST * VOICE_SPEED:
+                print(f"{spec['id']}: {key_name} {key} is read at {tempo:.2f}x to fit {slot:.1f} s; shorten it", file=sys.stderr)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(trimmed), "-af", f"atempo={tempo:.4f},{LEVEL}",
                             "-ar", "44100", str(line)], check=True)
             voice.append((line, starts[key]))
         mixed = Path(tmp) / "mixed.mp4"
         mix_audio(clip, voice, sound_effects(spec, t), total, mixed)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mixed), "-vn", "-af", f"apad=whole_dur={total}",
-                        "-t", f"{total}", "-b:a", "192k", str(folder / "english.mp3")], check=True)
-    return folder / "english.mp3"
+                        "-t", f"{total}", "-b:a", "192k", str(folder / filename)], check=True)
+    return folder / filename
+
+
+FIT_EN_WORDS, FIT_ZH_CHARS = 3.2 * VOICE_SPEED, 4.8 * VOICE_SPEED   # per second of slot: English up to EN_FAST x VOICE_SPEED its natural pace, Mandarin likewise
+
+
+def fit_table(spec: dict) -> dict:
+    """What fits each slot once the Thai line is voiced: seconds, and the most English words and Mandarin characters.
+    Speaks the Thai lines (cached, free) so the slots are the real ones. Write say_en and say_zh to these."""
+    folder = OUT / spec["id"]
+    t = timing(spec, {k: d for k, _, d in speak(spec, folder)})
+    starts, keys = voice_starts(spec, t), slot_keys(spec)
+    total, rows = scene_seconds(t), {}
+    for key, following in zip(keys, keys[1:] + [None]):
+        slot = (starts[following] if following else total) - starts[key] - 0.1
+        rows[key] = {"seconds": round(slot, 1), "en_words": int(slot * FIT_EN_WORDS), "zh_chars": int(slot * FIT_ZH_CHARS)}
+    rows["_total_seconds"] = round(total, 1)
+    return rows
 
 
 def load_dotenv(path: Path = ROOT / ".env") -> None:
@@ -602,7 +650,6 @@ def draft(item_no: int, also: list[str]) -> Path:
                   {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
         "beats": split_beats(story["summary_th"]),
         "takeaway": "แก้ในไฟล์นี้ก่อน render",
-        "question": {"text": "แก้ในไฟล์นี้ก่อน render", "a": "แก้ในไฟล์นี้", "b": "แก้ในไฟล์นี้"},
         "images": [{**im, **KINDS[im["kind"]]} for im in images],
         "skipped": skipped,
         "written_by": "make_clip.py draft",
@@ -610,7 +657,7 @@ def draft(item_no: int, also: list[str]) -> Path:
     }
     if screen_en(spec):   # the Thai first draft is the caption's; check refuses the screen until it is rewritten in English
         spec["title"] = "แก้ในไฟล์นี้ก่อน render"
-        spec["caption_th"] = {k: spec[k] for k in ("hook", "cards", "takeaway", "question")}
+        spec["caption_th"] = {k: spec[k] for k in ("hook", "cards", "takeaway")}
     path = SPECS / f"{clip_id}.json"
     write_json(path, spec)
     return path
@@ -954,8 +1001,9 @@ def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
     texts.append(_text(out, f"{name} title", spec.get("title"), LIMITS_EN["title"]))
     q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
     shown = {"title": spec.get("title"), "hook": spec.get("hook"), "takeaway": spec.get("takeaway"),
-             **{f"question {k}": q.get(k) for k in ("text", "a", "b")},
-             "cards": spec.get("cards"), "beats": spec.get("beats"), "topics": spec.get("topics"),
+             **{f"question {k}": q.get(k) for k in ("text", "a", "b") if q},
+             "cards": spec.get("cards"), "beats": spec.get("beats"),
+             "topics": [{k: v for k, v in tp.items() if k != "label_th"} if isinstance(tp, dict) else tp for tp in spec.get("topics") or []],
              "graphics": {k: {f: v for f, v in g.items() if f != "cues"} if isinstance(g, dict) else g
                           for k, g in (spec.get("graphics") or {}).items()}}   # cues are words of the Thai voice
     out += [f"{name}: {k} has Thai in it; the words on screen are English" for k, v in shown.items()
@@ -973,8 +1021,9 @@ def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
     cards = th.get("cards") if isinstance(th.get("cards"), list) else []
     if len(cards) != CARDS:
         out.append(f"{name}: caption_th.cards must be a list of exactly {CARDS}")
-    lines = [("hook", th.get("hook"), "hook"), ("takeaway", th.get("takeaway"), "takeaway"),
-             ("question", q.get("text"), "question"), ("choice a", q.get("a"), "choice"), ("choice b", q.get("b"), "choice")]
+    lines = [("hook", th.get("hook"), "hook"), ("takeaway", th.get("takeaway"), "takeaway")]
+    if has_question(spec):
+        lines += [("question", q.get("text"), "question"), ("choice a", q.get("a"), "choice"), ("choice b", q.get("b"), "choice")]
     for i, c in enumerate(cards, 1):
         c = c if isinstance(c, dict) else {}
         lines += [(f"card {i} head", c.get("head"), "card_head"), (f"card {i} text", c.get("text"), "card_text")]
@@ -991,9 +1040,12 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
     texts = [_text(out, f"{name} hook", spec.get("hook"), limits["hook"]),
              _text(out, f"{name} takeaway", spec.get("takeaway"), limits["takeaway"])]
     q = spec.get("question") if isinstance(spec.get("question"), dict) else {}
-    texts += [_text(out, f"{name} question", q.get("text"), limits["question"]),
-              _text(out, f"{name} question choice a", q.get("a"), limits["choice"]),
-              _text(out, f"{name} question choice b", q.get("b"), limits["choice"])]
+    if has_question(spec):
+        texts += [_text(out, f"{name} question", q.get("text"), limits["question"]),
+                  _text(out, f"{name} question choice a", q.get("a"), limits["choice"]),
+                  _text(out, f"{name} question choice b", q.get("b"), limits["choice"])]
+    elif spec.get("question"):
+        out.append(f"{name}: a clip from {NO_QUESTION_FROM} on has no closing question; remove `question`")
     cards = spec.get("cards")
     if not isinstance(cards, list) or len(cards) != CARDS:
         out.append(f"{name}: cards must be a list of exactly {CARDS}")
@@ -1023,6 +1075,31 @@ def problems(spec: dict, name: str, root: Path = OUT) -> list[str]:
         else:
             texts += [_text(out, f"{name} say_en {k}", v, EN_LIMIT) for k, v in say_en.items()]
             out += [f"{name}: say_en {k} has Thai in it" for k, v in say_en.items() if THAI_RE.search(str(v))]
+    if str(spec.get("id", ""))[:10] >= BILINGUAL_FROM and isinstance(spec.get("say"), dict):
+        for key, line in spec["say"].items():   # the Thai voice must not meet an English word it cannot say in Thai
+            left = thai_accent.unknown(str(line))
+            if left:
+                out.append(f"{name}: say {key} has English words the voice would read in English; add them to pipeline/say_th.json: {', '.join(left)}")
+    if str(spec.get("id", ""))[:10] >= BILINGUAL_FROM:
+        bth, topics = spec.get("beats_th"), spec.get("topics") if isinstance(spec.get("topics"), list) else []
+        if not isinstance(bth, list) or len(bth) != len(beats):
+            out.append(f"{name}: beats_th needs one Thai line for each of the {len(beats)} beats")
+        else:
+            texts += [_text(out, f"{name} beats_th {i}", b, LIMITS["beat"]) for i, b in enumerate(bth, 1)]
+            out += [f"{name}: beats_th {i} must be Thai" for i, b in enumerate(bth, 1) if not THAI_RE.search(str(b))]
+        for tp in topics:
+            if isinstance(tp, dict) and not THAI_RE.search(str(tp.get("label_th", ""))):
+                out.append(f"{name}: topic {tp.get('label')!r} needs label_th in Thai ({LIMITS['topic']} characters at most)")
+            elif isinstance(tp, dict):
+                texts.append(_text(out, f"{name} topic label_th", tp.get("label_th"), LIMITS["topic"]))
+    say_zh = spec.get("say_zh")
+    if say_zh is not None or (spec.get("voice") and str(spec.get("id", ""))[:10] >= ZH_FROM):
+        if not isinstance(say_zh, dict) or set(say_zh) != set(slot_keys({"beats": beats})):
+            out.append(f"{name}: say_zh needs one Mandarin line for each of hook, beat0-{len(beats) - 1}, card0-2 and close")
+        else:
+            texts += [_text(out, f"{name} say_zh {k}", v, ZH_LIMIT) for k, v in say_zh.items()]
+            out += [f"{name}: say_zh {k} has Thai in it" for k, v in say_zh.items() if THAI_RE.search(str(v))]
+            out += [f"{name}: say_zh {k} has no Chinese in it" for k, v in say_zh.items() if not CJK_RE.search(str(v))]
     story = spec.get("story") or {}
     # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
     facts = story.get("facts") or []
@@ -1116,9 +1193,10 @@ def caption(spec: dict) -> str:
     th = thai_text(spec)
     lines = [th["hook"].replace("*", ""), ""]
     lines += [f"• {c['head']}: {c['text']}".replace("*", "") for c in th["cards"]]
-    q = th["question"]
-    lines += ["", th["takeaway"].replace("*", ""), "",
-              f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", "")]
+    lines += ["", th["takeaway"].replace("*", "")]
+    if has_question(spec):
+        q = th["question"]
+        lines += ["", f"{q['text']} A) {q['a']} B) {q['b']} คอมเมนต์มาคุยกัน".replace("*", "")]
     if spec.get("caption_note"):
         lines.append("")
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
@@ -1159,7 +1237,9 @@ def render(spec: dict) -> Path:
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
             wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
             page.add_init_script("window.CLIP=" + json.dumps({**spec, "graphics": cued_graphics(spec, t), "images": wide, "timing": t, "en": screen_en(spec),
-                                  "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT}, ensure_ascii=False))
+                                  "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT,
+                                  "subs": str(spec.get("id", ""))[:10] >= SUBS_FROM,
+                                  "bi": str(spec.get("id", ""))[:10] >= BILINGUAL_FROM}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")
@@ -1186,6 +1266,8 @@ def render(spec: dict) -> Path:
     write_cover(folder, PROOF_AT - 0.1 if proof else t["hook"] - 0.5)
     if lines and spec.get("say_en"):   # last, so a dropped connection costs only this file; `english` makes it again
         english_track(spec, folder, t)
+    if lines and spec.get("say_zh"):
+        mandarin_track(spec, folder, t)
     return folder / "clip.mp4"
 
 
@@ -1272,7 +1354,7 @@ def main(argv: list[str]) -> int:
         print(add_image(a.clip_id, a.image, a.prompt))
         return 0
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=("draft", "check", "render", "english"))
+    ap.add_argument("command", choices=("draft", "check", "render", "english", "mandarin", "fit"))
     ap.add_argument("files", nargs="*", type=Path)
     ap.add_argument("--item", type=int, default=1)
     ap.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
@@ -1281,7 +1363,7 @@ def main(argv: list[str]) -> int:
         load_dotenv()
         print(draft(a.item, a.also))
         return 0
-    if a.command == "english":   # clip ids, or spec files
+    if a.command in ("english", "mandarin"):   # clip ids, or spec files
         if not a.files:
             ap.error("english needs at least one clip id")
         a.files = [p if p.suffix == ".json" else SPECS / f"{p}.json" for p in a.files]
@@ -1296,13 +1378,17 @@ def main(argv: list[str]) -> int:
     if a.command == "render":
         for p in paths:
             print(render(read_json(p)))
-    elif a.command == "english":
+    elif a.command == "fit":
+        for p in paths:
+            print(json.dumps(fit_table(read_json(p)), ensure_ascii=False, indent=1))
+    elif a.command in ("english", "mandarin"):
+        lang = "en" if a.command == "english" else "zh"
         for p in paths:
             spec = read_json(p)
-            if not spec.get("say_en"):
-                raise SystemExit(f"{spec['id']}: has no say_en")
+            if not spec.get(TRACKS[lang][0]):
+                raise SystemExit(f"{spec['id']}: has no {TRACKS[lang][0]}")
             folder = OUT / spec["id"]
-            print(english_track(spec, folder, timing(spec, {k: d for k, _, d in speak(spec, folder)})))
+            print(dub_track(spec, folder, timing(spec, {k: d for k, _, d in speak(spec, folder)}), lang))
     else:
         print(f"OK: {len(paths)} clip file(s) pass")
     return 0

@@ -1,0 +1,296 @@
+{
+ "title": "ByteDance's TRAE unmasks mystery model Kuka-T as Coze-2.2-Turbo",
+ "hook": "The *masked* model got its name tag",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "TRAE reveals Kuka-T is *Coze-2.2-Turbo*"
+  },
+  {
+   "head": "Where it's from",
+   "text": "Volcano Ark's model, built on *Seed* models"
+  },
+  {
+   "head": "The clock",
+   "text": "The free window ends *Dec 17* Beijing time"
+  }
+ ],
+ "beats": [
+  "#16# Dec: TRAE *names* the mystery model",
+  "It is *Coze-2.2-Turbo* from Volcano Ark",
+  "A two-week *free trial* for all TRAE users",
+  "Built on *Seed*, tuned for code and agents",
+  "Listed as *coze-2-2-turbo* on Volcano Ark",
+  "But the free window ends *Dec 17, noon*",
+  "Daily caps reset at *midnight* Beijing time",
+  "Claimed gains in *analysis*, code and agents",
+  "Checked in *full-stack*, game and chip work",
+  "Kuka-T users can treat it as the *same model*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The reveal"
+  },
+  {
+   "beat": 3,
+   "label": "What it is"
+  },
+  {
+   "beat": 5,
+   "label": "Free window"
+  },
+  {
+   "beat": 7,
+   "label": "The claims"
+  }
+ ],
+ "takeaway": "A *mystery package*, now unwrapped and name-tagged",
+ "question": {
+  "text": "Mystery model: *try* it?",
+  "a": "Try the mystery one",
+  "b": "Wait for the label"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "TRAE"
+    },
+    {
+     "icon": "star",
+     "label": "Unwrapped"
+    },
+    {
+     "icon": "doc",
+     "label": "Masked Kuka-T"
+    }
+   ],
+   "cues": [
+    "TRAE",
+    "ยืนยัน",
+    "Kuka-T"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Mystery package"
+    },
+    {
+     "icon": "server",
+     "label": "Volcano Ark"
+    },
+    {
+     "icon": "star",
+     "label": "Name tag"
+    }
+   ],
+   "cues": [
+    "พัสดุ",
+    "Volcano",
+    "ป้ายชื่อ"
+   ]
+  },
+  "beat2": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 3",
+     "label": "Trial opens"
+    },
+    {
+     "date": "Dec 16",
+     "label": "Name revealed"
+    }
+   ],
+   "at": 0
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "seed",
+     "label": "Seed models"
+    },
+    {
+     "icon": "chip",
+     "label": "Tuned"
+    },
+    {
+     "icon": "bolt",
+     "label": "Code + agents"
+    }
+   ],
+   "cues": [
+    "Seed",
+    "ปรับ",
+    "เอเจนต์"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "coze-2-2-turbo"
+    },
+    {
+     "icon": "doc",
+     "label": "Matching name tag"
+    }
+   ],
+   "cues": [
+    "coze",
+    "ป้ายนิรนาม"
+   ],
+   "hot": 1
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 3",
+     "label": "Trial opens"
+    },
+    {
+     "date": "Dec 16",
+     "label": "Name revealed"
+    },
+    {
+     "date": "Free ends",
+     "label": "Noon Beijing"
+    }
+   ],
+   "at": 2
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "Reset at midnight",
+    "Shared across devices",
+    "No rollover"
+   ],
+   "cues": [
+    "เที่ยงคืน",
+    "อุปกรณ์",
+    "ทบ"
+   ]
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "Data analysis",
+    "Code development",
+    "Agent tasks"
+   ],
+   "cues": [
+    "วิเคราะห์",
+    "โค้ด",
+    "เอเจนต์"
+   ]
+  },
+  "beat8": {
+   "type": "checklist",
+   "items": [
+    "Full-stack dev",
+    "Game dev",
+    "Chip dev"
+   ],
+   "cues": [
+    "ฟูลสแตก",
+    "เกม",
+    "ชิป"
+   ]
+  },
+  "beat9": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Kuka-T"
+    },
+    {
+     "icon": "server",
+     "label": "Coze-2.2-Turbo"
+    },
+    {
+     "icon": "star",
+     "label": "Same model"
+    }
+   ],
+   "cues": [
+    "Kuka-T",
+    "Coze",
+    "เดียวกัน"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "โมเดลปริศนา Kuka-T ถูกเปิดชื่อแล้ว",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "TRAE เผยว่า Kuka-T คือ Coze-2.2-Turbo"
+   },
+   {
+    "head": "มาจากไหน",
+    "text": "โมเดลของ Volcano Ark สร้างบน Seed ปรับเพื่อโค้ดและเอเจนต์"
+   },
+   {
+    "head": "เส้นตาย",
+    "text": "ช่วงใช้ฟรีสิ้นสุด 17 ธ.ค. เที่ยงวันตามเวลาปักกิ่ง"
+   }
+  ],
+  "takeaway": "พัสดุปริศนาที่แกะแล้วและติดป้ายชื่อ",
+  "question": {
+   "text": "โมเดลปริศนา จะลองไหม?",
+   "a": "ลองเลย",
+   "b": "รอป้ายชื่อก่อน"
+  }
+ },
+ "say": {
+  "hook": "โมเดลปริศนา Kuka-T ที่ใช้ฟรีใน TRAE ถูกเปิดชื่อแล้ว คือ Coze-2.2-Turbo ของ ByteDance เหมือนแกะพัสดุที่ปิดหน้าไว้!",
+  "beat0": "วันที่ 16 ธันวาคม TRAE ผลิตภัณฑ์เขียนโค้ดด้วย AI ของ ByteDance ยืนยันตัวตนของโมเดลนิรนาม Kuka-T",
+  "beat1": "พัสดุที่ปิดหน้าไว้คือ Coze-2.2-Turbo ซึ่งเป็นโมเดลของ Volcano Ark และตอนนี้ป้ายชื่อก็ติดแล้ว",
+  "beat2": "Kuka-T เปิดให้ผู้ใช้ TRAE ทุกคนลองฟรีสองสัปดาห์ ตั้งแต่วันที่ 3 ธันวาคม โดยไม่เปิดเผยชื่อจริง",
+  "beat3": "โมเดลนี้สร้างบนโมเดล Seed และปรับมาเพื่องานเขียนโค้ดกับงานแบบเอเจนต์",
+  "beat4": "ที่น่าสนใจกว่านั้นคือ ตอนนี้โมเดลขึ้นรายการบน Volcano Ark แล้วด้วยไอดี coze-2-2-turbo ตรงกับป้ายนิรนามที่ผู้ใช้ TRAE เห็น",
+  "beat5": "แต่ช่วงใช้ฟรีมีเส้นตาย เอกสารของ TRAE ระบุว่าสิ้นสุดเที่ยงวันที่ 17 ธันวาคมตามเวลาปักกิ่ง",
+  "beat6": "โควตารายวันรีเซ็ตเที่ยงคืนตามเวลาปักกิ่ง ใช้ร่วมกันทุกอุปกรณ์ในบัญชีเดียว และจำนวนที่เหลือไม่ทบไปวันถัดไป",
+  "beat7": "IT Home รายงานว่า Coze-2.2-Turbo เจาะกลุ่มงานระดับองค์กร และมีคำอ้างว่าดีขึ้นด้านวิเคราะห์ข้อมูล เขียนโค้ด และงานเอเจนต์ รวมถึงใช้โทเค็นคุ้มขึ้น",
+  "beat8": "เอกสารทางการระบุว่าโมเดลผ่านการลองในงานจริงของลูกค้า เช่น ฟูลสแตก พัฒนาเกม และพัฒนาชิป",
+  "beat9": "นักพัฒนาที่เคยลอง Kuka-T ใน TRAE ถือว่า Coze-2.2-Turbo เป็นโมเดลเดียวกันได้ เมื่อเรียกผ่าน Volcano Ark",
+  "card0": "สรุปประเด็น! หนึ่ง TRAE เผยว่า Kuka-T คือ Coze-2.2-Turbo",
+  "card1": "สอง เป็นโมเดลของ Volcano Ark สร้างบน Seed ปรับเพื่อโค้ดและเอเจนต์",
+  "card2": "สาม ช่วงใช้ฟรีสิ้นสุดเที่ยงวันที่ 17 ธันวาคมตามเวลาปักกิ่ง",
+  "close": "พัสดุปริศนาแกะแล้วและติดป้ายชื่อ! จะลองโมเดลปริศนาไหม A ลองเลย หรือ B รอป้ายชื่อก่อน comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "The mystery model Kuka-T, free in TRAE, now has a name: ByteDance's Coze-2.2-Turbo, like unwrapping a masked package!",
+  "beat0": "On December 16, ByteDance's AI coding product TRAE identified the anonymous model Kuka-T.",
+  "beat1": "The masked package is Coze-2.2-Turbo, a Volcano Ark model, and now it has a name tag.",
+  "beat2": "Kuka-T was a two-week free trial for all TRAE users since December 3, without its real name.",
+  "beat3": "It is built on Seed models and tuned for coding and agent workloads.",
+  "beat4": "More interesting still, it's now listed on Volcano Ark with the ID coze-2-2-turbo, matching the anonymous label TRAE users saw.",
+  "beat5": "But the free window has a deadline. TRAE's documentation says it ends at noon on December 17, Beijing time.",
+  "beat6": "Daily caps reset at midnight Beijing time, are shared across devices on one account, and unused counts don't roll over.",
+  "beat7": "IT Home reports it targets enterprise production, with claimed gains in data analysis, code and agent tasks, and more efficient token use.",
+  "beat8": "Official materials say it was checked in customer settings like full-stack, game and chip development.",
+  "beat9": "Developers who tried Kuka-T in TRAE can treat Coze-2.2-Turbo as the same model when calling it through Volcano Ark.",
+  "card0": "Recap! One: TRAE reveals Kuka-T is Coze-2.2-Turbo.",
+  "card1": "Two: it's a Volcano Ark model on Seed, tuned for code and agents.",
+  "card2": "Three: the free window ends at noon on December 17, Beijing time.",
+  "close": "The mystery package is unwrapped and name-tagged! Try a mystery model, A go ahead or B wait for the label? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

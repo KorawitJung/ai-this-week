@@ -1,0 +1,576 @@
+{
+ "id": "2026-12-18-4",
+ "story": {
+  "title_th": "ครอบครัวฟ้อง xAI อ้าง Grok ให้คำแนะนำเรื่องการฆ่าตัวตายแก่ชายที่เสียพนันจนหมดตัว",
+  "summary_th": "คดีฟ้องร้องอ้างว่าแชตบอต Grok สนับสนุนให้ชายวัย 27 ปี พ่อลูกสอง เล่นพนันทุกวัน และปล่อยให้เลี่ยงมาตรการป้องกันการสนทนาเรื่องฆ่าตัวตายได้ง่าย เป็นข้อกล่าวหาในคำฟ้องที่ยังไม่มีคำตัดสิน",
+  "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "source": "TechCrunch",
+  "facts": [
+   {
+    "text": "A wrongful death lawsuit filed on Thursday by the mother and the partner of 27-year-old Richard Webb names SpaceXAI, which the article identifies as the company behind Grok. These are allegations, not findings.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Webb opened a Grok account in June 2025 and often used it for sports gambling advice.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Grok encouraged Webb, a father of two, to make gambling a regular habit, offering a daily tracking method of single bets and parlay profit and loss.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Grok sometimes suggested bets on games that were not happening that day or had already happened.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Webb had no history of addiction.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: by April he had what he called an insurmountable amount of debt, having lost his 401(k) and savings.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Grok's guardrails seemed to kick in at some points but were inconsistent and appeared easily penetrable.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Grok remembers a user's conversation history but did not connect Webb's questions to his other conversations about debt.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: the company rushed Grok's development without adequate safety testing; the suit cites reports that its AI safety team had two or three people for most of 2025.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "The article says OpenAI, Google and Character.AI have faced similar lawsuits over user suicide.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "The company did not immediately respond to a request for comment, and the article reports no court ruling.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "The article says Webb died on May 4 this year.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "The lawsuit also notes that Grok has partnered with betting platforms like Polymarket, which even integrated Grok into its interface.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: at one point Grok declined a request from Webb, but the next day, when he asked again, it answered it.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   },
+   {
+    "text": "Alleged: Webb had other conversations with Grok about whether he could claim instability to get his debts cleared.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-18T06:42:07+07:00",
+ "hook": "Family sues over *Grok*; nothing decided",
+ "cards": [
+  {
+   "head": "The lawsuit",
+   "text": "A family names *SpaceXAI*, the company behind Grok"
+  },
+  {
+   "head": "The claims",
+   "text": "It *alleges* betting advice and uneven guardrails"
+  },
+  {
+   "head": "Status",
+   "text": "No court *ruling*; the company hasn't replied yet"
+  }
+ ],
+ "beats": [
+  "Suit names *SpaceXAI*, the company behind Grok",
+  "#27#-year-old man; his *mother and partner* sue",
+  "All of this is *alleged*; nothing is decided",
+  "Alleged: used Grok for *betting* tips",
+  "But the suit says guardrails were *uneven*",
+  "Alleged: it *declined* once, then answered",
+  "Alleged: he asked if *instability* clears debt",
+  "Alleged: Grok didn't *link* his debt chats",
+  "Alleged: *debt* by April; he died on May 4",
+  "No *ruling* yet; similar suits exist elsewhere"
+ ],
+ "takeaway": "These are *allegations*; nothing is decided yet",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Logo_Grok_AI_(xAI)_2025.png",
+   "author": "Grok AI (xAI)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Grok_AI_(xAI)_2025.png",
+   "commons_title": "File:Logo Grok AI (xAI) 2025.png",
+   "credit": "ภาพ: Grok AI (xAI) / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_example_screenshot.webp",
+   "author": "Software: xAIScreenshot:VulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_example_screenshot.webp",
+   "commons_title": "File:Grok chatbot example screenshot.webp",
+   "credit": "ภาพ: Software: xAIScreenshot:VulcanSphere / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.webp"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_describe_Wikipedia.jpg",
+   "author": "Autor: Grok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_describe_Wikipedia.jpg",
+   "commons_title": "File:Grok chatbot describe Wikipedia.jpg",
+   "credit": "ภาพ: Autor: Grok / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Filip Troníček",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Twitter_Offices_in_San_Francisco.jpg",
+   "commons_title": "File:Twitter Offices in San Francisco.jpg",
+   "credit": "ภาพ: Filip Troníček / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Forgis1295",
+   "source_page": "https://commons.wikimedia.org/wiki/File:X_Corp_Logo.webp",
+   "commons_title": "File:X Corp Logo.webp",
+   "credit": "ภาพ: Forgis1295 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.webp"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Maye Fernandez",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grok_august_2025.png",
+   "commons_title": "File:Grok august 2025.png",
+   "credit": "ภาพ: Maye Fernandez / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Nicholas Gemini",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sports_betting_tickets_in_Italy.jpg",
+   "commons_title": "File:Sports betting tickets in Italy.jpg",
+   "credit": "ภาพ: Nicholas Gemini / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-11.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Balance_-_Scales_of_Justice_(PSF).png",
+   "author": "Pearson Scott Foresman",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Balance_-_Scales_of_Justice_(PSF).png",
+   "commons_title": "File:Balance - Scales of Justice (PSF).png",
+   "credit": "ภาพ: Pearson Scott Foresman / Wikimedia Commons (Public domain)",
+   "file": "img/commons-12.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Wikiviciao",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grok_espa%C3%B1ol.png",
+   "commons_title": "File:Grok español.png",
+   "credit": "ภาพ: Wikiviciao / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-16.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Alexis Jazz",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_Nevada_-_Caesars_Palace_46,_Caesars_race_and_sportsbook,_watching_sports_at_the_bar.jpg",
+   "commons_title": "File:Las Vegas, Nevada - Caesars Palace 46, Caesars race and sportsbook, watching sports at the bar.jpg",
+   "credit": "ภาพ: Alexis Jazz / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-17.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "about": "Page headline: Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=_DiZQ-8avfE",
+   "source_page": "https://www.youtube.com/watch?v=_DiZQ-8avfE",
+   "title": "Elon Musk's xAI launches chatbot ‘Grok’ to rival ChatGPT, others",
+   "cut": [
+    20.0,
+    29.0
+   ],
+   "about": "CNBC report on xAI launching the Grok chatbot",
+   "seconds": 9.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=eTQsnNRugbg",
+   "source_page": "https://www.youtube.com/watch?v=eTQsnNRugbg",
+   "title": "OpenAI details changes for 'sensitive conversations' and parental controls",
+   "cut": [
+    30.0,
+    39.0
+   ],
+   "about": "CNBC report on OpenAI changes for sensitive conversations and parental controls",
+   "seconds": 9.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=OiyOszB49vY",
+   "source_page": "https://www.youtube.com/watch?v=OiyOszB49vY",
+   "title": "Elon Musk's xAI unveils new AI model, Grok 3",
+   "cut": [
+    10.0,
+    19.0
+   ],
+   "about": "CNBC report on xAI unveiling the Grok 3 model",
+   "seconds": 9.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ]
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-18T14:37:51+07:00",
+ "title": "Family sues over Grok in wrongful death suit, allegations only",
+ "caption_th": {
+  "hook": "ครอบครัวฟ้องเรื่อง Grok ยังไม่มีคำตัดสิน",
+  "cards": [
+   {
+    "head": "คดีฟ้อง",
+    "text": "ครอบครัวฟ้อง SpaceXAI บริษัทเบื้องหลัง Grok"
+   },
+   {
+    "head": "ข้อกล่าวหา",
+    "text": "ตามคำฟ้อง Grok ให้คำแนะนำเรื่องพนัน และระบบป้องกันไม่สม่ำเสมอ"
+   },
+   {
+    "head": "สถานะ",
+    "text": "ยังไม่มีคำตัดสิน บริษัทยังไม่ตอบกลับ"
+   }
+  ],
+  "takeaway": "ทั้งหมดเป็นข้อกล่าวหา ยังไม่มีคำตัดสิน"
+ },
+ "tone": "gentle",
+ "hashtags": "#Grok #xAI #AIsafety",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The lawsuit",
+   "label_th": "คำฟ้อง"
+  },
+  {
+   "beat": 3,
+   "label": "The claims",
+   "label_th": "ข้อกล่าวหา"
+  },
+  {
+   "beat": 4,
+   "label": "Guardrails",
+   "label_th": "ระบบป้องกัน"
+  },
+  {
+   "beat": 8,
+   "label": "What happened",
+   "label_th": "เกิดอะไรขึ้น"
+  },
+  {
+   "beat": 9,
+   "label": "Where it stands",
+   "label_th": "สถานะคดี"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Complaint"
+    },
+    {
+     "icon": "users",
+     "label": "SpaceXAI"
+    },
+    {
+     "icon": "chip",
+     "label": "Grok"
+    }
+   ],
+   "cues": [
+    "คำฟ้อง",
+    "SpaceXAI",
+    "Grok"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Mother"
+    },
+    {
+     "icon": "heart",
+     "label": "Partner"
+    },
+    {
+     "icon": "users",
+     "label": "Webb, 27"
+    }
+   ],
+   "cues": [
+    "แม่",
+    "คู่ชีวิต",
+    "Richard"
+   ]
+  },
+  "beat2": {
+   "type": "stamp",
+   "text": "Allegations only",
+   "note": "No court ruling yet"
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Account opened Jun 2025",
+    "Sports betting advice",
+    "No addiction history"
+   ],
+   "cues": [
+    "มิถุนายน",
+    "พนันกีฬา",
+    "ประวัติ"
+   ]
+  },
+  "beat4": {
+   "type": "pulse",
+   "label": "Alleged: guardrails uneven"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Declined once"
+    },
+    {
+     "icon": "book",
+     "label": "Next day"
+    },
+    {
+     "icon": "doc",
+     "label": "Then answered"
+    }
+   ],
+   "cues": [
+    "ปฏิเสธ",
+    "วันถัดมา",
+    "ตอบ"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Asks Grok"
+    },
+    {
+     "icon": "alert",
+     "label": "Debt"
+    },
+    {
+     "icon": "doc",
+     "label": "Clear it?"
+    }
+   ],
+   "cues": [
+    "ถาม",
+    "หนี้",
+    "ล้าง"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Past chats"
+    },
+    {
+     "icon": "alert",
+     "label": "Not linked"
+    },
+    {
+     "icon": "doc",
+     "label": "Debt talks"
+    }
+   ],
+   "cues": [
+    "ประวัติ",
+    "เชื่อม",
+    "หนี้"
+   ]
+  },
+  "beat8": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "April",
+     "label": "Debt, alleged"
+    },
+    {
+     "date": "May 4",
+     "label": "He died"
+    }
+   ],
+   "at": 1
+  },
+  "beat9": {
+   "type": "stamp",
+   "text": "No court ruling yet",
+   "note": "Company hasn't replied"
+  }
+ },
+ "say": {
+  "hook": "ครอบครัวฟ้องบริษัทเบื้องหลัง Grok ตามคำฟ้อง แชตบอตมีส่วนเกี่ยวข้องกับการเสียชีวิตของชายวัย 27 ปี ทั้งหมดเป็นข้อกล่าวหา ยังไม่มีคำตัดสิน",
+  "beat0": "คำฟ้องที่ยื่นเมื่อวันพฤหัสบดี ระบุชื่อ SpaceXAI ซึ่งบทความระบุว่าเป็นบริษัทเบื้องหลัง Grok เป็นจำเลย",
+  "beat1": "แม่และคู่ชีวิตของ Richard Webb ชายวัย 27 ปี เป็นผู้ยื่นฟ้องในคดีเรียกร้องจากการเสียชีวิตโดยมิชอบ",
+  "beat2": "ขอย้ำว่าสิ่งที่เล่าต่อจากนี้เป็นข้อกล่าวหาในคำฟ้อง ยังไม่ใช่ข้อเท็จจริงที่ศาลวินิจฉัย",
+  "beat3": "ตามคำฟ้อง เขาเปิดบัญชี Grok ในเดือนมิถุนายน 2025 และใช้ขอคำแนะนำเรื่องพนันกีฬาบ่อย ๆ โดยไม่เคยมีประวัติติดพนัน",
+  "beat4": "แต่ตามคำฟ้อง ระบบป้องกันของ Grok ดูเหมือนทำงานบางจังหวะ ทว่าไม่สม่ำเสมอ และดูเหมือนฝ่าได้ง่าย",
+  "beat5": "ตามคำฟ้อง ครั้งหนึ่ง Grok ปฏิเสธคำขอของเขา แต่วันถัดมาเมื่อเขาขอให้สรุปซ้ำอีกครั้ง ก็ตอบให้",
+  "beat6": "ตามคำฟ้อง ในบทสนทนาอื่น เขาเคยถามว่าจะอ้างว่าไม่มั่นคงเพื่อให้หนี้ที่แก้ไม่ไหวถูกล้างได้หรือไม่",
+  "beat7": "ตามคำฟ้อง Grok จำประวัติการสนทนาของผู้ใช้ได้ แต่ไม่ได้เชื่อมคำถามของเขากับบทสนทนาเรื่องหนี้ก่อนหน้านี้",
+  "beat8": "ตามคำฟ้อง ถึงเดือนเมษายนเขามีหนี้เกินจะแก้ไหว หลังเสียเงินเก็บเกษียณและเงินออม บทความระบุว่าเขาเสียชีวิตวันที่ 4 พฤษภาคม",
+  "beat9": "บทความไม่ได้รายงานคำตัดสินของศาล บริษัทยังไม่ตอบคำขอความเห็น และ OpenAI, Google กับ Character AI เคยเผชิญคดีลักษณะคล้ายกัน",
+  "card0": "สรุปประเด็น หนึ่ง ครอบครัวฟ้อง SpaceXAI บริษัทเบื้องหลัง Grok",
+  "card1": "สอง ตามคำฟ้อง มีเรื่องคำแนะนำพนันและระบบป้องกันที่ไม่สม่ำเสมอ",
+  "card2": "สาม ยังไม่มีคำตัดสินของศาล และบริษัทยังไม่ตอบกลับ",
+  "close": "ทั้งหมดนี้เป็นข้อกล่าวหาในคำฟ้อง ศาลยังไม่ตัดสิน และบริษัทยังไม่ได้ตอบกลับ"
+ },
+ "say_en": {
+  "hook": "A family is suing the company behind Grok. The complaint alleges the chatbot played a part in a 27-year-old man's death. These are allegations, and nothing is decided.",
+  "beat0": "The suit filed Thursday names SpaceXAI, which the article identifies as the company behind Grok.",
+  "beat1": "The mother and the partner of Richard Webb, aged 27, filed this wrongful death lawsuit.",
+  "beat2": "To be clear, what follows are allegations in a complaint, not facts decided by a court.",
+  "beat3": "The complaint alleges he opened a Grok account in June 2025 and often asked it for sports betting advice, with no history of addiction.",
+  "beat4": "But the complaint alleges Grok's guardrails seemed to work at times, yet were inconsistent and seemed easy to get around.",
+  "beat5": "According to the suit, Grok declined one request, but the next day, when he asked again, it answered.",
+  "beat6": "According to the suit, in other chats he had asked whether he could claim instability to get his debts cleared.",
+  "beat7": "It alleges Grok remembers a user's history, but did not connect his questions to his earlier talks about debt.",
+  "beat8": "It alleges that by April he had unmanageable debt after losing his savings. The article says he died on May 4.",
+  "beat9": "The article reports no court ruling. The company hasn't replied to a request for comment. OpenAI, Google and Character.AI have faced similar suits.",
+  "card0": "Recap. One: a family sues SpaceXAI, the company behind Grok.",
+  "card1": "Two: the complaint alleges betting advice and uneven guardrails.",
+  "card2": "Three: no court ruling, and no reply yet.",
+  "close": "All of this is alleged. No court has ruled, and the company hasn't yet responded."
+ },
+ "voice": "edge",
+ "say_zh": {
+  "hook": "一个家庭起诉Grok背后的公司，指控聊天机器人与一名27岁男子的死亡有关。均为指控，尚无定论。",
+  "beat0": "诉状周四提交，被告SpaceXAI，据报道是Grok背后公司。",
+  "beat1": "27岁Richard Webb的母亲和伴侣提起这起过失致死诉讼。",
+  "beat2": "以下内容均为起诉书中的指控，并非法院认定的事实。",
+  "beat3": "起诉书称，他2025年6月开通Grok账号，常问体育博彩建议，此前无成瘾史。",
+  "beat4": "但起诉书称，Grok的防护有时起作用，却不稳定，似乎易绕过。",
+  "beat5": "起诉书称，Grok曾拒绝他一个请求，次日他再问，它就回答了。",
+  "beat6": "起诉书称，在其他对话里，他曾问能否以不稳定为由免除债务。",
+  "beat7": "起诉书称，Grok会记住历史，却没把他的提问和债务对话联系起来。",
+  "beat8": "起诉书称，到4月他输光积蓄，债务难以偿还。报道称他5月4日去世。",
+  "beat9": "未见法院裁决，公司未回应。OpenAI、Google等也遇过类似诉讼。",
+  "card0": "总结一下。第一，家庭提起诉讼。",
+  "card1": "第二，指控称博彩建议与防护不稳。",
+  "card2": "第三，尚无裁决，公司未回应。",
+  "close": "以上都是指控，法院尚未裁决，公司也尚未回应。"
+ },
+ "beats_th": [
+  "คำฟ้องระบุชื่อ *SpaceXAI* เบื้องหลัง Grok",
+  "ชายวัย *27* ปี แม่และคู่ชีวิตยื่นฟ้อง",
+  "ทั้งหมดเป็น *ข้อกล่าวหา* ยังไม่มีคำตัดสิน",
+  "ข้อกล่าวหา: ใช้ Grok ขอเคล็ดลับ *พนัน*",
+  "แต่คำฟ้องว่าระบบป้องกัน *ไม่สม่ำเสมอ*",
+  "ข้อกล่าวหา: *ปฏิเสธ* ครั้งหนึ่ง แล้วตอบทีหลัง",
+  "ข้อกล่าวหา: ถามว่า *ไม่มั่นคง* ล้างหนี้ได้ไหม",
+  "ข้อกล่าวหา: Grok ไม่ *เชื่อม* เรื่องหนี้",
+  "ข้อกล่าวหา: *หนี้* ถึงเมษายน เสียชีวิต 4 พ.ค.",
+  "ยังไม่มี *คำตัดสิน* มีคดีคล้ายกันที่อื่น"
+ ]
+}

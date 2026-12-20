@@ -326,7 +326,7 @@ def test_a_voiceover_gives_each_line_its_own_slot_and_starts_it_there():
     assert timing(GOOD) == timing(GOOD, {})
 
 
-def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
+def test_spoken_lines_use_say_and_read_names_and_figures_in_thai(tmp_path):
     from make_clip import voice_lines
     spec = copy.deepcopy(GOOD)
     spec["say"] = {"hook": "เอาแล้ว! แยกภาพเป็นเลเยอร์"}
@@ -334,7 +334,7 @@ def test_spoken_lines_use_say_and_read_loanwords_in_english(tmp_path):
     spec["say"]["card0"] = "AI แต่งภาพ"
     lines = dict(voice_lines(spec))
     assert lines["card0"] == "เอไอ แต่งภาพ"
-    assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "Google เปิดตัว Nano Banana 3"
+    assert lines["hook"] == "เอาแล้ว! แยกภาพเป็น layer" and lines["beat0"] == "กูเกิล เปิดตัว นาโน Banana สาม"
     spec["say"] = {"beat99": "x"}
     assert "say keys" in " ".join(problems(spec, "clip", setup(tmp_path)))
 
@@ -595,7 +595,7 @@ def test_the_english_track_is_as_long_as_the_clip_and_a_long_line_stays_in_its_s
                     f"color=black:s=64x64:r=24:d={make_clip.scene_seconds(t)}", str(tmp_path / "clip.mp4")], check=True)
 
     def tts(text, dest):
-        d = 6 if "long" in text else 1
+        d = 20 if "long" in text else 1
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"sine=d={d}", str(dest)], check=True)
     track = make_clip.english_track(spec, tmp_path, t, tts)
     assert abs(make_clip.seconds_of(track) - make_clip.seconds_of(tmp_path / "clip.mp4")) < 0.1
@@ -659,3 +659,54 @@ def test_the_template_has_its_own_words_in_english_and_thai():
     for word in ('"Recap"', '"Next:"', '"Comment A or B"', '"Made with AI"', "สรุปประเด็น", "ต่อไป:"):
         assert word in page, word
     assert "Mock-up, not a real screen" in js and "Illustration, not to scale" in js
+
+
+def test_a_clip_from_the_mandarin_day_needs_a_chinese_line_for_every_slot(tmp_path):
+    root = tmp_path / "clips"
+    old = {**copy.deepcopy(GOOD), "voice": "x"}
+    assert "say_zh" not in " ".join(problems({**old, "id": make_clip.EN_FROM + "-1", "say_en": _english(old)}, "clip", root))
+    new = {**old, "id": make_clip.ZH_FROM + "-1", "say_en": _english(old)}
+    assert "say_zh needs" in " ".join(problems(new, "clip", root))
+    zh = {k: "这是一句话。" for k in make_clip.slot_keys(new)}
+    assert "say_zh" not in " ".join(problems({**new, "say_zh": zh}, "clip", root))
+    assert "has no Chinese" in " ".join(problems({**new, "say_zh": {**zh, "hook": "one line"}}, "clip", root))
+    assert "has Thai" in " ".join(problems({**new, "say_zh": {**zh, "hook": "这是แก้"}}, "clip", root))
+
+
+def test_the_mandarin_track_is_its_own_file_as_long_as_the_clip(tmp_path):
+    spec = {**copy.deepcopy(GOOD), "tone": "gentle"}
+    spec["say_zh"] = {k: "这是一句话。" for k in make_clip.slot_keys(spec)}
+    t = make_clip.timing(spec)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    f"color=black:s=64x64:r=24:d={make_clip.scene_seconds(t)}", str(tmp_path / "clip.mp4")], check=True)
+
+    def tts(text, dest):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=d=1", str(dest)], check=True)
+    track = make_clip.mandarin_track(spec, tmp_path, t, tts)
+    assert track.name == "mandarin.mp3"
+    assert abs(make_clip.seconds_of(track) - make_clip.seconds_of(tmp_path / "clip.mp4")) < 0.1
+
+
+def test_every_voice_is_andrew():
+    assert make_clip.VOICE["voice"] == make_clip.EN_VOICE == "en-US-AndrewMultilingualNeural"
+
+
+def test_a_clip_from_the_no_question_day_has_no_question_and_reads_only_its_takeaway(tmp_path):
+    root = tmp_path / "clips"
+    old = {**copy.deepcopy(GOOD), "id": "2026-12-17-1"}
+    assert make_clip.has_question(old)
+    new = {**copy.deepcopy(GOOD), "id": make_clip.NO_QUESTION_FROM + "-1"}
+    assert not make_clip.has_question(new)
+    assert "no closing question" in " ".join(problems(new, "clip", root))
+    del new["question"]
+    assert "question" not in " ".join(problems(new, "clip", root))
+    assert dict(make_clip.voice_lines(new))["close"] == make_clip.spoken(new["takeaway"].replace("*", "").replace("#", ""))
+    assert "A)" not in make_clip.caption({**new, "caption_th": {k: new[k] for k in ("hook", "cards", "takeaway")}})
+
+
+def test_the_thai_voice_says_figures_and_names_in_thai():
+    import thai_accent
+    assert thai_accent.accent("422 พันล้าน") == "สี่ร้อยยี่สิบสอง พันล้าน"
+    assert thai_accent.accent("Mistral Flash 5") == "มิสทรัล แฟลช ห้า"
+    assert thai_accent.accent("ลด 9.6%") == "ลด เก้าจุดหกเปอร์เซ็นต์"
+    assert thai_accent.unknown("ใช้ Zzyzx ได้") == ["Zzyzx"]

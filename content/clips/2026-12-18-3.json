@@ -1,0 +1,605 @@
+{
+ "id": "2026-12-18-3",
+ "story": {
+  "title_th": "ByteDance เผยโมเดลปริศนา Kuka-T คือ Coze-2.2-Turbo ของ Volcano Ark",
+  "summary_th": "TRAE ของ ByteDance ยืนยันว่าโมเดลเขียนโค้ดนิรนาม Kuka-T ที่เปิดใช้เมื่อ 3 ธันวาคม คือ Coze-2.2-Turbo จาก Volcano Ark ปรับมาสำหรับงานโค้ดและเอเจนต์ และตอนนี้เปิดให้ใช้บน Volcano Ark แล้ว",
+  "title_en": "ByteDance's TRAE reveals anonymous model Kuka-T is Volcano Ark's Coze-2.2-Turbo",
+  "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+  "source": "Pandaily",
+  "facts": [
+   {
+    "text": "On December 16 ByteDance's AI coding product TRAE identified the anonymous model Kuka-T as Coze-2.2-Turbo from Volcano Ark.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Kuka-T had been available inside TRAE since December 3 as a two-week free trial for all TRAE users.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "The model is built on Seed models and tuned for coding and agent workloads.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "It is now listed on Volcano Ark under the model ID coze-2-2-turbo, matching the anonymous label TRAE users saw.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "TRAE's documentation says the free window ends at 12:00 Beijing time on December 17.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Daily usage caps reset at midnight Beijing time, are shared across devices for the same account, and unused counts do not roll over.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "IT Home said Coze-2.2-Turbo targets enterprise production scenarios, with claimed gains in data analysis, code development and agent task execution and more efficient token use.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Official materials say it has been checked in customer settings such as full-stack development, game development and chip development.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Developers who tried Kuka-T in TRAE can treat Coze-2.2-Turbo as the same model when they call it through Volcano Ark.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "TRAE remains the surface where many developers first met the model; Volcano Ark is now the catalog name for the same Coze-2.2-Turbo checkpoint.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Pandaily says context-window figures circulating on Chinese social posts were not confirmed on the TRAE documentation page it reviewed, and leaves them out.",
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo"
+   },
+   {
+    "text": "Volcano Engine formally unveiled Managed Agents, a full-hosted agent service, on December 16 at its 2026 FORCE conference in Shanghai; the service entered public beta in September.",
+    "url": "https://pandaily.com/volcano-engine-managed-agents-full-hosted-agent-service-force"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-18T06:42:07+07:00",
+ "hook": "The *masked* model got its name tag",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "TRAE reveals Kuka-T is *Coze-2.2-Turbo*"
+  },
+  {
+   "head": "Where it's from",
+   "text": "Volcano Ark's model, built on *Seed* models"
+  },
+  {
+   "head": "The clock",
+   "text": "The free window ends *Dec 17* Beijing time"
+  }
+ ],
+ "beats": [
+  "#16# Dec: TRAE *names* the mystery model",
+  "It is *Coze-2.2-Turbo* from Volcano Ark",
+  "TRAE is where devs *first met* it",
+  "A two-week *free trial* for all TRAE users",
+  "Built on *Seed*, tuned for code and agents",
+  "But the free window ends *Dec 17, noon*",
+  "Daily caps reset at *midnight* Beijing time",
+  "Claimed gains in *analysis*, code and agents",
+  "Context-window figures are *unconfirmed*",
+  "Checked in *full-stack*, game and chip work",
+  "Volcano Engine *unveils* Managed Agents",
+  "Kuka-T users can treat it as the *same model*"
+ ],
+ "takeaway": "A *mystery package*, now unwrapped and name-tagged",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Pandaily",
+   "source_page": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "image_url": "https://cms-image.pandaily.com/1/kuka_t_8c04ca0376.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg",
+   "author": "ByteDance",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg",
+   "commons_title": "File:ByteDance logo English.svg",
+   "credit": "ภาพ: ByteDance / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AVIC_Plaza_A2_(20220411155409).jpg",
+   "commons_title": "File:AVIC Plaza A2 (20220411155409).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_Dazhongsi_Plaza_No._2_(20240322133432).jpg",
+   "commons_title": "File:ByteDance Dazhongsi Plaza No. 2 (20240322133432).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ByteDance_1733_Commercial_Space_(20240731145554).jpg",
+   "commons_title": "File:ByteDance 1733 Commercial Space (20240731145554).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fangheng_Fashion_Center_with_ByteDance_markings_(20220728154237).jpg",
+   "commons_title": "File:Fangheng Fashion Center with ByteDance markings (20220728154237).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "向史公哲曰",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%8E%A6%E9%97%A8%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC.jpg",
+   "commons_title": "File:字节跳动厦门总部大楼.jpg",
+   "credit": "ภาพ: 向史公哲曰 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "TurnOnTheNight",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Douyin_Group_and_Feishu_logos_on_Fashion_Vanke_Center_20260620143040.jpg",
+   "commons_title": "File:Douyin Group and Feishu logos on Fashion Vanke Center 20260620143040.jpg",
+   "credit": "ภาพ: TurnOnTheNight / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:East_gate_of_AVIC_Plaza_(20220411153919).jpg",
+   "commons_title": "File:East gate of AVIC Plaza (20220411153919).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:South_gate_of_AVIC_Plaza_(20220411154344).jpg",
+   "commons_title": "File:South gate of AVIC Plaza (20220411154344).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "about": "Page headline: ByteDance's TRAE Reveals Anonymous Model Kuka-T Is Volcano Ark's Coze-2.2-Turbo",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=mT2nZOG6Xzs",
+   "source_page": "https://www.youtube.com/watch?v=mT2nZOG6Xzs",
+   "title": "ByteDance tightens IP safeguards on AI video generator",
+   "cut": [
+    1.5,
+    10.0
+   ],
+   "about": "Reuters report on ByteDance's Seedance 2.0 AI video generator model and its IP safeguards",
+   "seconds": 8.51,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=Ng6EFIcLzto",
+   "source_page": "https://www.youtube.com/watch?v=Ng6EFIcLzto",
+   "title": "ByteDance making custom CPU chips to support AI rollout",
+   "cut": [
+    1.0,
+    9.0
+   ],
+   "about": "Reuters report that ByteDance is developing its own CPUs to support its growing AI and agent infrastructure",
+   "seconds": 8.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=4jrQ46vL5hA",
+   "source_page": "https://www.youtube.com/watch?v=4jrQ46vL5hA",
+   "title": "ByteDance's TikTok cuts hundreds of jobs in AI shift | REUTERS",
+   "cut": [
+    33.0,
+    40.0
+   ],
+   "about": "ByteDance's own office: a wide shot of the building, the blue ByteDance sign on the facade, and people walking outside",
+   "seconds": 7.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-18T14:37:50+07:00",
+ "title": "ByteDance's TRAE unmasks mystery model Kuka-T as Coze-2.2-Turbo",
+ "caption_th": {
+  "hook": "โมเดลปริศนา Kuka-T ถูกเปิดชื่อแล้ว",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "TRAE เผยว่า Kuka-T คือ Coze-2.2-Turbo"
+   },
+   {
+    "head": "มาจากไหน",
+    "text": "โมเดลของ Volcano Ark สร้างบน Seed ปรับเพื่อโค้ดและเอเจนต์"
+   },
+   {
+    "head": "เส้นตาย",
+    "text": "ช่วงใช้ฟรีสิ้นสุด 17 ธ.ค. เที่ยงวันตามเวลาปักกิ่ง"
+   }
+  ],
+  "takeaway": "พัสดุปริศนาที่แกะแล้วและติดป้ายชื่อ"
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The reveal",
+   "label_th": "เปิดชื่อ"
+  },
+  {
+   "beat": 2,
+   "label": "What it is",
+   "label_th": "คืออะไร"
+  },
+  {
+   "beat": 5,
+   "label": "Free window",
+   "label_th": "ช่วงใช้ฟรี"
+  },
+  {
+   "beat": 7,
+   "label": "Claims, context",
+   "label_th": "คำอ้างและบริบท"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "TRAE"
+    },
+    {
+     "icon": "star",
+     "label": "Unwrapped"
+    },
+    {
+     "icon": "doc",
+     "label": "Masked Kuka-T"
+    }
+   ],
+   "cues": [
+    "TRAE",
+    "ยืนยัน",
+    "Kuka-T"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Mystery package"
+    },
+    {
+     "icon": "server",
+     "label": "Volcano Ark"
+    },
+    {
+     "icon": "star",
+     "label": "Name tag"
+    }
+   ],
+   "cues": [
+    "พัสดุ",
+    "Volcano",
+    "ป้ายชื่อ"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "TRAE trial"
+    },
+    {
+     "icon": "server",
+     "label": "Volcano Ark"
+    },
+    {
+     "icon": "star",
+     "label": "Same model"
+    }
+   ],
+   "cues": [
+    "TRAE",
+    "Volcano",
+    "เดียวกัน"
+   ]
+  },
+  "beat3": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 3",
+     "label": "Trial opens"
+    },
+    {
+     "date": "Dec 16",
+     "label": "Name revealed"
+    }
+   ],
+   "at": 0
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "seed",
+     "label": "Seed models"
+    },
+    {
+     "icon": "chip",
+     "label": "Tuned"
+    },
+    {
+     "icon": "bolt",
+     "label": "Code + agents"
+    }
+   ],
+   "cues": [
+    "Seed",
+    "ปรับ",
+    "เอเจนต์"
+   ]
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 3",
+     "label": "Trial opens"
+    },
+    {
+     "date": "Dec 16",
+     "label": "Name revealed"
+    },
+    {
+     "date": "Free ends",
+     "label": "Noon Beijing"
+    }
+   ],
+   "at": 2
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "Reset at midnight",
+    "Shared across devices",
+    "No rollover"
+   ],
+   "cues": [
+    "เที่ยงคืน",
+    "อุปกรณ์",
+    "ทบ"
+   ]
+  },
+  "beat7": {
+   "type": "checklist",
+   "items": [
+    "Data analysis",
+    "Code development",
+    "Agent tasks"
+   ],
+   "cues": [
+    "วิเคราะห์",
+    "โค้ด",
+    "เอเจนต์"
+   ]
+  },
+  "beat8": {
+   "type": "stamp",
+   "text": "Unconfirmed",
+   "note": "Context-window figures"
+  },
+  "beat9": {
+   "type": "checklist",
+   "items": [
+    "Full-stack dev",
+    "Game dev",
+    "Chip dev"
+   ],
+   "cues": [
+    "ฟูลสแตก",
+    "เกม",
+    "ชิป"
+   ]
+  },
+  "beat10": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Sep",
+     "label": "Public beta"
+    },
+    {
+     "date": "Dec 16",
+     "label": "FORCE launch"
+    }
+   ],
+   "at": 1
+  },
+  "beat11": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Kuka-T"
+    },
+    {
+     "icon": "server",
+     "label": "Coze-2.2-Turbo"
+    },
+    {
+     "icon": "star",
+     "label": "Same model"
+    }
+   ],
+   "cues": [
+    "Kuka-T",
+    "Coze",
+    "เดียวกัน"
+   ]
+  }
+ },
+ "say": {
+  "hook": "โมเดลปริศนา Kuka-T ที่ใช้ฟรีใน TRAE ถูกเปิดชื่อแล้ว คือ Coze-2.2-Turbo ของ ByteDance เหมือนแกะพัสดุที่ปิดหน้าไว้!",
+  "beat0": "วันที่ 16 ธันวาคม TRAE ผลิตภัณฑ์เขียนโค้ดด้วย AI ของ ByteDance ยืนยันตัวตนของโมเดลนิรนาม Kuka-T",
+  "beat1": "พัสดุที่ปิดหน้าไว้คือ Coze-2.2-Turbo ซึ่งเป็นโมเดลของ Volcano Ark และตอนนี้ป้ายชื่อก็ติดแล้ว",
+  "beat2": "TRAE คือที่ที่นักพัฒนาจำนวนมากเจอโมเดลนี้ครั้งแรก ส่วน Volcano Ark เป็นชื่อในแคตตาล็อกของโมเดลตัวเดียวกัน",
+  "beat3": "Kuka-T เปิดให้ผู้ใช้ TRAE ทุกคนลองฟรีสองสัปดาห์ ตั้งแต่วันที่ 3 ธันวาคม โดยไม่เปิดเผยชื่อจริง",
+  "beat4": "โมเดลนี้สร้างบนโมเดล Seed และปรับมาเพื่องานเขียนโค้ดกับงานแบบเอเจนต์",
+  "beat5": "แต่ช่วงใช้ฟรีมีเส้นตาย เอกสารของ TRAE ระบุว่าสิ้นสุดเที่ยงวันที่ 17 ธันวาคมตามเวลาปักกิ่ง",
+  "beat6": "โควตารายวันรีเซ็ตเที่ยงคืนตามเวลาปักกิ่ง ใช้ร่วมกันทุกอุปกรณ์ในบัญชีเดียว และจำนวนที่เหลือไม่ทบไปวันถัดไป",
+  "beat7": "IT Home รายงานว่า Coze-2.2-Turbo เจาะกลุ่มงานระดับองค์กร และมีคำอ้างว่าดีขึ้นด้านวิเคราะห์ข้อมูล เขียนโค้ด และงานเอเจนต์ รวมถึงใช้โทเค็นคุ้มขึ้น",
+  "beat8": "ตัวเลขขนาดหน้าต่างบริบทที่เผยแพร่ในโซเชียลจีนยังไม่ได้รับการยืนยันบนเอกสารของ TRAE Pandaily จึงไม่นำมาใช้",
+  "beat9": "เอกสารทางการระบุว่าโมเดลผ่านการลองในงานจริงของลูกค้า เช่น ฟูลสแตก พัฒนาเกม และพัฒนาชิป",
+  "beat10": "วันเดียวกัน Volcano Engine เปิดตัว Managed Agents บริการเอเจนต์แบบโฮสต์เต็มรูปแบบที่งาน FORCE ที่เซี่ยงไฮ้ หลังเปิดเบต้าสาธารณะตั้งแต่กันยายน",
+  "beat11": "นักพัฒนาที่เคยลอง Kuka-T ใน TRAE ถือว่า Coze-2.2-Turbo เป็นโมเดลเดียวกันได้ เมื่อเรียกผ่าน Volcano Ark",
+  "card0": "สรุปประเด็น! หนึ่ง TRAE เผยว่า Kuka-T คือ Coze-2.2-Turbo",
+  "card1": "สอง เป็นโมเดลของ Volcano Ark สร้างบน Seed ปรับเพื่อโค้ดและเอเจนต์",
+  "card2": "สาม ช่วงใช้ฟรีสิ้นสุดเที่ยงวันที่ 17 ธันวาคมตามเวลาปักกิ่ง",
+  "close": "พัสดุปริศนาแกะแล้วและติดป้ายชื่อ ใครเคยลองผ่าน TRAE ก็เรียกต่อผ่าน Volcano Ark ได้เป็นโมเดลตัวเดียวกัน"
+ },
+ "say_en": {
+  "hook": "The mystery model Kuka-T, free in TRAE, now has a name: ByteDance's Coze-2.2-Turbo, like unwrapping a masked package!",
+  "beat0": "On December 16, ByteDance's AI coding product TRAE identified the anonymous model Kuka-T.",
+  "beat1": "The masked package is Coze-2.2-Turbo, a Volcano Ark model, and now it has a name tag.",
+  "beat2": "TRAE is where many developers first met the model, and Volcano Ark is now the catalog name for the same model.",
+  "beat3": "Kuka-T was a two-week free trial for all TRAE users since December 3, without its real name.",
+  "beat4": "It's built on Seed models, tuned for coding and agents.",
+  "beat5": "But the free window has a deadline. TRAE's documentation says it ends at noon on December 17, Beijing time.",
+  "beat6": "Daily caps reset at midnight Beijing time, are shared across devices on one account, and unused counts don't roll over.",
+  "beat7": "IT Home reports it targets enterprise production, with claimed gains in data analysis, code and agent tasks, and more efficient token use.",
+  "beat8": "Context-window figures on Chinese social media weren't confirmed in TRAE's documentation, so Pandaily leaves them out.",
+  "beat9": "Official materials say it was checked in customer settings like full-stack, game and chip development.",
+  "beat10": "Same day, Volcano Engine unveiled Managed Agents, a hosted agent service, at FORCE in Shanghai, after a public beta since September.",
+  "beat11": "Developers who tried Kuka-T in TRAE can treat Coze-2.2-Turbo as the same model when calling it through Volcano Ark.",
+  "card0": "Recap! One: TRAE reveals Kuka-T is Coze-2.2-Turbo.",
+  "card1": "Two: a Volcano Ark model on Seed, tuned for code.",
+  "card2": "Three: free window ends noon December 17, Beijing time.",
+  "close": "The mystery package is unwrapped and name-tagged. If you tried it in TRAE, it's the same model on Volcano Ark."
+ },
+ "voice": "edge",
+ "say_zh": {
+  "hook": "神秘模型Kuka-T在TRAE免费用，现在有名字了：字节的Coze-2.2-Turbo！",
+  "beat0": "12月16日，字节的TRAE公布匿名模型Kuka-T身份。",
+  "beat1": "它是Volcano Ark的Coze-2.2-Turbo。",
+  "beat2": "开发者在TRAE首次遇到它，Volcano Ark是同款目录名。",
+  "beat3": "Kuka-T自12月3日起向TRAE用户免费试用两周。",
+  "beat4": "基于Seed，针对编程和智能体调优。",
+  "beat5": "但免费期有期限：TRAE文档称北京时间12月17日中午结束。",
+  "beat6": "每日额度北京时间午夜重置，同账号设备共享，不累积。",
+  "beat7": "据IT之家，它面向企业生产，称数据分析、代码和智能体任务有提升，token更省。",
+  "beat8": "社交媒体上流传的上下文窗口数字未获TRAE文档确认，已略去。",
+  "beat9": "官方称它在全栈、游戏和芯片开发中验证过。",
+  "beat10": "Volcano Engine同日发布Managed Agents，此前公测。",
+  "beat11": "试过Kuka-T的人，经Volcano Ark用到同一模型。",
+  "card0": "总结一下！第一，揭晓Kuka-T。",
+  "card1": "第二，基于Seed的模型。",
+  "card2": "第三，免费期12月17日中午结束。",
+  "close": "神秘包裹已拆开，名牌也挂上了。TRAE上试过的就是同款。"
+ },
+ "beats_th": [
+  "*16* ธ.ค. TRAE เปิดชื่อโมเดลปริศนา",
+  "คือ *Coze-2.2-Turbo* จาก Volcano Ark",
+  "TRAE คือที่ที่คน *เจอครั้งแรก*",
+  "ทดลองฟรี *สองสัปดาห์* สำหรับผู้ใช้ TRAE",
+  "สร้างบน *Seed* ปรับเพื่อโค้ดและเอเจนต์",
+  "แต่ช่วงฟรีหมด *เที่ยง 17 ธ.ค.*",
+  "โควตารายวันรีเซ็ต *เที่ยงคืน* เวลาปักกิ่ง",
+  "อ้างว่าดีขึ้นด้าน *วิเคราะห์* โค้ด เอเจนต์",
+  "ตัวเลขหน้าต่างบริบท *ยังไม่ยืนยัน*",
+  "ทดสอบกับงาน *ฟูลสแตก* เกม และชิป",
+  "Volcano Engine เปิดตัว *Managed Agents*",
+  "ผู้ใช้ Kuka-T ถือเป็น *โมเดลเดียวกัน* ได้"
+ ]
+}

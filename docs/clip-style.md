@@ -10,7 +10,7 @@ From clip 2026-12-16 the words on screen are English and the main voice is Thai 
 |---|---|
 | `title`, `hook`, `cards`, `beats`, `topics`, `takeaway`, `question`, the words in `graphics` | `say` (every slot), `cues`, `caption_th` |
 
-On screen the template's own words are `Recap`, `Next:`, `Comment A or B` and `Made with AI`. The turn gets its red card when the Thai `say` line starts with `แต่`; open the English beat with `But`. An English graphic label shrinks to fit its space, and the check refuses a `flow` label too long to read.
+From 2026-12-18 (owner) the screen is bilingual: headings English then Thai, the information Thai then English, each second language a size smaller; `beats_th`, `topics[].label_th` and `caption_th` carry the Thai, graphics stay English (`BILINGUAL_FROM`). On screen the template's own words are `Recap`, `Next:`, `Comment A or B` and `Made with AI`. The turn gets its red card when the Thai `say` line starts with `แต่`; open the English beat with `But`. An English graphic label shrinks to fit its space, and the check refuses a `flow` label too long to read.
 
 ## Reference reels
 
@@ -33,7 +33,7 @@ On screen the template's own words are `Recap`, `Next:`, `Comment A or B` and `M
 4. **Build diagrams step by step.** Cubes appear one at a time and bars fill. A still infographic is the floor. A diagram that builds in steps is better.
 5. **Show progress.** Obsidian shows a segmented bar and the step number. The story scene shows one segment for each beat, filled as the clip goes.
 6. **Flag the turn.** "แต่ทางนี้ไม่ง่าย!" lands as a pattern interrupt. Any beat that starts with `แต่` gets a red card.
-7. **End on a question with two choices.** "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
+7. **End on a question with two choices.** (Dropped from 2026-12-18 on, owner: the clip ends on the takeaway, with more story before it.) "ทิ้งห่างคู่แข่งแค่ไหน? A ... B ... คอมเมนต์มาคุยกัน". The spec's `question` (`text`, `a`, `b`) is required. The clip shows it as an A or B card, and the caption repeats it.
 8. **Brand end card.** KAME closes on its logo and "ฝากกดติดตาม". The close opens with the Prompts with facts logo.
 9. **Sound.** Voiceover, music and sound effects on each pop are what the reference reels have. The clip has the voiceover and the sound effects (see Sound effects); it has no music.
 10. **Name the topic, and the next one.** JooJhome runs a line of topics under the picture, with the next one already showing in grey. `spec.topics` does this above the progress bar: the current topic, and `ต่อไป:` the next.
@@ -79,7 +79,9 @@ Set `"tone": "gentle"` in the spec: every line is read softly, never excited. Wr
 
 ## Voiceover
 
-The clip uses ElevenLabs (`"voice": "elevenlabs:<voice id>"`, model `eleven_v3`, Liam, chosen 2026-12-11). Each line starts with an emotion tag from its mood (`EL_TAGS`), which ElevenLabs acts out for real. The account is pay-as-you-go, and a line that hasn't changed reuses its file, so re-renders cost nothing. The edge-tts notes below apply only to edge voices.
+From 2026-12-18 (owner) every clip is voiced by Andrew (`en-US-AndrewMultilingualNeural`, edge-tts, free): `"voice": "edge"`, Thai main track from `say`, English track `english.mp3` from `say_en`, Mandarin track `mandarin.mp3` from `say_zh`. Clips before that used ElevenLabs (`"voice": "elevenlabs:<voice id>"`, `eleven_v3`, Liam) and keep working. A line that hasn't changed reuses its file. The edge-tts notes below apply to Andrew.
+
+From 2026-12-18 (owner) the Thai voice reads English names, acronyms and figures in Thai (`thai_accent.py`, glossary `pipeline/say_th.json`), every track runs at 1.5x throughout, and a clip is 90 seconds at most. Write to that length: about 10 to 12 beats.
 
 `"voice"` in the spec turns it on. `render` speaks one line per slot with edge-tts (`VOICE`, Thalita at normal speed, the owner's choice of 2026-12-11), and each card and beat lasts as long as its own line, so the clip runs about 65 s instead of 49. `"say"` gives the spoken line for a slot. It is required for every slot once the screen is English. Write it as a presenter talking to the viewer: a short opener, a rhetorical question, a pause (`...`) before the turn, and no ครับ or ค่ะ, since the voice is female and the style is borrowed. Borrow the delivery only, never a real person's voice or catchphrases. Loanwords in `SAY_EN` (เลเยอร์ → layer) are swapped for English spellings so the voice says them in English. The screen text is not changed. AI is spoken เอไอ. English runs are spoken 20% slower than the Thai so they come out clear, and every part is trimmed of the silence edge-tts adds, so Thai and English run on without a gap. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and lines with `!` excited, `?` asking, a line starting with แต่ serious, the rest bright. End a `say` line with `!` to lift it.
 
@@ -89,7 +91,7 @@ A landscape picture or video (news photos, Gemini and YouTube video) is shown wh
 
 ## Not copied, on purpose
 
-- qerchi asks viewers to comment a word to get a link by DM. Clips here close on the A or B question.
+- qerchi asks viewers to comment a word to get a link by DM. Clips here close on the takeaway; clips before 2026-12-18 closed on an A or B question.
 - finn.marketer asks for a follow and a comment word to get the file, and names the series on screen. Neither fits the owner's rules here.
 - KAME prints a small source line at the bottom of each card. This channel keeps every source in `comment.txt`, never on screen or in the caption (owner, 2026-12-14).
 - Photos of real people stay news photos with a source. Never generate one.
@@ -112,7 +114,7 @@ Hook, story, then the three cards as a recap (`สรุปประเด็น
 | A `stamp` lands | `impact-light-firm` |
 | A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |
 | Recap cards 1 to 3 | `tone-step-1` to `tone-step-3` |
-| The A or B question | `pop-medium-in` |
+| The A or B question (clips before 2026-12-18) | `pop-medium-in` |
 
 A clip with `"tone": "gentle"` gets none, and `"sfx": false` turns them off for one clip. After changing when something moves in `clip.html` or `graphics.js`, change `sound_effects()` too.
 

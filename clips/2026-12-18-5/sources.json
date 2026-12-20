@@ -1,0 +1,266 @@
+{
+ "story": {
+  "title_th": "OpenAI เลื่อนเปิดตัวลำโพงอัจฉริยะ หันพิจารณาใช้งานเชิงธุรกิจ",
+  "summary_th": "มีรายงานว่า OpenAI ยกเลิกแผนเปิดตัวอุปกรณ์ลำโพงอัจฉริยะภายในปีนี้ และกำลังพิจารณาการใช้งานกับธุรกิจ",
+  "title_en": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "source": "Ars Technica",
+  "facts": [
+   {
+    "text": "Fortune reports OpenAI confirmed it no longer plans to unveil its first consumer hardware device in 2026; sales were not expected until 2027. OpenAI declined to comment further.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "The device is reportedly being developed with former Apple designer Jony Ive, and OpenAI reportedly plans a family of devices over time.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "In January 2026 OpenAI's Chris Lehane told Axios the device was on track for a 2026 debut, and Bloomberg reported in July that OpenAI aimed to unveil it in 2026 and sell it in 2027.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "Fortune says the delay is unexplained and points to OpenAI's November 27 court filing in its trade secrets case against Apple, alleging a supplier stopped working with OpenAI for fear of losing Apple business. These are OpenAI's allegations.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "Bloomberg reportedly described the first device as a screenless household speaker; Fortune says it would reportedly be built around OpenAI's Dots agent.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "Fortune says sources told it OpenAI is planning compute allocation for the device and will likely release it, or some features, to Pro users first.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "OpenAI is trying to turn its 1.2 billion weekly ChatGPT users, 90% of whom do not pay, into revenue, according to its CFO, and is scaling its advertising business.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "Fortune says a gadget could make ChatGPT more central to people's lives but could also be an expensive distraction. No price for the device is reported.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "Engadget (July 16, 2026), on a Bloomberg report, says the first device would be a humanlike rechargeable smart speaker with a camera, sensors and parts that can move on their own.",
+    "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+   },
+   {
+    "text": "IDC analyst Jitesh Ubrani says the smart speaker market is shrinking, with IDC estimating a 9.6% decline in 2026, and says no one views it as a premium category.",
+    "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+   },
+   {
+    "text": "Engadget cites reports that Amazon sold Echo devices at or near cost and had a 3 billion dollar operating loss in one quarter of 2022 in the unit tied to Alexa.",
+    "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+   },
+   {
+    "text": "The article cites leaked financials showing OpenAI lost 5.09 billion dollars in 2024 and 38.5 billion in 2025.",
+    "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+   },
+   {
+    "text": "Fortune previously reported that the design for the first device has been finalized since at least July 2026, and notes that manufacturing timelines are longer and more inflexible than software releases.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "On a Friday press call about GPT-6.3 Astra, CEO Sam Altman briefly spoke about the device and asked the press not to report potential leaks, which he said may start to happen; Fortune says that could suggest the device may be in the later stages of testing and finalization.",
+    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   },
+   {
+    "text": "IDC's Jitesh Ubrani says smart speakers for many years were very low-cost devices, under 100 dollars, and those sold best; he says no one views the category as premium and many people would balk at spending 300 dollars on a speaker.",
+    "url": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+   }
+  ],
+  "pages": [
+   "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+   "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money"
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 5, generated 2026-12-18T06:42:07+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: fortune.com",
+   "source_page": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+   "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/portrait.jpg?resize=1200,600",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-2.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://engadget.com/2216556/smart-speakers-could-help-openai-lose-even-more-money",
+   "image_url": "https://www.engadget.com/img/gallery/smart-speakers-could-help-openai-lose-even-more-money/l-intro-1784212703.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Steve Jurvetson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
+   "commons_title": "File:Sam Altman speaking at TED.jpg",
+   "credit": "ภาพ: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Village Global",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg",
+   "commons_title": "File:“Sam Altman” by Village Global (Cropped).jpg",
+   "credit": "ภาพ: Village Global / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Gary Cohen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jonathan_Ive_2009.jpg",
+   "commons_title": "File:Jonathan Ive 2009.jpg",
+   "credit": "ภาพ: Gary Cohen / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Michael Johnston",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jonathan_Ive_2006.jpeg",
+   "commons_title": "File:Jonathan Ive 2006.jpeg",
+   "credit": "ภาพ: Michael Johnston / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+   "commons_title": "File:OpenAI logo with magnifying glass (52916339167).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+   "commons_title": "File:1515 Third Street.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HaeB",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+   "commons_title": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+   "credit": "ภาพ: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: fortune.com",
+   "source_page": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+   "about": "Page headline: Trending",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=CagfcJgKSNM",
+   "source_page": "https://www.youtube.com/watch?v=CagfcJgKSNM",
+   "title": "Apple sues OpenAI, two former employees for trade secrets theft",
+   "cut": [
+    2.0,
+    11.0
+   ],
+   "about": "Reuters report on Apple suing OpenAI and two former employees over trade secrets",
+   "seconds": 9.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=DuW0MY4SNLA",
+   "source_page": "https://www.youtube.com/watch?v=DuW0MY4SNLA",
+   "title": "OpenAI's hardware push: Here's what you need to know",
+   "cut": [
+    5.0,
+    14.0
+   ],
+   "about": "CNBC report on OpenAI's hardware push",
+   "seconds": 9.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=Pa26YnzUzfE",
+   "source_page": "https://www.youtube.com/watch?v=Pa26YnzUzfE",
+   "title": "Former Apple exec Jony Ive partners with OpenAI's Sam Altman to develop an AI-powered device",
+   "cut": [
+    3.0,
+    12.0
+   ],
+   "about": "CNBC report on Jony Ive partnering with Sam Altman's OpenAI on an AI device",
+   "seconds": 9.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ]
+  }
+ ]
+}
