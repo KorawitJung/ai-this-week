@@ -2,7 +2,7 @@
  "week_start": "2026-12-20",
  "week_end": "2026-12-26",
  "complete": false,
- "computed": "2026-12-20",
+ "computed": "2026-12-21",
  "days_with_headlines": 1,
  "total": 33,
  "total_last": 1080,
@@ -313,14 +313,19 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 1,
-  "searches": 29,
+  "days_with_data": 2,
+  "searches": 30,
   "ai_touched": [],
   "top": [
    {
-    "date": "2026-12-20",
-    "term": "บุรีรัมย์ พบ ลำพูน",
-    "traffic": 5000
+    "date": "2026-12-21",
+    "term": "อาร์เซนอล พบ แมนยู",
+    "traffic": 100000
+   },
+   {
+    "date": "2026-12-21",
+    "term": "arsenal vs man utd",
+    "traffic": 10000
    },
    {
     "date": "2026-12-20",
@@ -328,9 +333,19 @@
     "traffic": 5000
    },
    {
-    "date": "2026-12-20",
-    "term": "ฟีออเรนตีนา พบ โบโลญญา",
-    "traffic": 1000
+    "date": "2026-12-21",
+    "term": "sunderland a.f.c. vs crystal palace f.c. standings",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-21",
+    "term": "แอตเลติโก้มาดริด",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-21",
+    "term": "อัล นาสร์ ริยาด พบ al kholood",
+    "traffic": 2000
    },
    {
     "date": "2026-12-20",
@@ -343,28 +358,13 @@
     "traffic": 1000
    },
    {
-    "date": "2026-12-20",
-    "term": "แอดิเลด ยูไนเต็ด พบ นิวคาสเซิ่ล เจตส์",
+    "date": "2026-12-21",
+    "term": "manu",
     "traffic": 500
    },
    {
-    "date": "2026-12-20",
-    "term": "พระเมรุมาศท้องสนามหลวง",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "โฟกัสเจมส์",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "ทองคำ",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "นักเก็ตส์ พบ เลเกอส์",
+    "date": "2026-12-21",
+    "term": "al-nassr vs al kholood",
     "traffic": 500
    }
   ]
