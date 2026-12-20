@@ -2,11 +2,11 @@
 
     python pipeline/upload_youtube.py login                    sign in once; the owner does this in the browser
     python pipeline/upload_youtube.py upload <id> --dry-run    show the title and description, send nothing
-    python pipeline/upload_youtube.py upload <id> [<id> ...]   upload as private
+    python pipeline/upload_youtube.py upload <id> [<id> ...]   upload as public
 
 YouTube makes any vertical video up to three minutes a Short, so there is no separate Shorts call.
-An upload is private unless --privacy says otherwise: YouTube blocks a Short over one minute that has any
-copyright claim, so the owner reads the claim result in YouTube Studio before making it public.
+An upload is public unless --privacy says otherwise (owner, 2026-12-20). YouTube blocks a Short over one minute
+that has any copyright claim, so the upload prints a note to read the claim result in YouTube Studio.
 YOUTUBE_CLIENT_ID and YOUTUBE_CLIENT_SECRET come from .env; login adds YOUTUBE_REFRESH_TOKEN there.
 """
 
@@ -31,7 +31,7 @@ import webbrowser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_clip import OUT, ROOT, SPECS, load_dotenv, thai_text  # noqa: E402
+from make_clip import OUT, ROOT, SPECS, load_dotenv  # noqa: E402
 
 AUTH = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN = "https://oauth2.googleapis.com/token"
@@ -45,10 +45,10 @@ IN_COMMENT = "ที่มาอยู่ในคอมเมนต์แรก
 TRIES = 6
 
 
-def metadata(spec: dict, caption: str, sources: str, privacy: str = "private") -> dict:
+def metadata(spec: dict, caption: str, sources: str, privacy: str = "public") -> dict:
     """The video resource for videos.insert. YouTube refuses < and > in the title and description."""
     clean = lambda s: s.replace("<", "").replace(">", "").strip()   # noqa: E731
-    title = clean(thai_text(spec)["hook"].replace("*", ""))
+    title = clean(spec["caption_th"]["hook"].replace("*", ""))   # the Thai hook, never the English screen
     # The owner wants no references here (2026-12-14). CC BY and CC BY-SA require naming the author, so only those stay.
     credits = [line for line in sources.splitlines() if ", CC BY" in line]
     text = caption.replace(f"{IN_COMMENT}\n\n", "").replace(IN_COMMENT, "").strip()
@@ -206,7 +206,7 @@ def upload(clip_id: str, privacy: str, dry_run: bool) -> None:
     meta = metadata(json.loads(spec_file.read_text(encoding="utf-8")), (folder / "caption.txt").read_text(encoding="utf-8"),
                     (folder / "comment.txt").read_text(encoding="utf-8"), privacy)
     if seconds > CLAIM_SECONDS:
-        print(f"{clip_id}: {seconds:.0f} s. Over {CLAIM_SECONDS} s, any copyright claim blocks the Short; check Studio before making it public.")
+        print(f"{clip_id}: {seconds:.0f} s. Over {CLAIM_SECONDS} s, any copyright claim blocks the Short; check its claims in Studio.")
     if dry_run:
         print(f"{clip_id}: would upload as {privacy}\n{meta['snippet']['title']}\n\n{meta['snippet']['description']}\n")
         return
@@ -224,7 +224,8 @@ def main(argv: list[str]) -> int:
     sub.add_parser("login")
     up = sub.add_parser("upload")
     up.add_argument("ids", nargs="+")
-    up.add_argument("--privacy", choices=("private", "unlisted", "public"), default="private")
+    up.add_argument("--privacy", choices=("private", "unlisted", "public"), default="public",
+                    help="public by default (owner, 2026-12-20)")
     up.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     load_dotenv()
