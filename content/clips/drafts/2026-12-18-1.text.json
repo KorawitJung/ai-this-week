@@ -1,0 +1,285 @@
+{
+ "title": "Mistral releases two small open models aimed at China's lead",
+ "hook": "A *small car* keeping pace with trucks",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "Mistral releases *two* small open-weight models"
+  },
+  {
+   "head": "The small car",
+   "text": "It says *Nano* matches Haiku 5.5 on one GPU"
+  },
+  {
+   "head": "The catch",
+   "text": "*Flash 5* still trails Kimi K3.1"
+  }
+ ],
+ "beats": [
+  "Mistral drops *two* small open-weight models",
+  "Nano: about *a tenth* the size of top models",
+  "Nano beats Inkling 2 Small, *six times* leaner",
+  "Nano runs on *one GPU*, an Nvidia H100",
+  "#422# billion parameters in Flash 5",
+  "But Flash 5 *trails* Kimi K3.1 for now",
+  "Flash 5 needs about *eight* H100 GPUs",
+  "Both were trained *from scratch* with Nvidia",
+  "Claim: Europe needs *no* Chinese open models",
+  "#229# million euro debt for French data centers"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Two new models"
+  },
+  {
+   "beat": 1,
+   "label": "Nano"
+  },
+  {
+   "beat": 4,
+   "label": "Flash 5"
+  },
+  {
+   "beat": 7,
+   "label": "Why it matters"
+  }
+ ],
+ "takeaway": "A *small car* that keeps pace with the trucks",
+ "question": {
+  "text": "Which would you *try* first?",
+  "a": "Nano on one GPU",
+  "b": "Flash 5"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Mistral"
+    },
+    {
+     "icon": "chip",
+     "label": "Nano"
+    },
+    {
+     "icon": "server",
+     "label": "Flash 5"
+    }
+   ],
+   "cues": [
+    "Mistral",
+    "Nano",
+    "Flash 5"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Small car: Nano"
+    },
+    {
+     "icon": "bolt",
+     "label": "Keeps pace"
+    },
+    {
+     "icon": "star",
+     "label": "Claude Haiku"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "พอ",
+    "Haiku"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nano"
+    },
+    {
+     "icon": "star",
+     "label": "Beats by margin"
+    },
+    {
+     "icon": "users",
+     "label": "Inkling 2 Small"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "ชนะ",
+    "Inkling"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Small car: Nano"
+    },
+    {
+     "icon": "server",
+     "label": "One H100 GPU"
+    },
+    {
+     "icon": "home",
+     "label": "Small labs"
+    }
+   ],
+   "cues": [
+    "Nano",
+    "H100",
+    "แล็บ"
+   ]
+  },
+  "beat4": {
+   "type": "balance",
+   "light": "Flash 5: 422B",
+   "heavy": "Kimi K3.1"
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "Keeps pace: DeepSeek V4.1",
+    "Still behind: Kimi K3.1"
+   ],
+   "cues": [
+    "DeepSeek",
+    "Kimi"
+   ]
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "Finance",
+    "Agentic engineering",
+    "Cyber defense"
+   ],
+   "cues": [
+    "การเงิน",
+    "เอเจนต์",
+    "ไซเบอร์"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Mistral"
+    },
+    {
+     "icon": "chip",
+     "label": "Nvidia"
+    },
+    {
+     "icon": "doc",
+     "label": "Long agent tasks"
+    }
+   ],
+   "cues": [
+    "Mistral",
+    "Nvidia",
+    "เอเจนต์"
+   ]
+  },
+  "beat8": {
+   "type": "checklist",
+   "items": [
+    "On-prem deployment",
+    "Data stays in-house",
+    "Claim: skip Chinese models"
+   ],
+   "cues": [
+    "ติดตั้ง",
+    "ข้อมูล",
+    "จีน"
+   ]
+  },
+  "beat9": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Same week",
+     "label": "229M euro debt"
+    },
+    {
+     "date": "Goal",
+     "label": "Own the pace"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "caption_th": {
+  "hook": "โมเดลเล็ก Mistral 2 รุ่น สู้โมเดลใหญ่",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "Mistral ปล่อยโมเดลเปิดขนาดเล็กสองรุ่น คือ Nano กับ Flash 5"
+   },
+   {
+    "head": "รถคันเล็ก",
+    "text": "Mistral บอกว่า Nano สู้ Haiku 5.5 ได้ และรันบน GPU ใบเดียว"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "Flash 5 ยังตามหลัง Kimi K3.1"
+   }
+  ],
+  "takeaway": "รถคันเล็กที่วิ่งตามรถบรรทุกทัน",
+  "question": {
+   "text": "จะลองรุ่นไหนก่อน?",
+   "a": "Nano บน GPU ใบเดียว",
+   "b": "Flash 5"
+  }
+ },
+ "say": {
+  "hook": "Mistral ปล่อยโมเดลเล็กสองรุ่นที่บอกว่าสู้โมเดลใหญ่ได้ เหมือนรถคันเล็กวิ่งตามรถบรรทุกทัน!",
+  "beat0": "Mistral ปล่อยโมเดล open-weight สองรุ่นวันพฤหัสบดี คือ Nano กับ Flash 5 ห่างจากรุ่นเรือธงล่าสุด Flash 4 ราวสี่เดือน",
+  "beat1": "ผู้บริหารฝ่ายวิทยาศาสตร์ของ Mistral บอกว่า Nano เล็กกว่าโมเดลระดับแนวหน้าทั่วไปราวหนึ่งในสิบ แต่สมรรถนะพอ ๆ กับ Claude Haiku 5.5",
+  "beat2": "เขาบอกด้วยว่า Nano ชนะ Inkling 2 Small ของ Thinking Machines ได้ค่อนข้างขาด ทั้งที่มีพารามิเตอร์น้อยกว่าหกเท่า",
+  "beat3": "Nano รันได้บนการ์ด Nvidia H100 ใบเดียว ห้องแล็บเล็กและนักวิชาการจึงเข้าถึงได้ เหมือนรถคันเล็กที่ไม่ต้องใช้โรงจอดใหญ่",
+  "beat4": "ยังไม่จบแค่นี้! Flash 5 มีพารามิเตอร์ 422 พันล้านตัว เขาบอกว่าเล็กกว่า Kimi ของ Moonshot ราวเจ็ดเท่า",
+  "beat5": "แต่ Flash 5 ได้แค่พอ ๆ กับ DeepSeek V4.1 Flash ที่ออกมาไม่กี่วันก่อน ยังไม่เก่งเท่า Kimi K3.1",
+  "beat6": "Flash 5 ต้องใช้ H100 ราวแปดใบ หรือ H200 สี่ใบ เขาชี้ว่าเหมาะกับงานการเงิน วิศวกรรมแบบเอเจนต์ และป้องกันไซเบอร์",
+  "beat7": "Mistral ฝึกทั้งสองรุ่นตั้งแต่ต้นร่วมกับ Nvidia โดยเน้นกลไก attention สำหรับลำดับข้อมูลยาวและงานแบบเอเจนต์",
+  "beat8": "เขาบอกว่าลูกค้าส่วนใหญ่อยากติดตั้งในองค์กรเอง ให้ข้อมูลอยู่ในระบบตัวเอง และอ้างว่าบริษัทยุโรปไม่มีเหตุผลต้องใช้โมเดลเปิดของจีน นี่เป็นคำอ้างของเขา",
+  "beat9": "ต้นสัปดาห์เดียวกัน Mistral ประกาศกู้หนี้ 229 ล้านยูโรขยายดาต้าเซ็นเตอร์ในฝรั่งเศส และตั้งเป้ากำหนดจังหวะแนวหน้าเองภายในปี 2027",
+  "card0": "สรุปประเด็น! หนึ่ง Mistral ปล่อยโมเดลเปิดขนาดเล็กสองรุ่น Nano กับ Flash 5",
+  "card1": "สอง Mistral บอกว่า Nano สู้ Haiku 5.5 ได้ และรันบน GPU ใบเดียว",
+  "card2": "สาม Flash 5 ยังตามหลัง Kimi K3.1 อยู่",
+  "close": "รถคันเล็กวิ่งตามทัน แต่ยังไม่แซง! อยากลองรุ่นไหนก่อน A Nano บนการ์ดใบเดียว หรือ B Flash 5 comment มาคุยกัน!"
+ },
+ "say_en": {
+  "hook": "Mistral just released two small models it says can rival much bigger ones, like a small car keeping pace with trucks!",
+  "beat0": "Mistral released two open-weight models on Thursday, Nano and Flash 5, about four months after its flagship Flash 4.",
+  "beat1": "Mistral's science chief says Nano is about a tenth the size of frontier models, yet on par with Claude Haiku 5.5.",
+  "beat2": "He also says Nano beats Thinking Machines' Inkling 2 Small by a good margin, with six times fewer parameters.",
+  "beat3": "Nano runs on a single Nvidia H100, so small labs and academics can use it. A small car needs only a small garage.",
+  "beat4": "It doesn't stop there! Flash 5 has 422 billion parameters, which he says is seven times smaller than Kimi.",
+  "beat5": "But Flash 5 is only on par with DeepSeek's V4.1 Flash, released days earlier. It isn't yet as capable as Kimi K3.1.",
+  "beat6": "Flash 5 needs about eight H100s or four H200s. He points to finance, agentic engineering and cyber defense.",
+  "beat7": "Mistral pre-trained both models from scratch with Nvidia, focusing on attention for long, agentic sequences.",
+  "beat8": "He says most customers want on-prem deployment, and claims Europe has no reason to use Chinese open models. That is his claim.",
+  "beat9": "Earlier that week Mistral announced 229 million euros of debt for French data centers, aiming to set the frontier's pace by 2027.",
+  "card0": "Recap! One: Mistral released two small open models, Nano and Flash 5.",
+  "card1": "Two: it says Nano matches Haiku 5.5 on one GPU.",
+  "card2": "Three: Flash 5 still trails Kimi K3.1.",
+  "close": "A small car keeping pace, but not passing! Which first, A Nano on one GPU or B Flash 5? Tell me in the comments!"
+ },
+ "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

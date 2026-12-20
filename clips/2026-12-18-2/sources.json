@@ -1,0 +1,282 @@
+{
+ "story": {
+  "title_th": "Lutnick ถูกวุฒิสภาซักเรื่องชิป Nvidia รั่วไหลเข้าจีน เตรียมสั่งผู้ผลิตใส่ซอฟต์แวร์ทำให้ชิปใช้ไม่ได้",
+  "summary_th": "รัฐมนตรีพาณิชย์สหรัฐฯ Howard Lutnick ถูกวุฒิสมาชิกซักนาน 3 ชั่วโมงเรื่องการลักลอบส่งชิป Nvidia ขั้นสูงเข้าจีน และบอกว่าจะให้ผู้ผลิตชิปใส่ซอฟต์แวร์ที่ทำให้ชิปส่งออกควบคุมใช้งานไม่ได้หากไปอยู่ในพื้นที่ต้องห้าม",
+  "title_en": "Lutnick grilled by senators over chips smuggled into China, says he will require chips to be 'bricked'",
+  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "source": "The Verge",
+  "facts": [
+   {
+    "text": "Commerce Secretary Howard Lutnick faced a bipartisan Senate panel for three hours over suspected smuggling of advanced Nvidia chips into China.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "His agency administers export controls through its Bureau of Industry and Security (BIS), which keeps the Entity List of businesses US firms may not export to without a licence.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Commerce and the Justice Department are investigating Megaspeed, a company linked to Alice Huang, over possible chip smuggling into China; an indictment of three people was unsealed last week.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Nvidia put Megaspeed on its own no-sell list in June 2025, the departments say, but BIS did not add it to the official blacklist until November 2026.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Lutnick blamed the US trade team (Treasury Secretary Scott Bessent and trade representative Jamieson Greer) for holding up the listing during talks with China.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Lutnick said some smuggling cannot be prevented, especially on the agency's current budget.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Sen. Katie Britt said a private no-sell list applies to one company while the public Entity List applies to every US supplier.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Banking Committee chair Tim Scott said the committee requested Nvidia board members, Nvidia general counsel Tim Teter and BIS Under Secretary Jeffrey Kessler appear, and would compel them if needed.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Sen. Elizabeth Warren and Sen. John Kennedy were among senators who criticised Lutnick; Kennedy said he was hurting the president and the country.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Lutnick said he expects Alice Huang to be indicted soon.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "US officials have warned that giving China the most advanced AI chips could help it catch up in the AI race.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Reporting from The New York Times found that even Nvidia's most advanced Blackwell AI chips ended up with Chinese companies that legally should not have had access to them.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Sen. Mike Rounds noted that the June date seems to conflict with a statement from Nvidia general counsel Tim Teter, who testified that Nvidia blocked Megaspeed in October.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   },
+   {
+    "text": "Lutnick's defense included that an Entity List designation was not as urgent as lawmakers believe, because Nvidia blocking sales to Megaspeed was functionally the same thing; he admitted his agency would not have insight into which entities were on a company's internal no-sell list, so other chip companies could keep selling to such a company without knowing.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   }
+  ],
+  "pages": [
+   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-18T06:42:07+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "author": "Daniel Torok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "commons_title": "File:Howard Lutnick 2025.jpg",
+   "credit": "ภาพ: Daniel Torok / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren,_official_portrait,_114th_Congress.jpg",
+   "author": "United States Senate",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren,_official_portrait,_114th_Congress.jpg",
+   "commons_title": "File:Elizabeth Warren, official portrait, 114th Congress.jpg",
+   "credit": "ภาพ: United States Senate / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:John_Kennedy,_official_portrait,_115th_Congress.jpg",
+   "author": "United States Congress",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Kennedy,_official_portrait,_115th_Congress.jpg",
+   "commons_title": "File:John Kennedy, official portrait, 115th Congress.jpg",
+   "credit": "ภาพ: United States Congress / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Tim_Scott,_official_portrait,_113th_Congress.jpg",
+   "author": "U.S. Senate Photographic Studio-Renee Bouchard",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tim_Scott,_official_portrait,_113th_Congress.jpg",
+   "commons_title": "File:Tim Scott, official portrait, 113th Congress.jpg",
+   "credit": "ภาพ: U.S. Senate Photographic Studio-Renee Bo / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:US-DOC-BureauOfIndustryAndSecurity-Seal.svg",
+   "author": "U.S. Government",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US-DOC-BureauOfIndustryAndSecurity-Seal.svg",
+   "commons_title": "File:US-DOC-BureauOfIndustryAndSecurity-Seal.svg",
+   "credit": "ภาพ: U.S. Government / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.png"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Dirksen_Senate_Office_Building_(1).jpg",
+   "author": "USCapitol",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Dirksen_Senate_Office_Building_(1).jpg",
+   "commons_title": "File:Flickr - USCapitol - Dirksen Senate Office Building (1).jpg",
+   "credit": "ภาพ: USCapitol / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "author": "Noclip",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "commons_title": "File:Capitol Building Full View.jpg",
+   "credit": "ภาพ: Noclip / Wikimedia Commons (Public domain)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Katie_Britt.jpg",
+   "author": "Office of Senator Katie Britt",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Katie_Britt.jpg",
+   "commons_title": "File:Katie Britt.jpg",
+   "credit": "ภาพ: Office of Senator Katie Britt / Wikimedia Commons (Public domain)",
+   "file": "img/commons-10.jpg"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "APK",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Herbert_C._Hoover_Building.jpg",
+   "commons_title": "File:Herbert C. Hoover Building.jpg",
+   "credit": "ภาพ: APK / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: theverge.com",
+   "source_page": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "about": "Page headline: Congress found a guy they’re madder at than Jensen Huang",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "source_page": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "title": "Howard Lutnick hearing LIVE: Testimony on Nvidia",
+   "cut": [
+    497.0,
+    507.0
+   ],
+   "about": "Senator Elizabeth Warren giving her opening statement at the Senate Banking Committee hearing with Commerce Secretary Lutnick on Nvidia chips and China",
+   "seconds": 10.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "source_page": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "title": "Howard Lutnick hearing LIVE: Testimony on Nvidia",
+   "cut": [
+    2425.0,
+    2435.0
+   ],
+   "about": "Commerce Secretary Lutnick answering at the Senate hearing that chip smuggling happens and BIS is the FBI of export controls",
+   "seconds": 10.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ]
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "source_page": "https://www.youtube.com/watch?v=vesCKv5eKHs",
+   "title": "Howard Lutnick hearing LIVE: Testimony on Nvidia",
+   "cut": [
+    4784.0,
+    4794.0
+   ],
+   "about": "Senator John Kennedy questioning Commerce Secretary Lutnick at the Senate Banking Committee hearing about Nvidia's do-not-sell list versus the entity list",
+   "seconds": 10.0,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ]
+  }
+ ]
+}

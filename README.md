@@ -8,7 +8,7 @@ This repository makes two things:
 **Site:** https://korawitjung.github.io/ai-this-week/
 **Studio (carousel slides and captions of past Top 5s, not linked from the site):** https://korawitjung.github.io/ai-this-week/studio.html
 
-GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with a paid ElevenLabs voice.
+GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with the free Andrew voice (edge-tts).
 
 ## How it works
 
@@ -30,14 +30,14 @@ The daily job counts and publishes the site's numbers on its own. A clip is publ
 
 ![How a news clip is made, with each check and where a failed one goes back to](docs/clip-workflow.svg)
 
-Each story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a reel of 45 seconds or more. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
+Each story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a reel of 45 seconds to 1 minute 30 seconds (90 seconds at most from 2026-12-18), read at 1.5x, with English names and figures in the Thai voice said the Thai way. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
 
 - **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
 - **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
-- **`pipeline/make_clip.py`** voices each line with ElevenLabs, adds sound effects, and renders the clip, an English audio track, cover, caption and first comment into `clips/<id>/`.
+- **`pipeline/make_clip.py`** voices each line with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue.
 
-A clip opens with a hook that shows a screenshot of the source, tells the story line by line with a motion graphic on each, recaps it in three cards, and ends on an A or B question. Sources go in `comment.txt`, for the first comment. They are never on screen or in `caption.txt`. A Thai politics or lottery story is skipped, because `make_clip.py check` refuses it.
+A clip opens with a hook that shows a screenshot of the source, tells the story line by line with a motion graphic on each, recaps it in three cards, and ends on its takeaway (clips before 2026-12-18 ended on an A or B question). From 2026-12-18 it burns in Thai and English subtitles and carries at least 3 YouTube cuts. Sources go in `comment.txt`, for the first comment. They are never on screen or in `caption.txt`. A Thai politics or lottery story is skipped, because `make_clip.py check` refuses it.
 
 Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
 
@@ -54,7 +54,7 @@ The skill runs these for you:
 
 ```bash
 python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>   # repeat --also for each page
-# edit content/clips/<id>.json: hook, 4-10 beats, three cards, a takeaway and a question; *word* highlights a word
+# edit content/clips/<id>.json: hook, 4-14 beats, three cards and a takeaway (and a question on clips before 2026-12-18); *word* highlights a word
 python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
 python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "what it shows"   # official channels only, 10 s at most
 python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
@@ -64,7 +64,7 @@ python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: c
 python pipeline/make_clip.py english <id>                      # english.mp3 again, without rendering the video
 ```
 
-Rendering needs Playwright's Chromium, `ffmpeg`, and the ElevenLabs key in `.env` at the repository root, which git ignores, or in the environment.
+Rendering needs Playwright's Chromium, `ffmpeg` and `uvx` (for edge-tts). Clips made before 2026-12-18 used an ElevenLabs key in `.env`, which only re-voicing them needs.
 
 The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
 

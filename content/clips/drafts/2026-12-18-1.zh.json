@@ -1,0 +1,19 @@
+{
+  "say_zh": {
+    "hook": "Mistral的两款小模型说能和大模型一较高下，就像小汽车追上了大卡车！",
+    "beat0": "周四，Mistral发布了开放权重的Nano和Flash 5，距离旗舰Flash 4发布才过去四个月。",
+    "beat1": "Mistral的科学主管说，Nano体量只有前沿模型的十分之一左右，表现却和Claude Haiku 5.5相当。",
+    "beat2": "他还说，Nano明显胜过Thinking Machines的Inkling 2 Small，而参数量只有对方的六分之一。",
+    "beat3": "Nano一张Nvidia H100就能跑，小实验室和学界都用得起。小汽车只需要小车库。",
+    "beat4": "还没完！Flash 5有4220亿参数，他说比Kimi小了七倍。",
+    "beat5": "不过Flash 5只和DeepSeek的V4.1 Flash打平，还比不上Kimi K3.1。",
+    "beat6": "Flash 5大约需要八张H100。他提到金融、工程和网络防御等用途。",
+    "beat7": "两款模型都是Mistral联合Nvidia从零预训练的，重点优化长序列、智能体场景下的注意力。",
+    "beat8": "他说多数客户想要本地部署，还称欧洲没有理由用中国的开源模型。这只是他的说法。",
+    "beat9": "同一周早些时候，Mistral宣布为法国数据中心融资2.29亿欧元债务，目标是2027年前引领前沿节奏。",
+    "card0": "总结一下！第一，Mistral发布了Nano和Flash 5。",
+    "card1": "第二，Nano用一张GPU就能追平Haiku。",
+    "card2": "第三，Flash 5还落后于Kimi。",
+    "close": "小车追上了，但还没超过！先试哪个，A 一张GPU跑Nano，还是B Flash 5？欢迎在评论区告诉我！"
+  }
+}
