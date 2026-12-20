@@ -155,7 +155,7 @@
  "briefed": [],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 10,
+  "searches": 19,
   "ai_touched": [],
   "top": [
    {
@@ -170,8 +170,23 @@
    },
    {
     "date": "2026-12-20",
+    "term": "บาซ่า",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-20",
     "term": "มิลาน พบ โกโม",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "날씨",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-20",
+    "term": "บุนเดสลีกา",
+    "traffic": 500
    },
    {
     "date": "2026-12-20",
@@ -192,21 +207,6 @@
     "date": "2026-12-20",
     "term": "เบิร์นลีย์ พบ สโตก",
     "traffic": 200
-   },
-   {
-    "date": "2026-12-20",
-    "term": "ลีดส์ vs ฟูลัม",
-    "traffic": 100
-   },
-   {
-    "date": "2026-12-20",
-    "term": "thunderbolts",
-    "traffic": 100
-   },
-   {
-    "date": "2026-12-20",
-    "term": "black clover season 2",
-    "traffic": 100
    }
   ]
  }
