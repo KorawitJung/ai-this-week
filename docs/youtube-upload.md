@@ -1,6 +1,6 @@
 # Upload a clip to YouTube Shorts
 
-A merged clip goes up by itself. Every night at about 23:45, a scheduled task in the Claude app on the owner's computer uploads each merged clip that isn't on YouTube yet, oldest first, as a **public** video (owner, 2026-12-13). The computer and the Claude app must be on.
+A merged clip goes up by itself. Every night at about 23:45, a scheduled task in the Claude app on the owner's computer uploads each merged clip that isn't on YouTube yet, oldest first, as a **public** video. The computer and the Claude app must be on.
 
 - A clip that fails its own check is skipped and reported, and the queue goes on.
 - When YouTube refuses, usually because the channel's daily limit is reached, the queue stops and tries again the next night.
@@ -33,16 +33,14 @@ Google may warn that it hasn't verified the app. The app is your own. The sign-i
 
 ## Upload by hand
 
-Only when the owner asks, for example to keep a clip private. Run it from the owner's main checkout: the queue looks there for the record of each upload, and a clip uploaded from another folder would go up twice.
+Only when the owner asks. Run it from the owner's main checkout: the queue looks there for the record of each upload, and a clip uploaded from another folder would go up twice.
 
 ```powershell
 .venv\Scripts\python pipeline\upload_youtube.py upload 2026-12-13-3 --dry-run
 .venv\Scripts\python pipeline\upload_youtube.py upload 2026-12-13-3
 ```
 
-The first command shows the title and description and sends nothing. The second uploads the clip as private. Add `--privacy public` to publish it at once.
-
-For a private upload, open the Studio link it prints, wait for the copyright check, and set the video to public.
+The first command shows the title and description and sends nothing. The second uploads the clip as **public** (owner, 2026-12-20). Add `--privacy private` only when the owner asks; then open the Studio link it prints, wait for the copyright check, and set the video to public.
 
 ## What it does
 
@@ -50,26 +48,26 @@ For a private upload, open the Studio link it prints, wait for the copyright che
 |---|---|
 | Which clips | Only files identical to the ones on `main`, so nothing goes up without your approval |
 | Shorts | YouTube makes a square or vertical video of three minutes or less a Short. The command refuses anything else |
-| Title | The Thai hook: `caption_th.hook`, or the clip's own hook before 2026-12-16 |
-| Description | `caption.txt`, then the author credits that CC BY and CC BY-SA pictures require. No other references (owner, 2026-12-14) |
+| Title | The Thai hook, from `caption_th.hook` |
+| Description | `caption.txt`, then the author credits that CC BY and CC BY-SA pictures require. No other references |
 | Audience | Not made for kids |
 | Repeat runs | `clips/<id>/youtube.json` records the upload on this computer, and a second run skips the clip. Delete that file to upload again |
 
 ## Copyright on clips over one minute
 
-[YouTube blocks a Short over one minute worldwide](https://support.google.com/youtube/answer/15424877) while it has any active copyright claim. The clips use news footage, and the queue publishes without waiting for the check, so look at the notices in Studio the next morning. For a manual upload, wait for the check before you make it public. A clip under one minute doesn't have this rule, but a claim can still limit it.
+[YouTube blocks a Short over one minute worldwide](https://support.google.com/youtube/answer/15424877) while it has any active copyright claim. The clips use news footage, and the queue publishes without waiting for the check, so look at the notices in Studio the next morning. For a private manual upload, wait for the check before you make it public. A clip under one minute doesn't have this rule, but a claim can still limit it.
 
-## Add the English track
+## Add the English and Mandarin tracks
 
-`clips/<id>/english.mp3` is the clip read in English, as long as the video. YouTube's API doesn't offer this, so attach it by hand, on a computer, after the clip is up:
+`clips/<id>/english.mp3` and `mandarin.mp3` are the clip read in English and Mandarin, as long as the video. YouTube's API doesn't offer this, so Claude attaches them with Claude in Chrome on the Prompts with facts channel, after the clip is up. Use `find` and `read_page` rather than screenshots.
 
 1. In [YouTube Studio](https://studio.youtube.com), open **Languages** and pick the clip.
-2. Click **Add language** and choose English.
+2. Click **Add language**: English for `english.mp3`, **Chinese (China)** for `mandarin.mp3`.
 3. Next to **Audio**, click **Add**, then **Select file**, and choose the MP3.
 4. Click **Publish**, then **Update** at the top right. Without **Update** nothing is saved.
-5. Reload the page. The English row should say **Processing** or **Published** under Audio.
+5. Reload the page. Each row should say **Processing** or **Published** under Audio.
 
-The channel needs [Advanced features](https://support.google.com/youtube/answer/13338784). If YouTube already made an automatic English dub, delete it first.
+The channel needs [Advanced features](https://support.google.com/youtube/answer/13338784). If YouTube already made an automatic dub in that language, delete it first.
 
 ## Not included
 

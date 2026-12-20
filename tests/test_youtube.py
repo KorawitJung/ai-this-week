@@ -1,4 +1,4 @@
-"""Uploading to YouTube: only merged clips, private by default, never twice. No network."""
+"""Uploading to YouTube: only merged clips, public by default, never twice. No network."""
 
 from __future__ import annotations
 
@@ -13,11 +13,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 
 import upload_youtube as yt  # noqa: E402
 
-SPEC = {"id": "2026-12-15-1", "hook": "AI *เก่งขึ้น*"}
+SPEC = {"id": "2026-12-18-1", "hook": "AI gets better", "caption_th": {"hook": "AI *เก่งขึ้น*"}}
 CAPTION = "หัวเรื่อง\n\nที่มาอยู่ในคอมเมนต์แรก\n\n#ข่าวAI #AI\n"
 
 
-def test_the_description_has_only_licence_credits_and_the_default_is_private():
+def test_the_description_has_only_licence_credits_and_the_default_is_public():
     m = yt.metadata(SPEC, CAPTION, "ที่มา\n- https://news.example/n\n- https://a.example/z (Bo, CC0)\n"
                                    "- https://a.example/x (<b>Ann</b>, CC BY-SA 4.0)\n")
     d = m["snippet"]["description"]
@@ -26,12 +26,20 @@ def test_the_description_has_only_licence_credits_and_the_default_is_private():
     assert "news.example" not in d and "a.example/z" not in d and "ที่มา" not in d
     assert "เครดิต" not in yt.metadata(SPEC, CAPTION, "ที่มา\n- https://news.example/n\n")["snippet"]["description"]
     assert m["snippet"]["tags"] == ["ข่าวAI", "AI"]
-    assert m["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
+    assert m["status"] == {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
 
 
 def test_the_title_stays_thai_when_the_screen_is_english():
-    spec = {"id": "2026-12-16-1", "hook": "AI gets better", "caption_th": {"hook": "AI *เก่งขึ้น*"}}
-    assert yt.metadata(spec, CAPTION, "")["snippet"]["title"] == "AI เก่งขึ้น"
+    assert yt.metadata(SPEC, CAPTION, "")["snippet"]["title"] == "AI เก่งขึ้น"
+
+
+def test_a_manual_upload_is_public_unless_the_owner_names_another_setting(monkeypatch):
+    got = []
+    monkeypatch.setattr(yt, "load_dotenv", lambda: None)
+    monkeypatch.setattr(yt, "upload", lambda clip_id, privacy, dry_run: got.append(privacy))
+    yt.main(["upload", "c1"])
+    yt.main(["upload", "c1", "--privacy", "private"])
+    assert got == ["public", "private"]
 
 
 def test_too_long_a_description_is_refused():

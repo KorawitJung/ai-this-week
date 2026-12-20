@@ -2,7 +2,7 @@
 
 This repository makes two things:
 
-- **News clips.** 9:16 reels of the day's AI stories, with a Thai voice, English on screen and an English audio track for YouTube, for the owner's channel **Prompts with facts** on YouTube Shorts and Instagram.
+- **News clips.** 9:16 reels of the day's AI stories, with a Thai voice, a Thai and English screen, and English and Mandarin audio tracks for YouTube, for the owner's channel **Prompts with facts** on YouTube Shorts and Instagram.
 - **A website** in Thai and English that counts how much AI was in the news each week, who made it, and whether AI turned up in what Thailand searched on Google.
 
 **Site:** https://korawitjung.github.io/ai-this-week/
@@ -19,7 +19,7 @@ The daily job counts and publishes the site's numbers on its own. A clip is publ
 | When | Who | What |
 |---|---|---|
 | Every day 06:30 and 19:30 | `daily.yml` on GitHub | Reads the last 35 days of the [AI news archive](https://korawitjung.github.io/ai-news-archive-site/), today's Google Trending searches for Thailand, and the [thai-trends-dashboard](https://github.com/KorawitJung/thai-trends-dashboard) history. Counts the weeks, builds and publishes the site, and commits the day's data. |
-| When the owner asks | Claude Code on the owner's computer | Makes clips from the Morning brief and opens a pull request. The **Review** check runs the tests and the clip rules. |
+| When the owner asks | Claude Code on the owner's computer | Makes 2 clips a day from the dashboard's articles and opens a pull request. The **Review** check runs the tests and the clip rules. |
 | After watching the clips | The owner | Types `ผ่าน`, and the agent merges the pull request. |
 | Every night at about 23:45 | Scheduled task on the owner's computer | Uploads merged clips to YouTube as public Shorts, oldest first. |
 | When the owner names a clip | `post_instagram.py` on the owner's computer | Posts that merged clip to Instagram as a public Reel. |
@@ -30,22 +30,22 @@ The daily job counts and publishes the site's numbers on its own. A clip is publ
 
 ![How a news clip is made, with each check and where a failed one goes back to](docs/clip-workflow.svg)
 
-Each story in the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) Morning brief becomes a reel of 45 seconds to 1 minute 30 seconds (90 seconds at most from 2026-12-18), read at 1.5x, with English names and figures in the Thai voice said the Thai way. Run `/ai-news-clips` in Claude Code from this folder. The skill is in `.claude/skills/ai-news-clips/`.
+Each day the 2 strongest stories among all the [AI Daily](https://github.com/KorawitJung/ai-news-dashboard) dashboard articles, never one clipped before, become reels of 45 to 70 seconds. Run `/ai-news-clips` in Claude Code from this folder. Every clip rule is in `.claude/skills/ai-news-clips/SKILL.md`.
 
 - **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
 - **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
 - **`pipeline/make_clip.py`** voices each line with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
-- **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue.
+- **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue. Claude then attaches the English and Mandarin tracks in YouTube Studio.
 
-A clip opens with a hook that shows a screenshot of the source, tells the story line by line with a motion graphic on each, recaps it in three cards, and ends on its takeaway (clips before 2026-12-18 ended on an A or B question). From 2026-12-18 it burns in Thai and English subtitles and carries at least 3 YouTube cuts. Sources go in `comment.txt`, for the first comment. They are never on screen or in `caption.txt`. A Thai politics or lottery story is skipped, because `make_clip.py check` refuses it.
+A clip opens with a screenshot of its source, tells the story with a motion graphic per beat, recaps it in three cards and ends on its takeaway. Clips dated before 2026-12-19 are frozen; their history is in git.
 
-Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
+Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 
 ### Where clips go
 
 ![How merged clips reach YouTube each night](docs/youtube-queue.svg)
 
-- **YouTube.** The nightly queue needs the computer and the Claude app on, and its script is not in this repository. It uploads each clip as public, the owner's choice of 2026-12-13. `upload_youtube.py` run by hand still uploads as private unless told otherwise. Details: `docs/youtube-upload.md`.
+- **YouTube.** The nightly queue needs the computer and the Claude app on, and its script is not in this repository. It uploads each clip as public. `upload_youtube.py` run by hand also uploads as public unless told otherwise. Details: `docs/youtube-upload.md`.
 - **Instagram.** `pipeline/post_instagram.py` posts only the clips the owner names. A post is public at once, and the script can't delete it. Details: `docs/instagram-upload.md`.
 
 ### Commands
@@ -53,18 +53,20 @@ Step by step: `docs/clip-workflow.md`. Style rules: `docs/clip-style.md`.
 The skill runs these for you:
 
 ```bash
-python pipeline/make_clip.py draft --item 1 --also <another outlet's page on the same story>   # repeat --also for each page
-# edit content/clips/<id>.json: hook, 4-14 beats, three cards and a takeaway (and a question on clips before 2026-12-18); *word* highlights a word
+python pipeline/make_clip.py stories                            # today's dashboard articles not clipped before
+python pipeline/make_clip.py draft --url <article> --also <another outlet's page on the same story>   # repeat --also for each page
 python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
 python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "what it shows"   # official channels only, 10 s at most
 python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
 python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
+python pipeline/make_clip.py fit content/clips/<id>.json        # seconds per slot, words that fit, _total_seconds
 python pipeline/make_clip.py check
-python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: clip.mp4, english.mp3, cover.jpg, caption.txt, comment.txt, sources.json
+python pipeline/make_clip.py render content/clips/<id>.json     # clips/<id>/: clip.mp4, english.mp3, mandarin.mp3, cover.jpg, caption.txt, comment.txt, sources.json
 python pipeline/make_clip.py english <id>                      # english.mp3 again, without rendering the video
+python pipeline/make_clip.py mandarin <id>                     # mandarin.mp3 again
 ```
 
-Rendering needs Playwright's Chromium, `ffmpeg` and `uvx` (for edge-tts). Clips made before 2026-12-18 used an ElevenLabs key in `.env`, which only re-voicing them needs.
+Rendering needs Playwright's Chromium, `ffmpeg` and `uvx` (for edge-tts).
 
 The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
 

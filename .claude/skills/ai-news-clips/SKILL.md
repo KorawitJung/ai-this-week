@@ -1,66 +1,80 @@
 ---
 name: ai-news-clips
-description: Make the 9:16 AI-news reels (Thai voice, English on screen, English audio track for YouTube) for ai-this-week from the 5 stories in the ai-news-dashboard Morning brief. Sonnet drafts the scripts, Opus gathers images and renders, the owner only reviews and says ผ่าน. Use when the owner says ทำคลิปข่าว, ทำคลิปจาก Morning brief, ทำ 5 ข่าววันนี้, or names a brief item to turn into a clip.
+description: Make ai-this-week's 9:16 AI-news reels, 2 a day, picked from every article on the ai-news-dashboard and never a story clipped before. Sonnet drafts, Opus gathers images and renders, the owner reviews and says ผ่าน. Use when the owner says ทำคลิปข่าว, ทำคลิปจาก Morning brief, ทำ 5 ข่าววันนี้, or names a brief item to turn into a clip.
 ---
 
 # AI news clips
 
-The owner's job is three things: watch each clip, say ผ่าน (which means merge that PR now), and name the clips to post on Instagram. Everything else runs without asking. The full step table and the reason for each settled rule are in `docs/clip-workflow.md`. The rules the check enforces are in `AGENTS.md`. Read both once per session.
+The single source of clip rules; `make_clip.py check` enforces most. Craft: `docs/clip-style.md`. The owner watches each clip, says ผ่าน (merge that PR now), and names clips for Instagram; everything else runs without asking.
 
-## Settled. Never ask about these again
+Clips dated before 2026-12-19 are frozen: `check` only loads them; `render`, `english`, `mandarin` and `fit` refuse them. Their rules are in git.
 
-- Stories: all 5 items of the live Morning brief (`DASHBOARD_BRIEF` in `pipeline/make_clip.py`). **Skip** any Thai politics or lottery story, because the check refuses it. Say which one you skipped and why.
-- Images: news pages from `draft`, then Wikimedia Commons (`commons`). At least 10 stills. Never ask the owner to draw Gemini images. YouTube cuts from `YT_CHANNELS` are optional extras (max 10 s); you pick them, no approval needed. They don't count toward the 10.
-- Every image must show the story's own subject: its people, company, product or place. A person the story doesn't name gets cut (example: Demis Hassabis on a story about a Google engineer).
-- Voice (owner, 2026-12-18): every track is Andrew, `en-US-AndrewMultilingualNeural` (edge-tts, free, no key), so `"voice": "edge"` in the spec. Thai main voice reads `say`, the English track reads `say_en`, the Mandarin track reads `say_zh`. ElevenLabs is no longer used for new clips. Older specs that still say `elevenlabs:` keep working.
-- Languages (owner, 2026-12-15): every word on screen is English, the main voice on Instagram and YouTube is Thai (`say`), and YouTube also gets the English track. English: `title` (70 characters at most, replaces the Thai headline), hook, cards, beats, takeaway, question, topics and graphics labels. Thai: `say` for **every** slot, `cues` (they are words of the Thai line), and `caption_th` (hook, cards, takeaway, question), which makes the Thai caption and YouTube title. Write real English, not a word-for-word translation, and keep it to the limits. Flow labels: about 13 characters with 4 nodes, 18 with 3. The red turn card follows the Thai `say` line that starts with แต่, so write the English beat to open with `But`.
-- English track: every clip has `say_en`, one English line for every spoken slot (hook, each beat, card0-2, close), and `render` makes `english.mp3` from it with Andrew (edge-tts, free) for YouTube's Languages page (owner, 2026-12-15). Same facts and figures as the Thai `say`, in plain spoken English, never more than it says. The slots are fixed by the Thai voice, so write about 3 words per second of the Thai line, and shorten any line `render` reports as faster than 1.3x. card0 starts with `Recap! One:`, then `Two:` and `Three:`, and close ends with `Tell me in the comments!`. A gentle clip drops the exclamation marks.
-- Speed (`TEMPO`): hook 1x, story 1.25x, recap 1.5x, close 1.25x. Story `say` lines explain the detail the story gives, not just the on-screen beat.
-- A story the owner names that isn't in the brief: write `content/clips/<date>-6.json` by hand with its facts in `story.summary_th` and its pages in `story.url` and `story.pages`, then follow the same steps. A death or disaster gets `"tone": "gentle"` and its own `"hashtags"`.
-- Bilingual screen (owner, 2026-12-18; replaces the English-only screen for clips from that date): headings show English then Thai a size smaller (title with the Thai hook from `caption_th.hook`, card heads, topic labels with `label_th`), and the information shows Thai then English a size smaller (card text from `caption_th.cards`, beats from `beats_th`, the takeaway from `caption_th.takeaway`). `beats_th` is one short Thai line per beat (45 characters at most, same facts as the English beat, `*word*` marks the same word, no `#`). Graphics labels stay English. Sonnet writes these with the text.
-- Ending (owner, 2026-12-18): no closing A or B question and no call to comment. The `close` slot reads the takeaway only, and the clip ends on it. Instead the story carries more content: 3 extra beats of background, causes and what comes next, written by Sonnet from `story.facts` and the cited pages (new facts go into `story.facts` with their page).
-- Footage (owner, 2026-12-18): every clip has at least 3 YouTube cuts (`add-youtube`, 10 s at most each) from the channels in `YT_CHANNELS` (news channels such as Reuters, AP, BBC, CNBC, The Verge, TechCrunch, and the official company channels), each showing the story's own subject. Sonnet finds and cuts them. If fewer than 3 honest cuts exist, say how many, never pad with other footage.
-- Subtitles (owner, 2026-12-18): the clip burns in Thai (`say`) and English (`say_en`) subtitles under the picture for the whole clip; `clip.html` cuts each spoken line into short chunks that follow the voice.
-- Fit: `make_clip.py fit <spec.json>` prints each slot's seconds and the most English words and Mandarin characters that fit; write `say_en` and `say_zh` to it.
-- Screen: the Prompts with facts look and logo, built into the template. No ข่าว AI tag, no AI สัปดาห์นี้ name, no สรุปจบใน N วิ (a test enforces this). Order: hook, story, recap cards, close.
-- Motion graphics: every beat gets one in `spec.graphics`, and every image gets an `on`. Kinds and fields are in `docs/clip-style.md`. The background is the bright Paper theme.
-- Result first: the hook's `say` gives the outcome (what changed, for whom, or the figure) within about 2 seconds, after one short opener at most. Not "there is news about X". Keep the source's certainty: a report stays "มีรายงานว่า".
-- Halfway push: one beat near the middle (beat 4 or 5 of 9 or 10) opens its `say` with a short push such as `ยังไม่จบแค่นี้!` or `ที่น่าสนใจกว่านั้นคือ`, then gives the strongest fact not told yet in the same line. If the turn (`แต่`) already falls there, it is the push; don't add a second. Skip it in a gentle clip.
-- Chat box: when the story is about using an AI tool, one beat may use the `chat` graphic, with `ask` (what the user types) and an optional `file`. The request must be something the story says the tool can do. It is a drawn mock-up and says so on screen, so it never replaces the proof. Don't use it for policy, business or safety stories.
-- One thread: pick one everyday picture for the whole story (a plug and socket, a race, a locked door) before the script is written. It shows in the hook, in the labels and icons of at least three graphics, and again in the takeaway. Choose it from what the facts do, never from a pun alone. It must not claim more than the story does. If nothing fits, or the story is a loss, use none.
-- On the word: a `flow` or `checklist` takes `cues`, one spoken word per part in the order they are said, and each part lights up as the voice reaches it. Use them whenever the `say` line lists things. The time is estimated from the word's place in the line, so check a frame.
-- One world: the panel pans from each beat's graphic to the next by itself. Help it by carrying something over: the last thing in one graphic is the first in the next.
-- Topic line: `spec.topics`, 2 to 5 of `{"beat": 0, "label": "The cause"}` (16 characters at most). The clip shows the current topic and `Next:` the next one above the progress bar. Labels name what the beats cover; they never tease something the clip doesn't tell.
-- Proof: the source page's headline replaces the first picture 1.5 s into the hook. `add-proof <id> <page>` shoots it. Use the primary document when there is one, otherwise the news article.
-- Sound effects: `render` adds them by itself, timed to the pictures and set under the voice (`docs/clip-style.md`, Sound effects). Choose none by hand. A gentle clip gets none; `"sfx": false` turns them off when the owner asks. To add or swap a sound, use the `sfx-kit` skill, copy the WAV to `pipeline/sfx/` and add its values to `sounds.json` there.
-- Mandarin track (owner, 2026-12-18): every clip also has `say_zh`, one Mandarin line for every spoken slot (same keys as `say_en`), and `render` makes `mandarin.mp3` from it with Andrew, for YouTube's Languages page like the English one. Same facts and certainty as `say`, natural spoken Mandarin, product and company names in Latin letters, about 4 characters per second of the slot, 118 characters at most. card0 starts `总结一下！第一`, then `第二` and `第三`; close ends `欢迎在评论区告诉我！`. A gentle clip drops the exclamation marks. Sonnet writes it with the other text.
-- Thai accent (owner, 2026-12-18): the Thai voice says English names, acronyms and figures in Thai. `spoken()` runs `thai_accent.accent()`; a name it does not know goes into `pipeline/say_th.json` (`check` lists it). Subtitles and the screen keep the English spelling.
-- Pace and length (owner, 2026-12-18): every track is read at 1.5x, one pace for the whole clip (`VOICE_SPEED`), and a clip is at most 90 seconds (`MAX_SECONDS`). Run `fit` and read `_total_seconds` before rendering; over 90, cut the least useful beats (beats, beats_th, say, say_en, say_zh, graphics, renumbered together).
-- Posting files: `clip.mp4`, `english.mp3`, `mandarin.mp3`, `cover.jpg`, `caption.txt`, and `comment.txt` (references for the pinned first comment). The caption has no references and no line pointing to them (owner, 2026-12-14).
+## Rules
+
+**Stories and facts**
+- Make 2 clips a day (`CLIPS_PER_DAY`), picked from every article on the dashboard (`DASHBOARD_ARTICLES`, about 40 a day), not only the Morning brief top 5: the strongest stories (most newsworthy, best sourced, enough footage). `make_clip.py stories` lists the articles with every story already clipped left out; `check` and `draft` refuse a story clipped before (same url, page or English title). Never Thai politics or lottery (`check` refuses them).
+- Facts only from the dashboard and the pages the clip cites. Background goes in `story.facts` as `{"text", "url"}` with the page it was read on. A number on screen or in a graphic must be in the story. Keep the source's certainty: a report stays "มีรายงานว่า".
+- An owner-named story not on the dashboard: write `content/clips/<date>-<n>.json` by hand (facts in `story.summary_th`, pages in `story.url`, `story.pages`). A draft from an English-only article keeps the English in `story.title_th` and `summary_th`; rewrite them in Thai from the article.
+- A death, disaster or loss gets `"tone": "gentle"`: read softly, no `!`, no halfway push, no sound effects, and its own `"hashtags"` when it isn't about AI.
+
+**Length and shape**
+- 45 to 70 seconds: `render` refuses under 45 or over 70, `check` a rendered clip over 70. Fill with sourced background and footage, never padding.
+- `fit <spec>` prints each slot's seconds, the English words and Mandarin characters that fit, and `_total_seconds`, and warns over 67 s. Write to 67 s; over it, cut the weakest beats (every per-beat field, renumbered).
+- About 10 to 12 beats, including background, causes and what comes next. A `#number#` goes first; every beat reads alone.
+- Order: hook, story, three recap cards, close. The close reads the takeaway and ends the clip: no question, no call to comment.
+- 2 to 5 `topics` (`beat`, `label` up to 16 characters, `label_th`) name what the beats cover; never tease.
+- Hook: the hook's `say` gives the outcome within about 2 seconds, after one short opener at most.
+- Halfway push: one middle beat opens with a push such as `ยังไม่จบแค่นี้!` and gives the strongest fact not yet told. A turn (`แต่`) there is the push.
+- One thread: one everyday picture for the story, chosen from what the facts do, never a pun, claiming no more than the story. It shows in the hook, 3+ graphics and the takeaway. None if nothing fits or the story is a loss.
+
+**Pictures and footage**
+- One proof shot in the hook: `add-proof`, an unedited screenshot of a cited page's headline, primary document first. A cookie banner, login wall or wrong headline: shoot another cited page.
+- At least 10 stills from news pages (`draft --also URL`) and Wikimedia Commons (`commons`: CC0, PD, CC BY or CC BY-SA, author kept). Never ask the owner for Gemini images.
+- At least 3 YouTube cuts (`add-youtube`, 10 s at most) from `YT_CHANNELS` only; standard licence allowed; not counted in the 10 stills. Pick them without asking. If fewer than 3 honest cuts exist, say how many; never use footage of another event.
+- `media_exception` in the spec opens other YouTube channels and X posts (`add-x`) for one clip. Only the owner grants it.
+- Every image shows the story's own subject (people, company, product, place); cut a person the story doesn't name. Never generate a photo of a real person.
+- Every beat has a motion graphic in `spec.graphics`; every image has an `on`. A listing line's `flow` or `checklist` takes `cues`. `chat` only for a story about using an AI tool, asking only what the story says it can do.
+- A Gemini picture or video (owner-supplied only) is abstract, never realistic event footage; a video keeps three review frames.
+
+**Screen**
+- Only the Prompts with facts look and logo, `Made with AI` on AI-made pictures and video, and one closing line saying those are not real footage. No ข่าว AI tag, no AI สัปดาห์นี้ name, no length promise (a test enforces this).
+- Each image has a credit, a licence and the fixed Thai label for its kind (`KINDS`); the screen shows `Made with AI` on AI kinds.
+- References and credits go only in `comment.txt` (the pinned first comment). Never on screen or in the caption, and no line pointing to them. The YouTube description keeps only the author credits CC BY and CC BY-SA require.
+- Bilingual: headings English then smaller Thai (title with `caption_th.hook`, card heads, topics with `label_th`); information Thai then smaller English (cards from `caption_th.cards`, beats from `beats_th`, takeaway from `caption_th.takeaway`). Graphics are English.
+- English fields (`title` up to 70 characters, hook, cards, beats, topics, takeaway, graphics) are real English, not word-for-word. Flow labels: about 13 characters with 4 nodes, 18 with 3. `beats_th`: up to 45 characters, same facts, `*word*` on the same word, no `#`.
+- Thai (`say`) and English (`say_en`) subtitles are burned in for the whole clip.
+
+**Voice**
+- All tracks: Andrew (`en-US-AndrewMultilingualNeural`, edge-tts), `"voice": "edge"`, read at 1.5x throughout. Thai main from `say`, `english.mp3` from `say_en`, `mandarin.mp3` from `say_zh`: one line per slot (hook, beats, card0-2, close), same facts and certainty.
+- The Thai voice says English names, acronyms and figures the Thai way: `thai_accent.accent()` with `pipeline/say_th.json`. `check` lists unknown English words; add them there. Screen and subtitles keep the English spelling.
+- `say`: exciting lines end with `!`, the turn line starts with `แต่` (its English beat opens with `But` and gets the red card), card0 starts `สรุปประเด็น! หนึ่ง`, then `สอง`, `สาม`. Story lines explain the detail the story gives, not just the beat.
+- `say_en`: plain spoken English, never more than `say`; shorten lines `render` flags as too fast. card0 starts `Recap! One:`, then `Two:`, `Three:`.
+- `say_zh`: natural Mandarin, Latin-letter names, up to 118 characters. card0 starts `总结一下！第一`, then `第二`, `第三`.
+- A gentle clip drops exclamation marks in all tracks.
+- `render` adds sound effects; `"sfx": false` only if the owner asks. New sounds: `sfx-kit` skill, WAV and `sounds.json` entry in `pipeline/sfx/`.
+
+**Posting files** (`clips/<id>/`): `clip.mp4`, `english.mp3`, `mandarin.mp3`, `cover.jpg`, `caption.txt` (Thai, from `caption_th`; the YouTube description; the title is `caption_th.hook`), `comment.txt`.
 
 ## Steps
 
-1. **Branch.** Use `clips/<date>` cut from `main`.
-2. **Look at what is breaking out**, once per session: `make_clip.py outliers --match "\bAI\b|Claude|Gemini|GPT"`. It ranks recent videos by views over their own channel's median, so a small channel counts too. Pass `@handle` for other channels and `--tab shorts` for Shorts. Use it to choose hook wording, YouTube cuts and which clip to suggest posting first. It is never a source of facts, and it doesn't change which stories are made. Company channels often pay to promote launches, so trust a news outlet's or creator's multiple more than theirs. If YouTube refuses, carry on without it.
-3. **Draft** each story: `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py draft --item N`. Pass `--item`; a bare number is ignored and overwrites item 1.
-4. **In parallel, in one message, start these agents** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
-   - **1 × Sonnet** (`model: sonnet`). Writes the text of every clip to `content/clips/drafts/<id>.text.json` and never edits `content/clips/*.json`. Keys: title, hook, cards, beats (12–13 with the 3 extra; fewer for a thin story; a `#number#` goes first and the rest must read alone), topics, takeaway, question, graphics, caption_th, say, say_en, say_zh, voice (`edge`). Give it the Languages and English track rules above too. Give it the story's thread in the prompt. Facts only from the spec's `story` fields. In `say`: the hook and exciting lines end with `!`, the turn line starts with แต่, card0 starts with `สรุปประเด็น! หนึ่ง`, then `สอง` and `สาม`, and close ends with `comment มาคุยกัน!`. Give it the Result first and Halfway push rules above word for word. Ask it to run `problems()` on the spec merged with its text until it gets an empty list.
-   - **1 × Opus per clip** (`model: opus`). Brings that clip to 10 or more stills with `commons` (and `add-youtube` if footage fits), and only through make_clip.py commands. It never touches the text fields. It reports each file and how it relates to the subject.
-5. **Merge** once all agents are done. For each id, load the spec, `update()` it with the drafts text file, and save. Then run `add-proof` and look at the picture: a cookie banner, a login wall or the wrong headline means remove it and shoot another page the story cites. Drop any image that fails the subject rule, and refill with `commons` if fewer than 10 remain. Then run `make_clip.py check`.
-6. **Render** all clips in one background command: `make_clip.py render content/clips/<id>.json` for each. If only the English changed or its download failed, run `make_clip.py english <id>`, which leaves the video alone.
-7. **Verify each clip.** Confirm the duration, and that `english.mp3` is as long as `clip.mp4`. `voice_starts()` must match the `silencedetect` ends (d=0.15). Look at the hook at 1 s and 2.5 s (first picture, then the proof), one story frame with its topic line (all words English, none cut off), one cued graphic just after a cue word, one frame 0.2 s into a beat (the pan), and one recap frame. Run pytest and save its exit code: `pytest > file; rc=$?`. Never pipe it to tail before the commit.
-8. **Ship.** Commit on the branch, push, and open one PR. List per clip the hook, the thread, image sources, the skipped story, and any line in the script that isn't from the news. Send every clip.mp4, english.mp3 and cover.jpg with SendUserFile.
-9. **Owner says ผ่าน** → merge that PR, then copy each `clips/<id>/english.mp3` to `D:/ai-this-week-english-audio/<id>-en-andrew.mp3` and each `mandarin.mp3` to `<id>-zh-andrew.mp3`, and add the rows to the table in that folder's README.md. The owner attaches the tracks by hand in YouTube Studio, because YouTube has no API for it. Any other feedback → fix only those lines. Re-render; the voice is cached.
-10. **YouTube, after the merge.** Do nothing: the nightly queue on the owner's computer uploads every merged clip as public, oldest first. Never upload one by hand as well. When you send a clip for review, say that ผ่าน also publishes it on YouTube, and name the clips over one minute, because a copyright claim blocks those. Upload by hand only when the owner asks, following `docs/youtube-upload.md`.
-11. **Instagram, only when the owner names the clips.** Run `post_instagram.py post <id>` from the main checkout, following `docs/instagram-upload.md`. Add `--no-sources` unless the owner asks for the sources comment, because they write it by hand. A post is public at once and the API can't delete it.
-
-## Length
-
-Every clip runs 45 seconds or more (owner, 2026-12-13; `render` refuses less). The brief is too thin for that, so before step 4 read the source article and the primary document, and put the causes, background and next steps in `story.facts` as `{"text", "url"}`. Sonnet writes 9 or 10 beats from them. Add YouTube cuts to match, but skip footage of a different event that viewers could take for this one.
+1. **Branch** `clips/<date>` from `main`.
+2. **Outliers**, once per session: `make_clip.py outliers --match "\bAI\b|Claude|Gemini|GPT"` (`@handle`, `--tab shorts`) ranks views over each channel's median. Use it for hooks, cuts and posting order, never facts; trust news outlets over company channels (paid promotion). Skip it if YouTube refuses.
+3. **Pick and draft** 2 stories: run `PYTHONUTF8=1 .venv/Scripts/python pipeline/make_clip.py stories`, choose 2, then `make_clip.py draft --url <article url>` for each (ids are `<today>-1`, `-2`). The PR says why each was picked. Then read the source article and primary document and add background to `story.facts`.
+4. **Start agents in one message** (`subagent_type: pstack:poteto-agent`, `run_in_background: true`):
+   - **1 x Sonnet** (`model: sonnet`) writes all text to `content/clips/drafts/<id>.text.json` (never `content/clips/*.json`): title, hook, cards, beats, beats_th, topics, takeaway, graphics, caption_th, say, say_en, say_zh, voice. Give it these Rules, each story's thread and the `fit` numbers. It runs `problems()` on the merged spec until empty.
+   - **1 x Opus per clip** (`model: opus`) brings the clip to 10+ stills and 3+ cuts via make_clip.py commands only, never text, and reports how each file shows the subject.
+5. **Merge**: for each id, load the spec, `update()` it with the text file, save. Run `add-proof` and look at it. Drop images that fail the subject rule; refill with `commons`. Run `fit`, then `make_clip.py check`.
+6. **Render** in one background command: `make_clip.py render content/clips/<id>.json`. If only a track changed, `english <id>` or `mandarin <id>` leaves the video alone.
+7. **Verify**: duration 45-70 s; both tracks as long as `clip.mp4`; `voice_starts()` matches `silencedetect` ends (d=0.15). Frames: 1 s and 2.5 s (picture, proof), a story frame with topic line, a cued graphic after its cue word, 0.2 s into a beat, a recap. Save pytest's exit code (`pytest > file; rc=$?`); never pipe it to tail before the commit.
+8. **Ship**: commit, push, one PR listing per clip the hook, thread, image sources and any line not from the news, plus the 3 skipped stories, one line each on why. SendUserFile each clip.mp4, english.mp3, mandarin.mp3, cover.jpg. Say ผ่าน also publishes on YouTube; name clips over one minute.
+9. **ผ่าน** -> merge that PR. Copy `english.mp3` and `mandarin.mp3` to `D:/ai-this-week-english-audio/<id>-en-andrew.mp3` / `<id>-zh-andrew.mp3` and add rows to its README.md. Other feedback: fix only those lines, re-render (voice is cached).
+10. **YouTube**: the nightly queue uploads merged clips as public; never also upload by hand. Manual upload only when the owner asks, from the main checkout, public by default (`docs/youtube-upload.md`). Any copyright claim blocks a Short over 1 minute worldwide: check Studio notices next morning.
+11. **Audio tracks**, once the clip is on YouTube, are your job: Claude in Chrome, Prompts with facts channel, Studio > Languages > clip > Add language > Audio Add > Select file > Publish > Update (nothing saves without it). English: `english.mp3`; "Chinese (China)": `mandarin.mp3`. Prefer `find`/`read_page` to screenshots.
+12. **Instagram**, only clips the owner names: `post_instagram.py post <id> --no-sources` from the main checkout (`docs/instagram-upload.md`); the owner adds sources by hand unless they ask. Public at once, undeletable by API.
 
 ## Known traps
 
-- `add-image` accepts only Gemini pictures, so there is no command for a news photo from another outlet. Use `draft --also URL`, but only before any text is written, because draft rewrites the spec.
-- edge-tts adds silence; `speak()` trims it. If the length jumps, look for silence first.
+- `add-image` takes only Gemini pictures. Add another outlet's photo with `draft --also URL` before any text is written (draft rewrites the spec).
+- edge-tts adds silence; `speak()` trims it. If a length jumps, look for silence first.
 - Never read or print `.env`. Run Windows Python as `.venv/Scripts/python` with `PYTHONUTF8=1`.
-- The agent can't listen to audio, so the owner's review is the only check on pronunciation and on how loud the sound effects feel.
+- You can't hear audio: the owner checks pronunciation and sound-effect loudness.
