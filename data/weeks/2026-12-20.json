@@ -3,23 +3,23 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-20",
- "days_with_headlines": 0,
- "total": 0,
- "total_last": 1012,
- "sources": 0,
+ "days_with_headlines": 1,
+ "total": 33,
+ "total_last": 1080,
+ "sources": 27,
  "by_day": [
   {
    "date": "2026-12-20",
-   "total": 0,
+   "total": 33,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 4,
+    "Models & Research": 5,
+    "Policy & Society": 1,
+    "Products": 3,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 3,
+    "Thailand": 9,
+    "General": 8
    }
   },
   {
@@ -110,23 +110,23 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 0,
-   "last": 93
+   "this": 4,
+   "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 0,
-   "last": 86
+   "this": 5,
+   "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 0,
-   "last": 110
+   "this": 1,
+   "last": 113
   },
   {
    "name": "Products",
-   "this": 0,
-   "last": 133
+   "this": 3,
+   "last": 139
   },
   {
    "name": "Health & Science",
@@ -135,38 +135,192 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 0,
-   "last": 59
+   "this": 3,
+   "last": 64
   },
   {
    "name": "Thailand",
-   "this": 0,
-   "last": 282
+   "this": 9,
+   "last": 314
   },
   {
    "name": "General",
-   "this": 0,
-   "last": 233
+   "this": 8,
+   "last": 245
   }
  ],
- "players": [],
+ "players": [
+  {
+   "name": "Google",
+   "this": 3,
+   "last": 53,
+   "top": {
+    "date": "2026-12-20",
+    "title": "อว. สู้ไฟป่า-ฝุ่น PM2.5 ภาคเหนือ ชู AI-Google ช่วยพยากรณ์ เป้าอากาศสะอาดก่อนวิกฤต ก.พ.70",
+    "source": "มติชนออนไลน์",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3M3ljTWZqYTFzQVRkeEltOGVHMmVaRU1iVWltUWhRRzVIM1NzXzlfRGtLbXZfc1kzVlVPdThVN0RrVHJvdkVkelpKcHk3NWJmNG9qYkloZEROSnZG?oc=5"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "this": 2,
+   "last": 37,
+   "top": {
+    "date": "2026-12-20",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "source": "TechCrunch",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 1,
+   "last": 27,
+   "top": {
+    "date": "2026-12-20",
+    "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
+    "source": "Futurism",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5"
+   }
+  }
+ ],
  "rising_words": [],
- "top_stories": [],
- "briefed": [],
+ "top_stories": [
+  {
+   "date": "2026-12-20",
+   "title": "FAA officials push for AI to take over some air traffic controller duties",
+   "source": "WIS News 10",
+   "category": "General",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "title_th": "ผู้แจ้งเบาะแส FAA: การนำ AI มาใช้ทำให้ผู้ควบคุมการจราจรทางอากาศสับสนและหงุดหงิด"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "เลอโนโว เปิดเกมรบปี 70 เจาะ 5 เทรนด์ผู้บริโภค รับเศรษฐกิจผันผวน",
+   "source": "thansettakij",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sNU5GZEgtd1MxQ0t3V0pqXzZtRG9XUEFPdTVYSGdkMVZQekFaN01Jc3l6NHhweTFVd2ZBU3pyM01XOW1BVFEzN0tCNC0tR05oR29abVVZRHNBWlpyZnc?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "อว. สู้ไฟป่า-ฝุ่น PM2.5 ภาคเหนือ ชู AI-Google ช่วยพยากรณ์ เป้าอากาศสะอาดก่อนวิกฤต ก.พ.70",
+   "source": "มติชนออนไลน์",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3M3ljTWZqYTFzQVRkeEltOGVHMmVaRU1iVWltUWhRRzVIM1NzXzlfRGtLbXZfc1kzVlVPdThVN0RrVHJvdkVkelpKcHk3NWJmNG9qYkloZEROSnZG?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "หารายได้เสริมด้วย AI: ผู้ช่วย AI ช่วยคุณทำแบบสำรวจให้เสร็จสมบูรณ์",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDlXTjUxeGxrWTI0QU9tNjRCS0VSNnJhNlAwLWsxUHJaWlVZbENXZTdkeGh6U1pldkhLOVNJbDh1T0l5SzBuOUJNalZNcGV3aVhSa3pEUlZUR2QzVFZqWWlXNkNCTzVnOFkxOGRXWW1LOGNJLXBnS3Z6VjhQekNpY1pEXzFkX0Z0akRLOXNfYUFQSG42enh0el9iMm5GN1E?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "สวทช. พัฒนาแพลตฟอร์ม AI เพื่อเชื่อม 5 ฐานข้อมูลสู่ Net Zero",
+   "source": "posttoday",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6YkNtYUR2VUdFUUE0QVZfdUVQdVNyazVrS0VHT04xZGpQUzlfZ29OWGMwY3djeldGb3V2ZEVaTzk4alQ0c0Q3LXdacUNkOVdOai1F?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "รีวิว PixVerse: สร้างวิดีโอ AI ยาวสูงสุด 60 วินาทีจากพรอมต์เดียว",
+   "source": "Unite.AI",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtNldrOVdKN29aWlVqREJVaVJ4Ql93NFRJdTltSDRFaVpkUjd3QVNlSVhlTUpoRGU2U3Zsd3NCdjl0QUZUZHg3Y2RGU2N0eHZlLWc?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "ผู้เชี่ยวชาญด้าน AI ระดับสูงของ Google ลาออก พร้อมเตือนถึงหายนะทางเทคโนโลยีที่เหมือนเหตุการณ์เชอร์โนบิล",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS044TFBmSHJ3c2FIaVJHTDF0aDhEMElTVGxTM3NsdWNOYUNVQ0RUdjVsMFZmSEkyckt5Nm5ZeTJfaTAtalhqUFJuT193SmwtMXpFdlNWNF9VRi11UDRnQnZQSkZiekpacHZ4N0locTFKMFQ3Vi1oZkRnTEYxMVdPR2tFUl9BcXl1bW8zM0I1dzFzU2ZwNXFndWxiTDRDbjlxZDdLOFpCS3U?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "ถาม 4 AI Bitcoin ที่ 47,000 ดอลลาร์ ผ่านจุดต่ำสุดแล้วหรือยัง ตามมุม Benjamin Cowen",
+   "source": "Siam Blockchain",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQmUtVHd4V042N25qcDk0bmZBVlJnUG9GYTduUUl1NUdqeHVlRFFiMVhzeXJUZmxxQnRFSmlWWmMyM0NTR0I5SWdVajhaOEtQRjJ0cHNPNDFUQzl0Z1VibUdBTUIxdnRXSHBvLU80UmVNYnRyNTFzWjBRcEljNVRRWTh0dnQwQXZwVDJn?oc=5"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Xiaomi, Dynax Semiconductor and HKUST Present Low-Voltage GaN U6G Power Amplifier at IEDM 2026",
+   "source": "Pandaily",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://pandaily.com/xiaomi-dynax-hkust-low-voltage-gan-u6g-power-amplifier-iedm"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "The US Federal Aviation Administration denies plans to replace air traffic controllers with artificial intelligence",
+   "source": "صوت الإمارات",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZnMySVFIS1Fuc1VoT24xN0RKcEZlb3llZDN1dmk4TkcwLWVHMXNSUUFuM2kyOUIyUUUzVjFqUmllZkhCd1BKM0Y2ZDRiTkpZS1FCUU9vdU91S18tckhJMkItdHRGRTlaZDRwX3huZWFURXN4bVNPX0VPOUJFd1JYbVlOUjNWWFRsYm1MbkphMmRsWXBEdTNZSDBZOXhTWGJFaDgzdUhCNHdIY0tON2tBNTlSR3ZpRnFSRXBDOWtYT1JjSUQxaTZYRU56OXI3LUtpNWVlSmo3b1NQYUhBbXhtRl9XT3ExTG1wdmJiazNVZzdqbzAxZldSZ05CMA?oc=5"
+  }
+ ],
+ "briefed": [
+  {
+   "date": "2026-12-20",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "title_th": "ผู้แจ้งเบาะแส FAA: การนำ AI มาใช้ทำให้ผู้ควบคุมการจราจรทางอากาศสับสนและหงุดหงิด"
+  }
+ ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 19,
+  "searches": 27,
   "ai_touched": [],
   "top": [
    {
     "date": "2026-12-20",
-    "term": "ลิเวอร์พูล พบ สเปอร์ส",
-    "traffic": 10000
-   },
-   {
-    "date": "2026-12-20",
-    "term": "liverpool vs spurs",
-    "traffic": 2000
+    "term": "บุรีรัมย์ พบ ลำพูน",
+    "traffic": 5000
    },
    {
     "date": "2026-12-20",
@@ -175,8 +329,33 @@
    },
    {
     "date": "2026-12-20",
-    "term": "มิลาน พบ โกโม",
+    "term": "ฟีออเรนตีนา พบ โบโลญญา",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "แอดิเลด ยูไนเต็ด พบ นิวคาสเซิ่ล เจตส์",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-20",
+    "term": "พระเมรุมาศท้องสนามหลวง",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-20",
+    "term": "โฟกัสเจมส์",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-20",
+    "term": "ทองคำ",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-20",
+    "term": "นักเก็ตส์ พบ เลเกอส์",
+    "traffic": 500
    },
    {
     "date": "2026-12-20",
@@ -187,26 +366,6 @@
     "date": "2026-12-20",
     "term": "บุนเดสลีกา",
     "traffic": 500
-   },
-   {
-    "date": "2026-12-20",
-    "term": "สโมสรฟุตบอลแมนเชสเตอร์ซิตี",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-20",
-    "term": "vanessa kirby",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-20",
-    "term": "honor",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-20",
-    "term": "เบิร์นลีย์ พบ สโตก",
-    "traffic": 200
    }
   ]
  }

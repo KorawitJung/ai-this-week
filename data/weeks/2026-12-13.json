@@ -4,9 +4,9 @@
  "complete": true,
  "computed": "2026-12-20",
  "days_with_headlines": 7,
- "total": 1012,
+ "total": 1080,
  "total_last": 858,
- "sources": 421,
+ "sources": 447,
  "by_day": [
   {
    "date": "2026-12-13",
@@ -94,38 +94,38 @@
   },
   {
    "date": "2026-12-19",
-   "total": 44,
+   "total": 112,
    "counts": {
-    "Business": 3,
-    "Models & Research": 1,
-    "Policy & Society": 5,
-    "Products": 6,
+    "Business": 8,
+    "Models & Research": 6,
+    "Policy & Society": 8,
+    "Products": 12,
     "Health & Science": 1,
-    "Chips & Hardware": 3,
-    "Thailand": 8,
-    "General": 17
+    "Chips & Hardware": 8,
+    "Thailand": 40,
+    "General": 29
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 93,
+   "this": 98,
    "last": 68
   },
   {
    "name": "Models & Research",
-   "this": 86,
+   "this": 91,
    "last": 65
   },
   {
    "name": "Policy & Society",
-   "this": 110,
+   "this": 113,
    "last": 112
   },
   {
    "name": "Products",
-   "this": 133,
+   "this": 139,
    "last": 66
   },
   {
@@ -135,24 +135,24 @@
   },
   {
    "name": "Chips & Hardware",
-   "this": 59,
+   "this": 64,
    "last": 32
   },
   {
    "name": "Thailand",
-   "this": 282,
+   "this": 314,
    "last": 292
   },
   {
    "name": "General",
-   "this": 233,
+   "this": 245,
    "last": 209
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 48,
+   "this": 53,
    "last": 34,
    "top": {
     "date": "2026-12-13",
@@ -165,7 +165,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 35,
+   "this": 37,
    "last": 26,
    "top": {
     "date": "2026-12-13",
@@ -178,7 +178,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 27,
+   "this": 29,
    "last": 34,
    "top": {
     "date": "2026-12-16",
@@ -217,7 +217,7 @@
   },
   {
    "name": "Amazon",
-   "this": 9,
+   "this": 10,
    "last": 21,
    "top": {
     "date": "2026-12-19",
@@ -243,28 +243,28 @@
   },
   {
    "name": "Alibaba / Qwen",
-   "this": 4,
+   "this": 5,
    "last": 1,
    "top": {
-    "date": "2026-12-18",
-    "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-    "source": "SCMP Tech",
+    "date": "2026-12-19",
+    "title": "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model",
+    "source": "Pandaily",
     "category": "Business",
     "coverage": 1,
-    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+    "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model"
    }
   },
   {
    "name": "Huawei",
-   "this": 4,
+   "this": 5,
    "last": 0,
    "top": {
-    "date": "2026-12-16",
-    "title": "AITO’s New M7 Opens at RMB 289,800 With Huawei ADS 5 Standard Across the Range",
+    "date": "2026-12-19",
+    "title": "Bilibili Completes Native Training of IndexTTS 2.5 on Huawei Ascend, Lifting Throughput 64.61%",
     "source": "Pandaily",
-    "category": "Products",
+    "category": "Models & Research",
     "coverage": 1,
-    "url": "https://pandaily.com/aito-new-m7-rmb-289800-huawei-ads-5-standard"
+    "url": "https://pandaily.com/bilibili-native-training-indextts-2-5-huawei-ascend-npu"
    }
   },
   {
@@ -284,12 +284,17 @@
  "rising_words": [
   {
    "word": "china",
-   "this": 78,
+   "this": 82,
    "last": 10
   },
   {
+   "word": "chinese",
+   "this": 35,
+   "last": 2
+  },
+  {
    "word": "photoshop",
-   "this": 32,
+   "this": 33,
    "last": 0
   },
   {
@@ -298,28 +303,23 @@
    "last": 0
   },
   {
-   "word": "chinese",
-   "this": 32,
-   "last": 2
-  },
-  {
    "word": "adobe",
-   "this": 28,
+   "this": 29,
    "last": 1
   },
   {
    "word": "lightroom",
-   "this": 27,
+   "this": 28,
    "last": 0
   },
   {
    "word": "tech",
-   "this": 22,
+   "this": 23,
    "last": 2
   },
   {
    "word": "agent",
-   "this": 26,
+   "this": 27,
    "last": 9
   },
   {
@@ -434,6 +434,15 @@
  "briefed": [
   {
    "date": "2026-12-19",
+   "title": "The year AI got better, and the backlash got worse",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "title_th": "ทบทวนปี AI: เทคโนโลยีเก่งขึ้น แต่เสียงต่อต้านก็รุนแรงขึ้น"
+  },
+  {
+   "date": "2026-12-19",
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
    "source": "The Verge",
    "category": "Business",
@@ -449,6 +458,15 @@
    "coverage": 1,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
    "title_th": "OpenAI ขยายโหมดควบคุมด้วยเสียง Skydive ไปยัง ChatGPT บน Windows และเปิดให้แผนราคาถูกลง"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "source": "Wired",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "title_th": "ข้อมูลการเดินทางที่รั่วจากระบบควบคุมชายแดน: ผู้ได้รับผลกระทบยังไม่ถูกแจ้ง"
   },
   {
    "date": "2026-12-19",
