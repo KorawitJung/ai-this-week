@@ -314,43 +314,18 @@
  ],
  "thai_trends": {
   "days_with_data": 2,
-  "searches": 40,
+  "searches": 39,
   "ai_touched": [],
   "top": [
-   {
-    "date": "2026-12-21",
-    "term": "อาร์เซนอล พบ แมนยู",
-    "traffic": 100000
-   },
    {
     "date": "2026-12-21",
     "term": "อุณหภูมิวันนี้",
     "traffic": 50000
    },
    {
-    "date": "2026-12-21",
-    "term": "arsenal vs man utd",
-    "traffic": 10000
-   },
-   {
     "date": "2026-12-20",
     "term": "weather tomorrow",
     "traffic": 5000
-   },
-   {
-    "date": "2026-12-21",
-    "term": "sunderland a.f.c. vs crystal palace f.c. standings",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-21",
-    "term": "แอตเลติโก้มาดริด",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-21",
-    "term": "อัล นาสร์ ริยาด พบ al kholood",
-    "traffic": 2000
    },
    {
     "date": "2026-12-21",
@@ -366,6 +341,31 @@
     "date": "2026-12-20",
     "term": "ไทยลีก2",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "sunderland vs palace",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-21",
+    "term": "แลกธนบัตรที่ระลึก",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-21",
+    "term": "เอ ล นี้ โญ",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-21",
+    "term": "ราคาทองวันนี้ล่าสุด",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-21",
+    "term": "เอลนีโญ",
+    "traffic": 500
    }
   ]
  }

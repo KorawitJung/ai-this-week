@@ -2,73 +2,73 @@
  "date": "2026-12-21",
  "items": [
   {
-   "term": "อุณหภูมิวันนี้",
-   "traffic": 50000,
-   "news_title": "พยากรณ์อากาศ วันที่ 21 ธันวาคม 2569 กรุงเทพและปริมณฑล เมฆบางส่วน กับมีลมแรง และอุณหภูมิจะลดลง 2-3 องศาเซลเซียส",
-   "news_url": "https://today.line.me/th/v3/article/qo3NPKK?referral=Newscentral",
+   "term": "เอ ล นี้ โญ",
+   "traffic": 500,
+   "news_title": "น้ำท่วมจากเอลนีโญในเอกวาดอร์คร่าชีวิตพุ่ง 19 ศพ สูญหายอีก 1 ราย",
+   "news_url": "https://www.thairath.co.th/news/foreign/2979409",
    "rank": 1
   },
   {
-   "term": "ชวลิตยงใจยุทธ",
-   "traffic": 2000,
-   "news_title": "คนใกล้ชิด เล่าอาการ พล.อ. ชวลิต ก่อนถึงแก่อนิจกรรม ท่านร้องไห้ตอนลูกหลานเยี่ยม",
-   "news_url": "https://hilight.kapook.com/view/501317",
+   "term": "ราคาทองวันนี้ล่าสุด",
+   "traffic": 500,
+   "news_title": "ราคา“ทองคำ”วันนี้ -100 บาท “รูปพรรณ” ขายออก 60,100 บาท",
+   "news_url": "https://www.thaipbs.or.th/news/content/574526",
    "rank": 2
   },
   {
-   "term": "สี จิ้นผิง",
-   "traffic": 2000,
-   "news_title": "\"สี จิ้นผิง\" เตือนจีนเลี่ยง “กับดัก” ชี้ต้องยึดเศรษฐกิจจริง ไม่ใช่ไล่ตามกระแส",
-   "news_url": "https://mgronline.com/china/detail/9690000119243",
+   "term": "เอลนีโญ",
+   "traffic": 500,
+   "news_title": "ปี 2570 ยิ่งร้อน ยิ่งจน? เปิดภาพเศรษฐกิจไทยใต้เงา ‘Godzilla El Niño’ เมื่ออาหารแพงขึ้น แต่คนปลูกอาจจนลง",
+   "news_url": "https://thestandard.co/godzilla-el-nino-2027/",
    "rank": 3
   },
   {
-   "term": "แลกธนบัตรที่ระลึก",
-   "traffic": 500,
-   "news_title": "วิธีแลกธนบัตรที่ระลึก \"พระพันปีหลวง\" 100 บาท เริ่ม 21 ธ.ค. 69",
-   "news_url": "https://www.sanook.com/money/963015/",
+   "term": "apple",
+   "traffic": 200,
+   "news_title": "Own one of these iPhones? Claim your share of Apple's $250M",
+   "news_url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
    "rank": 4
   },
   {
-   "term": "날씨",
+   "term": "ศาลอาญาคดีทุจริตและประพฤติมิชอบ",
    "traffic": 200,
-   "news_title": "[날씨] 아침 찬 바람에 영하권 강추위…서울 최저 -5.5℃",
-   "news_url": "https://www.yonhapnewstv.co.kr/news/MYH202612210925451Us",
+   "news_title": "ศาลอาญาคดีทุจริตฯ ตรวจคำฟ้อง กกต.คดี \"ฮั้ว สว.\" จับตารับพิจารณาหรือไม่",
+   "news_url": "https://www.thaipbs.or.th/news/content/574528",
    "rank": 5
   },
   {
-   "term": "บักส์ พบ วอร์ริเออส์",
-   "traffic": 100,
-   "news_title": "Bucks' AJ Green: Starting versus Golden State",
-   "news_url": "https://www.cbssports.com/fantasy/basketball/news/bucks-aj-green-starting-versus-golden-state/",
+   "term": "lance henriksen",
+   "traffic": 200,
+   "news_title": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
+   "news_url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
    "rank": 6
   },
   {
-   "term": "天气",
-   "traffic": 100,
-   "news_title": "北方即将迎来另一场严寒天气，而南方气温也在下降。",
-   "news_url": "https://www.vietnam.vn/zh-cn/phia-bac-sap-co-them-dot-ret-dam-nam-bo-ha-nhiet",
+   "term": "ท็อปนรากรคือใคร",
+   "traffic": 200,
+   "news_title": "",
+   "news_url": "",
    "rank": 7
   },
   {
-   "term": "ผลบอลพรีเมียร์ลีกล่าสุด",
+   "term": "ไทยช่วยไทยพลัส",
    "traffic": 100,
-   "news_title": "สรุปผลบอลพรีเมียร์ลีก อังกฤษ วันที่ 21 ธ.ค. 69 เจ้าบ้านไร้พ่าย ผลบอลพรีเมียร์ลีก",
-   "news_url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979391",
+   "news_title": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน",
+   "news_url": "https://www.thaipbs.or.th/news/content/574547",
    "rank": 8
   },
   {
-   "term": "กรานาด้า",
+   "term": "ปอนด์ ปภังกร",
    "traffic": 100,
-   "news_title": "En Español-Castellón vs. Granada 20/12/26 - Mira Partido en vivo",
-   "news_url": "https://espndeportes.espn.com/watch/player/_/eventCalendarId/401882286",
+   "news_title": "อาลัย “ปอนด์ ปภังกร” อดีตพระเอกหมอลำระเบียบวาทะศิลป์ เสียชีวิตจากอุบัติเหตุรถตกข้างทาง",
+   "news_url": "https://mgronline.com/entertainment/detail/9690000119661",
    "rank": 9
   },
   {
-   "term": "psv",
+   "term": "ต่ายอรทัย",
    "traffic": 100,
-   "news_title": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
-   "news_url": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
+   "news_title": "น่ารักมาก! ไผ่ พงศธร ส่งกำลังใจ ต่าย อรทัย ความจริงสุดสะเทือนใจ แบกภาระคนเดียว | News In Thailand",
+   "news_url": "https://today.line.me/th/v3/article/x26zXjG",
    "rank": 10
   }
  ]
