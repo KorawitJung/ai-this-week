@@ -103,18 +103,6 @@
   {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Orwell reader",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png",
-   "commons_title": "File:Screenshot of Claude.ai web app.png",
-   "credit": "ภาพ: Orwell reader / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-6.png",
-   "on": "beat1"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
    "license": "Public domain",
    "license_url": "https://commons.wikimedia.org/wiki/File:Claude_3.5_Sonnet_example_screenshot.webp",
    "author": "Software: Anthropic PBC\nArtwork and Screenshot:\n\nVulcanSphere",
@@ -122,7 +110,7 @@
    "commons_title": "File:Claude 3.5 Sonnet example screenshot.webp",
    "credit": "ภาพ: Software: Anthropic PBC\nArtwork and Scre / Wikimedia Commons (Public domain)",
    "file": "img/commons-9.webp",
-   "on": "beat2"
+   "on": "beat1"
   },
   {
    "kind": "commons",
@@ -134,7 +122,7 @@
    "commons_title": "File:Grafica Nvidia B200.jpg",
    "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
    "file": "img/commons-3.jpg",
-   "on": "beat3"
+   "on": "beat2"
   },
   {
    "kind": "youtube",
@@ -157,7 +145,7 @@
     "img/video-1-review-2.jpg",
     "img/video-1-review-3.jpg"
    ],
-   "on": "beat4"
+   "on": "beat3"
   },
   {
    "kind": "og_image",
@@ -170,7 +158,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat5"
+   "on": "beat4"
   },
   {
    "kind": "commons",
@@ -182,7 +170,7 @@
    "commons_title": "File:Yann LeCun - 2025 (cropped).jpg",
    "credit": "ภาพ: Ecole  polytechnique from Paris / Wikimedia Commons (CC BY-SA 2.0)",
    "file": "img/commons-7.jpg",
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "youtube",
@@ -205,7 +193,7 @@
     "img/video-2-review-2.jpg",
     "img/video-2-review-3.jpg"
    ],
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "commons",
@@ -217,7 +205,7 @@
    "commons_title": "File:Homepage of HUGGING FACE Website magnified on logo with magnifying glass (53146954891).jpg",
    "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
    "file": "img/commons-1.jpg",
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "youtube",
@@ -240,7 +228,7 @@
     "img/video-3-review-2.jpg",
     "img/video-3-review-3.jpg"
    ],
-   "on": "beat7"
+   "on": "beat6"
   },
   {
    "kind": "commons",
@@ -252,7 +240,7 @@
    "commons_title": "File:NVIDIA Headquarters.jpg",
    "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
    "file": "img/commons-4.jpg",
-   "on": "beat7"
+   "on": "beat6"
   },
   {
    "kind": "og_image",
@@ -265,7 +253,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat8"
+   "on": "beat7"
   },
   {
    "kind": "commons",
@@ -277,7 +265,7 @@
    "commons_title": "File:Dario Amodei at TechCrunch Disrupt 2023 03.jpg",
    "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
    "file": "img/commons-10.jpg",
-   "on": "beat9"
+   "on": "beat8"
   },
   {
    "kind": "commons",

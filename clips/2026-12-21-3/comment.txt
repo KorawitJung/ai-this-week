@@ -4,7 +4,6 @@
 - https://tech.yahoo.com/ai/claude/articles/anthropic-facing-backlash-other-ai-221408204.html
 - https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/
 - https://thereader.ai/news/technology/time-to-declaude-anthropic-wants-to-limit-ai-research-developers-are-fighting-back-by-boycotting-claude-6b28bfbe8cced4d0e6bd7d86
-- https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png (Orwell reader, CC BY-SA 4.0)
 - https://commons.wikimedia.org/wiki/File:Claude_3.5_Sonnet_example_screenshot.webp (Software: Anthropic PBC
 Artwork and Screenshot:
 

@@ -12,7 +12,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Voice | Andrew (edge-tts) for Thai, English and Mandarin; AI read เอไอ | `spec.voice`, `VOICE`, `MOODS` |
 | Extra tracks | `say_en` -> `english.mp3`, `say_zh` -> `mandarin.mp3`, in the Thai slots | `english_track()`, `mandarin_track()` |
 | Thai accent | English names, acronyms and figures said the Thai way; `check` lists unknown words | `thai_accent.py`, `pipeline/say_th.json` |
-| Pace and length | 1.5x throughout; 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
+| Pace and length | 1.5x throughout (`"speed"` in a spec overrides it for one clip); 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
 | Screen | Bilingual, Thai and English subtitles; Thai caption and YouTube title | `clip.html`, `spec.caption_th` |
 | Scene order | Hook, story, recap cards, close on the takeaway | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on a blurred backdrop | `is_landscape`, `backdrop()` |

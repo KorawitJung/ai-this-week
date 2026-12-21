@@ -92,7 +92,6 @@
  ],
  "beats": [
   "From the next *Opus*: no pretraining help",
-  "Blocked at *every model size*",
   "*Not all* AI research is blocked",
   "Why? A shared recipe *can't be recalled*",
   "#3# risks Anthropic wants to slow",
@@ -132,18 +131,6 @@
   {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Orwell reader",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png",
-   "commons_title": "File:Screenshot of Claude.ai web app.png",
-   "credit": "ภาพ: Orwell reader / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-6.png",
-   "on": "beat1"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
    "license": "Public domain",
    "license_url": "https://commons.wikimedia.org/wiki/File:Claude_3.5_Sonnet_example_screenshot.webp",
    "author": "Software: Anthropic PBC\nArtwork and Screenshot:\n\nVulcanSphere",
@@ -151,7 +138,7 @@
    "commons_title": "File:Claude 3.5 Sonnet example screenshot.webp",
    "credit": "ภาพ: Software: Anthropic PBC\nArtwork and Scre / Wikimedia Commons (Public domain)",
    "file": "img/commons-9.webp",
-   "on": "beat2"
+   "on": "beat1"
   },
   {
    "kind": "commons",
@@ -163,7 +150,7 @@
    "commons_title": "File:Grafica Nvidia B200.jpg",
    "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
    "file": "img/commons-3.jpg",
-   "on": "beat3"
+   "on": "beat2"
   },
   {
    "kind": "youtube",
@@ -186,7 +173,7 @@
     "img/video-1-review-2.jpg",
     "img/video-1-review-3.jpg"
    ],
-   "on": "beat4"
+   "on": "beat3"
   },
   {
    "kind": "og_image",
@@ -199,7 +186,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat5"
+   "on": "beat4"
   },
   {
    "kind": "commons",
@@ -211,7 +198,7 @@
    "commons_title": "File:Yann LeCun - 2025 (cropped).jpg",
    "credit": "ภาพ: Ecole  polytechnique from Paris / Wikimedia Commons (CC BY-SA 2.0)",
    "file": "img/commons-7.jpg",
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "youtube",
@@ -234,7 +221,7 @@
     "img/video-2-review-2.jpg",
     "img/video-2-review-3.jpg"
    ],
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "commons",
@@ -246,7 +233,7 @@
    "commons_title": "File:Homepage of HUGGING FACE Website magnified on logo with magnifying glass (53146954891).jpg",
    "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
    "file": "img/commons-1.jpg",
-   "on": "beat6"
+   "on": "beat5"
   },
   {
    "kind": "youtube",
@@ -269,7 +256,7 @@
     "img/video-3-review-2.jpg",
     "img/video-3-review-3.jpg"
    ],
-   "on": "beat7"
+   "on": "beat6"
   },
   {
    "kind": "commons",
@@ -281,7 +268,7 @@
    "commons_title": "File:NVIDIA Headquarters.jpg",
    "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
    "file": "img/commons-4.jpg",
-   "on": "beat7"
+   "on": "beat6"
   },
   {
    "kind": "og_image",
@@ -294,7 +281,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat8"
+   "on": "beat7"
   },
   {
    "kind": "commons",
@@ -306,7 +293,7 @@
    "commons_title": "File:Dario Amodei at TechCrunch Disrupt 2023 03.jpg",
    "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
    "file": "img/commons-10.jpg",
-   "on": "beat9"
+   "on": "beat8"
   },
   {
    "kind": "commons",
@@ -384,7 +371,6 @@
  },
  "beats_th": [
   "เริ่มที่ *Opus* รุ่นถัดไป ไม่ช่วย pretraining",
-  "บล็อก *ทุกขนาดโมเดล*",
   "*ไม่ได้ห้าม* งานวิจัย AI ทั้งหมด",
   "เพราะสูตรที่หลุดแล้ว *เรียกคืนไม่ได้*",
   "*3 ความเสี่ยง* ที่ Anthropic อยากชะลอ",
@@ -401,17 +387,17 @@
    "label_th": "อะไรโดนบล็อก"
   },
   {
-   "beat": 3,
+   "beat": 2,
    "label": "Why",
    "label_th": "เหตุผล"
   },
   {
-   "beat": 5,
+   "beat": 4,
    "label": "The backlash",
    "label_th": "กระแสต้าน"
   },
   {
-   "beat": 9,
+   "beat": 8,
    "label": "Anthropic's side",
    "label_th": "ฝั่ง Anthropic"
   }
@@ -441,19 +427,6 @@
    ]
   },
   "beat1": {
-   "type": "checklist",
-   "items": [
-    "Training data",
-    "Model architecture",
-    "Scaling up"
-   ],
-   "cues": [
-    "ข้อมูล",
-    "โครงสร้าง",
-    "ขยาย"
-   ]
-  },
-  "beat2": {
    "type": "flow",
    "join": "arrow",
    "nodes": [
@@ -476,7 +449,7 @@
     "รุ่นก่อน"
    ]
   },
-  "beat3": {
+  "beat2": {
    "type": "flow",
    "join": "arrow",
    "nodes": [
@@ -499,7 +472,7 @@
     "เรียกคืน"
    ]
   },
-  "beat4": {
+  "beat3": {
    "type": "checklist",
    "items": [
     "Dangerous models spread",
@@ -512,17 +485,17 @@
     "จีน"
    ]
   },
-  "beat5": {
+  "beat4": {
    "type": "balance",
    "light": "Your Claude",
    "heavy": "Its own models"
   },
-  "beat6": {
+  "beat5": {
    "type": "stamp",
    "text": "Time to declaude",
    "note": "Yann LeCun, on X"
   },
-  "beat7": {
+  "beat6": {
    "type": "flow",
    "join": "arrow",
    "nodes": [
@@ -545,12 +518,12 @@
     "ดาว"
    ]
   },
-  "beat8": {
+  "beat7": {
    "type": "stamp",
    "text": "No reliable count",
    "note": "One tally: 291 of 374 against"
   },
-  "beat9": {
+  "beat8": {
    "type": "checklist",
    "items": [
     "Admits good research gets hit",
@@ -567,53 +540,51 @@
  "voice": "edge",
  "say": {
   "hook": "Claude จะไม่ช่วยคิดสูตรสร้าง AI แล้ว แต่ครัวของ Anthropic เองยังทำได้ จนคนแห่ติดแท็ก DeClaude!",
-  "beat0": "Anthropic ประกาศว่า ตั้งแต่ Opus รุ่นถัดไป งานวิจัย pretraining ขั้นแรกของการสร้างโมเดลภาษา Claude จะไม่ช่วย",
-  "beat1": "ที่โดนคือข้อมูลฝึก โครงสร้างโมเดล ไปจนถึงการขยายโมเดล ไม่ว่าขนาดเล็กหรือใหญ่",
-  "beat2": "ไม่ได้ห้ามทุกอย่างนะ งานอื่นอย่างระบบตรวจโกงยังทำได้ ถ้าโดนบล็อก แอปจะสลับไป Claude รุ่นก่อนให้เห็นเลย",
-  "beat3": "ทำไมต้องห้าม? Anthropic บอกว่าสูตรที่ทำให้ AI เก่งขึ้นโดยใช้ชิปน้อยลง หลุดไปแล้วเรียกคืนไม่ได้",
-  "beat4": "บริษัทกลัวสามเรื่อง โมเดลอันตรายแพร่ออกไป AI โตเร็วเกินคนคุม และจีนไล่ทัน",
-  "beat5": "แต่... จุดที่คนโกรธคือ โมเดลวิจัยภายในของ Anthropic ไม่มีข้อจำกัดนี้ ครัวตัวเองยังเปิดอยู่",
-  "beat6": "Yann LeCun ตอบสั้นๆ ว่า ได้เวลา declaude แล้ว ส่วนซีอีโอ Hugging Face บอกว่า เป็นการตัดสินใจที่แย่มาก!",
-  "beat7": "Nvidia ก็บอกว่างงกับการจำกัดงานวิจัย แถมมีไลเซนส์ใหม่ที่ใช้ได้ทุกคน ยกเว้น Anthropic ได้ไปกว่า 13,000 ดาว!",
-  "beat8": "เลิกใช้กันทั้งวงการจริงไหม? ยังไม่มีตัวเลขที่เชื่อได้ มีแค่วิศวกรคนหนึ่งนับเอง 374 ความเห็น ค้าน 291",
-  "beat9": "Anthropic ยอมรับว่างานวิจัยดีๆ บางส่วนจะโดนด้วย และบอกว่าตัวเองก็เลื่อนการฝึกรอบใหญ่ไปอย่างน้อยหกสัปดาห์",
+  "beat0": "ตั้งแต่ Opus รุ่นถัดไป งานวิจัย pretraining ขั้นแรกของการสร้างโมเดลภาษา Claude จะไม่ช่วย",
+  "beat1": "ไม่ได้ห้ามทุกอย่างนะ งานอย่างระบบตรวจโกงยังทำได้ ถ้าโดนบล็อก แอปจะสลับไป Claude รุ่นก่อน",
+  "beat2": "ทำไม? Anthropic บอกว่าสูตรที่ทำให้ AI เก่งขึ้นโดยใช้ชิปน้อยลง หลุดไปแล้วเรียกคืนไม่ได้",
+  "beat3": "บริษัทกลัวสามเรื่อง โมเดลอันตรายแพร่ออกไป AI โตเร็วเกินคนคุม และจีนไล่ทัน",
+  "beat4": "แต่... ที่คนโกรธคือ โมเดลวิจัยภายในของ Anthropic ไม่มีข้อจำกัดนี้ ครัวตัวเองยังเปิดอยู่",
+  "beat5": "Yann LeCun ตอบสั้นๆ ว่า ได้เวลา declaude แล้ว ส่วนซีอีโอ Hugging Face บอกว่า เป็นการตัดสินใจที่แย่มาก!",
+  "beat6": "Nvidia ก็งงกับการจำกัดงานวิจัย ส่วนไลเซนส์ใหม่ที่ห้ามแค่ Anthropic ได้ไปกว่า 13,000 ดาว!",
+  "beat7": "เลิกใช้กันทั้งวงการจริงไหม? ยังไม่มีตัวเลขที่เชื่อได้",
+  "beat8": "Anthropic ยอมรับว่างานวิจัยดีๆ บางส่วนจะโดนด้วย และบอกว่าตัวเองก็เลื่อนการฝึกรอบใหญ่ไปอย่างน้อยหกสัปดาห์",
   "card0": "สรุปประเด็น! หนึ่ง Opus รุ่นถัดไปจะบล็อกงานวิจัย pretraining",
   "card1": "สอง คนโกรธ เพราะโมเดลภายในของ Anthropic ไม่โดนด้วย",
-  "card2": "สาม Opus รุ่นใหม่ยังไม่มีวันเปิดตัว และยังไม่รู้ว่ามีคนเลิกใช้จริงกี่คน",
+  "card2": "สาม ยังไม่มีวันเปิดตัว และยังไม่รู้ว่ามีคนเลิกใช้จริงกี่คน",
   "close": "สูตรยังอยู่ในครัวของ Anthropic ส่วนคนข้างนอกถามว่า ทำไมเข้าไม่ได้"
  },
  "say_en": {
-  "hook": "Claude will stop helping with the recipe for AI, but Anthropic's own kitchen stays open. Cue DeClaude!",
-  "beat0": "Starting with the next Opus, Anthropic says, Claude won't help research pretraining, the first stage of building language models.",
-  "beat1": "That covers training data, model architecture and scaling, at every model size.",
-  "beat2": "Not everything is blocked. Fraud tools, for example, are fine. Blocked work visibly falls back to an earlier Claude.",
-  "beat3": "Why? Anthropic says a recipe for better AI on fewer chips can't be recalled once it's out.",
-  "beat4": "It names three risks: dangerous models spreading, AI outpacing human control, and China catching up.",
-  "beat5": "But here's what angered people: Anthropic's internal research models don't have these limits.",
-  "beat6": "Yann LeCun replied, time to declaude. Hugging Face's CEO called it a very bad decision!",
-  "beat7": "Nvidia said restricting research confuses us. And a license for everyone except Anthropic passed 13,000 stars!",
-  "beat8": "Is the whole field leaving? There's no reliable count. One engineer tallied 374 replies, 291 against.",
-  "beat9": "Anthropic admits some legitimate research will be hit, and says it delayed its own big training run at least six weeks.",
+  "hook": "Claude will stop helping with AI's recipe, but Anthropic's own kitchen stays open. Cue DeClaude!",
+  "beat0": "From the next Opus, Claude won't help research pretraining, the first stage of building language models.",
+  "beat1": "Not everything is blocked. Fraud tools are fine. Blocked work falls back to an earlier Claude.",
+  "beat2": "Why? Anthropic says a recipe for better AI on fewer chips can't be recalled once it's out.",
+  "beat3": "Three fears: dangerous models spread, AI outpaces control, and China catches up.",
+  "beat4": "But here's what angered people: Anthropic's internal research models don't have these limits.",
+  "beat5": "Yann LeCun replied, time to declaude. Hugging Face's CEO called it a very bad decision!",
+  "beat6": "Nvidia is confused by the limits. A license barring only Anthropic passed 13,000 stars!",
+  "beat7": "Is the whole field leaving? There's no reliable count.",
+  "beat8": "Anthropic admits some good research will be hit, and says it delayed its own big training run at least six weeks.",
   "card0": "Recap! One: the next Opus will block pretraining research.",
   "card1": "Two: people are angry that Anthropic's own models are exempt.",
   "card2": "Three: no release date yet, and no reliable count of who left.",
   "close": "The recipe stays in Anthropic's kitchen, and people outside are asking why they can't come in."
  },
  "say_zh": {
-  "hook": "Claude将不再帮人研究AI配方，自家厨房却照常，引发抵制！",
-  "beat0": "Anthropic说，下一代Opus起，Claude不再协助预训练研究，即构建语言模型的第一步。",
-  "beat1": "范围包括训练数据、模型架构和规模扩展，模型大小都算。",
-  "beat2": "并非全禁，反欺诈工具仍可做。被拦截时，会明确切换到较早的Claude。",
-  "beat3": "为什么？Anthropic说，用更少芯片做出更强AI的配方，一旦流出就收不回来。",
-  "beat4": "它担心三件事：危险模型扩散、AI快过人类控制、中国追上。",
-  "beat5": "但让人生气的是，Anthropic内部的研究模型没有这些限制。",
-  "beat6": "Yann LeCun回应：该declaude了。Hugging Face的CEO称这是非常糟糕的决定！",
-  "beat7": "Nvidia说限制研究令人困惑。一份只排除Anthropic的许可证已获一万三千多颗星！",
-  "beat8": "整个行业都弃用了吗？没有可靠数字。一位工程师自己统计374条回应，291条反对。",
-  "beat9": "Anthropic承认部分正当研究会受影响，称自己也推迟大型训练至少六周。",
-  "card0": "总结一下！第一，下一代Opus将拦截预训练研究。",
-  "card1": "第二，人们不满其内部模型不受限。",
-  "card2": "第三，尚无发布日期，也没有可靠的弃用人数。",
-  "close": "配方留在Anthropic的厨房，外面的人在问，为何进不去。"
- }
+  "hook": "Claude不再帮人研究AI配方，自家厨房照开，引发抵制！",
+  "beat0": "下代Opus起，Claude不再协助预训练研究，即造语言模型第一步。",
+  "beat1": "并非全禁，反欺诈工具仍可做。被拦就转到旧版Claude。",
+  "beat2": "为什么？Anthropic说，省芯片的AI配方，流出就收不回。",
+  "beat3": "它担心三件事：危险模型扩散、AI失控、中国追上。",
+  "beat4": "但让人生气的是，Anthropic内部的研究模型没有这些限制。",
+  "beat5": "Yann LeCun说：该declaude了。Hugging Face的CEO称这决定非常糟！",
+  "beat6": "Nvidia对限制感到困惑。只禁Anthropic的许可证，超一万三千星！",
+  "beat7": "整个行业都弃用了吗？没有可靠数字。",
+  "beat8": "Anthropic承认部分好研究会受影响，称自己也推迟大训练至少六周。",
+  "card0": "总结！一，下代Opus将拦截预训练。",
+  "card1": "二，人们不满其内部模型不受限。",
+  "card2": "三，发布日期未定，弃用人数也不明。",
+  "close": "配方留在Anthropic厨房，外人问，为何进不去。"
+ },
+ "speed": 1.25
 }
