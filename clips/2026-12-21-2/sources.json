@@ -1,0 +1,281 @@
+{
+ "story": {
+  "title_th": "มีรายงานว่า FAA อยากให้ AI รับงานคุมจราจรทางอากาศบางส่วน",
+  "summary_th": "New York Times รายงานว่าผู้บริหาร FAA ผลักดันให้ AI ทำงานบางส่วนของเจ้าหน้าที่ควบคุมการจราจรทางอากาศ FAA ปฏิเสธว่าไม่ได้จะแทนที่คน",
+  "title_en": "FAA officials push for AI to take over some air traffic controller duties",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5",
+  "source": "WIS News 10",
+  "facts": [
+   {
+    "text": "The New York Times reported on Friday that FAA officials are pushing for AI to take over some duties of human air traffic controllers. The effort is in the early stages, led by Administrator Bryan Bedford, with no clear timeline.",
+    "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+   },
+   {
+    "text": "Chris Wilbanks, deputy chief of the FAA's air traffic division, told employees last month the agency is seeking to let AI direct aircraft at high altitudes, with human supervisors as 'control by exception', intervening only in an emergency.",
+    "url": "https://www.mediaite.com/media/news/faa-is-reportedly-pushing-for-bigger-ai-role-in-air-traffic-control/"
+   },
+   {
+    "text": "Bedford told Fox Business in June that AI would let controllers focus on the exceptions rather than all 18 million flights a year, and said AI was meant to help controllers, not replace them.",
+    "url": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549"
+   },
+   {
+    "text": "The FAA told AFP that any suggestion it plans to replace air traffic controllers with AI was 'categorically false'.",
+    "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+   },
+   {
+    "text": "FAA spokeswoman Hannah Walden said expanding the use of AI would only happen if it is confirmed to be safe. Officials say it could take years to implement a system.",
+    "url": "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/"
+   },
+   {
+    "text": "SMART, deployed nationwide on November 10, is an AI program that gives controllers rerouting recommendations to avoid weather and scheduling delays.",
+    "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+   },
+   {
+    "text": "Controller Michael Rejent, in a whistleblower disclosure, says SMART has led to incidents that put planes at risk. The Government Accountability Project says on his behalf that it adds confusion and workload. These are allegations.",
+    "url": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549"
+   },
+   {
+    "text": "The controllers' union NATCA said it was not involved in the design, testing or implementation of SMART, and that new technology should complement and not replace controllers.",
+    "url": "https://www.yahoo.com/news/us/articles/faas-rollout-smart-ai-system-120000705.html"
+   },
+   {
+    "text": "The FAA and NATCA face a shortage of thousands of certified controllers. The agency's updated plan targets 12,563, down from the previous goal of 14,633.",
+    "url": "https://www.yahoo.com/news/us/articles/faas-rollout-smart-ai-system-120000705.html"
+   },
+   {
+    "text": "House Democrats asked the Government Accountability Office to review the FAA's SMART strategy, performance metrics and safety risk management.",
+    "url": "https://gizmodo.com/the-faa-is-rolling-out-its-ai-air-traffic-tool-nationwide-2000839347"
+   },
+   {
+    "text": "Transportation Secretary Sean Duffy told CBS News in April that AI is a tool and will not replace controllers in managing the airspace.",
+    "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+   }
+  ],
+  "pages": [
+   "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+   "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
+   "https://www.mediaite.com/media/news/faa-is-reportedly-pushing-for-bigger-ai-role-in-air-traffic-control/",
+   "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+   "https://www.yahoo.com/news/us/articles/faas-rollout-smart-ai-system-120000705.html",
+   "https://gizmodo.com/the-faa-is-rolling-out-its-ai-air-traffic-tool-nationwide-2000839347"
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-21T06:42:32+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: wistv.com",
+   "source_page": "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+   "image_url": "https://gray-wistv-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "MBisanz",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DOT-FAA_Headquarters_by_Matthew_Bisanz.JPG",
+   "commons_title": "File:DOT-FAA Headquarters by Matthew Bisanz.JPG",
+   "credit": "ภาพ: MBisanz / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "source_page": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "title": "Air traffic controller stress comes into focus after LaGuardia plane crash",
+   "cut": [
+    34.0,
+    40.0
+   ],
+   "about": "An airliner in flight, AP footage",
+   "seconds": 6.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg",
+   "author": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg",
+   "commons_title": "File:Air traffic controllers at the Washington ARTCC.jpg",
+   "credit": "ภาพ: Work of the United States Federal Govern / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg",
+   "author": "Federal Aviation Administration",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg",
+   "commons_title": "File:FAA Administrator Bryan Bedford.jpg",
+   "credit": "ภาพ: Federal Aviation Administration / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-3.jpg",
+   "credit": "ภาพ: mediaite.com",
+   "source_page": "https://www.mediaite.com/media/news/faa-is-reportedly-pushing-for-bigger-ai-role-in-air-traffic-control/",
+   "image_url": "https://www.mediaite.com/wp-content/uploads/2026/11/AP26318060282275.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "source_page": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "title": "Air traffic controller stress comes into focus after LaGuardia plane crash",
+   "cut": [
+    41.0,
+    44.0
+   ],
+   "about": "The Federal Aviation Administration seal",
+   "seconds": 3.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/6-5.jpg",
+   "credit": "ภาพ: yahoo.com",
+   "source_page": "https://www.yahoo.com/news/us/articles/faas-rollout-smart-ai-system-120000705.html",
+   "image_url": "https://s.yimg.com/lo/mysterio/api/dc86552f111be016a88dc305070b837860257da7d5cf7f646d4e474ba96ce966/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fflying_articles_763%2Fb7318e7d6aedca98dfe43306c2a644f3.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "source_page": "https://www.youtube.com/watch?v=54g8waMr-Bc",
+   "title": "Air traffic controller stress comes into focus after LaGuardia plane crash",
+   "cut": [
+    51.0,
+    56.0
+   ],
+   "about": "An airport control tower in the United States",
+   "seconds": 5.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:AirTraffic-8.jpg",
+   "author": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AirTraffic-8.jpg",
+   "commons_title": "File:AirTraffic-8.jpg",
+   "credit": "ภาพ: Work of the United States Federal Govern / Wikimedia Commons (Public domain)",
+   "file": "img/commons-4.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "ajay_suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Government_Accountability_Office_Building_(53840039241).jpg",
+   "commons_title": "File:Government Accountability Office Building (53840039241).jpg",
+   "credit": "ภาพ: ajay_suresh / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat9"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Noah Wulf",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Airliner_Contrail.jpg",
+   "commons_title": "File:Airliner Contrail.jpg",
+   "credit": "ภาพ: Noah Wulf / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-2.jpg",
+   "credit": "ภาพ: gizmodo.com",
+   "source_page": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
+   "image_url": "https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1200x675.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-4.jpg",
+   "credit": "ภาพ: cp24.com",
+   "source_page": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+   "image_url": "https://www.cp24.com/resizer/v2/SNLHM57JNPBAA2VAY4DOMRIJIM.jpg?smart=true&auth=fc2bfe73c4bc67970481d6a6fc1988eda9a2a109136e0d6a59aae68b135b496b&width=1200&height=630",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: wistv.com",
+   "source_page": "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+   "about": "Page headline: FAA officials push for AI to take over some air traffic controller duties",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  }
+ ]
+}

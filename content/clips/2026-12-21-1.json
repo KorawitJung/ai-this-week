@@ -1,0 +1,605 @@
+{
+ "id": "2026-12-21-1",
+ "story": {
+  "title_th": "วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI ชุดใหม่",
+  "summary_th": "วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI โดยไม่มีใครคัดค้าน สภาผู้แทนอาจลงมติวันจันทร์",
+  "title_en": "US Senate passes new chip export controls",
+  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "source": "TechCrunch",
+  "facts": [
+   {
+    "text": "The Senate passed the package by unanimous consent early on Sunday, December 20, 2026. It combines language from 3 bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The AI Overwatch Act would bar exports of the most powerful AI chips to US adversaries, including China, Iran, Cuba and North Korea.",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   },
+   {
+    "text": "The Chip Security Act would require exported chips to include location verification technologies or other ways to track the products and ensure they are not improperly diverted.",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+   },
+   {
+    "text": "The MATCH Act would block sales of chipmaking equipment to companies in adversary countries. Allies would have to impose the same limits, or the US would apply its rules to their companies' tools.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The legislation comes amid a widening congressional investigation into the administration's handling of exports, as Nvidia's most advanced AI chips reached China despite US restrictions. Schumer said it was aimed in particular at Nvidia.",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+   },
+   {
+    "text": "Politico obtained the bill text and called it the most sweeping crackdown on AI chip exports in years. It also includes the BLADE Act, aimed at the theft of American AI models, and raises civil penalties for export control violations.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The three measures had been folded into the annual defence bill, which failed; senators then passed them on their own before leaving for the holidays.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The Dutch government opposes the MATCH Act, which would further limit ASML's sales in China. Prime minister Rob Jetten told Trump it was 'a bad, bad bill'.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The House returns on Monday, December 21, and is expected to use a fast-track process that needs a two-thirds majority. If it passes, it goes to President Donald Trump.",
+    "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+   },
+   {
+    "text": "The exact vote tally and final bill text were not immediately released; Bloomberg reported lawmakers expect to take it up Monday.",
+    "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+   },
+   {
+    "text": "Sen. Tom Cotton leads the Chip Security Act; Sens. Pete Ricketts and Andy Kim introduced the MATCH Act; Sens. Elizabeth Warren and Jim Banks introduced the AI Overwatch Act.",
+    "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+   }
+  ],
+  "pages": [
+   "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+   "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-21T06:42:32+07:00",
+ "hook": "Senate backs *3 locks* on AI chips",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "The Senate passed AI chip export curbs with *no objection*"
+  },
+  {
+   "head": "What it would do",
+   "text": "Block top chips, *track* them, restrict chipmaking tools"
+  },
+  {
+   "head": "What's next",
+   "text": "*Not law yet*: it needs the House, then President Trump"
+  }
+ ],
+ "beats": [
+  "#3# bills, one package, no objection",
+  "Lock 1: no *top AI chips* for US adversaries",
+  "Lock 2: exported chips must be *trackable*",
+  "Lock 3: no *chipmaking tools* either",
+  "Nvidia's top chips *reached China* anyway",
+  "It also targets *AI model theft*",
+  "But the Dutch call one part a *bad bill*",
+  "The House needs a *two-thirds* vote",
+  "*Not law* until the president acts"
+ ],
+ "takeaway": "*3 locks* are ready; the House holds the next key",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: aljazeera.com",
+   "source_page": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+   "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.webp",
+   "credit": "ภาพ: TechCrunch",
+   "source_page": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "image_url": "https://media.thenextweb.com/2026/10/us-flag-capitol-dome-washington.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-4.jpg",
+   "credit": "ภาพ: foxbusiness.com",
+   "source_page": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+   "image_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/12/0/0/nvidia.jpg?ve=1&tl=1",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg",
+   "author": "U.S. Senate Photo Office",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg",
+   "commons_title": "File:Tom Cotton official Senate photo.jpg",
+   "credit": "ภาพ: U.S. Senate Photo Office / Wikimedia Commons (Public domain)",
+   "file": "img/commons-6.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=926M7ESWupI",
+   "source_page": "https://www.youtube.com/watch?v=926M7ESWupI",
+   "title": "How ASML have become a European AI industry darling",
+   "cut": [
+    20.0,
+    25.0
+   ],
+   "about": "Workers with an ASML chipmaking machine in a clean room",
+   "seconds": 5.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Sen._Pete_Ricketts_official_portrait,_118th_Congress_4x5.jpg",
+   "author": "United States Congress",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sen._Pete_Ricketts_official_portrait,_118th_Congress_4x5.jpg",
+   "commons_title": "File:Sen. Pete Ricketts official portrait, 118th Congress 4x5.jpg",
+   "credit": "ภาพ: United States Congress / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=pXKSfWhsiQY",
+   "source_page": "https://www.youtube.com/watch?v=pXKSfWhsiQY",
+   "title": "Nvidia chips found illegally in China, Huang says",
+   "cut": [
+    7.6,
+    13.0
+   ],
+   "about": "Nvidia CEO Jensen Huang at the December 3 Senate hearing on chips found in China",
+   "seconds": 5.4,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "4300streetcar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ASML_air_freight_containers_in_Tainan_May_2025_1.jpg",
+   "commons_title": "File:ASML air freight containers in Tainan May 2025 1.jpg",
+   "credit": "ภาพ: 4300streetcar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-8.jpg",
+   "credit": "ภาพ: cnbc.com",
+   "source_page": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "image_url": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Martijn Beekman",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rob_Jetten_D66_(cropped).jpg",
+   "commons_title": "File:Rob Jetten D66 (cropped).jpg",
+   "credit": "ภาพ: Martijn Beekman / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=926M7ESWupI",
+   "source_page": "https://www.youtube.com/watch?v=926M7ESWupI",
+   "title": "How ASML have become a European AI industry darling",
+   "cut": [
+    127.0,
+    133.0
+   ],
+   "about": "ASML equipment containers being loaded for shipping",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+   "author": "A ansems",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+   "commons_title": "File:ASML headquarters Veldhoven.jpg",
+   "credit": "ภาพ: A ansems / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "John Brighenti from Rockville, MD, United States",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_at_night_(53385131597).jpg",
+   "commons_title": "File:United States Capitol at night (53385131597).jpg",
+   "credit": "ภาพ: John Brighenti from Rockville, MD, Unite / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-6.jpg",
+   "credit": "ภาพ: foxbusiness.com",
+   "source_page": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+   "image_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/931/523/elizabeth-warren-jensen-huang-hearing.jpg?ve=1&tl=1",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "about": "Page headline: ",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-21T12:35:46+07:00",
+ "title": "US Senate passes sweeping AI chip export controls",
+ "caption_th": {
+  "hook": "วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI โดยไม่มีใครคัดค้าน"
+   },
+   {
+    "head": "กฎหมายจะทำอะไร",
+    "text": "ห้ามส่งออกชิปแรงสุด ติดตามตำแหน่งชิป และคุมเครื่องผลิตชิป"
+   },
+   {
+    "head": "ขั้นต่อไป",
+    "text": "ยังไม่เป็นกฎหมาย ต้องผ่านสภาผู้แทนและประธานาธิบดีทรัมป์"
+   }
+  ],
+  "takeaway": "กุญแจสามดอกพร้อมแล้ว ดอกต่อไปอยู่ที่สภาผู้แทน"
+ },
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The 3 locks",
+   "label_th": "กุญแจสามดอก"
+  },
+  {
+   "beat": 4,
+   "label": "Why now",
+   "label_th": "ทำไมต้องตอนนี้"
+  },
+  {
+   "beat": 6,
+   "label": "Pushback",
+   "label_th": "เสียงค้าน"
+  },
+  {
+   "beat": 7,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "beats_th": [
+  "กฎหมาย 3 ฉบับ *ไม่มีใครค้าน*",
+  "ดอกที่ 1 ห้ามส่ง *ชิป AI แรงสุด* ให้คู่ปรับ",
+  "ดอกที่ 2 ชิปส่งออกต้อง *ติดตามได้*",
+  "ดอกที่ 3 คุม *เครื่องผลิตชิป* ด้วย",
+  "ชิปขั้นสูง Nvidia *ไปถึงจีน* แม้มีข้อห้าม",
+  "เอาผิดการ *ขโมยโมเดล AI* ด้วย",
+  "แต่เนเธอร์แลนด์เรียกว่า *กฎหมายที่แย่*",
+  "สภาผู้แทนต้องใช้เสียง *สองในสาม*",
+  "*ยังไม่เป็นกฎหมาย* จนกว่าจะถึงประธานาธิบดี"
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI Overwatch"
+    },
+    {
+     "icon": "search",
+     "label": "Chip Security"
+    },
+    {
+     "icon": "server",
+     "label": "MATCH"
+    }
+   ],
+   "cues": [
+    "Overwatch",
+    "Security",
+    "MATCH"
+   ]
+  },
+  "beat1": {
+   "type": "checklist",
+   "items": [
+    "China",
+    "Iran",
+    "Cuba",
+    "North Korea"
+   ],
+   "cues": [
+    "จีน",
+    "อิหร่าน",
+    "คิวบา",
+    "เกาหลีเหนือ"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Chip exported"
+    },
+    {
+     "icon": "search",
+     "label": "Location check"
+    },
+    {
+     "icon": "shield",
+     "label": "No diversion"
+    }
+   ],
+   "cues": [
+    "ส่งออก",
+    "ตำแหน่ง",
+    "ลักลอบ"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Chip tools"
+    },
+    {
+     "icon": "shield",
+     "label": "Sales blocked"
+    },
+    {
+     "icon": "users",
+     "label": "Allies must match"
+    }
+   ],
+   "cues": [
+    "เครื่องผลิตชิป",
+    "ห้ามขาย",
+    "พันธมิตร"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nvidia chips"
+    },
+    {
+     "icon": "alert",
+     "label": "US limits"
+    },
+    {
+     "icon": "home",
+     "label": "Reached China"
+    }
+   ],
+   "cues": [
+    "Nvidia",
+    "ข้อห้าม",
+    "จีน"
+   ],
+   "hot": 2
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "AI model theft",
+    "Higher civil penalties"
+   ],
+   "cues": [
+    "ขโมย",
+    "ค่าปรับ"
+   ]
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "A bad, bad bill",
+   "note": "Dutch PM, on the MATCH Act"
+  },
+  "beat7": {
+   "type": "stamp",
+   "text": "Two-thirds needed",
+   "note": "House vote, still ahead"
+  },
+  "beat8": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Senate: passed"
+    },
+    {
+     "icon": "users",
+     "label": "House: next"
+    },
+    {
+     "icon": "doc",
+     "label": "President"
+    }
+   ],
+   "cues": [
+    "วุฒิสภา",
+    "สภาผู้แทน",
+    "ประธานาธิบดี"
+   ],
+   "hot": 1
+  }
+ },
+ "voice": "edge",
+ "say": {
+  "hook": "วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI แบบไม่มีใครค้าน เหมือนเตรียมล็อกประตูด้วยกุญแจสามดอก!",
+  "beat0": "กฎหมายชุดนี้รวมสามฉบับ คือ AI Overwatch, Chip Security และ MATCH ผ่านเมื่อเช้ามืดวันอาทิตย์",
+  "beat1": "กุญแจดอกแรก ห้ามส่งออกชิป AI ที่แรงที่สุดไปประเทศคู่ปรับ เช่น จีน อิหร่าน คิวบา และเกาหลีเหนือ",
+  "beat2": "ดอกที่สอง ชิปที่ส่งออกต้องตรวจสอบตำแหน่งหรือติดตามได้ กันการลักลอบส่งต่อ",
+  "beat3": "ดอกที่สาม เครื่องผลิตชิปก็ห้ามขายให้บริษัทในประเทศเหล่านั้น และกดดันให้พันธมิตรคุมแบบเดียวกัน",
+  "beat4": "ทำไมต้องตอนนี้? เพราะชิปขั้นสูงของ Nvidia มีข้อห้ามอยู่แล้ว แต่ก็ยังไปถึงจีน สภาคองเกรสกำลังสอบเรื่องนี้",
+  "beat5": "ยังไม่จบแค่นี้! ร่างกฎหมายยังเล็งการขโมยโมเดล AI ของสหรัฐ และเพิ่มค่าปรับด้วย Politico เรียกว่าเข้มที่สุดในรอบหลายปี",
+  "beat6": "แต่... พันธมิตรไม่ได้เห็นด้วยทุกราย นายกเนเธอร์แลนด์บอกทรัมป์ว่า MATCH เป็นกฎหมายที่แย่มาก และจะจำกัดการขายของ ASML ในจีนด้วย",
+  "beat7": "ด่านต่อไปคือสภาผู้แทน คาดว่าจะพิจารณาวันจันทร์แบบเร่งด่วน ซึ่งต้องใช้เสียงถึงสองในสาม",
+  "beat8": "ตอนนี้ผ่านแค่วุฒิสภา ถ้าสภาผู้แทนเห็นชอบ จึงจะส่งต่อให้ประธานาธิบดีทรัมป์",
+  "card0": "สรุปประเด็น! หนึ่ง วุฒิสภาสหรัฐผ่านกฎหมายคุมส่งออกชิป AI โดยไม่มีใครค้าน",
+  "card1": "สอง ห้ามส่งชิปแรงสุด ติดตามตำแหน่งชิป และคุมเครื่องผลิตชิป",
+  "card2": "สาม ยังไม่เป็นกฎหมาย ต้องรอสภาผู้แทนและประธานาธิบดี",
+  "close": "กุญแจสามดอกพร้อมแล้ว แต่ประตูจะล็อกจริงไหม อยู่ที่สภาผู้แทนเป็นด่านต่อไป"
+ },
+ "say_en": {
+  "hook": "The US Senate just passed AI chip export controls with no objection, like fitting three locks on one door!",
+  "beat0": "The package joins three bills: AI Overwatch, Chip Security and MATCH. It passed early Sunday.",
+  "beat1": "Lock one would bar the most powerful AI chips from adversaries like China, Iran, Cuba and North Korea.",
+  "beat2": "Lock two: exported chips would need location checks or other tracking, to stop diversion.",
+  "beat3": "Lock three blocks sales of chipmaking tools there too, and pushes allies to set the same limits.",
+  "beat4": "Why now? Nvidia's most advanced chips reached China despite US limits, and Congress is investigating.",
+  "beat5": "And there's more! It also targets theft of American AI models and raises penalties. Politico calls it the most sweeping crackdown in years.",
+  "beat6": "But not every ally agrees. The Dutch prime minister called MATCH a bad, bad bill. It would limit ASML's sales in China.",
+  "beat7": "Next is the House, expected to take it up Monday on a fast track that needs a two-thirds majority.",
+  "beat8": "So far only the Senate has passed it. If the House agrees, it goes to President Trump.",
+  "card0": "Recap! One: the Senate passed AI chip export curbs with no objection.",
+  "card1": "Two: it would block top chips, track them, and restrict chipmaking tools.",
+  "card2": "Three: it's not law yet. The House and the president come next.",
+  "close": "The three locks are ready. Whether the door really shuts is up to the House next."
+ },
+ "say_zh": {
+  "hook": "美国参议院无异议通过AI芯片出口管制，像给大门装上三把锁！",
+  "beat0": "这套法案合并三项，周日凌晨通过。",
+  "beat1": "第一把锁：最强AI芯片禁止出口到中国、伊朗等国。",
+  "beat2": "第二把锁：出口芯片须能核验位置或追踪，防止转运。",
+  "beat3": "第三把锁：芯片制造设备也禁售，并要求盟友采取同样限制。",
+  "beat4": "为什么是现在？Nvidia最先进的芯片在限制下仍流入中国，国会正在调查。",
+  "beat5": "还没完！法案还针对窃取美国AI模型，并提高罚款。Politico称其为多年来最严。",
+  "beat6": "但并非盟友都赞成。荷兰首相称MATCH是很糟的法案，它会限制ASML在华销售。",
+  "beat7": "下一关是众议院，预计周一走快速程序，需三分之二多数。",
+  "beat8": "目前只有参议院通过。若众议院同意，才送交特朗普总统。",
+  "card0": "总结一下！第一，参议院无异议通过AI芯片出口管制。",
+  "card1": "第二，禁最强芯片，追踪去向，限制设备。",
+  "card2": "第三，尚未成为法律，还要过众议院和总统。",
+  "close": "三把锁已备好，门能否真正锁上，接下来看众议院。"
+ }
+}
