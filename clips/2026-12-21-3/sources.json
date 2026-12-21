@@ -1,0 +1,329 @@
+{
+ "story": {
+  "title_th": "Anthropic เตรียมบล็อกงานวิจัย pretraining ใน Claude จนเกิดกระแส DeClaude",
+  "summary_th": "Anthropic ประกาศว่า Claude Opus รุ่นถัดไปจะไม่ช่วยงานวิจัย pretraining ของโมเดลภาษา แต่โมเดลวิจัยภายในของบริษัทไม่มีข้อจำกัดนี้ นักวิจัยและนักพัฒนาจำนวนหนึ่งออกมาค้านด้วยแฮชแท็ก DeClaude",
+  "title_en": "Anthropic's AI research restrictions spark debate over safety, competition",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "pages": [
+   "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/",
+   "https://tech.yahoo.com/ai/claude/articles/anthropic-facing-backlash-other-ai-221408204.html",
+   "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/"
+  ],
+  "facts": [
+   {
+    "text": "Published December 18, 2026 by co-founder Sam McCandlish. Starting with the next Opus model, Claude will block research on pretraining, the first stage of building large language models.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "The blocks cover LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes, for all users by default.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Not all AI research is blocked: coding and machine-learning work on models other than LLMs, such as financial models, recommendation systems or fraud prevention tools, isn't targeted. Blocks are visible, and blocked work falls back to an earlier Claude model automatically in the apps.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Compute multipliers are better algorithms that do the same work with fewer chips. They are ideas; once shared, they cannot be recalled.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Anthropic names 3 main risks: dangerous models could spread, progress could outpace human control, and China could catch up.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Anthropic's internal research models do not have these limits. It says it can guard what they find, test, and slow down if needed.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Some legitimate research will be blocked, and sometimes unrelated work as well, the company says.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Anthropic delayed its next major pretraining run by at least six (6) weeks and is testing a 14-day waiting period before using new frontier models on capabilities research.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Most reinforcement learning work won't be blocked on the next Opus, but Anthropic expects to add more blocks to future models, possibly including RL.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "text": "Yann LeCun, Meta's former chief AI scientist, replied: 'Time to declaude.'",
+    "url": "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/"
+   },
+   {
+    "text": "Hugging Face CEO Clement Delangue called it 'a very bad decision that makes the world much more unsafe'. Nvidia posted that 'trying to restrict research confuses us'.",
+    "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-facing-backlash-other-ai-221408204.html"
+   },
+   {
+    "text": "The 'MIT + NO CLAUDE' license, which grants rights to everyone except Anthropic, passed 13,000 GitHub stars by Sunday evening, December 20.",
+    "url": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/"
+   },
+   {
+    "text": "AI engineer Tejas Kumar counted 374 responses on X, Hacker News and Reddit: 291 against the policy and eight in favour. There are no reliable cancellation figures.",
+    "url": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/"
+   },
+   {
+    "text": "The request blocks arrive with the next Opus, which has no release date.",
+    "url": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/"
+   },
+   {
+    "text": "The post cites co-founder Dario Amodei, who said it would be 'dangerous and ill-advised' for any company to let models build themselves without human understanding.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   }
+  ]
+ },
+ "from": "owner's link https://www.instagram.com/p/DhNNM8PMNYX/ (topic only); also on ai-news-dashboard brief/articles.json as Business Standard, 2026-12-21",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/7-7.jpg",
+   "credit": "ภาพ: thereader.ai",
+   "source_page": "https://thereader.ai/news/technology/time-to-declaude-anthropic-wants-to-limit-ai-research-developers-are-fighting-back-by-boycotting-claude-6b28bfbe8cced4d0e6bd7d86",
+   "image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/anthropic-claude-210135234-16x9_0.png?VersionId=1DsEtTwNHVeEk4O75MILLNvhe__JKZjv",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "image_url": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Orwell reader",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Claude.ai_web_app.png",
+   "commons_title": "File:Screenshot of Claude.ai web app.png",
+   "credit": "ภาพ: Orwell reader / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_3.5_Sonnet_example_screenshot.webp",
+   "author": "Software: Anthropic PBC\nArtwork and Screenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_3.5_Sonnet_example_screenshot.webp",
+   "commons_title": "File:Claude 3.5 Sonnet example screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nArtwork and Scre / Wikimedia Commons (Public domain)",
+   "file": "img/commons-9.webp",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=HgL3f_bcamk",
+   "source_page": "https://www.youtube.com/watch?v=HgL3f_bcamk",
+   "title": "Anthropic CEO pledges AI systems will ‘remain under human control’ as company launches IPO",
+   "cut": [
+    26.0,
+    32.0
+   ],
+   "about": "Anthropic CEO Dario Amodei on November 19 saying AI systems must remain under human control",
+   "seconds": 6.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: trendingtopics.eu",
+   "source_page": "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/",
+   "image_url": "https://www.trendingtopics.eu/wp-content/uploads/2026/12/anthropic-founders-declaude-social.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Ecole  polytechnique from Paris",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2025_(cropped).jpg",
+   "commons_title": "File:Yann LeCun - 2025 (cropped).jpg",
+   "credit": "ภาพ: Ecole  polytechnique from Paris / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=Y7XVEZZZ0bA",
+   "source_page": "https://www.youtube.com/watch?v=Y7XVEZZZ0bA",
+   "title": "Hugging Face CEO Clem Delangue: OpenAI hack was preventable; engineers make mistakes",
+   "cut": [
+    49.0,
+    54.0
+   ],
+   "about": "Hugging Face CEO Clem Delangue in an earlier CNBC interview",
+   "seconds": 5.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg",
+   "commons_title": "File:Homepage of HUGGING FACE Website magnified on logo with magnifying glass (53146954891).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=7rU_IVXVnuQ",
+   "source_page": "https://www.youtube.com/watch?v=7rU_IVXVnuQ",
+   "title": "Nvidia CEO Jensen Huang says $12.9B Hugging Face acquisition 'was worth every single penny'",
+   "cut": [
+    31.0,
+    36.0
+   ],
+   "about": "Nvidia CEO Jensen Huang on open models, in an earlier CNBC interview",
+   "seconds": 5.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-6.webp",
+   "credit": "ภาพ: implicator.ai",
+   "source_page": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/",
+   "image_url": "https://www.implicator.ai/content/images/2026/12/20261220-180621-declaude_backlash.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg",
+   "commons_title": "File:Dario Amodei at TechCrunch Disrupt 2023 03.jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat9"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_Opus_4.1_output_example_screenshot.webp",
+   "author": "Software: Anthropic PBCScreenshot: VulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_Opus_4.1_output_example_screenshot.webp",
+   "commons_title": "File:Claude Opus 4.1 output example screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBCScreenshot: Vulca / Wikimedia Commons (Public domain)",
+   "file": "img/commons-2.webp",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg",
+   "commons_title": "File:Dario Amodei at TechCrunch Disrupt 2023 05.jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-12.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "author": "Software: Anthropic PBC\nScreenshot:\n\nVulcanSphere",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+   "commons_title": "File:Claude AI website screenshot.webp",
+   "credit": "ภาพ: Software: Anthropic PBC\nScreenshot:\n\nVul / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.webp",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "about": "Page headline: Expanding our safeguards on AI research",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  }
+ ]
+}
