@@ -1,0 +1,520 @@
+{
+ "id": "2026-12-22-1",
+ "story": {
+  "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดงานวิจัย AI ที่ถูกวิจารณ์",
+  "summary_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 โดย Opus 5.6 จะไม่ช่วยงานวิจัย pretraining ของโมเดลภาษา และส่งคำขอไปให้ Opus 5.5 แทน นักวิจารณ์มองว่าเป็นการสกัดคู่แข่ง เพราะโมเดลภายในของบริษัทไม่มีข้อจำกัดนี้",
+  "title_en": "Anthropic debuts Claude Opus 5.6 and Sonnet 5.6 with controversial AI research restrictions",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "source": "The Verge",
+  "pages": [
+   "https://www.anthropic.com/news/claude-opus-5-6",
+   "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126"
+  ],
+  "facts": [
+   {
+    "text": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, December 21, 2026, and calls them smarter models for everyday coding and professional work.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   {
+    "text": "Both cost the same as their predecessors. Sonnet 5.6 is the new default model on the Free plan on claude.ai.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Anthropic says Opus 5.6 does more to check its work and is better at vision, dense charts, 3D models and front-end web work than Opus 5.5.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "In an Anthropic test, Sonnet 5.6 got all 1,048 marked-up edits to a slide deck right; Sonnet 5.5 missed 44.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Opus 5.6 launches with a new classifier that blocks research on pretraining large language models: pretraining data, tokenizers, architectures, optimizers and scaling. Such requests are rerouted to Opus 5.5 and the user sees a notice.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Anthropic estimates this affects fewer than 0.1% of sessions. It is not intended to block general coding, traditional machine learning research, fine-tuning or reinforcement learning work.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Sonnet 5.6 does not have this classifier. Both models are also trained in ways that limit what they know about pretraining research, AI architectures and writing kernels.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Anthropic's reason: if models that are strong at AI research were widely available, development could outrun safety mechanisms, and developers could train powerful models without guardrails.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Critics say the limits kneecap competitors. The external limits do not apply to Anthropic's own internal models.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   {
+    "text": "Hugging Face CEO Clément Delangue called it 'a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands.'",
+    "url": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126"
+   },
+   {
+    "text": "IBM AI engineer Tejas Kumar wrote that what is left of the exemption is 'trust us'. He noted that in June Anthropic had launched a safeguard that weakened Claude's responses without telling users, which Anthropic has acknowledged.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   {
+    "text": "Anthropic says it is sympathetic to the criticism that its own AI R&D should also have limits. It delayed its next major pretraining run by at least six (6) weeks and backs laws that would cover every frontier AI developer.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   },
+   {
+    "text": "Safeguards also cover biology, cybersecurity and cryptography. Anthropic says they are conservative, may block harmless work, and will be narrowed over time.",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 2, generated 2026-12-22T06:42:10+07:00",
+ "hook": "Opus 5.6 *blocks* pretraining research",
+ "cards": [
+  {
+   "head": "What's new",
+   "text": "*Opus 5.6* and Sonnet 5.6 launched at the same price as before"
+  },
+  {
+   "head": "The block",
+   "text": "Opus 5.6 sends *LLM pretraining* research to Opus 5.5"
+  },
+  {
+   "head": "The dispute",
+   "text": "Anthropic's *own models* are exempt; it backs frontier-wide laws"
+  }
+ ],
+ "beats": [
+  "Same price; Sonnet 5.6 is the *free default*",
+  "LLM pretraining asks go to *Opus 5.5*",
+  "*Under 0.1%* of sessions, Anthropic says",
+  "Why? AI could *outrun safety*, it says",
+  "Both were trained to *know less* here",
+  "But Anthropic's *own models* are exempt",
+  "A critic: all that's left is *“trust us”*",
+  "Anthropic says it *delayed* a big run"
+ ],
+ "takeaway": "Opus 5.6 *hands it off*; in-house models don't have to",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "image_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "about": "Page headline: Claude Opus 5.6 and Claude Sonnet 5.6",
+   "file": "img/proof-6.png",
+   "on": "proof"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "source_page": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "cut": [
+    10.4,
+    15.0
+   ],
+   "about": "End title of the Claude channel's launch video, published December 21, 2026: Opus 5.6 and Sonnet 5.6",
+   "seconds": 4.6,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    4.5,
+    9.5
+   ],
+   "about": "The Claude app opened on a phone, in an AP report of December 9, 2026, before Opus 5.6 and Sonnet 5.6",
+   "seconds": 5.0,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "about": "Section on the new classifier that blocks LLM pretraining research, in Anthropic's launch post, December 21, 2026",
+   "file": "img/proof-3.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-3.webp",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "image_url": "https://assets.claude.com/d85fd08fd580021ba479d142046de99122b8f816.png?w=2560&q=70&fm=webp&fit=max",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "source_page": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "title": "The making of Anthropic",
+   "cut": [
+    148.0,
+    152.7
+   ],
+   "about": "Anthropic co-founder Sam McCandlish, then the paper Scaling Laws for Neural Language Models that he co-wrote, in Anthropic's own film published November 19, 2026, before this launch",
+   "seconds": 4.71,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "about": "Paragraph on what triggers the classifier and the reroute to Opus 5.5, in Anthropic's launch post, December 21, 2026",
+   "file": "img/proof-4.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: TechCrunch",
+   "author": "TechCrunch",
+   "license_url": "https://www.youtube.com/watch?v=MqdEHMJFlSI",
+   "source_page": "https://www.youtube.com/watch?v=MqdEHMJFlSI",
+   "title": "Hugging Face's CEO on why companies are done renting their AI | Equity Podcast",
+   "cut": [
+    95.0,
+    101.0
+   ],
+   "about": "Hugging Face CEO Clément Delangue on TechCrunch's Equity podcast, July 10, 2026, before this launch and not about it",
+   "seconds": 6.0,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "SiliconANGLE theCUBE",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Delangue_on_SiliconANGLE_theCUBE.jpg",
+   "commons_title": "File:Clément Delangue on SiliconANGLE theCUBE.jpg",
+   "credit": "ภาพ: SiliconANGLE theCUBE / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.jpg",
+   "credit": "ภาพ: qz.com",
+   "source_page": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126",
+   "image_url": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-logo-121626--1200x630.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "about": "Paragraph where Anthropic answers the criticism, in its launch post, December 21, 2026",
+   "file": "img/proof-5.png",
+   "on": "beat7"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: anthropic.com",
+   "source_page": "https://www.anthropic.com/news/claude-opus-5-6",
+   "about": "Opening line and publication date of Anthropic's launch post, December 21, 2026",
+   "file": "img/proof-1.png",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Pokiiri",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg",
+   "commons_title": "File:Nvidia DGX-B200-HGX.jpg",
+   "credit": "ภาพ: Pokiiri / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg",
+   "commons_title": "File:Dario Amodei at TechCrunch Disrupt 2023 08.jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-22T08:59:20+07:00",
+ "title": "Claude Opus 5.6 hands one kind of research back to Opus 5.5",
+ "caption_th": {
+  "hook": "Claude Opus 5.6 บล็อกวิจัย pretraining",
+  "cards": [
+   {
+    "head": "มีอะไรใหม่",
+    "text": "เปิดตัว Opus 5.6 และ Sonnet 5.6 ราคาเท่ารุ่นก่อน"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "Opus 5.6 ส่งงานวิจัย pretraining ของโมเดลภาษาให้ Opus 5.5"
+   },
+   {
+    "head": "ข้อถกเถียง",
+    "text": "โมเดลภายในไม่ติดข้อจำกัด แต่บริษัทหนุนกฎหมายคุมรายแนวหน้าทุกราย"
+   }
+  ],
+  "takeaway": "รุ่นใหม่ส่งงานนี้ให้รุ่นพี่ แต่โมเดลในบ้านไม่ต้อง"
+ },
+ "beats_th": [
+  "ราคาเท่าเดิม Sonnet 5.6 เป็น *ตัวตั้งต้นฟรี*",
+  "งานวิจัย pretraining ส่งให้ *Opus 5.5*",
+  "บริษัทประเมินว่ากระทบ *ไม่ถึง 0.1%*",
+  "กลัว AI พัฒนา *เร็วกว่าความปลอดภัย*",
+  "ทั้งสองรุ่นถูกฝึกให้ *รู้เรื่องนี้น้อยลง*",
+  "แต่โมเดลภายในของบริษัท *ไม่ติดข้อจำกัด*",
+  "นักวิจารณ์: เหลือแค่คำว่า *เชื่อเราเถอะ*",
+  "บริษัทบอกว่า *เลื่อนการฝึกรอบใหญ่* แล้ว"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "New models",
+   "label_th": "รุ่นใหม่"
+  },
+  {
+   "beat": 1,
+   "label": "The hand-off",
+   "label_th": "การส่งต่องาน"
+  },
+  {
+   "beat": 5,
+   "label": "Critics",
+   "label_th": "เสียงวิจารณ์"
+  },
+  {
+   "beat": 7,
+   "label": "The reply",
+   "label_th": "คำชี้แจง"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "New hire: Opus 5.6"
+    },
+    {
+     "icon": "home",
+     "label": "Sonnet 5.6: free"
+    }
+   ],
+   "cues": [
+    "Anthropic",
+    "ฟรี"
+   ],
+   "hot": 1
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Pretraining ask"
+    },
+    {
+     "icon": "search",
+     "label": "Hand-off + notice"
+    },
+    {
+     "icon": "users",
+     "label": "Senior: Opus 5.5"
+    }
+   ],
+   "cues": [
+    "pretraining",
+    "ตัวคัดกรอง",
+    "5.5"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "General coding: not a target",
+    "Fine-tuning: not a target"
+   ],
+   "cues": [
+    "โค้ด",
+    "fine-tuning"
+   ]
+  },
+  "beat3": {
+   "type": "gauge",
+   "from": "Safety",
+   "to": "AI speed",
+   "label": "Its worry"
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "Trained to know less",
+   "note": "Both new models"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Outside: hand-off"
+    },
+    {
+     "icon": "home",
+     "label": "In-house: no limit"
+    }
+   ],
+   "hot": 1
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "Trust us",
+   "note": "Tejas Kumar, IBM engineer"
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "6+ week delay"
+    },
+    {
+     "icon": "gavel",
+     "label": "Laws for all"
+    }
+   ],
+   "cues": [
+    "6",
+    "กฎหมาย"
+   ]
+  }
+ },
+ "say": {
+  "hook": "มาแล้ว! Claude Opus 5.6 ไม่ช่วยงานวิจัยสร้าง AI บางแบบ แต่ส่งให้รุ่นพี่ทำแทน!",
+  "beat0": "Anthropic เปิดตัวเมื่อวันจันทร์ พร้อม Sonnet 5.6 ราคาเท่าเดิม และ Sonnet เป็นตัวตั้งต้นของแพ็กเกจฟรี",
+  "beat1": "ถ้าเป็นวิจัย pretraining ของโมเดลภาษา ตัวคัดกรองจะส่งให้ Opus 5.5 พร้อมแจ้งผู้ใช้",
+  "beat2": "บริษัทบอกว่าไม่ได้ตั้งใจบล็อกโค้ดทั่วไปหรือ fine-tuning และประเมินว่ากระทบไม่ถึง 0.1% ของเซสชัน",
+  "beat3": "เหตุผลคือ ถ้า AI ที่เก่งงานวิจัย AI ใช้กันทั่วไป บริษัทกลัวการพัฒนาจะแซงความปลอดภัย",
+  "beat4": "ยังไม่จบแค่นี้! Sonnet ไม่มีตัวคัดกรองนี้ แต่ทั้งสองรุ่นถูกฝึกให้รู้เรื่อง pretraining น้อยลง",
+  "beat5": "แต่... โมเดลภายในของบริษัทไม่ติดข้อจำกัด ซีอีโอ Hugging Face ว่าการจำกัดนี้ยิ่งรวมอำนาจไว้ในมือคนน้อยลง",
+  "beat6": "Tejas Kumar จาก IBM ว่าเหลือแค่คำว่า เชื่อเราเถอะ ทั้งที่มิถุนายน บริษัทเคยลดคุณภาพคำตอบโดยไม่บอกผู้ใช้",
+  "beat7": "Anthropic บอกว่าเห็นใจคำวิจารณ์ เลื่อน pretraining รอบใหญ่อย่างน้อย 6 สัปดาห์ และหนุนกฎหมายคุมผู้พัฒนาแนวหน้าทุกราย",
+  "card0": "สรุปประเด็น! หนึ่ง สองรุ่นใหม่มาแล้ว ราคาเดิม",
+  "card1": "สอง Opus 5.6 ส่งวิจัย pretraining ให้รุ่นพี่",
+  "card2": "สาม โมเดลภายในไม่โดน แต่บริษัทหนุนกฎหมายคุมผู้พัฒนาแนวหน้าทุกราย",
+  "close": "รุ่นใหม่ส่งงานนี้ให้รุ่นพี่ แต่โมเดลในบ้านไม่ต้อง"
+ },
+ "say_en": {
+  "hook": "Claude Opus 5.6 hands some research to an older colleague!",
+  "beat0": "It launched Monday with Sonnet 5.6. Same prices, and Sonnet is the free default.",
+  "beat1": "Language model pretraining research goes to Opus 5.5, and you're told.",
+  "beat2": "Anthropic says coding and fine-tuning aren't targeted, and estimates under 0.1% of sessions.",
+  "beat3": "Its reason: if AI strong at AI research spreads, development could outrun safety.",
+  "beat4": "And Sonnet has no such classifier, but both were trained to know less about pretraining.",
+  "beat5": "But in-house models are exempt. Hugging Face's CEO says the limits concentrate power.",
+  "beat6": "IBM's Tejas Kumar says all that's left is 'trust us', after June, when answers were weakened without telling users.",
+  "beat7": "Anthropic says it sympathizes, delayed a big pretraining run at least six weeks, and backs frontier-wide laws.",
+  "card0": "Recap! One: two new models, same prices.",
+  "card1": "Two: Opus 5.6 hands pretraining research back.",
+  "card2": "Three: in-house models are exempt; Anthropic backs frontier-wide rules.",
+  "close": "The newcomer hands it off. In-house models don't."
+ },
+ "say_zh": {
+  "hook": "Claude Opus 5.6把一类研究交前辈！",
+  "beat0": "周一与Sonnet 5.6同发，价格不变，Sonnet免费默认。",
+  "beat1": "大模型预训练研究会转给Opus 5.5，并提示用户。",
+  "beat2": "公司称无意拦截编程和微调，估计影响不到0.1%会话。",
+  "beat3": "公司理由：擅长AI研究的AI若普及，发展可能跑赢安全。",
+  "beat4": "还没完！Sonnet没有分类器，但两款训练时都限制了预训练知识。",
+  "beat5": "但内部模型不受限。Hugging Face首席执行官称限制让权力更集中。",
+  "beat6": "IBM的Tejas Kumar称只剩“信我们”，而6月公司曾暗中削弱回答。",
+  "beat7": "公司称理解批评，已推迟大型预训练至少六周，支持覆盖所有前沿开发者的法律。",
+  "card0": "总结一下！第一，两新款同价。",
+  "card1": "第二，预训练研究交给前辈。",
+  "card2": "第三，内部豁免；公司称支持管全部前沿开发者。",
+  "close": "新同事交出这活，内部模型不用交。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}

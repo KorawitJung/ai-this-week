@@ -1,0 +1,11 @@
+ที่มา
+- https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+- https://www.anthropic.com/news/claude-opus-5-6
+- https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126
+- https://www.youtube.com/watch?v=hSEQpCT99fA
+- https://www.youtube.com/watch?v=gXy0tRJcVBY
+- https://www.youtube.com/watch?v=sof3vW4mHTs
+- https://www.youtube.com/watch?v=MqdEHMJFlSI
+- https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Delangue_on_SiliconANGLE_theCUBE.jpg (SiliconANGLE theCUBE, CC BY 3.0)
+- https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg (Pokiiri, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg (TechCrunch, CC BY 2.0)

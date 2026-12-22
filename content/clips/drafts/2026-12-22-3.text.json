@@ -1,0 +1,234 @@
+{
+ "title": "China's AI developers tailor models to home-grown chips",
+ "hook": "China tailors AI models to *home chips*",
+ "cards": [
+  {
+   "head": "The shift",
+   "text": "Chinese developers increasingly *tailor* models to home chips"
+  },
+  {
+   "head": "Who's doing it",
+   "text": "MiniMax and DeepSeek fit *inference* to Huawei's Ascend"
+  },
+  {
+   "head": "The limit",
+   "text": "Leaving Nvidia soon is *unrealistic*, an analyst says"
+  }
+ ],
+ "beats": [
+  "Models are being designed *around* the chips",
+  "New US curbs took effect *November 19*",
+  "MiniMax: M4 is *fitted* to Huawei's chip",
+  "MiniMax: *efficient* on half the memory",
+  "DeepSeek *opened* its Ascend code",
+  "#100,000# home chips in *Z.ai's* model test",
+  "But analyst: *no clean break* from Nvidia soon",
+  "Supply is tight; labs may *shape* next chips"
+ ],
+ "beats_th": [
+  "ออกแบบโมเดลให้ *พอดีกับชิป* มากขึ้น",
+  "ข้อจำกัดใหม่ของสหรัฐมีผล *19 พ.ย.*",
+  "MiniMax: M4 *ปรับให้เข้ากับ* ชิป Huawei",
+  "MiniMax: หน่วยความจำครึ่งเดียวก็ *รันดี*",
+  "DeepSeek *เปิดโค้ด* สำหรับชิป Ascend",
+  "Z.ai: ชิปจีน *1 แสนตัว* รันโมเดลช่วงทดสอบ",
+  "แต่นักวิเคราะห์ชี้ *ยังเลิกพึ่ง Nvidia ยาก*",
+  "กำลังผลิตยังตึง แล็บอาจ *กำหนดชิปรุ่นหน้า*"
+ ],
+ "takeaway": "*Tailored* to home chips, but not done with Nvidia",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Tailoring",
+   "label_th": "ตัดให้พอดี"
+  },
+  {
+   "beat": 2,
+   "label": "Who's doing it",
+   "label_th": "ใครทำบ้าง"
+  },
+  {
+   "beat": 6,
+   "label": "The limit",
+   "label_th": "ข้อจำกัด"
+  },
+  {
+   "beat": 7,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Model cut to fit"
+    },
+    {
+     "icon": "chip",
+     "label": "Home chip"
+    }
+   ],
+   "cues": [
+    "โมเดล",
+    "ชิป"
+   ],
+   "hot": 0
+  },
+  "beat1": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Nov 19",
+     "label": "US curbs"
+    },
+    {
+     "date": "Dec 1",
+     "label": "DeepInfer"
+    },
+    {
+     "date": "Early Dec",
+     "label": "M4"
+    }
+   ],
+   "at": 0
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "MiniMax M4"
+    },
+    {
+     "icon": "chip",
+     "label": "Fit: Ascend 950DT"
+    },
+    {
+     "icon": "users",
+     "label": "Answers"
+    }
+   ],
+   "cues": [
+    "M4",
+    "Ascend",
+    "ตอบ"
+   ]
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "Ascend: half HBM",
+   "heavy": "Nvidia GB300"
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "DeepInfer code"
+    },
+    {
+     "icon": "chip",
+     "label": "Ascend"
+    },
+    {
+     "icon": "users",
+     "label": "Live users"
+    }
+   ],
+   "cues": [
+    "DeepInfer",
+    "Ascend",
+    "ผู้ใช้"
+   ]
+  },
+  "beat5": {
+   "type": "spread",
+   "from": "Z.ai",
+   "label": "GLM-5.3-Flash",
+   "to": "100,000 chips"
+  },
+  "beat6": {
+   "type": "goal",
+   "label": "Home-chip fit",
+   "goal": "Clean break"
+  },
+  "beat7": {
+   "type": "loop",
+   "a": "Next chips",
+   "b": "AI lab needs",
+   "icon_a": "chip",
+   "icon_b": "users"
+  }
+ },
+ "caption_th": {
+  "hook": "จีนปรับโมเดล AI ให้พอดีกับชิปในประเทศ",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "นักพัฒนาจีนปรับโมเดลให้เข้ากับชิปในประเทศมากขึ้นเรื่อยๆ"
+   },
+   {
+    "head": "ใครทำบ้าง",
+    "text": "MiniMax และ DeepSeek ปรับการตอบของ AI ให้เข้ากับชิป Ascend"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "นักวิเคราะห์ชี้ว่าการเลิกพึ่ง Nvidia ในระยะใกล้ยังไม่สมจริง"
+   }
+  ],
+  "takeaway": "ตัดให้พอดีกับชิปจีน แต่ยังเลิกพึ่ง Nvidia ไม่ได้"
+ },
+ "say": {
+  "hook": "ตัดเสื้อให้พอดีตัว! จีนปรับโมเดล AI ให้เข้ากับชิปตัวเอง!",
+  "beat0": "SCMP รายงานว่า นักพัฒนาจีนปรับโมเดลให้พอดีกับชิปในประเทศมากขึ้น ขณะสหรัฐคุมเข้มขึ้น",
+  "beat1": "ข้อจำกัดใหม่ของสหรัฐเมื่อ 19 พฤศจิกายน จำกัดการเข้าถึงพลังประมวลผลขั้นสูงจากระยะไกลของจีน",
+  "beat2": "ต้นธันวาคม MiniMax บอกว่าออกแบบ M4 ให้ชิป Huawei Ascend ในขั้น inference คือตอน AI ตอบ",
+  "beat3": "ชิป Ascend มีความจุและความเร็ว HBM ครึ่งเดียวของ Nvidia GB300 แต่ MiniMax บอกว่ายังรันได้ดี",
+  "beat4": "DeepSeek ก็เปิดโค้ด DeepInfer สำหรับ Ascend เมื่อ 1 ธันวาคม และบอกว่ารองรับผู้ใช้จำนวนมากแล้ว",
+  "beat5": "ยังไม่จบแค่นี้! Z.ai บอกว่าเมื่อสิงหาคม ใช้ชิปจีน 1 แสนตัวรันโมเดลช่วงทดสอบก่อนเปิดตัว",
+  "beat6": "แต่... นักวิเคราะห์ Zhang Yi ชี้ว่าเลิกพึ่ง Nvidia เร็วๆ นี้ยังไม่สมจริง และขั้นฝึก pretraining เปลี่ยนชิปยากกว่าขั้น inference มาก",
+  "beat7": "แหล่งข่าวว่ากำลังผลิตและชิ้นส่วนยังตึง Zhang คาดว่าแล็บ AI กับคนทำชิปจะใกล้ชิดขึ้น",
+  "card0": "สรุปประเด็น! หนึ่ง จีนปรับโมเดลให้เข้ากับชิปตัวเอง",
+  "card1": "สอง MiniMax กับ DeepSeek ปรับขั้นตอบคำถามให้ชิป Huawei",
+  "card2": "สาม นักวิเคราะห์ชี้ว่ายังทิ้ง Nvidia เร็วๆ นี้ไม่ได้",
+  "close": "เสื้อเริ่มพอดีกับชิปจีน แต่นักวิเคราะห์ชี้ว่า ยังเลิกพึ่ง Nvidia เร็วๆ นี้ไม่ได้"
+ },
+ "say_en": {
+  "hook": "Tailored clothes: China fits AI models to its own chips!",
+  "beat0": "SCMP reports developers increasingly fit models to home chips as US curbs tighten.",
+  "beat1": "New US curbs from November 19 further limit China's remote computing access.",
+  "beat2": "In early December, MiniMax said M4 was built for inference, AI answering, on Huawei's Ascend.",
+  "beat3": "Ascend has half GB300's memory capacity and speed, yet MiniMax says M4 runs efficiently.",
+  "beat4": "DeepSeek opened its DeepInfer code for Huawei's Ascend on December 1, and says it handles heavy traffic.",
+  "beat5": "And Z.ai says 100,000 domestic chips served its model in August pre-release testing.",
+  "beat6": "But analyst Zhang Yi calls a quick Nvidia break unrealistic; replacing foreign chips is far harder in pre-training than inference.",
+  "beat7": "Sources say supply is tight. Zhang expects AI labs and chipmakers to work closer.",
+  "card0": "Recap! One: China tailors models to its chips.",
+  "card1": "Two: MiniMax and DeepSeek fit inference to Huawei.",
+  "card2": "Three: an analyst says Nvidia can't be dropped soon.",
+  "close": "The clothes are fitting, but an analyst says Nvidia stays for now."
+ },
+ "say_zh": {
+  "hook": "量体裁衣：中国让AI模型适配自家芯片！",
+  "beat0": "SCMP报道，美国管制收紧之际，中国开发者越来越适配国产芯片。",
+  "beat1": "11月19日美国新限制进一步收紧中国远程使用算力。",
+  "beat2": "12月初，MiniMax称M4为昇腾推理优化，即AI作答。",
+  "beat3": "昇腾HBM容量带宽仅GB300一半，MiniMax称M4仍高效。",
+  "beat4": "DeepSeek开源昇腾代码DeepInfer，称已承载大流量。",
+  "beat5": "还没完！Z.ai称8月发布前测试由10万颗国产芯片承担。",
+  "beat6": "但分析师Zhang Yi称短期脱离Nvidia不现实，预训练换芯片远难于推理。",
+  "beat7": "消息称产能零件紧张。Zhang预计实验室与芯片商更紧密。",
+  "card0": "总结一下！第一，中国适配国产芯片。",
+  "card1": "第二，MiniMax等让推理适配华为。",
+  "card2": "第三，分析师称暂难脱Nvidia。",
+  "close": "衣服渐渐合身，但分析师称短期仍少不了Nvidia。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}
