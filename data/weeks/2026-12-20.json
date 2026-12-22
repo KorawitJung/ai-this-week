@@ -2,7 +2,7 @@
  "week_start": "2026-12-20",
  "week_end": "2026-12-26",
  "complete": false,
- "computed": "2026-12-22",
+ "computed": "2026-12-23",
  "days_with_headlines": 3,
  "total": 346,
  "total_last": 1080,
@@ -548,13 +548,13 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 3,
-  "searches": 45,
+  "days_with_data": 4,
+  "searches": 55,
   "ai_touched": [
    {
     "date": "2026-12-22",
     "term": "opus 5.6",
-    "traffic": 500,
+    "traffic": 200,
     "news_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
     "news_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "ai_words": [
@@ -569,14 +569,29 @@
     "traffic": 10000
    },
    {
+    "date": "2026-12-23",
+    "term": "แบงค็อก ยูไนเต็ด พบ สิงห์ เชียงราย",
+    "traffic": 5000
+   },
+   {
     "date": "2026-12-20",
     "term": "weather tomorrow",
     "traffic": 5000
    },
    {
+    "date": "2026-12-23",
+    "term": "x",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-23",
+    "term": "sri lanka vs india",
+    "traffic": 1000
+   },
+   {
     "date": "2026-12-22",
     "term": "น้ำมัน",
-    "traffic": 2000
+    "traffic": 1000
    },
    {
     "date": "2026-12-22",
@@ -597,21 +612,6 @@
     "date": "2026-12-20",
     "term": "sunderland vs palace",
     "traffic": 1000
-   },
-   {
-    "date": "2026-12-22",
-    "term": "opus 5.6",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-22",
-    "term": "lakers vs pacers",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-21",
-    "term": "เอ ล นี้ โญ",
-    "traffic": 500
    }
   ]
  }
