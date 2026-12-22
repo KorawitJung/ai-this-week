@@ -114,3 +114,42 @@ def test_login_keeps_the_other_keys_in_env(tmp_path):
     f.write_text("OTHER=1\nYOUTUBE_REFRESH_TOKEN=old\n", encoding="utf-8")
     yt.save_env("YOUTUBE_REFRESH_TOKEN", "new", f)
     assert f.read_text(encoding="utf-8") == "OTHER=1\nYOUTUBE_REFRESH_TOKEN=new\n"
+
+
+@pytest.fixture
+def uploaded(tmp_path, monkeypatch):
+    """Two uploaded clips; c2 already has its cover."""
+    for c, extra in (("c1", {}), ("c2", {"thumbnail": True})):
+        (tmp_path / c).mkdir()
+        (tmp_path / c / "cover.jpg").write_bytes(b"jpg")
+        (tmp_path / c / "youtube.json").write_text(json.dumps({"url": "u", "video_id": f"v-{c}", **extra}))
+    monkeypatch.setattr(yt, "OUT", tmp_path)
+    monkeypatch.setattr(yt, "require_merged", lambda *a, **k: None)
+    monkeypatch.setattr(yt, "env", lambda k: "x")
+    monkeypatch.setattr(yt, "token_call", lambda **k: {"access_token": "t"})
+    return tmp_path
+
+
+def test_a_cover_goes_up_once_and_an_early_pass_is_repeated(uploaded):
+    sent = []
+
+    def send(url, method, headers, data=b""):
+        sent.append((url.split("videoId=")[1], method, headers["Content-Type"], data))
+        return 200, {}, b"{}"
+
+    run = lambda final: yt.set_thumbnails(["c1", "c2", "never-uploaded"], uploaded, final, send)   # noqa: E731
+    assert run(False) == run(True) == run(True) == []
+    assert sent == [("v-c1", "POST", "image/jpeg", b"jpg")] * 2
+    assert json.loads((uploaded / "c1/youtube.json").read_text()) == {"url": "u", "video_id": "v-c1", "thumbnail": True}
+
+
+@pytest.mark.parametrize("reply", [(403, {}, b"no"), (500, {}, b"no"), OSError("down")])
+def test_a_refused_cover_is_reported_and_never_stops_the_queue(uploaded, reply):
+    def send(*a):
+        if isinstance(reply, OSError):
+            raise reply
+        return reply
+
+    problems = yt.set_thumbnails(["c1"], uploaded, True, send)
+    assert len(problems) == 1 and problems[0].startswith("c1: cover not set")
+    assert "thumbnail" not in json.loads((uploaded / "c1/youtube.json").read_text())

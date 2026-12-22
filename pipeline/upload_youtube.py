@@ -3,6 +3,7 @@
     python pipeline/upload_youtube.py login                    sign in once; the owner does this in the browser
     python pipeline/upload_youtube.py upload <id> --dry-run    show the title and description, send nothing
     python pipeline/upload_youtube.py upload <id> [<id> ...]   upload as public
+    python pipeline/upload_youtube.py thumbnail [<id> ...]     put cover.jpg on uploaded clips; no id means every one without it
 
 YouTube makes any vertical video up to three minutes a Short, so there is no separate Shorts call.
 An upload is public unless --privacy says otherwise (owner, 2026-12-20). YouTube blocks a Short over one minute
@@ -36,6 +37,7 @@ from make_clip import OUT, ROOT, SPECS, load_dotenv  # noqa: E402
 AUTH = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN = "https://oauth2.googleapis.com/token"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+THUMBNAIL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId="
 SCOPE = "https://www.googleapis.com/auth/youtube.upload"   # upload only: it cannot read, edit or delete videos
 NEWS_CATEGORY = "25"       # News & Politics
 MAX_SECONDS = 180          # longer than this is not a Short
@@ -63,12 +65,12 @@ def metadata(spec: dict, caption: str, sources: str, privacy: str = "public") ->
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
 
 
-def require_merged(clip_id: str, repo: Path = ROOT) -> None:
+def require_merged(clip_id: str, repo: Path = ROOT, names: tuple[str, ...] = ("clip.mp4", "caption.txt", "comment.txt")) -> None:
     """Only what the owner approved by merging may go up: the files must match origin/main exactly."""
     git = lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True).returncode   # noqa: E731
     if git("fetch", "--quiet", "origin", "main"):
         raise SystemExit("could not fetch origin/main, so the owner's approval cannot be checked")
-    for f in (f"content/clips/{clip_id}.json", *(f"clips/{clip_id}/{n}" for n in ("clip.mp4", "caption.txt", "comment.txt"))):
+    for f in (f"content/clips/{clip_id}.json", *(f"clips/{clip_id}/{n}" for n in names)):
         if git("cat-file", "-e", f"origin/main:{f}") or git("diff", "--quiet", "origin/main", "--", f):
             raise SystemExit(f"{clip_id}: {f} is not the version merged to main; merge the clip's pull request first")
 
@@ -218,6 +220,43 @@ def upload(clip_id: str, privacy: str, dry_run: bool) -> None:
           f"  {url}\n  https://studio.youtube.com/video/{video['id']}/edit")
 
 
+def set_thumbnails(clip_ids: list[str], folder: Path = OUT, final: bool = True, send=_send) -> list[str]:
+    """Put each uploaded clip's cover.jpg on YouTube and return what went wrong; it never raises, so the queue goes on.
+
+    YouTube may ignore a cover sent while the Short is still processing, and the upload-only sign-in can't read that
+    state. So a pass soon after an upload uses final=False, which leaves the clip unmarked for the next run to repeat.
+    """
+    todo = []
+    for clip_id in clip_ids:
+        record = folder / clip_id / "youtube.json"
+        if record.is_file():
+            saved = json.loads(record.read_text(encoding="utf-8"))
+            if not saved.get("thumbnail"):
+                todo.append((clip_id, record, saved))
+    if not todo:
+        return []
+    problems, access = [], None
+    for clip_id, record, saved in todo:
+        try:
+            require_merged(clip_id, names=("cover.jpg",))
+            access = access or token_call(grant_type="refresh_token", refresh_token=env("YOUTUBE_REFRESH_TOKEN"))["access_token"]
+            status, _, body = send(THUMBNAIL + saved["video_id"], "POST",
+                                   {"Authorization": f"Bearer {access}", "Content-Type": "image/jpeg"},
+                                   (OUT / clip_id / "cover.jpg").read_bytes())
+        except (SystemExit, OSError, http.client.HTTPException) as e:
+            problems.append(f"{clip_id}: cover not set: {e}")
+            continue
+        if status != 200:
+            problems.append(f"{clip_id}: cover not set ({status}): {body.decode('utf-8', 'replace')[:300]}")
+            if status in (401, 403, 429):   # the sign-in, the quota or the day's cover limit: the rest would fail too
+                break
+            continue
+        if final:
+            record.write_text(json.dumps({**saved, "thumbnail": True}, indent=1) + "\n", encoding="utf-8")
+        print(f"{clip_id}: cover set on {saved['url']}")
+    return problems
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -227,10 +266,15 @@ def main(argv: list[str]) -> int:
     up.add_argument("--privacy", choices=("private", "unlisted", "public"), default="public",
                     help="public by default (owner, 2026-12-20)")
     up.add_argument("--dry-run", action="store_true")
+    sub.add_parser("thumbnail").add_argument("ids", nargs="*")
     a = ap.parse_args(argv)
     load_dotenv()
     if a.cmd == "login":
         login()
+    elif a.cmd == "thumbnail":
+        problems = set_thumbnails(a.ids or sorted(p.parent.name for p in OUT.glob("*/youtube.json")))
+        print("\n".join(problems))
+        return 1 if problems else 0
     else:
         for clip_id in a.ids:
             upload(clip_id, a.privacy, a.dry_run)
