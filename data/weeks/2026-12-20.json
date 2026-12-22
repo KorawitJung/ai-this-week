@@ -3,10 +3,10 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-22",
- "days_with_headlines": 2,
- "total": 144,
+ "days_with_headlines": 3,
+ "total": 346,
  "total_last": 1080,
- "sources": 107,
+ "sources": 207,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -24,30 +24,30 @@
   },
   {
    "date": "2026-12-21",
-   "total": 27,
+   "total": 176,
    "counts": {
-    "Business": 1,
-    "Models & Research": 0,
-    "Policy & Society": 8,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 8,
-    "General": 10
+    "Business": 11,
+    "Models & Research": 13,
+    "Policy & Society": 27,
+    "Products": 18,
+    "Health & Science": 5,
+    "Chips & Hardware": 10,
+    "Thailand": 43,
+    "General": 49
    }
   },
   {
    "date": "2026-12-22",
-   "total": 0,
+   "total": 53,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 3,
+    "Models & Research": 11,
+    "Policy & Society": 8,
+    "Products": 5,
+    "Health & Science": 1,
+    "Chips & Hardware": 3,
+    "Thailand": 8,
+    "General": 14
    }
   },
   {
@@ -110,62 +110,90 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 8,
+   "this": 21,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 7,
+   "this": 31,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 15,
+   "this": 42,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 8,
+   "this": 31,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 3,
+   "this": 9,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 7,
+   "this": 20,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 52,
+   "this": 95,
    "last": 314
   },
   {
    "name": "General",
-   "this": 44,
+   "this": 97,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 5,
+   "this": 15,
    "last": 27,
    "top": {
-    "date": "2026-12-20",
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "date": "2026-12-22",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "source": "TechCrunch",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลสำหรับผู้เชี่ยวชาญด้านความมั่นคงไซเบอร์"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "this": 12,
+   "last": 37,
+   "top": {
+    "date": "2026-12-22",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
     "source": "The Verge",
+    "category": "Models & Research",
+    "coverage": 2,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 8,
+   "last": 10,
+   "top": {
+    "date": "2026-12-22",
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore | Amazon Web Services",
+    "source": "Amazon Web Services",
     "category": "General",
     "coverage": 1,
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQW9yd2laQmJvWFhyOFNMd0pKOWRLLUI1LTQyOFE2RVkyWndOT2tCRHM4amMxRmVzTlJNUGpBMGg5NWFjbmZmb2swd2Uyb3pTV0ZWNGs2NVFNZFhjcjdUZV9RQzA5Vmt5ZGdVV2xCVV80TFlFZ3I3TnVyTzctV0d3NVdVekJWdTg1VkhZZ0h5VjZtTGMwZzN3OEFBd1pobkFSNjd5ZlhQYml0MUVzR3I3TA?oc=5"
    }
   },
   {
    "name": "Google",
-   "this": 4,
+   "this": 8,
    "last": 53,
    "top": {
     "date": "2026-12-20",
@@ -179,7 +207,7 @@
   },
   {
    "name": "Microsoft",
-   "this": 3,
+   "this": 6,
    "last": 4,
    "top": {
     "date": "2026-12-21",
@@ -192,17 +220,17 @@
    }
   },
   {
-   "name": "Anthropic",
-   "this": 2,
-   "last": 37,
+   "name": "Nvidia",
+   "this": 6,
+   "last": 29,
    "top": {
-    "date": "2026-12-20",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "source": "TechCrunch",
-    "category": "Models & Research",
+    "date": "2026-12-22",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "source": "The Verge",
+    "category": "Policy & Society",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?"
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia"
    }
   },
   {
@@ -219,43 +247,70 @@
    }
   },
   {
-   "name": "Nvidia",
+   "name": "DeepSeek",
    "this": 2,
-   "last": 29,
+   "last": 6,
    "top": {
     "date": "2026-12-21",
-    "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+    "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
     "source": "SCMP Tech",
-    "category": "Policy & Society",
+    "category": "Products",
     "coverage": 1,
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-    "title_th": "สภาซีเนตสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับคุมการส่งออกชิป AI ไปจีน"
+    "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report"
    }
   },
   {
-   "name": "Amazon",
-   "this": 1,
-   "last": 10,
+   "name": "Huawei",
+   "this": 2,
+   "last": 5,
    "top": {
-    "date": "2026-12-20",
-    "title": "“Microsoft” และ “Amazon” ร่วมลงนาม “ปฏิญญา AI” ทรัมป์ รับมือภัยไซเบอร์พุ่ง",
-    "source": "TNN",
-    "category": "Thailand",
+    "date": "2026-12-21",
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "source": "Wired",
+    "category": "Models & Research",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmeHVuaE5lcGdIMWRESDVWUzBqcE0wSXBsQWM5czB1UURMbUVmUzBlU2JlOG5TN0w4QlIwcWpJZThVajMtc1NNV2lrQUpDcVdaMWc?oc=5"
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
+   }
+  },
+  {
+   "name": "Perplexity",
+   "this": 1,
+   "last": 1,
+   "top": {
+    "date": "2026-12-21",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "source": "TechCrunch",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
    }
   }
  ],
  "rising_words": [
   {
-   "word": "chalamet",
-   "this": 5,
+   "word": "timoth",
+   "this": 8,
    "last": 0
   },
   {
-   "word": "timoth",
-   "this": 5,
+   "word": "chalamet",
+   "this": 7,
    "last": 0
+  },
+  {
+   "word": "next",
+   "this": 8,
+   "last": 2
+  },
+  {
+   "word": "snl",
+   "this": 6,
+   "last": 0
+  },
+  {
+   "word": "guardrails",
+   "this": 7,
+   "last": 2
   },
   {
    "word": "air",
@@ -268,9 +323,19 @@
    "last": 0
   },
   {
-   "word": "snl",
+   "word": "jmart",
    "this": 4,
    "last": 0
+  },
+  {
+   "word": "role",
+   "this": 5,
+   "last": 1
+  },
+  {
+   "word": "opinion",
+   "this": 4,
+   "last": 1
   }
  ],
  "top_stories": [
@@ -299,6 +364,15 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMDhqU3pIYkx5a29UM3kyd0FVYTQ1WHo5RWljWXVCdzF0ajMzekRWVmZQOVZYWkJfblNKNDF3MGxGZUZQWnYwWEwxNVdJXzg1NzlndDVQbFZLbm9FekpNZjdyMHdnWXZDVFRlTURzZEY2bllzV2pVX0ZxcHQwSDZETUdTTTl1cm9wWllMbVJtLWJoR2tySnNXVlo3SUJ4QjBFdDh0X3FoWGFlVDVGV2ItRlRtOVdRZGtERHpXZ2d5WEpjcVBYcndUOEpZTUhaTGEtUUZwdzd0Z0k?oc=5"
   },
   {
+   "date": "2026-12-22",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "source": "The Verge",
+   "category": "Models & Research",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
+  },
+  {
    "date": "2026-12-20",
    "title": "US mulls artificial intelligence role in air traffic control",
    "source": "Hürriyet Daily News",
@@ -316,6 +390,14 @@
   },
   {
    "date": "2026-12-21",
+   "title": "Timothée Chalamet ใช้เวที SNL เรียกร้องผู้มีอำนาจวาง Guardrails คุม AI ก่อนสายเกินไป",
+   "source": "Techsauce",
+   "category": "Thailand",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZE5ucTVuU2Z5VGpzaTlpVC1TQzZvNVpONmZfd0FIZzVPMldKUHZXWEpaYmNWQzI1R1NBQTRXQkd4V0w3VTVFNlhEbl9wb1Vqem54WGVjVUhhdHYyTGxxZ0JOWmcwV21yQlc4?oc=5"
+  },
+  {
+   "date": "2026-12-21",
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "source": "TechCrunch",
    "category": "Policy & Society",
@@ -323,61 +405,75 @@
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
   },
   {
-   "date": "2026-12-20",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "source": "TechCrunch",
-   "category": "Health & Science",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "title_th": "Martin Casado แห่ง a16z สร้างโลกจำลองแบบ Westworld ของตัวเอง"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "source": "TechCrunch",
-   "category": "Models & Research",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "source": "TechCrunch",
+   "date": "2026-12-21",
+   "title": "Honor Play11m launches in China with a 7,500mAh battery",
+   "source": "عرب هاردوير",
    "category": "Products",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "title_th": "ผู้แจ้งเบาะแส FAA: การนำ AI มาใช้ทำให้ผู้ควบคุมการจราจรทางอากาศสับสนและหงุดหงิด"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension — Just the Links runs in all major browsers and doesn't ruin the search results",
-   "source": "Tom's Hardware",
-   "category": "Products",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
-   "title_th": "EFF เปิดตัวส่วนขยายเบราว์เซอร์ Just the Links บล็อก AI Overviews ของ Google"
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZkxULVJmSE1SZjREbTV1czRCXzdUU2RhR3ZVb2ljbnRVUFA4VGstNWVueDNiTDBvZzhuQzdYLUtkb2JodEd0NVN4XzdWRUhtYTNPbUNsM0JwcG5oMjRXWFp5UjFPdGM1S0VvZ0MzVl9xcnR1N2c?oc=5"
   },
   {
    "date": "2026-12-21",
-   "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-   "source": "SCMP Tech",
-   "category": "Policy & Society",
-   "coverage": 1,
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-   "title_th": "สภาซีเนตสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับคุมการส่งออกชิป AI ไปจีน"
+   "title": "HONOR Play11m Launches in China With Snapdragon 4 Gen 4 and a 7,500mAh Battery",
+   "source": "Wazzuptechph",
+   "category": "Products",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWxuTVhSUU5UNjU1N3k0dXQ5MV9RQU00Ni1OUTBZT0p1RE94OXAyX25oTHItaFQ4NG50SHpkLUp3TEtjdkMxMEhpU2k3alh0WkFGZUVkNlF2WHFrQkhkWmR3N3d6M3BRbWxZWF84djJVOUU4YkhrTlhveGRGYURqN0o5bXM1cmVPc1UxSmd3aGpoVjEwdVhYODViVGxZVlI4V3JZY1Fn?oc=5"
   },
   {
    "date": "2026-12-21",
-   "title": "Microsoft’s Satya Nadella’s says cyberattacks are entering a dangerous new era with artificial intelligence | Hindustan Times",
-   "source": "Hindustan Times",
+   "title": "Democrats praise Timothée Chalamet's plea for AI guardrails on ‘SNL'",
+   "source": "NBC10 Philadelphia",
    "category": "Policy & Society",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
-   "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI"
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzZNWnhCWFdZNzZ5QnYxZzdOV1pwcF9QRUtoMFBYcU9ra19vUGdPeHlQNVVwTFpuSFMzcktPYXJyRjVpU3FQd1NnN2stNHJORHVLbHkzSktxc0VuRi1WVjR6QkhPcll3YzJGdFJyalJPZDV6S2xNMzE5T19WSXVTczljdkhsbTVSY29OdE9mWkRkdzJGU3hSV29BNnpkaUFrOV9zOXc5VlIxOTNNVE51aHFCRHIwb1FOSkpwZ1hVcFNyVkN2UDBFSHpLNNIB0wFBVV95cUxNSVlJclR4bkN6RGtleWlTWnJSaE9oYkFEYXpKbjF0b0JSeTVpenBLalRlZ29ybXBIS0ZFWFRhMTExME5NbjJWN2pjZXZHbndmbEItUGVpTkVaWXVpZ1hNWnd4dWJRU1d5djQyODNKcnRCYUthdmRrUUJ2Y2htaVZ6VmpUcFpDTE16QjFlNElhSU5RanRLbWNuTGF2WERMR2ppREJRLU41TndfT1NQcEl5WHprRWw2dGJ2a3NFajMwX2JiZFdpb291Rm91bGRHNkdHSG84?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
+   "source": "Moomoo",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE9WckJHMnNsRVFFSUthU0puRHQ2NDRzcWg1YUw5ejRFQjIxbHN4TldnV1FGaFNTNWEtNmpta0oxazRPTEFIcW5tNFJtWXd0dVBUckxyRkVSQXRxWGxHYTZmaldKa0lEanpjNklHTTdpUlNyU0JNVC0tbXI0QXVjWnFZME9uYUNoa2VvcXk1YkROVEpBSEN6U3JBOGNvRTlkUElQMGl6bzZ2cVUtMnlfQUxzbE9DcHl1VHc?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-22",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "source": "Ars Technica",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "title_th": "นักพัฒนาใช้ vibe coding ทำเครื่องมือหนีค่า \"Year in Sport\" 80 ดอลลาร์ของ Strava"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลสำหรับผู้เชี่ยวชาญด้านความมั่นคงไซเบอร์"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "source": "The Verge",
+   "category": "Models & Research",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
+  },
   {
    "date": "2026-12-21",
    "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
@@ -404,6 +500,15 @@
    "coverage": 1,
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR?oc=5",
    "title_th": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานเก่ง สร้าง AI Agent เป็นผู้ช่วย"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+   "source": "SCMP Tech",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "title_th": "นักพัฒนา AI จีนปรับโมเดลให้เข้ากับชิปในประเทศ ขณะสหรัฐฯ คุมส่งออกเข้มขึ้น"
   },
   {
    "date": "2026-12-20",
@@ -444,12 +549,12 @@
  ],
  "thai_trends": {
   "days_with_data": 3,
-  "searches": 47,
+  "searches": 40,
   "ai_touched": [
    {
     "date": "2026-12-22",
     "term": "opus 5.6",
-    "traffic": 200,
+    "traffic": 500,
     "news_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
     "news_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "ai_words": [
@@ -460,13 +565,13 @@
   "top": [
    {
     "date": "2026-12-22",
-    "term": "เชลซี พบ แอสตันวิลลา",
+    "term": "พยากรณ์อากาศ",
     "traffic": 10000
    },
    {
     "date": "2026-12-22",
-    "term": "พยากรณ์อากาศ",
-    "traffic": 10000
+    "term": "น้ำมัน",
+    "traffic": 5000
    },
    {
     "date": "2026-12-20",
@@ -475,27 +580,12 @@
    },
    {
     "date": "2026-12-22",
-    "term": "ดูบอลสด",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-22",
-    "term": "ดูบอลสด วันนี้",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-22",
-    "term": "chelsea vs aston villa",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-22",
-    "term": "น้ำมัน",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-22",
     "term": "ความหนาวเย็น",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "100 เดียวเที่ยวทั่วไทย",
     "traffic": 1000
    },
    {
@@ -507,6 +597,21 @@
     "date": "2026-12-20",
     "term": "sunderland vs palace",
     "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "opus 5.6",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-21",
+    "term": "เอ ล นี้ โญ",
+    "traffic": 500
+   },
+   {
+    "date": "2026-12-21",
+    "term": "ราคาทองวันนี้ล่าสุด",
+    "traffic": 500
    }
   ]
  }
