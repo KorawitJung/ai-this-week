@@ -4,6 +4,7 @@ A merged clip goes up by itself. Every night at about 23:45, a scheduled task in
 
 - A clip that fails its own check is skipped and reported, and the queue goes on.
 - When YouTube refuses, usually because the channel's daily limit is reached, the queue stops and tries again the next night.
+- Each clip's `cover.jpg` goes up as its thumbnail a few minutes after the upload, and again at the start of the next night's run, because YouTube can ignore a cover sent while the Short is still processing.
 - To keep a clip off YouTube, say so before you approve its pull request. To pause the queue, turn the task off on the app's **Scheduled** page.
 
 The queue's script is on that computer, not in this repository. It calls `pipeline/upload_youtube.py`, described below.
@@ -42,6 +43,15 @@ Only when the owner asks. Run it from the owner's main checkout: the queue looks
 
 The first command shows the title and description and sends nothing. The second uploads the clip as **public** (owner, 2026-12-20). Add `--privacy private` only when the owner asks; then open the Studio link it prints, wait for the copyright check, and set the video to public.
 
+## Thumbnails
+
+```powershell
+.venv\Scripts\python pipeline\upload_youtube.py thumbnail
+.venv\Scripts\python pipeline\upload_youtube.py thumbnail 2026-12-13-3
+```
+
+The first command puts `cover.jpg` on every uploaded clip that has no `"thumbnail": true` in its `youtube.json`; the second does one clip. Only a cover identical to the one on `main` is sent. To send a changed cover, delete that line from `youtube.json` and run it again. The cover's headline is large English with the Thai headline small below it (owner, 2026-12-22).
+
 ## What it does
 
 | Item | Behavior |
@@ -71,5 +81,4 @@ The channel needs [Advanced features](https://support.google.com/youtube/answer/
 
 ## Not included
 
-- The cover. Pick a frame in the YouTube app.
 - The AI disclosure. [YouTube asks for it](https://support.google.com/youtube/answer/14328491) when realistic content is made or altered with AI. Turn it on in Studio if a clip needs it.

@@ -33,7 +33,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | 6 | Check: `check`, pytest, voice starts, frames | Auto | |
 | 7 | Push the PR and send the files | Auto | |
 | 8 | Review | **Ask** | Changes, or ผ่าน, which merges the PR at once |
-| 9 | Nightly queue uploads as a public Short | Auto | Nothing; check Studio copyright notices next morning |
+| 9 | Nightly queue uploads as a public Short with its cover | Auto | Nothing; check Studio copyright notices next morning |
 | 10 | Attach `english.mp3` and `mandarin.mp3` in Studio > Languages | Auto, Claude in Chrome | Nothing |
 | 11 | Post to Instagram with `--no-sources` | **Ask** | Which merged clips; the owner adds sources by hand |
 

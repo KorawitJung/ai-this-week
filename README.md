@@ -21,7 +21,7 @@ The daily job counts and publishes the site's numbers on its own. A clip is publ
 | Every day 06:30 and 19:30 | `daily.yml` on GitHub | Reads the last 35 days of the [AI news archive](https://korawitjung.github.io/ai-news-archive-site/), today's Google Trending searches for Thailand, and the [thai-trends-dashboard](https://github.com/KorawitJung/thai-trends-dashboard) history. Counts the weeks, builds and publishes the site, and commits the day's data. |
 | When the owner asks | Claude Code on the owner's computer | Makes 2 clips a day from the dashboard's articles and opens a pull request. The **Review** check runs the tests and the clip rules. |
 | After watching the clips | The owner | Types `ผ่าน`, and the agent merges the pull request. |
-| Every night at about 23:45 | Scheduled task on the owner's computer | Uploads merged clips to YouTube as public Shorts, oldest first. |
+| Every night at about 23:45 | Scheduled task on the owner's computer | Uploads merged clips to YouTube as public Shorts, oldest first, with `cover.jpg` as the thumbnail. |
 | When the owner names a clip | `post_instagram.py` on the owner's computer | Posts that merged clip to Instagram as a public Reel. |
 
 **The weekly Top 5 has stopped** (owner, 2026-12-14), and its Sunday routine is off. The published Top 5 for the week of 29 November stays on the site. The code that checks and shows a Top 5 is still here, and its prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md).
@@ -45,7 +45,7 @@ Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 
 ![How merged clips reach YouTube each night](docs/youtube-queue.svg)
 
-- **YouTube.** The nightly queue needs the computer and the Claude app on, and its script is not in this repository. It uploads each clip as public. `upload_youtube.py` run by hand also uploads as public unless told otherwise. Details: `docs/youtube-upload.md`.
+- **YouTube.** The nightly queue needs the computer and the Claude app on, and its script is not in this repository. It uploads each clip as public and sets its cover as the thumbnail. `upload_youtube.py` run by hand also uploads as public unless told otherwise. Details: `docs/youtube-upload.md`.
 - **Instagram.** `pipeline/post_instagram.py` posts only the clips the owner names. A post is public at once, and the script can't delete it. Details: `docs/instagram-upload.md`.
 
 ### Commands

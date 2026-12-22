@@ -43,7 +43,7 @@ text{fill:#121417}
 <text x="640" y="218" class="sub" text-anchor="middle">daily limit</text>
 <rect x="800" y="172" width="136" height="56" rx="6" fill="#c6f432" stroke="#121417" stroke-width="1.6"/>
 <text x="868" y="197" class="name" text-anchor="middle">Public Short</text>
-<text x="868" y="215" class="sub ink" text-anchor="middle">link saved</text>
+<text x="868" y="215" class="sub ink" text-anchor="middle">link saved, cover set</text>
 <rect x="276" y="308" width="184" height="56" rx="6" fill="#fbf8f2" stroke="#121417" stroke-width="1"/>
 <text x="368" y="333" class="name" text-anchor="middle">Skip this clip</text>
 <text x="368" y="351" class="sub" text-anchor="middle">report the reason</text>
