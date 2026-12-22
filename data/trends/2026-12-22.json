@@ -10,65 +10,65 @@
   },
   {
    "term": "น้ำมัน",
-   "traffic": 5000,
+   "traffic": 2000,
    "news_title": "น้ำมันขึ้นคาดต้นทุนขนส่งจะยังสูงลิ่ว หุ้นสหรัฐฯบวก4วันติด-ทองต่ำสุดเกือบ3สัปดาห์",
    "news_url": "https://mgronline.com/around/detail/9690000119903",
    "rank": 2
-  },
-  {
-   "term": "ตรวจหวยลาวงวด",
-   "traffic": 5000,
-   "news_title": "ถ่ายทอดสดหวยลาว 21/12/69 ตรวจหวยลาววันนี้ 21 ธันวาคม 2569",
-   "news_url": "https://www.sanook.com/news/9916190/",
-   "rank": 3
   },
   {
    "term": "100 เดียวเที่ยวทั่วไทย",
    "traffic": 1000,
    "news_title": "เปิดลงทะเบียน 100 เดียวเที่ยวทั่วไทย รอบ 2 แล้ววันนี้ รีบด่วนก่อนของหมด",
    "news_url": "https://www.sanook.com/money/963295/",
-   "rank": 4
+   "rank": 3
   },
   {
    "term": "opus 5.6",
    "traffic": 500,
    "news_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "news_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "rank": 4
+  },
+  {
+   "term": "chiefs vs patriots",
+   "traffic": 200,
+   "news_title": "Chiefs’ Travis Kelce and Taylor Swift spotted out in Kansas City on Friday night",
+   "news_url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318639831.html",
    "rank": 5
   },
   {
    "term": "วันเหมายัน",
    "traffic": 200,
-   "news_title": "22 ธันวาคม 2569 วันเหมายัน ช่วงเวลากลางคืนยาวนานที่สุดในรอบปี | สวพ.FM91",
-   "news_url": "https://today.line.me/th/v3/article/3NXq5qy",
+   "news_title": "22 ธันวาคม 2569 \"วันเหมายัน\" ช่วงเวลากลางคืนยาวนานที่สุดในรอบปี",
+   "news_url": "https://www.thairath.co.th/news/society/2979590",
    "rank": 6
-  },
-  {
-   "term": "แอธเลติก บิลเบา พบ เรอัล เบติส",
-   "traffic": 200,
-   "news_title": "Athletic Club dealt injury blow vs Real Betis",
-   "news_url": "https://sports.yahoo.com/soccer/articles/athletic-club-dealt-injury-blow-204000168.html",
-   "rank": 7
   },
   {
    "term": "วัดป่าอดุลยาราม",
    "traffic": 200,
    "news_title": "“ป้าดา” บุกประชิดตัว “อนุทิน” ทวงความชัดเจนที่ดินวัดป่าอดุลยาราม",
    "news_url": "https://ch3plus.com/news/social/morning/476727",
+   "rank": 7
+  },
+  {
+   "term": "paris hilton",
+   "traffic": 100,
+   "news_title": "Paris Hilton enjoys family time with elephants on Koh Samui",
+   "news_url": "https://www.bangkokpost.com/life/arts-and-entertainment/3374106/paris-hilton-enjoys-family-time-with-elephants-on-koh-samui",
    "rank": 8
   },
   {
-   "term": "ดวงชะตา",
-   "traffic": 200,
-   "news_title": "ดูดวงรายวันประจำวันอังคาร ที่ 22 ธันวาคม 2569 สำหรับท่านที่เกิดวันอังคาร",
-   "news_url": "https://www.sanook.com/horoscope/340402/",
+   "term": "lakers vs pacers",
+   "traffic": 100,
+   "news_title": "Lakers news and rumors today, December 21, 2026: Luka Doncic, Pacers, Jake LaRavia, and more",
+   "news_url": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-21-2026",
    "rank": 9
   },
   {
-   "term": "chiefs vs patriots",
+   "term": "onet",
    "traffic": 100,
-   "news_title": "Chiefs’ Travis Kelce and Taylor Swift spotted out in Kansas City on Friday night",
-   "news_url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318639831.html",
+   "news_title": "Koniec wojny wciąż daleko. Marco Rubio studzi nadzieje na pokój",
+   "news_url": "https://wiadomosci.onet.pl/swiat/marco-rubio-rosja-i-ukraina-nie-sa-jeszcze-gotowe-na-ostateczny-pokoj/1me0k0k",
    "rank": 10
   }
  ]
