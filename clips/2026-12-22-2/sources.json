@@ -1,0 +1,324 @@
+{
+ "story": {
+  "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia",
+  "summary_th": "สภาผู้แทนสหรัฐลงมติ 331 ต่อ 0 ส่งร่างกฎหมายคุมส่งออกชิป AI ที่รวม 3 ฉบับถึงโต๊ะประธานาธิบดีทรัมป์ ยังไม่ชัดว่าทรัมป์จะลงนามหรือไม่",
+  "title_en": "Congress sends three chip export control bills to Trump after Nvidia scandal",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "source": "The Verge",
+  "pages": [
+   "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+   "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+  ],
+  "facts": [
+   {
+    "text": "The House voted 331-0 on Monday, December 21, 2026 to send the package to President Donald Trump. The Senate had passed it by unanimous consent on Sunday.",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+   },
+   {
+    "text": "The package is called the Export Controls Modernization Act and combines 3 bills: the AI OVERWATCH Act, the MATCH Act and the Chip Security Act.",
+    "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+   },
+   {
+    "text": "331 House members voted: 166 Republicans and 165 Democrats. 101 lawmakers skipped the vote.",
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "text": "It is not yet clear whether Trump will sign, and the White House did not respond to a request for comment. Congress appears to have the votes to override a veto.",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+   },
+   {
+    "text": "According to a draft obtained by ABC News, there would be 2 tiers. No licences for 'restricted' chips, including Nvidia's Blackwell, to companies inside China. 'Covered' chips, including the older H200, would need 15 days' notice to Congress.",
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "text": "Within a year, the Commerce Department would have to require certain AI chips sold overseas to have location verification or other technology to detect diversion. It stops short of requiring kill switches.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+   },
+   {
+    "text": "The MATCH Act would block the sale and servicing of chipmaking equipment to companies in countries of concern and have Washington seek similar limits from allies.",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+   },
+   {
+    "text": "The maximum baseline civil penalty would quadruple from $300,000 to $1.2 million per violation, and at least 30 export control officers would be stationed overseas.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+   },
+   {
+    "text": "Lawmakers acted after Nvidia's most advanced AI chips reached China despite US restrictions. Singapore-based Megaspeed, a Nvidia customer, is suspected of diverting chips and was blacklisted by the Commerce Department last month.",
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "text": "Nvidia CEO Jensen Huang told Congress in written testimony: 'I did not believe Megaspeed was diverting chips to China.' Nvidia is still investigating.",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+   },
+   {
+    "text": "Commerce Secretary Howard Lutnick was criticised by senators from both parties last week over enforcement.",
+    "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+   },
+   {
+    "text": "China's foreign ministry said Beijing firmly opposes the US abusing export controls, and that China will take measures to protect its interests.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+   },
+   {
+    "text": "Kyle Chan of the Brookings Institution doubts the administration will carry it out: 'you would need an administration really committed to this to make it work.'",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+   },
+   {
+    "text": "Republican Senator John Kennedy: 'you can pass all the laws you want to, but they've got to be enforced, and they're not being enforced.'",
+    "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-22T06:42:10+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: abcnews.com",
+   "source_page": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "about": "Page headline: House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "source_page": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "cut": [
+    4.0,
+    9.5
+   ],
+   "about": "The US House chamber with the 331-0 vote count on the chip export control bill (S. 6088), December 21, 2026",
+   "seconds": 5.51,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "source_page": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "cut": [
+    20.0,
+    26.0
+   ],
+   "about": "The presiding officer bangs the gavel after the House passes the chip export control bill, December 21, 2026",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=BiZXKJcDHdI",
+   "source_page": "https://www.youtube.com/watch?v=BiZXKJcDHdI",
+   "title": "Key moments from Howard Lutnick's Senate hearing",
+   "cut": [
+    160.0,
+    165.0
+   ],
+   "about": "Senator Elizabeth Warren questions Howard Lutnick at the Senate hearing, December 17, 2026",
+   "seconds": 5.0,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-7.jpg",
+   "credit": "ภาพ: aljazeera.com",
+   "source_page": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1920%2C1440",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_19.png",
+   "commons_title": "File:Eindrücke von der COMPUTEX 2024 ( 极客湾Geekerwan) 19.png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-4.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "G. Edward Johnson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Department_of_Commerce_flag_flying_Washington_DC_2025-03-26_12-19-48.jpg",
+   "commons_title": "File:Department of Commerce flag flying Washington DC 2025-03-26 12-19-48.jpg",
+   "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=hYi_eAbgQPA",
+   "source_page": "https://www.youtube.com/watch?v=hYi_eAbgQPA",
+   "title": "Jensen Huang arrives to Capitol Hill for a classified meeting with lawmakers",
+   "cut": [
+    39.2,
+    43.4
+   ],
+   "about": "Nvidia CEO Jensen Huang arrives on Capitol Hill for a classified interview with lawmakers, December 10, 2026",
+   "seconds": 4.2,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: wired.com",
+   "source_page": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "image_url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=BiZXKJcDHdI",
+   "source_page": "https://www.youtube.com/watch?v=BiZXKJcDHdI",
+   "title": "Key moments from Howard Lutnick's Senate hearing",
+   "cut": [
+    93.0,
+    98.0
+   ],
+   "about": "Senator John Kennedy questions Howard Lutnick at the Senate hearing, December 17, 2026",
+   "seconds": 5.0,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:John_Kennedy,_official_portrait,_115th_Congress.jpg",
+   "author": "United States Congress",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Kennedy,_official_portrait,_115th_Congress.jpg",
+   "commons_title": "File:John Kennedy, official portrait, 115th Congress.jpg",
+   "credit": "ภาพ: United States Congress / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "author": "Daniel Torok",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "commons_title": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "credit": "ภาพ: Daniel Torok / Wikimedia Commons (Public domain)",
+   "file": "img/commons-3.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+   "author": "United States House of Representatives or Office of the Speaker of the House",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+   "commons_title": "File:United States House of Representatives chamber.jpg",
+   "credit": "ภาพ: United States House of Representatives o / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "4300streetcar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ASML_air_freight_containers_in_Tainan_May_2025_2.jpg",
+   "commons_title": "File:ASML air freight containers in Tainan May 2025 2.jpg",
+   "credit": "ภาพ: 4300streetcar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-5.jpg",
+   "credit": "ภาพ: abcnews.com",
+   "source_page": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "image_url": "https://i.abcnewsfe.com/a/ad2c23d4-4f47-420a-9cd8-ccf8e1c5722c/captiol-1-gty-gmh-261221_1797873545529_hpMain.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  }
+ ]
+}

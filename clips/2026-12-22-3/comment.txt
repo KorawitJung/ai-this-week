@@ -1,0 +1,17 @@
+ที่มา
+- https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten
+- https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/
+- https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny
+- https://www.scmp.com/tech/big-tech/article/3351349/huawei-deepseek-strengthen-chinas-ai-self-reliance-collaboration-v4-model
+- https://commons.wikimedia.org/wiki/File:Department_of_Commerce_flag_flying_Washington_DC_2025-03-26_12-19-48.jpg (G. Edward Johnson, CC BY 4.0)
+- https://www.globaltimes.cn/page/202612/1375619.shtml
+- https://www.techpowerup.com/344062/huawei-ascend-950-ai-accelerator-pictured
+- https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg (C. Spille/pcgameshardware.de, CC BY-SA 4.0)
+- https://www.youtube.com/watch?v=9g_9p9GORHQ
+- https://www.youtube.com/watch?v=RJSpoB1vM9o
+- https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg (Coolcaesar, CC BY-SA 4.0)
+- https://www.youtube.com/watch?v=WLEZsLTMR60
+- https://commons.wikimedia.org/wiki/File:%E9%BE%99%E5%B2%97_%E5%8D%8E%E4%B8%BA%E5%9D%82%E7%94%B0%E5%9B%AD%E5%8C%BAF%E5%8C%BA%E5%8D%97%E9%97%A8.jpg (Liuxingy, CC BY-SA 4.0)
+- https://fortune.com/asia/2025/09/18/huawei-china-ascend-ai-chips-nvidia/
+- https://www.scmp.com/tech/big-tech/article/3352644/chinas-chipmakers-rush-embrace-deepseeks-v4-which-names-stand-out
+- https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_21.png (极客湾Geekerwan, CC BY 3.0)

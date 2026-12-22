@@ -1,0 +1,248 @@
+{
+ "title": "Congress sends a chip export control package to Trump",
+ "hook": "House *331-0*: chip bill goes to Trump",
+ "cards": [
+  {
+   "head": "What happened",
+   "text": "The House voted *331-0* to send a 3-bill package to Trump"
+  },
+  {
+   "head": "What it would do",
+   "text": "Make some chips *trackable* and curb chipmaking tool sales"
+  },
+  {
+   "head": "What's next",
+   "text": "*Not law yet*: Trump hasn't said if he'll sign"
+  }
+ ],
+ "beats": [
+  "#331-0# in the House; *101* skipped",
+  "*3 bills* passed along as one package",
+  "Draft seen by ABC News: *2 chip tiers*",
+  "Certain chips would need to be *trackable*",
+  "#$1.2 million# top base fine, up *fourfold*",
+  "Megaspeed is *suspected* of diverting chips",
+  "But a senator says laws *aren't enforced*",
+  "*Not law yet*: will Trump sign? Unclear"
+ ],
+ "beats_th": [
+  "ลงมติ *331 ต่อ 0* อีก 101 คนไม่ได้ลง",
+  "รวม *3 ร่าง* ส่งต่อเป็นชุดเดียว",
+  "ร่างที่ ABC News เห็น: ชิป *2 ระดับ*",
+  "ชิปบางรุ่นจะต้อง *ติดตามได้*",
+  "ค่าปรับพื้นฐานสูงสุดเพิ่มเป็น *4 เท่า*",
+  "Megaspeed *ถูกสงสัย* ว่าส่งต่อชิป",
+  "แต่วุฒิสมาชิกชี้ว่ากฎหมาย *ไม่ถูกบังคับใช้*",
+  "*ยังไม่เป็นกฎหมาย* ไม่ชัดว่าทรัมป์จะเซ็น"
+ ],
+ "takeaway": "The *baton* is in Trump's hand; the finish isn't sure",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The vote",
+   "label_th": "ผลลงมติ"
+  },
+  {
+   "beat": 2,
+   "label": "What's inside",
+   "label_th": "มีอะไรข้างใน"
+  },
+  {
+   "beat": 5,
+   "label": "Why now",
+   "label_th": "ทำไมต้องตอนนี้"
+  },
+  {
+   "beat": 6,
+   "label": "The last leg",
+   "label_th": "ไม้สุดท้าย"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Senate"
+    },
+    {
+     "icon": "users",
+     "label": "House 331-0"
+    },
+    {
+     "icon": "doc",
+     "label": "Baton: Trump"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "OVERWATCH"
+    },
+    {
+     "icon": "server",
+     "label": "MATCH"
+    },
+    {
+     "icon": "search",
+     "label": "Chip Security"
+    },
+    {
+     "icon": "doc",
+     "label": "One baton"
+    }
+   ],
+   "cues": [
+    "OVERWATCH",
+    "MATCH",
+    "Security",
+    "ชุดเดียว"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Blackwell: no licences",
+    "H200: 15 days' notice"
+   ],
+   "cues": [
+    "Blackwell",
+    "H200"
+   ]
+  },
+  "beat3": {
+   "type": "stamp",
+   "text": "No kill switch required",
+   "note": "Tracking checks within a year"
+  },
+  "beat4": {
+   "type": "balance",
+   "light": "$300,000",
+   "heavy": "$1.2 million"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Nvidia chips"
+    },
+    {
+     "icon": "search",
+     "label": "Megaspeed"
+    },
+    {
+     "icon": "alert",
+     "label": "Blacklisted"
+    }
+   ],
+   "cues": [
+    "Nvidia",
+    "Megaspeed",
+    "บัญชีดำ"
+   ],
+   "hot": 1
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "Not being enforced",
+   "note": "Sen. John Kennedy"
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Law: not yet"
+    },
+    {
+     "icon": "users",
+     "label": "Baton: Trump"
+    },
+    {
+     "icon": "doc",
+     "label": "Sign? Unclear"
+    }
+   ],
+   "cues": [
+    "กฎหมาย",
+    "ทรัมป์",
+    "ลงนาม"
+   ],
+   "hot": 1
+  }
+ },
+ "caption_th": {
+  "hook": "ร่างกฎหมายคุมส่งออกชิปถึงมือทรัมป์แล้ว",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "สภาผู้แทนลงมติ 331 ต่อ 0 ส่งร่างกฎหมายรวม 3 ฉบับถึงทรัมป์"
+   },
+   {
+    "head": "ร่างนี้จะทำอะไร",
+    "text": "ให้ชิปบางรุ่นติดตามได้ และคุมการขายเครื่องผลิตชิป"
+   },
+   {
+    "head": "ขั้นต่อไป",
+    "text": "ยังไม่เป็นกฎหมาย และยังไม่ชัดว่าทรัมป์จะลงนามหรือไม่"
+   }
+  ],
+  "takeaway": "ไม้ผลัดอยู่ในมือทรัมป์ แต่ยังไม่รู้ว่าจะถึงเส้นชัยไหม"
+ },
+ "say": {
+  "hook": "ไม้สุดท้าย! ร่างกฎหมายคุมส่งออกชิป AI ถึงทรัมป์แล้ว!",
+  "beat0": "สภาผู้แทนลงมติเมื่อวันจันทร์ 331 ต่อ 0 รับไม้ต่อจากวุฒิสภา อีก 101 คนไม่ได้ลง",
+  "beat1": "รวมสามร่าง AI OVERWATCH, MATCH คุมเครื่องผลิตชิป และ Chip Security เป็นชุดเดียว",
+  "beat2": "ร่างที่ ABC News เห็น ไม่ให้ใบอนุญาตส่ง Blackwell ไปบริษัทในจีน ส่วน H200 ต้องแจ้งสภาคองเกรสก่อน 15 วัน",
+  "beat3": "ร่างนี้ให้ชิป AI บางรุ่นที่ขายนอกประเทศ ตรวจตำแหน่งหรือจับการลักลอบส่งต่อได้ภายในหนึ่งปี แต่ไม่บังคับมีสวิตช์ปิด",
+  "beat4": "ยังไม่จบแค่นี้! ค่าปรับแพ่งพื้นฐานสูงสุดจะเพิ่มเป็นสี่เท่า คือ 1.2 ล้านดอลลาร์ต่อครั้ง",
+  "beat5": "ชิปแรงของ Nvidia ไปถึงจีนแม้มีข้อห้าม ลูกค้าอย่าง Megaspeed ถูกสงสัยว่าส่งต่อ และถูกขึ้นบัญชีดำเมื่อเดือนก่อน",
+  "beat6": "แต่... วุฒิสมาชิกรีพับลิกัน John Kennedy ชี้ว่ากฎต้องถูกบังคับใช้ ซึ่งตอนนี้ไม่ได้ทำ",
+  "beat7": "ยังไม่เป็นกฎหมาย ไม่ชัดว่าทรัมป์จะลงนามไหม ถ้าวีโต้ สภาคองเกรสดูเหมือนมีเสียงพอลบล้าง",
+  "card0": "สรุปประเด็น! หนึ่ง สภาผู้แทนส่งร่างถึงทรัมป์แล้ว",
+  "card1": "สอง จะให้ชิปบางรุ่นติดตามได้ และคุมเครื่องผลิตชิป",
+  "card2": "สาม ยังไม่เป็นกฎหมาย ทรัมป์ยังไม่บอกว่าจะลงนามไหม",
+  "close": "ไม้ผลัดอยู่ในมือทรัมป์ แต่จะถึงเส้นชัยไหม ยังต้องลุ้น"
+ },
+ "say_en": {
+  "hook": "Final leg! The AI chip export bill has reached Trump!",
+  "beat0": "The Senate passed it first. Monday the House voted 331 to 0; 101 skipped.",
+  "beat1": "One package joins three bills: AI OVERWATCH, MATCH on chip tools, and Chip Security.",
+  "beat2": "A draft ABC News saw: no Blackwell licences for companies inside China; H200 needs 15 days' notice.",
+  "beat3": "Within a year, certain exported AI chips would need location checks or similar. No kill switch.",
+  "beat4": "And the maximum base civil fine would quadruple, to 1.2 million dollars per violation.",
+  "beat5": "Nvidia's top chips reached China. Customer Megaspeed, suspected of diverting, was blacklisted last month.",
+  "beat6": "But Republican Senator John Kennedy says laws aren't being enforced.",
+  "beat7": "Not law yet. It's unclear if Trump signs; Congress appears able to override a veto.",
+  "card0": "Recap! One: the House sent it to Trump.",
+  "card1": "Two: some chips trackable, limits on chipmaking tools.",
+  "card2": "Three: not law yet; Trump hasn't said.",
+  "close": "Trump holds the baton. The finish is still open."
+ },
+ "say_zh": {
+  "hook": "最后一棒！AI芯片管制法案到特朗普手中！",
+  "beat0": "参议院通过后，众议院周一331比0接棒，101人未投票。",
+  "beat1": "三案合一，含管制芯片设备的MATCH法案。",
+  "beat2": "ABC见草案：不批在华企业Blackwell许可，H200提前15天报国会。",
+  "beat3": "一年内，部分外销AI芯片将须能核验位置或发现转运，不要求关停开关。",
+  "beat4": "还没完！基础民事罚款上限将增至四倍，每次违规120万美元。",
+  "beat5": "Nvidia强芯片入华。Megaspeed涉嫌转运，上月被列黑名单。",
+  "beat6": "但共和党参议员Kennedy称，法律并没有得到执行。",
+  "beat7": "尚未成法，是否签署不明。若否决，国会看来能推翻。",
+  "card0": "总结一下！第一，法案已送交特朗普。",
+  "card1": "第二，部分芯片将可追踪，限设备。",
+  "card2": "第三，尚未成法，签署未定。",
+  "close": "接力棒在特朗普手里，能否冲线未知。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}

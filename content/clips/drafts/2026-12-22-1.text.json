@@ -1,0 +1,230 @@
+{
+ "title": "Claude Opus 5.6 hands one kind of research back to Opus 5.5",
+ "hook": "Opus 5.6 *blocks* pretraining research",
+ "cards": [
+  {
+   "head": "What's new",
+   "text": "*Opus 5.6* and Sonnet 5.6 launched at the same price as before"
+  },
+  {
+   "head": "The block",
+   "text": "Opus 5.6 sends *LLM pretraining* research to Opus 5.5"
+  },
+  {
+   "head": "The dispute",
+   "text": "Anthropic's *own models* are exempt; it backs frontier-wide laws"
+  }
+ ],
+ "beats": [
+  "Same price; Sonnet 5.6 is the *free default*",
+  "LLM pretraining asks go to *Opus 5.5*",
+  "*Under 0.1%* of sessions, Anthropic says",
+  "Why? AI could *outrun safety*, it says",
+  "Both were trained to *know less* here",
+  "But Anthropic's *own models* are exempt",
+  "A critic: all that's left is *“trust us”*",
+  "Anthropic says it *delayed* a big run"
+ ],
+ "beats_th": [
+  "ราคาเท่าเดิม Sonnet 5.6 เป็น *ตัวตั้งต้นฟรี*",
+  "งานวิจัย pretraining ส่งให้ *Opus 5.5*",
+  "บริษัทประเมินว่ากระทบ *ไม่ถึง 0.1%*",
+  "กลัว AI พัฒนา *เร็วกว่าความปลอดภัย*",
+  "ทั้งสองรุ่นถูกฝึกให้ *รู้เรื่องนี้น้อยลง*",
+  "แต่โมเดลภายในของบริษัท *ไม่ติดข้อจำกัด*",
+  "นักวิจารณ์: เหลือแค่คำว่า *เชื่อเราเถอะ*",
+  "บริษัทบอกว่า *เลื่อนการฝึกรอบใหญ่* แล้ว"
+ ],
+ "takeaway": "Opus 5.6 *hands it off*; in-house models don't have to",
+ "topics": [
+  {
+   "beat": 0,
+   "label": "New models",
+   "label_th": "รุ่นใหม่"
+  },
+  {
+   "beat": 1,
+   "label": "The hand-off",
+   "label_th": "การส่งต่องาน"
+  },
+  {
+   "beat": 5,
+   "label": "Critics",
+   "label_th": "เสียงวิจารณ์"
+  },
+  {
+   "beat": 7,
+   "label": "The reply",
+   "label_th": "คำชี้แจง"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "New hire: Opus 5.6"
+    },
+    {
+     "icon": "home",
+     "label": "Sonnet 5.6: free"
+    }
+   ],
+   "cues": [
+    "Anthropic",
+    "ฟรี"
+   ],
+   "hot": 1
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Pretraining ask"
+    },
+    {
+     "icon": "search",
+     "label": "Hand-off + notice"
+    },
+    {
+     "icon": "users",
+     "label": "Senior: Opus 5.5"
+    }
+   ],
+   "cues": [
+    "pretraining",
+    "ตัวคัดกรอง",
+    "5.5"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "General coding: not a target",
+    "Fine-tuning: not a target"
+   ],
+   "cues": [
+    "โค้ด",
+    "fine-tuning"
+   ]
+  },
+  "beat3": {
+   "type": "gauge",
+   "from": "Safety",
+   "to": "AI speed",
+   "label": "Its worry"
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "Trained to know less",
+   "note": "Both new models"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Outside: hand-off"
+    },
+    {
+     "icon": "home",
+     "label": "In-house: no limit"
+    }
+   ],
+   "hot": 1
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "Trust us",
+   "note": "Tejas Kumar, IBM engineer"
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "6+ week delay"
+    },
+    {
+     "icon": "gavel",
+     "label": "Laws for all"
+    }
+   ],
+   "cues": [
+    "6",
+    "กฎหมาย"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "Claude Opus 5.6 บล็อกวิจัย pretraining",
+  "cards": [
+   {
+    "head": "มีอะไรใหม่",
+    "text": "เปิดตัว Opus 5.6 และ Sonnet 5.6 ราคาเท่ารุ่นก่อน"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "Opus 5.6 ส่งงานวิจัย pretraining ของโมเดลภาษาให้ Opus 5.5"
+   },
+   {
+    "head": "ข้อถกเถียง",
+    "text": "โมเดลภายในไม่ติดข้อจำกัด แต่บริษัทหนุนกฎหมายคุมรายแนวหน้าทุกราย"
+   }
+  ],
+  "takeaway": "รุ่นใหม่ส่งงานนี้ให้รุ่นพี่ แต่โมเดลในบ้านไม่ต้อง"
+ },
+ "say": {
+  "hook": "มาแล้ว! Claude Opus 5.6 ไม่ช่วยงานวิจัยสร้าง AI บางแบบ แต่ส่งให้รุ่นพี่ทำแทน!",
+  "beat0": "Anthropic เปิดตัวเมื่อวันจันทร์ พร้อม Sonnet 5.6 ราคาเท่าเดิม และ Sonnet เป็นตัวตั้งต้นของแพ็กเกจฟรี",
+  "beat1": "ถ้าเป็นวิจัย pretraining ของโมเดลภาษา ตัวคัดกรองจะส่งให้ Opus 5.5 พร้อมแจ้งผู้ใช้",
+  "beat2": "บริษัทบอกว่าไม่ได้ตั้งใจบล็อกโค้ดทั่วไปหรือ fine-tuning และประเมินว่ากระทบไม่ถึง 0.1% ของเซสชัน",
+  "beat3": "เหตุผลคือ ถ้า AI ที่เก่งงานวิจัย AI ใช้กันทั่วไป บริษัทกลัวการพัฒนาจะแซงความปลอดภัย",
+  "beat4": "ยังไม่จบแค่นี้! Sonnet ไม่มีตัวคัดกรองนี้ แต่ทั้งสองรุ่นถูกฝึกให้รู้เรื่อง pretraining น้อยลง",
+  "beat5": "แต่... โมเดลภายในของบริษัทไม่ติดข้อจำกัด ซีอีโอ Hugging Face ว่าการจำกัดนี้ยิ่งรวมอำนาจไว้ในมือคนน้อยลง",
+  "beat6": "Tejas Kumar จาก IBM ว่าเหลือแค่คำว่า เชื่อเราเถอะ ทั้งที่มิถุนายน บริษัทเคยลดคุณภาพคำตอบโดยไม่บอกผู้ใช้",
+  "beat7": "Anthropic บอกว่าเห็นใจคำวิจารณ์ เลื่อน pretraining รอบใหญ่อย่างน้อย 6 สัปดาห์ และหนุนกฎหมายคุมผู้พัฒนาแนวหน้าทุกราย",
+  "card0": "สรุปประเด็น! หนึ่ง สองรุ่นใหม่มาแล้ว ราคาเดิม",
+  "card1": "สอง Opus 5.6 ส่งวิจัย pretraining ให้รุ่นพี่",
+  "card2": "สาม โมเดลภายในไม่โดน แต่บริษัทหนุนกฎหมายคุมผู้พัฒนาแนวหน้าทุกราย",
+  "close": "รุ่นใหม่ส่งงานนี้ให้รุ่นพี่ แต่โมเดลในบ้านไม่ต้อง"
+ },
+ "say_en": {
+  "hook": "Claude Opus 5.6 hands some research to an older colleague!",
+  "beat0": "It launched Monday with Sonnet 5.6. Same prices, and Sonnet is the free default.",
+  "beat1": "Language model pretraining research goes to Opus 5.5, and you're told.",
+  "beat2": "Anthropic says coding and fine-tuning aren't targeted, and estimates under 0.1% of sessions.",
+  "beat3": "Its reason: if AI strong at AI research spreads, development could outrun safety.",
+  "beat4": "And Sonnet has no such classifier, but both were trained to know less about pretraining.",
+  "beat5": "But in-house models are exempt. Hugging Face's CEO says the limits concentrate power.",
+  "beat6": "IBM's Tejas Kumar says all that's left is 'trust us', after June, when answers were weakened without telling users.",
+  "beat7": "Anthropic says it sympathizes, delayed a big pretraining run at least six weeks, and backs frontier-wide laws.",
+  "card0": "Recap! One: two new models, same prices.",
+  "card1": "Two: Opus 5.6 hands pretraining research back.",
+  "card2": "Three: in-house models are exempt; Anthropic backs frontier-wide rules.",
+  "close": "The newcomer hands it off. In-house models don't."
+ },
+ "say_zh": {
+  "hook": "Claude Opus 5.6把一类研究交前辈！",
+  "beat0": "周一与Sonnet 5.6同发，价格不变，Sonnet免费默认。",
+  "beat1": "大模型预训练研究会转给Opus 5.5，并提示用户。",
+  "beat2": "公司称无意拦截编程和微调，估计影响不到0.1%会话。",
+  "beat3": "公司理由：擅长AI研究的AI若普及，发展可能跑赢安全。",
+  "beat4": "还没完！Sonnet没有分类器，但两款训练时都限制了预训练知识。",
+  "beat5": "但内部模型不受限。Hugging Face首席执行官称限制让权力更集中。",
+  "beat6": "IBM的Tejas Kumar称只剩“信我们”，而6月公司曾暗中削弱回答。",
+  "beat7": "公司称理解批评，已推迟大型预训练至少六周，支持覆盖所有前沿开发者的法律。",
+  "card0": "总结一下！第一，两新款同价。",
+  "card1": "第二，预训练研究交给前辈。",
+  "card2": "第三，内部豁免；公司称支持管全部前沿开发者。",
+  "close": "新同事交出这活，内部模型不用交。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}

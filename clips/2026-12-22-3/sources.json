@@ -1,0 +1,299 @@
+{
+ "story": {
+  "title_th": "นักพัฒนา AI จีนปรับโมเดลให้เข้ากับชิปในประเทศ ขณะสหรัฐคุมส่งออกเข้มขึ้น",
+  "summary_th": "นักพัฒนา AI จีนอย่าง DeepSeek และ MiniMax ปรับโมเดลและซอฟต์แวร์ให้เข้ากับข้อจำกัดของชิปที่ผลิตในจีน เช่น Huawei Ascend ขณะที่สหรัฐคุมส่งออกชิปเข้มขึ้น นักวิเคราะห์ชี้ว่ายังเลิกพึ่งระบบของ Nvidia ไม่ได้ในระยะใกล้",
+  "title_en": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+  "source": "SCMP Tech",
+  "pages": [
+   "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/",
+   "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
+  ],
+  "facts": [
+   {
+    "text": "Chinese AI developers are increasingly tailoring their models and software to get the most from home-grown chips, as the US tightens export curbs on advanced chips.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "In early December 2026 MiniMax said its new M4 model was built to optimise inference, the stage where a trained AI generates answers, on Huawei's Ascend 950DT. It also adapted M4 to Alibaba's Zhenwu M890 chip.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "US export controls also target high-bandwidth memory (HBM). The Ascend chip has half the HBM capacity and bandwidth of Nvidia's GB300, yet M4 runs efficiently on it, MiniMax said.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "M4 cuts the cache memory needed per token by 75% compared with its predecessor and moves part of the cache to SSDs.",
+    "url": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/"
+   },
+   {
+    "text": "DeepSeek open-sourced on December 1 its DeepInfer inference code for Huawei's Ascend platform. DeepSeek said it was already handling large volumes of user traffic in production.",
+    "url": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
+   },
+   {
+    "text": "New US export restrictions took effect on November 19, further limiting Chinese entities' remote access to advanced computing power.",
+    "url": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/"
+   },
+   {
+    "text": "Zhang Yi, chief analyst at iiMedia Research: 'Rather than merely ensuring that models could run on domestic processors, developers are increasingly designing model architectures and inference functions around the specific characteristics of domestic chips.'",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "Huawei said it worked over the past year with DeepSeek, MiniMax, Moonshot AI, Z.ai and China Telecom to adapt their models to Ascend chips.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "Z.ai said its GLM-5.3-Flash model was served entirely by a cluster of 100,000 domestic chips during large-scale pre-release testing in August.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "Zhang Yi cautioned that a clean break from Nvidia's ecosystem remains unrealistic in the near term. Replacing foreign hardware in compute-heavy pre-training is a far steeper hurdle than in inference.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "Production capacity and component shortages remain major bottlenecks for Chinese AI chipmakers, industry sources said.",
+    "url": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/"
+   },
+   {
+    "text": "Over the next one to two years Zhang expects chipmakers and AI labs to work more closely, so AI developers' needs could shape the next chip designs.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   },
+   {
+    "text": "Being on a Huawei compatibility list only confirms that software can support a model, not that it is deployed at scale or matches Nvidia performance.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 3, generated 2026-12-22T06:42:10+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: SCMP Tech",
+   "source_page": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=sWSXPOpJ&v=1797829261",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: trendforce.com",
+   "source_page": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/",
+   "about": "Page headline: [News] MiniMax 2.74T M4 Runs on Domestic Chips, DeepSeek Expands Huawei Ascend Support as U.S. Curbs Tighten",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/7-10.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://www.scmp.com/tech/big-tech/article/3351349/huawei-deepseek-strengthen-chinas-ai-self-reliance-collaboration-v4-model",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/04/24/6418f316-a9dc-438c-86c5-c3b825d95a11_693e3e8a.jpg?itok=rKQJIuY4&v=1777030291",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "G. Edward Johnson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Department_of_Commerce_flag_flying_Washington_DC_2025-03-26_12-19-48.jpg",
+   "commons_title": "File:Department of Commerce flag flying Washington DC 2025-03-26 12-19-48.jpg",
+   "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: globaltimes.cn",
+   "source_page": "https://www.globaltimes.cn/page/202612/1375619.shtml",
+   "image_url": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-11-16/0cb7c22a-8e96-4e76-ac76-8949228ca9d0.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-8.jpg",
+   "credit": "ภาพ: techpowerup.com",
+   "source_page": "https://www.techpowerup.com/344062/huawei-ascend-950-ai-accelerator-pictured",
+   "image_url": "https://www.techpowerup.com/img/5XTviWItof9Bn5dr.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "C. Spille/pcgameshardware.de",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg",
+   "commons_title": "File:AMD Fiji GPU package with GPU, HBM memory and interposer.jpg",
+   "credit": "ภาพ: C. Spille/pcgameshardware.de / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "source_page": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "title": "China's DeepSeek previews new model adapted for Huawei chip tech",
+   "cut": [
+    45.3,
+    51.0
+   ],
+   "about": "DeepSeek's website, from a Reuters report of 24 April 2026 on its model adapted for Huawei chips; the page shown is the older DeepSeek-V3 one",
+   "seconds": 5.71,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/02/dd1dd6cd-a4f3-43b4-89cd-1235d9d144e1_91a48457.jpg?itok=Zzag-MBK&v=1796198727",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=RJSpoB1vM9o",
+   "source_page": "https://www.youtube.com/watch?v=RJSpoB1vM9o",
+   "title": "Chinese AI models adapt without Nvidia",
+   "cut": [
+    12.0,
+    17.4
+   ],
+   "about": "Z.ai (Zhipu) website showing its GLM-4.7 model, in a CNBC report of 14 January 2026 on Chinese AI models adapting without Nvidia",
+   "seconds": 5.41,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=WLEZsLTMR60",
+   "source_page": "https://www.youtube.com/watch?v=WLEZsLTMR60",
+   "title": "Xi pitches China as leader of new global AI order",
+   "cut": [
+    54.3,
+    60.3
+   ],
+   "about": "Huawei's Ascend stand with the Atlas 950 SuperPoD, then visitors filming server racks, at the World AI Conference in Shanghai, July 2026 (Reuters, 17 July 2026)",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Liuxingy",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E5%B2%97_%E5%8D%8E%E4%B8%BA%E5%9D%82%E7%94%B0%E5%9B%AD%E5%8C%BAF%E5%8C%BA%E5%8D%97%E9%97%A8.jpg",
+   "commons_title": "File:龙岗 华为坂田园区F区南门.jpg",
+   "credit": "ภาพ: Liuxingy / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-7.jpg",
+   "credit": "ภาพ: fortune.com",
+   "source_page": "https://fortune.com/asia/2025/09/18/huawei-china-ascend-ai-chips-nvidia/",
+   "image_url": "https://fortune.com/img-assets/wp-content/uploads/2025/09/GettyImages-2226999502-e1758209584324.jpg?resize=1200,600",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/6-9.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://www.scmp.com/tech/big-tech/article/3352644/chinas-chipmakers-rush-embrace-deepseeks-v4-which-names-stand-out",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/05/06/549803d2-38a6-4589-9e96-5a9bb60018ae_7ba0d9c8.jpg?itok=dEDS2Da1&v=1778068533",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_21.png",
+   "commons_title": "File:Eindrücke von der COMPUTEX 2024 ( 极客湾Geekerwan) 21.png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-2.png",
+   "on": "card2"
+  }
+ ]
+}
