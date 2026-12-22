@@ -45,7 +45,7 @@ Clips dated before 2026-12-19 are frozen: `check` only loads them; `render`, `en
 - Thai (`say`) and English (`say_en`) subtitles are burned in for the whole clip.
 
 **Voice**
-- All tracks: Andrew (`en-US-AndrewMultilingualNeural`, edge-tts), `"voice": "edge"`, read at 1.5x throughout. Thai main from `say`, `english.mp3` from `say_en`, `mandarin.mp3` from `say_zh`: one line per slot (hook, beats, card0-2, close), same facts and certainty.
+- All tracks: Andrew (`en-US-AndrewMultilingualNeural`, edge-tts), `"voice": "edge"`, read at 1.5x throughout (`"speed": 1.25` in a spec changes one clip, only when the owner asks). Thai main from `say`, `english.mp3` from `say_en`, `mandarin.mp3` from `say_zh`: one line per slot (hook, beats, card0-2, close), same facts and certainty.
 - The Thai voice says English names, acronyms and figures the Thai way: `thai_accent.accent()` with `pipeline/say_th.json`. `check` lists unknown English words; add them there. Screen and subtitles keep the English spelling.
 - `say`: exciting lines end with `!`, the turn line starts with `แต่` (its English beat opens with `But` and gets the red card), card0 starts `สรุปประเด็น! หนึ่ง`, then `สอง`, `สาม`. Story lines explain the detail the story gives, not just the beat.
 - `say_en`: plain spoken English, never more than `say`; shorten lines `render` flags as too fast. card0 starts `Recap! One:`, then `Two:`, `Three:`.

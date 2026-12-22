@@ -277,6 +277,11 @@ LEVEL_TAG = "lv2"
 VOICE_SPEED = 1.5
 
 
+def speed_of(spec: dict) -> float:
+    """A clip's own pace: "speed" in its spec when the owner asks for another one, else VOICE_SPEED."""
+    return float(spec.get("speed", VOICE_SPEED))
+
+
 def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float]]:
     """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
     import hashlib
@@ -289,9 +294,9 @@ def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float
         if not raw.is_file():
             tts(text, raw, feel)
         # every line leaves at one loudness, and dynaudnorm keeps a line's tail from fading (owner, 2026-12-11)
-        dest = raw.with_name(f"{raw.stem}-x{VOICE_SPEED}-{LEVEL_TAG}.mp3")
+        dest = raw.with_name(f"{raw.stem}-x{speed_of(spec)}-{LEVEL_TAG}.mp3")
         if not dest.is_file():
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={VOICE_SPEED},{LEVEL}",
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={speed_of(spec)},{LEVEL}",
                             "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(dest)], capture_output=True, text=True, check=True)
@@ -367,7 +372,7 @@ CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 # language -> (spec key, file written, cache prefix)
 TRACKS = {"en": ("say_en", "english.mp3", "en-"), "zh": ("say_zh", "mandarin.mp3", "zh-")}
 EN_LIMIT = 220
-EN_FAST = 1.3              # above this a line sounds rushed: shorten it (times VOICE_SPEED, the pace of the whole track)
+EN_FAST = 1.3              # above this a line sounds rushed: shorten it (times speed_of, the pace of the whole track)
 
 
 def slot_keys(spec: dict) -> list[str]:
@@ -411,8 +416,8 @@ def dub_track(spec: dict, folder: Path, t: dict, lang: str, tts=None) -> Path:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"{edge},areverse,{edge},areverse",
                             str(trimmed)], check=True)
             slot = (starts[following] if following else total) - starts[key] - 0.1
-            tempo = max(VOICE_SPEED, seconds_of(trimmed) / slot)
-            if tempo > EN_FAST * VOICE_SPEED:
+            tempo = max(speed_of(spec), seconds_of(trimmed) / slot)
+            if tempo > EN_FAST * speed_of(spec):
                 print(f"{spec['id']}: {key_name} {key} is read at {tempo:.2f}x to fit {slot:.1f} s; shorten it", file=sys.stderr)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(trimmed), "-af", f"atempo={tempo:.4f},{LEVEL}",
                             "-ar", "44100", str(line)], check=True)
@@ -424,7 +429,7 @@ def dub_track(spec: dict, folder: Path, t: dict, lang: str, tts=None) -> Path:
     return folder / filename
 
 
-FIT_EN_WORDS, FIT_ZH_CHARS = 3.2 * VOICE_SPEED, 4.8 * VOICE_SPEED   # per second of slot: English up to EN_FAST x VOICE_SPEED its natural pace, Mandarin likewise
+FIT_EN_WORDS, FIT_ZH_CHARS = 3.2, 4.8   # per second of slot at 1x, times speed_of: English up to EN_FAST x that pace, Mandarin likewise
 
 
 def fit_table(spec: dict) -> dict:
@@ -436,7 +441,7 @@ def fit_table(spec: dict) -> dict:
     total, rows = scene_seconds(t), {}
     for key, following in zip(keys, keys[1:] + [None]):
         slot = (starts[following] if following else total) - starts[key] - 0.1
-        rows[key] = {"seconds": round(slot, 1), "en_words": int(slot * FIT_EN_WORDS), "zh_chars": int(slot * FIT_ZH_CHARS)}
+        rows[key] = {"seconds": round(slot, 1), "en_words": int(slot * FIT_EN_WORDS * speed_of(spec)), "zh_chars": int(slot * FIT_ZH_CHARS * speed_of(spec))}
     rows["_total_seconds"] = round(total, 1)
     return rows
 

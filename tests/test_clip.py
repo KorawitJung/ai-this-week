@@ -712,3 +712,8 @@ def test_a_story_already_clipped_is_refused_and_left_out_of_stories(tmp_path, mo
     assert [a["title"] for a in make_clip.stories()] == ["Fresh"]
     with pytest.raises(SystemExit, match="already clipped in 2026-12-18-1"):
         make_clip.draft("https://other.org/b", [])
+
+
+def test_a_spec_can_set_its_own_speed_and_the_rest_keep_the_default():
+    assert make_clip.speed_of({}) == make_clip.VOICE_SPEED
+    assert make_clip.speed_of({"speed": 1.25}) == 1.25
