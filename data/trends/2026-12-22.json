@@ -2,73 +2,73 @@
  "date": "2026-12-22",
  "items": [
   {
-   "term": "พยากรณ์อากาศ",
-   "traffic": 10000,
-   "news_title": "กรมอุตุนิยมวิทยา ฉบับ 11 ลมหนาวยังมาอีก อุณหภูมิมีแนวโน้มลดลงต่อ",
-   "news_url": "https://www.thairath.co.th/news/local/2979550",
-   "rank": 1
-  },
-  {
-   "term": "น้ำมัน",
-   "traffic": 2000,
-   "news_title": "น้ำมันขึ้นคาดต้นทุนขนส่งจะยังสูงลิ่ว หุ้นสหรัฐฯบวก4วันติด-ทองต่ำสุดเกือบ3สัปดาห์",
-   "news_url": "https://mgronline.com/around/detail/9690000119903",
-   "rank": 2
-  },
-  {
    "term": "100 เดียวเที่ยวทั่วไทย",
    "traffic": 1000,
    "news_title": "เปิดลงทะเบียน 100 เดียวเที่ยวทั่วไทย รอบ 2 แล้ววันนี้ รีบด่วนก่อนของหมด",
    "news_url": "https://www.sanook.com/money/963295/",
+   "rank": 1
+  },
+  {
+   "term": "lakers vs pacers",
+   "traffic": 500,
+   "news_title": "Lakers defense saves the day again in win over Pacers",
+   "news_url": "https://www.silverscreenandroll.com/lakers-scores-results/130511/lakers-vs-pacers-recap-box-score-stats-final-austin-reaves-luka-doncic",
+   "rank": 2
+  },
+  {
+   "term": "ณเดชน์ คูกิมิยะ",
+   "traffic": 200,
+   "news_title": "เปิดภาพน้องสาว \"ณเดชน์\" สวมชุดครุยนิติศาสตรบัณฑิต ว่าที่นักกฎหมายทั้งสวยทั้งเก่ง",
+   "news_url": "https://www.sanook.com/news/9916278/",
    "rank": 3
   },
   {
-   "term": "opus 5.6",
-   "traffic": 500,
-   "news_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-   "news_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "term": "paris hilton",
+   "traffic": 200,
+   "news_title": "ประทับใจ! “ปารีส ฮิลตัน” จูงมือลูกสวม “ชุดไทย” เที่ยววัดอรุณฯ ประเทศไทย",
+   "news_url": "https://mgronline.com/travel/detail/9690000120040",
    "rank": 4
   },
   {
    "term": "chiefs vs patriots",
    "traffic": 200,
-   "news_title": "Chiefs’ Travis Kelce and Taylor Swift spotted out in Kansas City on Friday night",
-   "news_url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318639831.html",
+   "news_title": "NFL Playoff Bracket Entering Week 16: Patriots Take the 7th Seed From Browns After Thrilling MNF Win vs. Chiefs",
+   "news_url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-entering-week-045716531.html",
    "rank": 5
+  },
+  {
+   "term": "บอลพรีเมียร์ลีก",
+   "traffic": 200,
+   "news_title": "บรูโน่ เด่นแต่ช่วยไม่ไหว! ทีมยอดเยี่ยม พรีเมียร์ลี​ก นัดที่ 16 กัคโป โชว์ออฟ",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113599/",
+   "rank": 6
   },
   {
    "term": "วันเหมายัน",
    "traffic": 200,
-   "news_title": "22 ธันวาคม 2569 \"วันเหมายัน\" ช่วงเวลากลางคืนยาวนานที่สุดในรอบปี",
-   "news_url": "https://www.thairath.co.th/news/society/2979590",
-   "rank": 6
+   "news_title": "22 ธันวาคม 2569 วันเหมายัน ช่วงเวลากลางคืนยาวนานที่สุดในรอบปี | สวพ.FM91",
+   "news_url": "https://today.line.me/th/v3/article/3NXq5qy",
+   "rank": 7
   },
   {
    "term": "วัดป่าอดุลยาราม",
    "traffic": 200,
    "news_title": "“ป้าดา” บุกประชิดตัว “อนุทิน” ทวงความชัดเจนที่ดินวัดป่าอดุลยาราม",
    "news_url": "https://ch3plus.com/news/social/morning/476727",
-   "rank": 7
-  },
-  {
-   "term": "paris hilton",
-   "traffic": 100,
-   "news_title": "Paris Hilton enjoys family time with elephants on Koh Samui",
-   "news_url": "https://www.bangkokpost.com/life/arts-and-entertainment/3374106/paris-hilton-enjoys-family-time-with-elephants-on-koh-samui",
    "rank": 8
   },
   {
-   "term": "lakers vs pacers",
+   "term": "bitcoin",
    "traffic": 100,
-   "news_title": "Lakers news and rumors today, December 21, 2026: Luka Doncic, Pacers, Jake LaRavia, and more",
-   "news_url": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-21-2026",
+   "news_title": "BTC price news: What next for Bitcoin as rally stalls near $45,500",
+   "news_url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
    "rank": 9
   },
   {
    "term": "onet",
    "traffic": 100,
-   "news_title": "Koniec wojny wciąż daleko. Marco Rubio studzi nadzieje na pokój",
-   "news_url": "https://wiadomosci.onet.pl/swiat/marco-rubio-rosja-i-ukraina-nie-sa-jeszcze-gotowe-na-ostateczny-pokoj/1me0k0k",
+   "news_title": "\"Oni czekają na odpowiedni moment\". Mamy nagrania rozmów o ułaskawieniu i wpłacie na fundację Marty Nawrockiej",
+   "news_url": "https://wiadomosci.onet.pl/tylko-w-onecie/rozmawiali-o-ulaskawieniu-i-wplacie-na-fundacje-marty-nawrockiej-mamy-nagrania/xcxrxld",
    "rank": 10
   }
  ]
