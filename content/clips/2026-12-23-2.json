@@ -1,0 +1,616 @@
+{
+ "id": "2026-12-23-2",
+ "story": {
+  "title_th": "ฮ่องกงถูกพยายามโจมตีไซเบอร์ 45 ล้านครั้งใน 30 วัน บริษัทในเอเชียรับมือภัยไซเบอร์ยุค AI อย่างไร",
+  "summary_th": "SCMP รายงานจากข้อมูลของ Fortinet บริษัทความปลอดภัยไซเบอร์สหรัฐ ว่ามีการบล็อกความพยายามโจมตีในฮ่องกง 45 ล้านครั้งใน 30 วันถึงกลางธันวาคม เฉลี่ยวินาทีละ 17 ครั้ง หน่วยงานกำกับสั่งอุดช่องโหว่และผลักดันให้ธนาคารใช้ AI ป้องกัน ขณะที่ความพร้อมด้านการเข้ารหัสยุคควอนตัมยังต่ำ",
+  "title_en": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+  "source": "SCMP Tech",
+  "pages": [
+   "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "https://www.thestandard.com.hk/innovation/article/351449/AI-agents-pose-new-insider-threat-in-2027-Fortinet-warns",
+   "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+   "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
+   "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc",
+   "https://www.digitaltoday.co.kr/en/view/142814/hong-kong-finance-sector-gives-up-christmas-break-amid-growing-ai-hacking-threats",
+   "https://longbridge.com/en/news/309524575"
+  ],
+  "facts": [
+   {
+    "text": "Fortinet blocked 45 million threats in Hong Kong in the 30 days through December 14, 2026, an average of 17 per second. These are blocked attempts, not successful breaches. It is part of 737 million blocked across Asia.",
+    "url": "https://www.thestandard.com.hk/innovation/article/351449/AI-agents-pose-new-insider-threat-in-2027-Fortinet-warns"
+   },
+   {
+    "text": "Banking, finance and insurance was hit hardest in Hong Kong with 8.8 million.",
+    "url": "https://www.thestandard.com.hk/innovation/article/351449/AI-agents-pose-new-insider-threat-in-2027-Fortinet-warns"
+   },
+   {
+    "text": "Fortinet's Daniel Kwong said attacks driven by AI agents came earlier than expected, appearing in South Korea in October before hitting Hong Kong. The agents automatically scan for weaknesses and steal login credentials.",
+    "url": "https://www.thestandard.com.hk/innovation/article/351449/AI-agents-pose-new-insider-threat-in-2027-Fortinet-warns"
+   },
+   {
+    "text": "More than three-quarters of publicly known data breaches affecting 57 Hong Kong organisations this year came to light in November or later, an SCMP analysis found. Authorities have not disclosed the source of the recent attacks.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"
+   },
+   {
+    "text": "On Monday December 21 the HKMA said many recent attacks may be related to hackers using AI, and that 'Banks will need to use AI to fight against the AI cyberattacks.' It will issue a guideline within the next two weeks and released 12 case studies.",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks"
+   },
+   {
+    "text": "The Securities and Futures Commission told firms to apply a Microsoft Internet Information Services patch by December 24. Attackers may have used that flaw to enter some brokers' trading systems.",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc"
+   },
+   {
+    "text": "Some IT staff at brokerages and banks have cancelled Christmas holiday plans to watch their systems, sources told SCMP.",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say"
+   },
+   {
+    "text": "In Singapore, breaches at financial institutions led the central bank to place the sector on heightened alert earlier in December 2026.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"
+   },
+   {
+    "text": "Hong Kong's banking sector scored 2.3 out of 10 on the HKMA's first Quantum Preparedness Index. Around half of surveyed banks lack a formal post-quantum migration plan. The HKMA aims for full quantum readiness by 2030.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"
+   },
+   {
+    "text": "Post-quantum cryptography means encryption designed to resist both conventional and future quantum computers.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"
+   },
+   {
+    "text": "Madeline Lawrence of Aikido Security said she sees no immediate action from organisations: 'It's really, How do we make a plan to take action later?'",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-23T06:42:48+07:00",
+ "hook": "*17 attack attempts* a second in Hong Kong",
+ "cards": [
+  {
+   "head": "The scale",
+   "text": "*45 million* attack attempts blocked in 30 days"
+  },
+  {
+   "head": "The response",
+   "text": "Patch the holes, and use *AI* to fight AI"
+  },
+  {
+   "head": "The gap",
+   "text": "Banks scored low on *quantum* readiness"
+  }
+ ],
+ "beats": [
+  "#45 million# attempts blocked in 30 days",
+  "Finance took the most: *8.8 million*",
+  "Fortinet: AI agents hunt for *weak locks*",
+  "HKMA: banks need *AI* to fight AI attacks",
+  "Some IT staff *cancelled* Christmas leave",
+  "Singapore's financial sector is on *alert*",
+  "But quantum readiness: #2.3 out of 10#",
+  "Guidance is coming; *quantum-ready* by 2030"
+ ],
+ "takeaway": "Keep the door *locked*, today and later",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "xiquinhosilva",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_20180529.jpg",
+   "commons_title": "File:Hong Kong Skyline 20180529.jpg",
+   "credit": "ภาพ: xiquinhosilva / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: longbridge.com",
+   "source_page": "https://longbridge.com/en/news/309524575",
+   "about": "Page headline: With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "source_page": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "title": "Hong Kong probes insider trading allegations, sources say | REUTERS",
+   "cut": [
+    25.2,
+    31.2
+   ],
+   "about": "Hong Kong Island and Victoria Harbour seen from the Peak. Reuters file footage published September 2025 with a different story; not footage of the cyberattacks.",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Premeditated",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fortinet_FortiGate_6501F.png",
+   "commons_title": "File:Fortinet FortiGate 6501F.png",
+   "credit": "ภาพ: Premeditated / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "LN9267",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exchange_Square_22-04-2026.jpg",
+   "commons_title": "File:Exchange Square 22-04-2026.jpg",
+   "credit": "ภาพ: LN9267 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "source_page": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "title": "Hong Kong probes insider trading allegations, sources say | REUTERS",
+   "cut": [
+    32.2,
+    38.2
+   ],
+   "about": "Two IFC and Hong Kong's Central financial district above Victoria Harbour. Reuters file footage published September 2025 with a different story; not footage of the cyberattacks.",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-4.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/0e43c256-3e8f-4760-bc2b-08b98bdac02b_73310685.jpg?itok=RbarHleR&v=1797860451",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-5.jpg",
+   "credit": "ภาพ: thestandard.com.hk",
+   "source_page": "https://www.thestandard.com.hk/innovation/article/351449/AI-agents-pose-new-insider-threat-in-2027-Fortinet-warns",
+   "image_url": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/813211103b92b05b9ffabe92442e731c/2026-12/WhatsApp_Image_2026-12-15_at_17_38_53.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Minghong",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Monetary_Authority_1.jpg",
+   "commons_title": "File:Hong Kong Monetary Authority 1.jpg",
+   "credit": "ภาพ: Minghong / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/393dc36f-ff32-44d1-a8ea-86999256afd6_fc5fbde5.jpg?itok=RBEnwywM&v=1797852284",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: scmp.com",
+   "source_page": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/22/4c14990b-f53a-416b-aa79-a46364f5988a_36286975.jpg?itok=phYAAyPQ&v=1797915198",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "source_page": "https://www.youtube.com/watch?v=9-YlwlvU-KI",
+   "title": "Hong Kong probes insider trading allegations, sources say | REUTERS",
+   "cut": [
+    14.1,
+    19.7
+   ],
+   "about": "Flags at Exchange Square and traffic in Central, Hong Kong. Reuters file footage published September 2025 with a different story; not footage of the cyberattacks.",
+   "seconds": 5.61,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=3YuI-6qLVCY",
+   "source_page": "https://www.youtube.com/watch?v=3YuI-6qLVCY",
+   "title": "Crypto exchange Coinbase wins key Singapore license",
+   "cut": [
+    7.6,
+    11.4
+   ],
+   "about": "Singapore's financial district and Marina Bay. Reuters file footage published October 2023 with a different story; not footage of the 2026 breaches.",
+   "seconds": 3.8,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Nicolas Lannuzel from Singapore.",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MASBuilding-Singapore-20090914.jpg",
+   "commons_title": "File:MASBuilding-Singapore-20090914.jpg",
+   "credit": "ภาพ: Nicolas Lannuzel from Singapore. / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=x4YlMGzqOVk",
+   "source_page": "https://www.youtube.com/watch?v=x4YlMGzqOVk",
+   "title": "Did Anthropic just crack encryption? No, but dangers loom",
+   "cut": [
+    129.2,
+    135.2
+   ],
+   "about": "Generic server cables and a data centre aisle, location not stated. From a Reuters explainer on encryption published December 2026; not a Hong Kong bank's systems.",
+   "seconds": 6.01,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ceeseven",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Monetary_Authority_Reception.jpg",
+   "commons_title": "File:Hong Kong Monetary Authority Reception.jpg",
+   "credit": "ภาพ: Ceeseven / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/7-9.jpg",
+   "credit": "ภาพ: theedgesingapore.com",
+   "source_page": "https://www.theedgesingapore.com/news/hong-kong/hong-kong-orders-brokers-patch-defences-after-suspected-hacks",
+   "image_url": "https://edgemarkets-transferred.s3-ap-southeast-1.amazonaws.com/styles/article_detail_v2/s3/hong_kong_20261222124928_Bloomberg.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Benh LIEU SONG (Flickr)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
+   "commons_title": "File:Hong Kong Harbour Night 2019-06-11.jpg",
+   "credit": "ภาพ: Benh LIEU SONG (Flickr) / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dev Jadiya",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fortinet_exhibition_stall.jpg",
+   "commons_title": "File:Fortinet exhibition stall.jpg",
+   "credit": "ภาพ: Dev Jadiya / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: SCMP Tech",
+   "source_page": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/22/ded854b7-c9ee-486a-9e6a-efc16da123a2_64dc648b.jpg?itok=LyDYIqJX&v=1797926480",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  }
+ ],
+ "skipped": {
+  "https://www.digitaltoday.co.kr/en/view/142814/hong-kong-finance-sector-gives-up-christmas-break-amid-growing-ai-hacking-threats": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-23T12:15:51+07:00",
+ "title": "Fortinet blocked 45 million attack attempts in Hong Kong in 30 days",
+ "caption_th": {
+  "hook": "ฮ่องกงถูกลองเจาะระบบวินาทีละ 17 ครั้ง",
+  "cards": [
+   {
+    "head": "หนักแค่ไหน",
+    "text": "บล็อกความพยายามโจมตี 45 ล้านครั้งใน 30 วัน"
+   },
+   {
+    "head": "รับมือยังไง",
+    "text": "เร่งอุดช่องโหว่ และใช้ AI สู้กับ AI"
+   },
+   {
+    "head": "จุดอ่อน",
+    "text": "ธนาคารยังได้คะแนนความพร้อมยุคควอนตัมต่ำ"
+   }
+  ],
+  "takeaway": "ล็อกประตูให้แน่น ทั้งวันนี้และวันข้างหน้า"
+ },
+ "speed": 1.25,
+ "voice": "edge",
+ "beats_th": [
+  "บล็อกไว้ *45 ล้านครั้ง* ใน 30 วัน",
+  "ภาคการเงินโดนหนักสุด *8.8 ล้านครั้ง*",
+  "Fortinet: AI เอเจนต์ สแกนหา *จุดอ่อน*",
+  "HKMA: ธนาคารต้องใช้ *AI สู้ AI*",
+  "ไอทีบางคน *ยกเลิกวันหยุด* คริสต์มาส",
+  "ภาคการเงินสิงคโปร์ *เฝ้าระวังสูง*",
+  "แต่ความพร้อมยุคควอนตัม *2.3 เต็ม 10*",
+  "แนวปฏิบัติกำลังมา ตั้งเป้า *พร้อมปี 2030*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Attacks",
+   "label_th": "การโจมตี"
+  },
+  {
+   "beat": 3,
+   "label": "The defence",
+   "label_th": "การรับมือ"
+  },
+  {
+   "beat": 6,
+   "label": "Quantum gap",
+   "label_th": "ช่องว่างควอนตัม"
+  },
+  {
+   "beat": 7,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "spread",
+   "from": "Fortinet",
+   "label": "Door rattled",
+   "to": "45 million"
+  },
+  "beat1": {
+   "type": "stamp",
+   "text": "Finance: 8.8 million",
+   "note": "Hong Kong"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "AI agents"
+    },
+    {
+     "icon": "search",
+     "label": "Try every door"
+    },
+    {
+     "icon": "alert",
+     "label": "Steal logins"
+    }
+   ],
+   "cues": [
+    "AI",
+    "จุดอ่อน",
+    "รหัส"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Bank AI"
+    },
+    {
+     "icon": "bolt",
+     "label": "AI attackers"
+    }
+   ],
+   "hot": 0,
+   "cues": [
+    "ธนาคาร",
+    "โจมตี"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "IT on watch"
+    },
+    {
+     "icon": "shield",
+     "label": "Patch deadline"
+    }
+   ],
+   "cues": [
+    "ไอที",
+    "ช่องโหว่"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Singapore"
+    },
+    {
+     "icon": "alert",
+     "label": "Heightened alert"
+    }
+   ],
+   "cues": [
+    "สิงคโปร์",
+    "ระวัง"
+   ]
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "A lock for quantum",
+    "Banks: 2.3 of 10"
+   ],
+   "cues": [
+    "กุญแจ",
+    "2.3"
+   ]
+  },
+  "beat7": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 21",
+     "label": "HKMA speaks"
+    },
+    {
+     "date": "Next",
+     "label": "AI guidance"
+    },
+    {
+     "date": "Target",
+     "label": "Quantum-ready"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "say": {
+  "hook": "ประตูถูกเขย่า! ฮ่องกงโดนพยายามโจมตีไซเบอร์ เฉลี่ยวินาทีละ 17 ครั้ง",
+  "beat0": "Fortinet บล็อกไว้ได้ 45 ล้านครั้ง ใน 30 วันถึง 14 ธันวาคม นี่คือความพยายาม ไม่ใช่การเจาะสำเร็จ",
+  "beat1": "ธนาคาร การเงิน และประกัน โดนหนักที่สุดในฮ่องกง 8.8 ล้านครั้ง",
+  "beat2": "Fortinet บอกว่า AI เอเจนต์ สแกนหาจุดอ่อนและขโมยรหัสเข้าระบบเอง ส่วนทางการยังไม่เปิดเผยว่าใครโจมตี",
+  "beat3": "HKMA ผู้กำกับธนาคารฮ่องกง ชี้ว่าการโจมตีหลายครั้งอาจเกี่ยวกับ AI ธนาคารต้องใช้ AI สู้กลับ",
+  "beat4": "ยังไม่จบแค่นี้! มีรายงานว่าไอทีบางคนงดหยุดคริสต์มาส บริษัทหลักทรัพย์ต้องปิดช่องโหว่ภายใน 24 ธันวาคม",
+  "beat5": "สถาบันการเงินสิงคโปร์ก็ถูกเจาะข้อมูล ธนาคารกลางจึงสั่งเฝ้าระวังขั้นสูง",
+  "beat6": "แต่... กุญแจกันคอมพิวเตอร์ควอนตัม หรือการเข้ารหัสยุคใหม่ ธนาคารได้คะแนนพร้อมแค่ 2.3 เต็ม 10",
+  "beat7": "HKMA เตรียมออกแนวปฏิบัติใช้ AI ให้ธนาคาร และตั้งเป้าพร้อมรับยุคควอนตัมเต็มที่ในปี 2030",
+  "card0": "สรุปประเด็น! หนึ่ง การพยายามโจมตีฮ่องกงถูกบล็อก 45 ล้านครั้งใน 30 วัน",
+  "card1": "สอง เร่งอุดช่องโหว่ และใช้ AI ป้องกัน AI",
+  "card2": "สาม การเข้ารหัสยุคควอนตัมยังเป็นจุดอ่อน",
+  "close": "มีคนเขย่าประตูไม่หยุด ต้องล็อกให้แน่นทั้งวันนี้ และเตรียมกุญแจใหม่ไว้วันหน้า"
+ },
+ "say_en": {
+  "hook": "Rattling the door: Hong Kong faced 17 attack attempts a second!",
+  "beat0": "Fortinet blocked 45 million in 30 days to December 14. Attempts, not breaches.",
+  "beat1": "Banking, finance and insurance were hit hardest, with 8.8 million.",
+  "beat2": "Fortinet says AI agents scan for weak spots and steal logins. Authorities haven't said who is behind them.",
+  "beat3": "Hong Kong's Monetary Authority says many may involve AI; banks need AI too.",
+  "beat4": "Also, sources say some IT staff cancelled Christmas leave. Firms must patch by December 24.",
+  "beat5": "Singapore breaches led its central bank to put finance on heightened alert.",
+  "beat6": "But on quantum-proof encryption, Hong Kong banks scored just 2.3 out of 10.",
+  "beat7": "Guidance on AI for banks is coming, with full quantum readiness targeted for 2030.",
+  "card0": "Recap! One: 45 million attempts blocked in 30 days.",
+  "card1": "Two: patch fast, and use AI against AI.",
+  "card2": "Three: quantum-proof encryption is still a weak spot.",
+  "close": "The door keeps rattling. Lock it now, and ready a new lock."
+ },
+ "say_zh": {
+  "hook": "有人在晃门！香港平均每秒遭17次攻击尝试！",
+  "beat0": "30天拦截4500万次攻击尝试，并非入侵成功。",
+  "beat1": "银行金融保险业首当其冲，达880万次。",
+  "beat2": "Fortinet称AI代理扫弱点、盗凭证，来源未公开。",
+  "beat3": "香港金管局称许多攻击可能与AI有关，银行需以AI对抗AI。",
+  "beat4": "还没完！消息称部分IT人员取消圣诞假期，补丁须12月24日前装好。",
+  "beat5": "新加坡金融机构发生泄露，央行要求高度戒备。",
+  "beat6": "但抗量子加密方面，香港银行业仅得2.3分，满分10分。",
+  "beat7": "金管局将发布银行AI指引，目标2030年全面做好量子准备。",
+  "card0": "总结一下！第一，30天拦截4500万次。",
+  "card1": "第二，打补丁、AI防AI。",
+  "card2": "第三，抗量子加密仍是弱项。",
+  "close": "门还在响：现在锁紧，也要备好新锁。"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "story": {
+  "title_th": "เมืองอู๋ซีเปิดคลัสเตอร์คอมพิวต์ AI แห่งแรกบนชิป Huawei Ascend 950DT",
+  "summary_th": "คลัสเตอร์คอมพิวต์อัจฉริยะที่สร้างบนชิป Huawei Ascend 950DT เริ่มใช้งานเมื่อ 21 ธ.ค. ที่เขต Liangxi Science and Technology City เพื่อให้บริการบริษัท AI ในพื้นที่",
+  "title_en": "Wuxi's first Huawei Ascend 950DT computing cluster goes live",
+  "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+  "source": "Pandaily",
+  "pages": [
+   "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+   "https://www.ithome.com/1/045/995.htm",
+   "https://pandaily.com/huawei-ascend-950dt-1024-npu-superpod-cluster-wuhan-liquid-cooled-1-eflops-fp8",
+   "https://tech.ifeng.com/c/8y9Y2UxqVOW",
+   "https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech"
+  ],
+  "facts": [
+   {
+    "text": "The cluster went live on December 21, 2026 at the digital economy industrial park in Liangxi Science and Technology City, Wuxi, according to Wuxi Daily. It is Wuxi's first cluster on Ascend 950DT chips, not China's first.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "It uses Huawei Atlas 650E servers, each with 8 Ascend 950DT chips. The report gives no total number of servers or chips.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "It is the core project of the area's public computing service platform, for large-model training and inference, agent development and industry upgrades. Adaptation checks are done for Chinese models including DeepSeek and Kimi.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "The platform bills by token, by actual use, instead of renting whole servers by the year. Smaller companies and startup teams can use it without building a data room or buying equipment.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "A project leader said the newly launched capacity is already secured through long-term agreements with leading customers. Subsidised services stay open to small and micro businesses and startups.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "A second phase of construction is planned to add supply, along with expansion into overseas markets. No date is given.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "More than 100 AI companies are clustered in the district, the report said.",
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+   },
+   {
+    "text": "The first Ascend 950DT cluster built on the 1,024-card SuperPoD was switched on in Wuhan on October 28, 2026.",
+    "url": "https://pandaily.com/huawei-ascend-950dt-1024-npu-superpod-cluster-wuhan-liquid-cooled-1-eflops-fp8"
+   },
+   {
+    "text": "Shantou opened an Ascend 950DT cluster on November 13, 2026, aimed at selling tokens to overseas users.",
+    "url": "https://tech.ifeng.com/c/8y9Y2UxqVOW"
+   },
+   {
+    "text": "Huawei said in September 2025 that the Ascend 950DT is optimised for model training and the decode stage of inference, and would be available in the fourth quarter of 2026.",
+    "url": "https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-23T06:42:13+07:00",
+ "images": [
+  {
+   "kind": "page_image",
+   "file": "img/crop-4-3.jpg",
+   "credit": "ภาพ: 163.com",
+   "source_page": "https://www.163.com/dy/article/LEPSLTJU0511B8LM.html",
+   "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1222%2F89db304aj00tqgekl00mkd000t200k3g.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "note": "The app's button bar under the photo was cut off; the photo itself is unchanged."
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: pandaily.com",
+   "source_page": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+   "about": "Page headline: Wuxi's First Huawei Ascend 950DT Computing Cluster Goes Live in Liangxi Science and Technology City",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Synyan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wuxi-bird-view.PNG",
+   "commons_title": "File:Wuxi-bird-view.PNG",
+   "credit": "ภาพ: Synyan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-1.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/crop-4-3.jpg",
+   "credit": "ภาพ: 163.com",
+   "source_page": "https://www.163.com/dy/article/LEPSLTJU0511B8LM.html",
+   "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1222%2F89db304aj00tqgekl00mkd000t200k3g.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "note": "The app's button bar under the photo was cut off; the photo itself is unchanged.",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "source_page": "https://www.youtube.com/watch?v=9g_9p9GORHQ",
+   "title": "China's DeepSeek previews new model adapted for Huawei chip tech",
+   "cut": [
+    0.0,
+    5.2
+   ],
+   "about": "A person using DeepSeek on a phone, in a Reuters report of 24 April 2026 on its model adapted for Huawei chips; not the Wuxi service",
+   "seconds": 5.21,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "MNXANL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:201906_IFS_Wuxi.jpg",
+   "commons_title": "File:201906 IFS Wuxi.jpg",
+   "credit": "ภาพ: MNXANL / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Howchou",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optics_Valley_Sky_Rail.jpg",
+   "commons_title": "File:Optics Valley Sky Rail.jpg",
+   "credit": "ภาพ: Howchou / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/8-5.jpg",
+   "credit": "ภาพ: tech.ifeng.com",
+   "source_page": "https://tech.ifeng.com/c/8y9Y2UxqVOW",
+   "image_url": "https://x0.ifengimg.com/res/2026/D7232B3A4069DB85E5A7C5807BBEC3252BEEF30B_size26_w720_h380.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/crop-8-8.jpg",
+   "credit": "ภาพ: tech.ifeng.com",
+   "source_page": "https://tech.ifeng.com/c/8y9Y2UxqVOW",
+   "image_url": "https://x0.ifengimg.com/res/2026/6AAAAE3FB1531176C688EB5AA45F9BE0B8EF8572_size47_w640_h472.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "note": "The app's button bar under the photo was cut off; the photo itself is unchanged.",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=H5p-QscBj74",
+   "source_page": "https://www.youtube.com/watch?v=H5p-QscBj74",
+   "title": "U.S. prepares crackdown on Huawei's global chip supply",
+   "cut": [
+    34.0,
+    40.8
+   ],
+   "about": "A Huawei office tower, then the Huawei sign on a building, archive footage in a Reuters report of 27 March 2020; not Wuxi and not the cluster",
+   "seconds": 6.81,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=XiZKMVUy_uo",
+   "source_page": "https://www.youtube.com/watch?v=XiZKMVUy_uo",
+   "title": "China bans foreign AI chips from state-funded data centers, sources say | REUTERS",
+   "cut": [
+    66.2,
+    70.6
+   ],
+   "about": "Close-up of a Huawei Ascend 910 chip, an older model than the 950DT, in a Reuters report of 5 November 2025 on China's ban on foreign AI chips in state-funded data centres; not the Wuxi cluster",
+   "seconds": 4.4,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "HoweyYuan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Huawei_Beijing_Research_Institute_Building_Q20.jpg",
+   "commons_title": "File:Huawei Beijing Research Institute Building Q20.jpg",
+   "credit": "ภาพ: HoweyYuan / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Shwangtianyuan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Huawei_Suzhou_Institute_at_Sangtian_Island-20200409_(1).jpg",
+   "commons_title": "File:Huawei Suzhou Institute at Sangtian Island-20200409 (1).jpg",
+   "credit": "ภาพ: Shwangtianyuan / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Synyan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wuxi-bird-view.PNG",
+   "commons_title": "File:Wuxi-bird-view.PNG",
+   "credit": "ภาพ: Synyan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-1.png",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "RG72",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sidejo_de_Huawei_en_%C5%9Cen%C4%B5eno_09.jpg",
+   "commons_title": "File:Sidejo de Huawei en Ŝenĵeno 09.jpg",
+   "credit": "ภาพ: RG72 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "fading",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Huawei_Headquarter,_Bantian,_Shenzhen_-_panoramio.jpg",
+   "commons_title": "File:Huawei Headquarter, Bantian, Shenzhen - panoramio.jpg",
+   "credit": "ภาพ: fading / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card2"
+  }
+ ]
+}
