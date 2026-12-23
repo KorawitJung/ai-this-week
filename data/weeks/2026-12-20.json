@@ -2,7 +2,7 @@
  "week_start": "2026-12-20",
  "week_end": "2026-12-26",
  "complete": false,
- "computed": "2026-12-23",
+ "computed": "2026-12-24",
  "days_with_headlines": 4,
  "total": 513,
  "total_last": 1080,
@@ -594,8 +594,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 4,
-  "searches": 61,
+  "days_with_data": 5,
+  "searches": 68,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -615,6 +615,11 @@
     "traffic": 10000
    },
    {
+    "date": "2026-12-24",
+    "term": "อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
+    "traffic": 5000
+   },
+   {
     "date": "2026-12-23",
     "term": "clint eastwood",
     "traffic": 5000
@@ -628,6 +633,11 @@
     "date": "2026-12-23",
     "term": "การพยากรณ์อากาศ",
     "traffic": 2000
+   },
+   {
+    "date": "2026-12-24",
+    "term": "อัลนาสเซอร์",
+    "traffic": 1000
    },
    {
     "date": "2026-12-23",
@@ -647,16 +657,6 @@
    {
     "date": "2026-12-22",
     "term": "ความหนาวเย็น",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-22",
-    "term": "100 เดียวเที่ยวทั่วไทย",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-20",
-    "term": "ไทยลีก2",
     "traffic": 1000
    }
   ]
