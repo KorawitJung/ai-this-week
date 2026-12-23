@@ -1,0 +1,283 @@
+{
+ "title": "Wuxi opens its first AI computing cluster on Huawei Ascend 950DT",
+ "hook": "Wuxi's first *Ascend 950DT* cluster is on",
+ "cards": [
+  {
+   "head": "What opened",
+   "text": "Wuxi's first cluster on Huawei's *Ascend 950DT* chip"
+  },
+  {
+   "head": "How you pay",
+   "text": "Billed by the *token*, for what you actually use"
+  },
+  {
+   "head": "The catch",
+   "text": "New capacity is already *locked* in long contracts"
+  }
+ ],
+ "beats": [
+  "Switched on *Dec 21* in Wuxi",
+  "*8 chips* a server, to train and to answer",
+  "Checked with *DeepSeek* and *Kimi*",
+  "Pay per *token*, like a utility meter",
+  "Wuhan and Shantou got there *first*",
+  "Huawei: built to *train* and help answer",
+  "But big clients have *locked* the capacity",
+  "A *second phase* is planned, with no date"
+ ],
+ "beats_th": [
+  "เปิดใช้งาน *21 ธ.ค.* ที่อู๋ซี",
+  "เครื่องละ *8 ชิป* ใช้ทั้งฝึกและตอบ",
+  "ตรวจแล้วใช้กับ *DeepSeek* และ *Kimi* ได้",
+  "คิดเงินตาม *โทเคน* เหมือนมิเตอร์",
+  "อู่ฮั่นกับซัวเถา *เปิดไปก่อนแล้ว*",
+  "Huawei: ชิปนี้ไว้ *ฝึก* และช่วยตอบ",
+  "แต่ลูกค้ารายใหญ่ *จองกำลังไว้แล้ว*",
+  "มีแผน *เฟสสอง* แต่ยังไม่บอกวัน"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Opening",
+   "label_th": "เปิดแล้ว"
+  },
+  {
+   "beat": 3,
+   "label": "Meter billing",
+   "label_th": "จ่ายตามมิเตอร์"
+  },
+  {
+   "beat": 6,
+   "label": "The catch",
+   "label_th": "ข้อจำกัด"
+  },
+  {
+   "beat": 7,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "takeaway": "AI power *by the meter*, but big clients booked it",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Cluster"
+    },
+    {
+     "icon": "bolt",
+     "label": "Meter on: Dec 21"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Atlas 650E"
+    },
+    {
+     "icon": "chip",
+     "label": "8 chips"
+    },
+    {
+     "icon": "users",
+     "label": "Train + answer"
+    }
+   ],
+   "cues": [
+    "Atlas",
+    "8",
+    "ฝึก"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "DeepSeek checked",
+    "Kimi checked"
+   ],
+   "cues": [
+    "DeepSeek",
+    "Kimi"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Your firm"
+    },
+    {
+     "icon": "bolt",
+     "label": "Token meter"
+    },
+    {
+     "icon": "doc",
+     "label": "Pay for use"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "บริษัท",
+    "มิเตอร์",
+    "จ่าย"
+   ]
+  },
+  "beat4": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Oct 28",
+     "label": "Wuhan"
+    },
+    {
+     "date": "Nov 13",
+     "label": "Shantou"
+    },
+    {
+     "date": "Dec 21",
+     "label": "Wuxi"
+    }
+   ],
+   "at": 2
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Ascend 950DT"
+    },
+    {
+     "icon": "book",
+     "label": "Training"
+    },
+    {
+     "icon": "users",
+     "label": "Answering"
+    }
+   ],
+   "cues": [
+    "950DT",
+    "ฝึก",
+    "ตอบ"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Metered power"
+    },
+    {
+     "icon": "doc",
+     "label": "Long contracts"
+    }
+   ],
+   "cues": [
+    "ลูกค้า",
+    "สัญญา"
+   ]
+  },
+  "beat7": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Phase one"
+    },
+    {
+     "icon": "server",
+     "label": "Phase two"
+    },
+    {
+     "icon": "search",
+     "label": "Date: none"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "เฟสแรก",
+    "เฟสสอง",
+    "วัน"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "อู๋ซีเปิดคลัสเตอร์ AI บนชิป Huawei แล้ว",
+  "cards": [
+   {
+    "head": "เปิดอะไร",
+    "text": "คลัสเตอร์แรกของอู๋ซีบนชิป Ascend 950DT ของ Huawei"
+   },
+   {
+    "head": "จ่ายยังไง",
+    "text": "คิดตามโทเคน จ่ายเท่าที่ใช้จริง"
+   },
+   {
+    "head": "ข้อแม้",
+    "text": "กำลังประมวลผลที่เปิดใหม่ถูกจองด้วยสัญญายาวแล้ว"
+   }
+  ],
+  "takeaway": "พลัง AI จ่ายตามมิเตอร์ แต่รายใหญ่จองไว้แล้ว"
+ },
+ "say": {
+  "hook": "เปิดมิเตอร์แล้ว! อู๋ซีมีคลัสเตอร์ AI บนชิป Huawei Ascend 950DT แห่งแรกของเมือง",
+  "beat0": "คลัสเตอร์นี้เริ่มใช้งานเมื่อ 21 ธันวาคม ที่เขตวิทยาศาสตร์และเทคโนโลยี Liangxi",
+  "beat1": "ใช้เซิร์ฟเวอร์ Atlas 650E เครื่องละ 8 ชิป รองรับทั้งการฝึกโมเดลและการใช้งานจริง",
+  "beat2": "โมเดลจีนอย่าง DeepSeek และ Kimi ผ่านการตรวจความเข้ากันได้แล้ว",
+  "beat3": "บริษัทเล็กไม่ต้องสร้างห้องเซิร์ฟเวอร์ ค่าบริการนับโทเคนเหมือนมิเตอร์ ใช้เท่าไรจ่ายเท่านั้น",
+  "beat4": "ยังไม่จบแค่นี้! ที่นี่ไม่ใช่แห่งแรกของจีน อู่ฮั่นเปิด 28 ตุลาคม ซัวเถา 13 พฤศจิกายน",
+  "beat5": "Huawei บอกไว้เมื่อกันยายน 2025 ว่าชิป 950DT เน้นงานฝึก และช่วงที่ AI สร้างคำตอบ",
+  "beat6": "แต่... หัวหน้าโครงการบอกว่า ลูกค้ารายใหญ่จองกำลังใหม่ด้วยสัญญายาวแล้ว รายเล็กยังมีบริการอุดหนุน",
+  "beat7": "ต่อจากเฟสแรก มีแผนสร้างเฟสสองเพิ่ม แต่ยังไม่บอกวันเสร็จ",
+  "card0": "สรุปประเด็น! หนึ่ง อู๋ซีเปิดคลัสเตอร์ Ascend 950DT แห่งแรกของเมือง",
+  "card1": "สอง คิดเงินตามโทเคน เหมือนจ่ายค่าไฟตามมิเตอร์",
+  "card2": "สาม กำลังประมวลผลใหม่ ลูกค้ารายใหญ่จองไว้แล้ว",
+  "close": "พลัง AI จ่ายตามมิเตอร์มาแล้ว แต่กำลังชุดใหม่ ลูกค้ารายใหญ่จองไว้ก่อนแล้ว"
+ },
+ "say_en": {
+  "hook": "The meter is on: Wuxi's first AI cluster on Huawei's Ascend 950DT!",
+  "beat0": "It went live on December 21 in Liangxi Science and Technology City.",
+  "beat1": "Its Atlas 650E servers hold 8 chips each, for training and inference.",
+  "beat2": "Chinese models including DeepSeek and Kimi have passed compatibility checks.",
+  "beat3": "No server room needed: firms pay by the token, for what they use.",
+  "beat4": "And it's not China's first: Wuhan opened October 28, Shantou November 13.",
+  "beat5": "Huawei said in September 2025 this chip targets training and answering.",
+  "beat6": "But a project leader says big customers locked the capacity; small firms still get subsidised services.",
+  "beat7": "A second phase is planned, but no date has been given.",
+  "card0": "Recap! One: Wuxi's first Ascend 950DT cluster is open.",
+  "card1": "Two: you pay by the token, like a meter.",
+  "card2": "Three: big customers have already locked the new capacity.",
+  "close": "Metered AI power has arrived, but big customers booked the new capacity."
+ },
+ "say_zh": {
+  "hook": "电表开转！无锡首个昇腾950DT智算集群上线！",
+  "beat0": "集群于12月21日在梁溪科技城启用。",
+  "beat1": "Atlas 650E服务器每台8颗芯片，训练推理都支持。",
+  "beat2": "DeepSeek、Kimi已适配验证。",
+  "beat3": "企业不用建机房，按Token计费，用多少付多少。",
+  "beat4": "还没完！它并非全国首个，武汉10月28日、汕头11月13日已先启用。",
+  "beat5": "华为2025年9月称，该芯片面向训练和解码推理。",
+  "beat6": "但项目负责人称，新算力已被大客户长单锁定，小企业仍有补贴。",
+  "beat7": "二期建设已在计划中，时间未公布。",
+  "card0": "总结一下！第一，无锡首个950DT集群启用。",
+  "card1": "第二，按Token计费。",
+  "card2": "第三，新算力已被大客户锁定。",
+  "close": "按表付费的AI算力来了，但新算力已被大客户预订。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}

@@ -1,0 +1,246 @@
+{
+ "title": "Fortinet blocked 45 million attack attempts in Hong Kong in 30 days",
+ "hook": "*17 attack attempts* a second in Hong Kong",
+ "cards": [
+  {
+   "head": "The scale",
+   "text": "*45 million* attack attempts blocked in 30 days"
+  },
+  {
+   "head": "The response",
+   "text": "Patch the holes, and use *AI* to fight AI"
+  },
+  {
+   "head": "The gap",
+   "text": "Banks scored low on *quantum* readiness"
+  }
+ ],
+ "beats": [
+  "#45 million# attempts blocked in 30 days",
+  "Finance took the most: *8.8 million*",
+  "Fortinet: AI agents hunt for *weak locks*",
+  "HKMA: banks need *AI* to fight AI attacks",
+  "Some IT staff *cancelled* Christmas leave",
+  "Singapore's financial sector is on *alert*",
+  "But quantum readiness: #2.3 out of 10#",
+  "Guidance is coming; *quantum-ready* by 2030"
+ ],
+ "beats_th": [
+  "บล็อกไว้ *45 ล้านครั้ง* ใน 30 วัน",
+  "ภาคการเงินโดนหนักสุด *8.8 ล้านครั้ง*",
+  "Fortinet: AI เอเจนต์ สแกนหา *จุดอ่อน*",
+  "HKMA: ธนาคารต้องใช้ *AI สู้ AI*",
+  "ไอทีบางคน *ยกเลิกวันหยุด* คริสต์มาส",
+  "ภาคการเงินสิงคโปร์ *เฝ้าระวังสูง*",
+  "แต่ความพร้อมยุคควอนตัม *2.3 เต็ม 10*",
+  "แนวปฏิบัติกำลังมา ตั้งเป้า *พร้อมปี 2030*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Attacks",
+   "label_th": "การโจมตี"
+  },
+  {
+   "beat": 3,
+   "label": "The defence",
+   "label_th": "การรับมือ"
+  },
+  {
+   "beat": 6,
+   "label": "Quantum gap",
+   "label_th": "ช่องว่างควอนตัม"
+  },
+  {
+   "beat": 7,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "takeaway": "Keep the door *locked*, today and later",
+ "graphics": {
+  "beat0": {
+   "type": "spread",
+   "from": "Fortinet",
+   "label": "Door rattled",
+   "to": "45 million"
+  },
+  "beat1": {
+   "type": "stamp",
+   "text": "Finance: 8.8 million",
+   "note": "Hong Kong"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "AI agents"
+    },
+    {
+     "icon": "search",
+     "label": "Try every door"
+    },
+    {
+     "icon": "alert",
+     "label": "Steal logins"
+    }
+   ],
+   "cues": [
+    "AI",
+    "จุดอ่อน",
+    "รหัส"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Bank AI"
+    },
+    {
+     "icon": "bolt",
+     "label": "AI attackers"
+    }
+   ],
+   "hot": 0,
+   "cues": [
+    "ธนาคาร",
+    "โจมตี"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "IT on watch"
+    },
+    {
+     "icon": "shield",
+     "label": "Patch deadline"
+    }
+   ],
+   "cues": [
+    "ไอที",
+    "ช่องโหว่"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Singapore"
+    },
+    {
+     "icon": "alert",
+     "label": "Heightened alert"
+    }
+   ],
+   "cues": [
+    "สิงคโปร์",
+    "ระวัง"
+   ]
+  },
+  "beat6": {
+   "type": "checklist",
+   "items": [
+    "A lock for quantum",
+    "Banks: 2.3 of 10"
+   ],
+   "cues": [
+    "กุญแจ",
+    "2.3"
+   ]
+  },
+  "beat7": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 21",
+     "label": "HKMA speaks"
+    },
+    {
+     "date": "Next",
+     "label": "AI guidance"
+    },
+    {
+     "date": "Target",
+     "label": "Quantum-ready"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "caption_th": {
+  "hook": "ฮ่องกงถูกลองเจาะระบบวินาทีละ 17 ครั้ง",
+  "cards": [
+   {
+    "head": "หนักแค่ไหน",
+    "text": "บล็อกความพยายามโจมตี 45 ล้านครั้งใน 30 วัน"
+   },
+   {
+    "head": "รับมือยังไง",
+    "text": "เร่งอุดช่องโหว่ และใช้ AI สู้กับ AI"
+   },
+   {
+    "head": "จุดอ่อน",
+    "text": "ธนาคารยังได้คะแนนความพร้อมยุคควอนตัมต่ำ"
+   }
+  ],
+  "takeaway": "ล็อกประตูให้แน่น ทั้งวันนี้และวันข้างหน้า"
+ },
+ "say": {
+  "hook": "ประตูถูกเขย่า! ฮ่องกงโดนพยายามโจมตีไซเบอร์ เฉลี่ยวินาทีละ 17 ครั้ง",
+  "beat0": "Fortinet บล็อกไว้ได้ 45 ล้านครั้ง ใน 30 วันถึง 14 ธันวาคม นี่คือความพยายาม ไม่ใช่การเจาะสำเร็จ",
+  "beat1": "ธนาคาร การเงิน และประกัน โดนหนักที่สุดในฮ่องกง 8.8 ล้านครั้ง",
+  "beat2": "Fortinet บอกว่า AI เอเจนต์ สแกนหาจุดอ่อนและขโมยรหัสเข้าระบบเอง ส่วนทางการยังไม่เปิดเผยว่าใครโจมตี",
+  "beat3": "HKMA ผู้กำกับธนาคารฮ่องกง ชี้ว่าการโจมตีหลายครั้งอาจเกี่ยวกับ AI ธนาคารต้องใช้ AI สู้กลับ",
+  "beat4": "ยังไม่จบแค่นี้! มีรายงานว่าไอทีบางคนงดหยุดคริสต์มาส บริษัทหลักทรัพย์ต้องปิดช่องโหว่ภายใน 24 ธันวาคม",
+  "beat5": "สถาบันการเงินสิงคโปร์ก็ถูกเจาะข้อมูล ธนาคารกลางจึงสั่งเฝ้าระวังขั้นสูง",
+  "beat6": "แต่... กุญแจกันคอมพิวเตอร์ควอนตัม หรือการเข้ารหัสยุคใหม่ ธนาคารได้คะแนนพร้อมแค่ 2.3 เต็ม 10",
+  "beat7": "HKMA เตรียมออกแนวปฏิบัติใช้ AI ให้ธนาคาร และตั้งเป้าพร้อมรับยุคควอนตัมเต็มที่ในปี 2030",
+  "card0": "สรุปประเด็น! หนึ่ง การพยายามโจมตีฮ่องกงถูกบล็อก 45 ล้านครั้งใน 30 วัน",
+  "card1": "สอง เร่งอุดช่องโหว่ และใช้ AI ป้องกัน AI",
+  "card2": "สาม การเข้ารหัสยุคควอนตัมยังเป็นจุดอ่อน",
+  "close": "มีคนเขย่าประตูไม่หยุด ต้องล็อกให้แน่นทั้งวันนี้ และเตรียมกุญแจใหม่ไว้วันหน้า"
+ },
+ "say_en": {
+  "hook": "Rattling the door: Hong Kong faced 17 attack attempts a second!",
+  "beat0": "Fortinet blocked 45 million in 30 days to December 14. Attempts, not breaches.",
+  "beat1": "Banking, finance and insurance were hit hardest, with 8.8 million.",
+  "beat2": "Fortinet says AI agents scan for weak spots and steal logins. Authorities haven't said who is behind them.",
+  "beat3": "Hong Kong's Monetary Authority says many may involve AI; banks need AI too.",
+  "beat4": "Also, sources say some IT staff cancelled Christmas leave. Firms must patch by December 24.",
+  "beat5": "Singapore breaches led its central bank to put finance on heightened alert.",
+  "beat6": "But on quantum-proof encryption, Hong Kong banks scored just 2.3 out of 10.",
+  "beat7": "Guidance on AI for banks is coming, with full quantum readiness targeted for 2030.",
+  "card0": "Recap! One: 45 million attempts blocked in 30 days.",
+  "card1": "Two: patch fast, and use AI against AI.",
+  "card2": "Three: quantum-proof encryption is still a weak spot.",
+  "close": "The door keeps rattling. Lock it now, and ready a new lock."
+ },
+ "say_zh": {
+  "hook": "有人在晃门！香港平均每秒遭17次攻击尝试！",
+  "beat0": "30天拦截4500万次攻击尝试，并非入侵成功。",
+  "beat1": "银行金融保险业首当其冲，达880万次。",
+  "beat2": "Fortinet称AI代理扫弱点、盗凭证，来源未公开。",
+  "beat3": "香港金管局称许多攻击可能与AI有关，银行需以AI对抗AI。",
+  "beat4": "还没完！消息称部分IT人员取消圣诞假期，补丁须12月24日前装好。",
+  "beat5": "新加坡金融机构发生泄露，央行要求高度戒备。",
+  "beat6": "但抗量子加密方面，香港银行业仅得2.3分，满分10分。",
+  "beat7": "金管局将发布银行AI指引，目标2030年全面做好量子准备。",
+  "card0": "总结一下！第一，30天拦截4500万次。",
+  "card1": "第二，打补丁、AI防AI。",
+  "card2": "第三，抗量子加密仍是弱项。",
+  "close": "门还在响：现在锁紧，也要备好新锁。"
+ },
+ "voice": "edge",
+ "speed": 1.25
+}

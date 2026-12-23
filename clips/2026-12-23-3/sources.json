@@ -1,0 +1,297 @@
+{
+ "story": {
+  "title_th": "เส้นโค้งความกังวลที่ซ่อนอยู่ของ Generative AI: ยิ่งใช้คล่อง ความกังวลอาจกลับมา",
+  "summary_th": "คอลัมนิสต์ Gleb Tsipursky เขียนใน Patheos ว่าความกังวลของพนักงานต่อ generative AI ลดลงเมื่อเริ่มใช้คล่อง แล้วกลับมาอีกเมื่อเห็นว่า AI ทำงานแทนได้ ผลศึกษา Gallup ปี 2026 พบว่าคนใช้ AI บ่อยกลัวตกงานมากกว่าสองเท่า แต่การสำรวจ OECD ปี 2026 พบว่าคนที่ไม่ใช้ AI กังวลมากกว่า",
+  "title_en": "The Hidden Anxiety Curve Of Generative AI",
+  "url": "https://www.patheos.com/blogs/intentionalinsights/2026/12/the-hidden-anxiety-curve-of-generative-ai/",
+  "source": "Patheos",
+  "pages": [
+   "https://www.patheos.com/blogs/intentionalinsights/2026/12/the-hidden-anxiety-curve-of-generative-ai/",
+   "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx",
+   "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+   "https://www.i4cp.com/press-releases/new-i4cp-study-ai-upskilling-can-improve-productivity-by-30-or-more-yet-most-companies-are-still-far-behind",
+   "https://www.bcg.com/publications/2024/ai-at-work-friend-foe"
+  ],
+  "facts": [
+   {
+    "text": "Opinion column by Gleb Tsipursky, December 22, 2026. He argues that anxiety eases as people get comfortable with generative AI, then returns when they see it could replace them. He cites i4cp research for the curve. His example, marketing manager Sarah, is imagined.",
+    "url": "https://www.patheos.com/blogs/intentionalinsights/2026/12/the-hidden-anxiety-curve-of-generative-ai/"
+   },
+   {
+    "text": "i4cp's January 2025 release says employees at organisations scaling AI are the most fearful of being replaced by it, from a survey of HR and business leaders at nearly 1,000 organisations. The release does not describe a curve.",
+    "url": "https://www.i4cp.com/press-releases/new-i4cp-study-ai-upskilling-can-improve-productivity-by-30-or-more-yet-most-companies-are-still-far-behind"
+   },
+   {
+    "text": "Gallup, September 2026: US workers who use AI daily or several times a week are more than twice as likely (over 2 times) to fear their job will be eliminated within 5 years as those who use it a few times a month or year. Data from 2023 to early 2026.",
+    "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+   },
+   {
+    "text": "Gallup measures what workers expect, not jobs actually lost. The finding is a link, not proof that using AI causes the fear.",
+    "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+   },
+   {
+    "text": "Roughly 19% of all US workers in the first quarter of 2026 said their job was somewhat or very likely to be eliminated by AI.",
+    "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+   },
+   {
+    "text": "Gallup's explanation: frequent users watch AI become part of their daily work, and without feedback from their manager on how it makes them more valuable, they may start to feel expendable.",
+    "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+   },
+   {
+    "text": "BCG's 2024 survey: 49% of regular generative AI users believed their job may disappear in the next 10 years, against 24% of employees who don't use it.",
+    "url": "https://www.bcg.com/publications/2024/ai-at-work-friend-foe"
+   },
+   {
+    "text": "OECD, December 2026: 16% of workers are extremely or very worried about losing their job to AI within the next year. Concerns are greatest among younger workers, those with less education and those who do NOT use AI in their jobs.",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+   },
+   {
+    "text": "OECD, December 2026: AI has not been a major driver of job loss. 11% of AI-adopting employers cut headcount in the past year, and only 9% of those said AI played a major role.",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+   },
+   {
+    "text": "Workers who strongly agree that they are respected, or that their organisation cares about their wellbeing, are about 6 to 7 points less likely to report fear of displacement. Gallup advises managers to explain what AI means for each role and make room for concerns.",
+    "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-23T06:42:48+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/8-8.jpg",
+   "credit": "ภาพ: fairplaytalks.com",
+   "source_page": "https://www.fairplaytalks.com/2026/12/09/ai-related-job-cuts-hit-early-career-workers-hardest-raising-concerns-over-future-talent-pipelines-oecd-finds/",
+   "image_url": "https://www.fairplaytalks.com/wp-content/uploads/2026/12/job-cuts.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: patheos.com",
+   "source_page": "https://www.patheos.com/blogs/intentionalinsights/2026/12/the-hidden-anxiety-curve-of-generative-ai/",
+   "about": "Page headline: The Hidden Anxiety Curve Of Generative AI",
+   "file": "img/proof-1.png",
+   "on": "proof"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=B7sQ7NmZ0pU",
+   "source_page": "https://www.youtube.com/watch?v=B7sQ7NmZ0pU",
+   "title": "Young people fear AI is taking their jobs",
+   "cut": [
+    163.2,
+    166.7
+   ],
+   "about": "General footage of a woman at an office desk with a ChatGPT answer on her monitor, then a close view of that ChatGPT screen. From a Reuters report on young people and AI job fears, published 2026-12-19. Filming date and place not given.",
+   "seconds": 3.5,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_and_OpenAI_text_(52917312010).jpg",
+   "commons_title": "File:Hand holding smartphone with ChatGPT and OpenAI text (52917312010).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Jadon Barnes xjadonx",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg",
+   "commons_title": "File:Lone office worker (Unsplash).jpg",
+   "credit": "ภาพ: Jadon Barnes xjadonx / Wikimedia Commons (CC0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Gallup, Inc.",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gallup_DC_Office.jpg",
+   "commons_title": "File:Gallup DC Office.jpg",
+   "credit": "ภาพ: Gallup, Inc. / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/6-5.png",
+   "credit": "ภาพ: techtimes.co.uk",
+   "source_page": "https://www.techtimes.co.uk/frequent-ai-users-fear-job-loss-gallup-1810754",
+   "image_url": "https://d.techtimes.co.uk/en/full/1821517/person-work.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=B7sQ7NmZ0pU",
+   "source_page": "https://www.youtube.com/watch?v=B7sQ7NmZ0pU",
+   "title": "Young people fear AI is taking their jobs",
+   "cut": [
+    122.8,
+    129.6
+   ],
+   "about": "General footage of an office worker at a desk with two monitors, then hands typing on a keyboard. From a Reuters report on young people and AI job fears, published 2026-12-19. Filming date and place not given.",
+   "seconds": 6.81,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "ajay_suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boston_Consulting_Group_(BCG)_(54960644081).jpg",
+   "commons_title": "File:Boston Consulting Group (BCG) (54960644081).jpg",
+   "credit": "ภาพ: ajay_suresh / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "MySociety",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg",
+   "commons_title": "File:Château de la Muette, Paris 20 March 2019 002.jpg",
+   "credit": "ภาพ: MySociety / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "MySociety",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg",
+   "commons_title": "File:Château de la Muette, Paris 19 March 2019 001.jpg",
+   "credit": "ภาพ: MySociety / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=JulfdGi0qMw",
+   "source_page": "https://www.youtube.com/watch?v=JulfdGi0qMw",
+   "title": "Everyone's using AI to get hired. Now what? | BBC News",
+   "cut": [
+    52.4,
+    57.0
+   ],
+   "about": "General footage of lit office building windows with people inside. From a BBC News report on AI and hiring, published 2026-09-18. Filming date and place not given.",
+   "seconds": 4.6,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-1.jpg",
+   "credit": "ภาพ: gallup.com",
+   "source_page": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx",
+   "image_url": "https://imagekit.gallup.com/fusion/tr:n-emd_soc_meta_og/WORKPLACEV9CMS/81266b46-393c-4527-bfeb-38c3588dfbbd.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Mojmir Churavy",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg",
+   "commons_title": "File:Open Plan Office of Editors in Seznam cz.jpg",
+   "credit": "ภาพ: Mojmir Churavy / Wikimedia Commons (CC0)",
+   "file": "img/commons-2.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: BBC News",
+   "author": "BBC News",
+   "license_url": "https://www.youtube.com/watch?v=JulfdGi0qMw",
+   "source_page": "https://www.youtube.com/watch?v=JulfdGi0qMw",
+   "title": "Everyone's using AI to get hired. Now what? | BBC News",
+   "cut": [
+    292.8,
+    298.3
+   ],
+   "about": "General footage of a crowd of commuters walking in a city. From a BBC News report on AI and hiring, published 2026-09-18. Filming date and place not given.",
+   "seconds": 5.5,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "helloquence",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Helloquence-61189.jpg",
+   "commons_title": "File:Helloquence-61189.jpg",
+   "credit": "ภาพ: helloquence / Wikimedia Commons (CC0)",
+   "file": "img/commons-4.jpg",
+   "on": "card2"
+  }
+ ]
+}
