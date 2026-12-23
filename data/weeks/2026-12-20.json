@@ -3,10 +3,10 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-23",
- "days_with_headlines": 3,
- "total": 346,
+ "days_with_headlines": 4,
+ "total": 513,
  "total_last": 1080,
- "sources": 207,
+ "sources": 282,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -38,30 +38,30 @@
   },
   {
    "date": "2026-12-22",
-   "total": 53,
+   "total": 181,
    "counts": {
-    "Business": 3,
-    "Models & Research": 11,
-    "Policy & Society": 8,
-    "Products": 5,
-    "Health & Science": 1,
-    "Chips & Hardware": 3,
-    "Thailand": 8,
-    "General": 14
+    "Business": 17,
+    "Models & Research": 23,
+    "Policy & Society": 22,
+    "Products": 19,
+    "Health & Science": 6,
+    "Chips & Hardware": 9,
+    "Thailand": 44,
+    "General": 41
    }
   },
   {
    "date": "2026-12-23",
-   "total": 0,
+   "total": 39,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Business": 4,
+    "Models & Research": 3,
+    "Policy & Society": 8,
+    "Products": 4,
+    "Health & Science": 1,
+    "Chips & Hardware": 3,
+    "Thailand": 5,
+    "General": 11
    }
   },
   {
@@ -110,63 +110,63 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 21,
+   "this": 39,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 31,
+   "this": 46,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 42,
+   "this": 64,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 31,
+   "this": 49,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 9,
+   "this": 15,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 20,
+   "this": 29,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 95,
+   "this": 136,
    "last": 314
   },
   {
    "name": "General",
-   "this": 97,
+   "this": 135,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 15,
+   "this": 25,
    "last": 27,
    "top": {
-    "date": "2026-12-22",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "source": "TechCrunch",
-    "category": "Models & Research",
+    "date": "2026-12-23",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI",
+    "category": "Products",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลสำหรับผู้เชี่ยวชาญด้านความมั่นคงไซเบอร์"
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title_th": "OpenAI อัปเดต ChatGPT for Financial Services ด้วย GPT-6.3 Astra"
    }
   },
   {
    "name": "Anthropic",
-   "this": 12,
+   "this": 18,
    "last": 37,
    "top": {
     "date": "2026-12-22",
@@ -176,6 +176,33 @@
     "coverage": 2,
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
+   }
+  },
+  {
+   "name": "Google",
+   "this": 13,
+   "last": 53,
+   "top": {
+    "date": "2026-12-20",
+    "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension — Just the Links runs in all major browsers and doesn't ruin the search results",
+    "source": "Tom's Hardware",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
+    "title_th": "EFF เปิดตัวส่วนขยายเบราว์เซอร์ Just the Links บล็อก AI Overviews ของ Google"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "this": 11,
+   "last": 29,
+   "top": {
+    "date": "2026-12-23",
+    "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027?",
+    "source": "Nasdaq",
+    "category": "Chips & Hardware",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmxZUzRSV3kyZ3d6cWg0S3pxVGVJSkJsQnNBSUpseVZJOVpmX2N2WElJNkdNOW1rRkdBNnFJWnN4Qzg0XzR6MTJUd0Vra2JzLUdkVHBaVGtOeS1JSFQ1QXJsOHpqYmpyc3I1aHZwU2t5NVdUSndBYU8zWDZDTTNua3lndjRtcmlwczE1U0FRbTZ5dEtKdHZ4cm9XeF9xeGhxYU5YdWNaejU3TlBZRVBB?oc=5"
    }
   },
   {
@@ -192,22 +219,8 @@
    }
   },
   {
-   "name": "Google",
-   "this": 8,
-   "last": 53,
-   "top": {
-    "date": "2026-12-20",
-    "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension — Just the Links runs in all major browsers and doesn't ruin the search results",
-    "source": "Tom's Hardware",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
-    "title_th": "EFF เปิดตัวส่วนขยายเบราว์เซอร์ Just the Links บล็อก AI Overviews ของ Google"
-   }
-  },
-  {
    "name": "Microsoft",
-   "this": 6,
+   "this": 7,
    "last": 4,
    "top": {
     "date": "2026-12-21",
@@ -220,73 +233,65 @@
    }
   },
   {
-   "name": "Nvidia",
-   "this": 6,
-   "last": 29,
+   "name": "Huawei",
+   "this": 4,
+   "last": 5,
    "top": {
     "date": "2026-12-22",
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "source": "The Verge",
-    "category": "Policy & Society",
+    "title": "Wuxi's First Huawei Ascend 950DT Computing Cluster Goes Live in Liangxi Science and Technology City",
+    "source": "Pandaily",
+    "category": "Health & Science",
     "coverage": 1,
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia"
+    "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+    "title_th": "เมืองอู๋ซีเปิดคลัสเตอร์คอมพิวต์ AI แห่งแรกบนชิป Huawei Ascend 950DT"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 4,
+   "last": 15,
+   "top": {
+    "date": "2026-12-22",
+    "title": "Meta เปิดตัว Muse Network ให้ AI ประจำตัวของผู้ใช้ทำงานร่วมกันได้",
+    "source": "iMoD",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFBqLWJrLU4yRXlvcnRkX1EzY2Z0aVVoMGl2UnBOXzUxS1k5dkw0OGk4LVh0ZXUzM2NRTDZkbWhVRDJZeG1JMGhObjlwQVNUcnFnNGEySTZRSDdKT2hMZGc1RDRKNVFlY0MtbHo3bjhPS0RScU9RYVNhcHV3STE4TXpZbk0tMkho?oc=5"
    }
   },
   {
    "name": "Apple",
-   "this": 2,
+   "this": 3,
    "last": 3,
    "top": {
-    "date": "2026-12-20",
-    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-    "source": "Wired",
+    "date": "2026-12-22",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "source": "TechCrunch",
     "category": "Products",
     "coverage": 1,
-    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
    }
   },
   {
    "name": "DeepSeek",
-   "this": 2,
+   "this": 3,
    "last": 6,
    "top": {
-    "date": "2026-12-21",
-    "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+    "date": "2026-12-22",
+    "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
     "source": "SCMP Tech",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report"
-   }
-  },
-  {
-   "name": "Huawei",
-   "this": 2,
-   "last": 5,
-   "top": {
-    "date": "2026-12-21",
-    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-    "source": "Wired",
     "category": "Models & Research",
     "coverage": 1,
-    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
-   }
-  },
-  {
-   "name": "Perplexity",
-   "this": 1,
-   "last": 1,
-   "top": {
-    "date": "2026-12-21",
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "source": "TechCrunch",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents"
    }
   }
  ],
  "rising_words": [
+  {
+   "word": "next",
+   "this": 10,
+   "last": 2
+  },
   {
    "word": "timoth",
    "this": 8,
@@ -296,11 +301,6 @@
    "word": "chalamet",
    "this": 7,
    "last": 0
-  },
-  {
-   "word": "next",
-   "this": 8,
-   "last": 2
   },
   {
    "word": "snl",
@@ -318,24 +318,24 @@
    "last": 2
   },
   {
+   "word": "americans",
+   "this": 4,
+   "last": 0
+  },
+  {
+   "word": "bdi",
+   "this": 4,
+   "last": 0
+  },
+  {
+   "word": "complaints",
+   "this": 4,
+   "last": 0
+  },
+  {
    "word": "during",
    "this": 4,
    "last": 0
-  },
-  {
-   "word": "jmart",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "role",
-   "this": 5,
-   "last": 1
-  },
-  {
-   "word": "opinion",
-   "this": 4,
-   "last": 1
   }
  ],
  "top_stories": [
@@ -365,12 +365,45 @@
   },
   {
    "date": "2026-12-22",
+   "title": "เปิดทิศทางปี 2570 ของ BDI ดันไทยใช้ Data และ AI วางโครงสร้างข้อมูลประเทศ เสริมอธิปไตย AI และพัฒนาคน",
+   "source": "Techsauce",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjFYMFJCRDhZbHdnb0k0bjFmQlZ4UlcxZE9GSkNIX2NuSm4zc0xfcnJvNzh1aXZSRG5hdWZsWDI5al9zMFZpUXRDZ01zQ0o2M19vN2FfbWloVHhzZ1h0OUhNdVlzbjYtT1lZUVBvZTRaVHJ2ekpadlJDLTRqdWllM0NEVUpUeWpf?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "BDI เปิดทิศทาง Data & AI ไทย ปี 2570 ดัน D2 สู่โครงสร้างพื้นฐานข้อมูลชาติ หวัง Sovereign AI สร้างโอกาสเศรษฐกิจใหม่",
+   "source": "BT beartai",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Db2lwYU5KTFgxRTRMX0tqTEhCSHR1clJseUo3dTR2RVhVNlFidTRaaG8xclhfWHpuLVV4b1dCSExjUmpvVFJoOElZTWxwUQ?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "BDI ปักธงปี 70 ดัน Big Data สู่ขุมพลังเศรษฐกิจไทย ชู อธิปไตย AI สร้างเทคโนโลยีของตัวเอง",
+   "source": "bangkokbiznews",
+   "category": "Thailand",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdTM1WmFmd3NIdl80R1owNzVZRXk4b2lwNHc2ckpXbnB1emh3THdqQ2EtZEtpdENuRFVueFRQcmFua3c2QWVRaS1pWEo2UVMxS1I5N0pIcU5VQQ?oc=5"
+  },
+  {
+   "date": "2026-12-22",
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "source": "The Verge",
    "category": "Models & Research",
    "coverage": 2,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์"
   },
   {
    "date": "2026-12-20",
@@ -403,41 +436,54 @@
    "category": "Policy & Society",
    "coverage": 2,
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Honor Play11m launches in China with a 7,500mAh battery",
-   "source": "عرب هاردوير",
-   "category": "Products",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZkxULVJmSE1SZjREbTV1czRCXzdUU2RhR3ZVb2ljbnRVUFA4VGstNWVueDNiTDBvZzhuQzdYLUtkb2JodEd0NVN4XzdWRUhtYTNPbUNsM0JwcG5oMjRXWFp5UjFPdGM1S0VvZ0MzVl9xcnR1N2c?oc=5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "HONOR Play11m Launches in China With Snapdragon 4 Gen 4 and a 7,500mAh Battery",
-   "source": "Wazzuptechph",
-   "category": "Products",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWxuTVhSUU5UNjU1N3k0dXQ5MV9RQU00Ni1OUTBZT0p1RE94OXAyX25oTHItaFQ4NG50SHpkLUp3TEtjdkMxMEhpU2k3alh0WkFGZUVkNlF2WHFrQkhkWmR3N3d6M3BRbWxZWF84djJVOUU4YkhrTlhveGRGYURqN0o5bXM1cmVPc1UxSmd3aGpoVjEwdVhYODViVGxZVlI4V3JZY1Fn?oc=5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Democrats praise Timothée Chalamet's plea for AI guardrails on ‘SNL'",
-   "source": "NBC10 Philadelphia",
-   "category": "Policy & Society",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzZNWnhCWFdZNzZ5QnYxZzdOV1pwcF9QRUtoMFBYcU9ra19vUGdPeHlQNVVwTFpuSFMzcktPYXJyRjVpU3FQd1NnN2stNHJORHVLbHkzSktxc0VuRi1WVjR6QkhPcll3YzJGdFJyalJPZDV6S2xNMzE5T19WSXVTczljdkhsbTVSY29OdE9mWkRkdzJGU3hSV29BNnpkaUFrOV9zOXc5VlIxOTNNVE51aHFCRHIwb1FOSkpwZ1hVcFNyVkN2UDBFSHpLNNIB0wFBVV95cUxNSVlJclR4bkN6RGtleWlTWnJSaE9oYkFEYXpKbjF0b0JSeTVpenBLalRlZ29ybXBIS0ZFWFRhMTExME5NbjJWN2pjZXZHbndmbEItUGVpTkVaWXVpZ1hNWnd4dWJRU1d5djQyODNKcnRCYUthdmRrUUJ2Y2htaVZ6VmpUcFpDTE16QjFlNElhSU5RanRLbWNuTGF2WERMR2ppREJRLU41TndfT1NQcEl5WHprRWw2dGJ2a3NFajMwX2JiZFdpb291Rm91bGRHNkdHSG84?oc=5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
-   "source": "Moomoo",
-   "category": "General",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE9WckJHMnNsRVFFSUthU0puRHQ2NDRzcWg1YUw5ejRFQjIxbHN4TldnV1FGaFNTNWEtNmpta0oxazRPTEFIcW5tNFJtWXd0dVBUckxyRkVSQXRxWGxHYTZmaldKa0lEanpjNklHTTdpUlNyU0JNVC0tbXI0QXVjWnFZME9uYUNoa2VvcXk1YkROVEpBSEN6U3JBOGNvRTlkUElQMGl6bzZ2cVUtMnlfQUxzbE9DcHl1VHc?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-23",
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "source": "Wired",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "title_th": "รายงานแพตช์โอเพนซอร์สของ Anthropic: Claude เขียนแพตช์ช่องโหว่ได้ดีขึ้น แต่ผู้ป้องกันยังรับมือไม่ไหว"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "OpenAI",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title_th": "OpenAI อัปเดต ChatGPT for Financial Services ด้วย GPT-6.3 Astra"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "source": "The Verge",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "title_th": "นักคณิตศาสตร์ท้าให้ OpenAI และ Anthropic แสดงหลักฐานว่าแก้โจทย์คณิตศาสตร์ระดับโลกได้จริง"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 2,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Wuxi's First Huawei Ascend 950DT Computing Cluster Goes Live in Liangxi Science and Technology City",
+   "source": "Pandaily",
+   "category": "Health & Science",
+   "coverage": 1,
+   "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+   "title_th": "เมืองอู๋ซีเปิดคลัสเตอร์คอมพิวต์ AI แห่งแรกบนชิป Huawei Ascend 950DT"
+  },
   {
    "date": "2026-12-22",
    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
@@ -549,7 +595,7 @@
  ],
  "thai_trends": {
   "days_with_data": 4,
-  "searches": 65,
+  "searches": 61,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -570,7 +616,7 @@
    },
    {
     "date": "2026-12-23",
-    "term": "แบงค็อก ยูไนเต็ด พบ สิงห์ เชียงราย",
+    "term": "clint eastwood",
     "traffic": 5000
    },
    {
@@ -580,23 +626,8 @@
    },
    {
     "date": "2026-12-23",
-    "term": "x",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-23",
     "term": "การพยากรณ์อากาศ",
     "traffic": 2000
-   },
-   {
-    "date": "2026-12-23",
-    "term": "clint eastwood",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-23",
-    "term": "sri lanka vs india",
-    "traffic": 1000
    },
    {
     "date": "2026-12-23",
@@ -611,6 +642,21 @@
    {
     "date": "2026-12-22",
     "term": "น้ำมัน",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "ความหนาวเย็น",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "100 เดียวเที่ยวทั่วไทย",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-20",
+    "term": "ไทยลีก2",
     "traffic": 1000
    }
   ]
