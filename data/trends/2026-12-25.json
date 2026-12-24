@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "term": "ดวงจันทร์ full moon",
+   "traffic": 5000,
+   "news_title": "รถติด เย็นนี้ \"คริสต์มาสอีฟ\" เช็กจราจร กับ เจาะ จุด แจม : 24 ธันวาคม 2569 | สวพ.FM91",
+   "news_url": "https://today.line.me/th/v3/article/aG7YNaG",
+   "rank": 1
+  },
+  {
+   "term": "weather tomorrow",
+   "traffic": 5000,
+   "news_title": "Pittsburgh Area Faces Heavy Rain and Strong Winds",
+   "news_url": "https://cwibc.co.id/en/pittsburgh-rain-wind-cold-front",
+   "rank": 2
+  },
+  {
+   "term": "wetter morgen",
+   "traffic": 1000,
+   "news_title": "",
+   "news_url": "",
+   "rank": 3
+  },
+  {
+   "term": "harry potter",
+   "traffic": 200,
+   "news_title": "‘Harry Potter’ TV Series: What to Know",
+   "news_url": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
+   "rank": 4
+  },
+  {
+   "term": "ไวรัส mers จีน",
+   "traffic": 200,
+   "news_title": "จีนพบผู้ติดเชื้อเมอร์ส 3 ราย ตาย 1 ราย แต่ยังหาต้นตอไม่ได้",
+   "news_url": "https://www.bbc.com/thai/articles/cm1wwnxex247o",
+   "rank": 5
+  },
+  {
+   "term": "погода завтра",
+   "traffic": 200,
+   "news_title": "Прогноз погоды в Ангарске на пятницу, 25 декабря",
+   "news_url": "https://angarsk-38.ru/news/prognoz-pogody-v-angarske-na-pyatnicu-25-dekabrya/",
+   "rank": 6
+  },
+  {
+   "term": "เบซิคตัส",
+   "traffic": 100,
+   "news_title": "Tottenham reportedly keep Oh Hyeon-gyu among leading striker targets",
+   "news_url": "https://biz.chosun.com/en/en-sports/2026/12/24/ZKBGOTCTIZGYHENQXCAXB5UMYE/",
+   "rank": 7
+  },
+  {
+   "term": "hbo max",
+   "traffic": 100,
+   "news_title": "‘Once Upon A Time In A Cinema’ Lands At HBO Max For UK & Ireland",
+   "news_url": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+   "rank": 8
+  },
+  {
+   "term": "เวลา",
+   "traffic": 100,
+   "news_title": "เคียฟกลับมาสงบ \"รัสเซีย-ยูเครน\" หยุดยิงคริสต์มาสชั่วคราว 48 ชั่วโมง",
+   "news_url": "https://www.thaipbs.or.th/news/content/574760",
+   "rank": 9
+  },
+  {
+   "term": "eva yi xie princeton",
+   "traffic": 100,
+   "news_title": "Eva Yi Xie Spent Two Weeks in Detention, a Decade in Limbo",
+   "news_url": "https://paw.princeton.edu/article/eva-yi-xie-spent-two-weeks-detention-decade-limbo",
+   "rank": 10
+  }
+ ]
+}
