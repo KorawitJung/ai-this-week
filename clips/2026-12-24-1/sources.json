@@ -1,0 +1,280 @@
+{
+ "story": {
+  "title_th": "ผู้ใช้ Generative AI ในจีนทะลุ 711 ล้านคน ตามรายงาน CNNIC",
+  "summary_th": "รายงานล่าสุดของ CNNIC ที่เผยแพร่เมื่อ 23 ธ.ค. 2026 ระบุว่าจีนมีผู้ใช้ Generative AI ถึง 711 ล้านคน ณ สิ้นเดือน ก.ย. เพิ่มขึ้น 109 ล้านคนจากสิ้นปี 2025 โดย 74% ใช้เพื่อค้นหาข้อมูล",
+  "title_en": "China's Generative AI Users Top 700 Million, Report Says",
+  "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says",
+  "source": "Yicai Global",
+  "pages": [
+   "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says",
+   "https://finance.biggo.com/news/02e4f36c-0357-4d58-9ec7-0e9e2f077ea8",
+   "https://www.globaltimes.cn/page/202612/1376791.shtml",
+   "https://mx.ibtimes.com/china-generative-ai-users-711-million-8725",
+   "https://newswav.com/article/china-s-internet-users-reach-1-13-billion-as-generative-ai-adoption-surges-A2612_Ok8DBA"
+  ],
+  "facts": [
+   {
+    "text": "China had 711 million generative AI users as of September 30, 2026, up 109 million since the end of 2025, according to a CNNIC report released December 23, 2026.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   },
+   {
+    "text": "The share of generative AI users aged 40 and above rose to almost 36 percent from 30 percent.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   },
+   {
+    "text": "China's total internet users reached 1.13 billion, accounting for nearly 81 percent of the total population.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   },
+   {
+    "text": "Information search is the primary generative AI use case, with a 74 percent usage rate, and functions are expanding from gathering info to directly delivering work outcomes.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   },
+   {
+    "text": "191 million netizens used AI to assist with shopping decisions, while short-drama users grew by 106 million to top 770 million.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   },
+   {
+    "text": "More than 30 percent of China's industrial enterprises above a designated size adopted AI technology applications, and 23 percent of SME workers said their jobs involve AI.",
+    "url": "https://www.yicaiglobal.com/news/chinas-generative-ai-users-top-700-million-report-says"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-24T13:26:33+07:00",
+ "images": [
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Abstract editorial illustration (not a photo of real people or events): charcoal geometric skyline towers and electric-lime smartphones linked by dotted coral paths converging on a glowing central spark, warm paper background",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Passenger_waiting_at_L19_Ping%27anli_Station_with_smartphone_(20220730114354).jpg",
+   "commons_title": "File:Passenger waiting at L19 Ping'anli Station with smartphone (20220730114354).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=21widafbbfg",
+   "source_page": "https://www.youtube.com/watch?v=21widafbbfg",
+   "title": "China Lens: Beijing betting big on AI devices",
+   "cut": [
+    20.0,
+    26.0
+   ],
+   "about": "CNBC Television China Lens on AI devices in China",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=kK9WRwrQHE8",
+   "source_page": "https://www.youtube.com/watch?v=kK9WRwrQHE8",
+   "title": "China bets on nationwide AI education by 2030",
+   "cut": [
+    20.0,
+    26.0
+   ],
+   "about": "Reuters report on China AI adoption and education",
+   "seconds": 6.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beijing_CBD_Core_Area_(20241103190801).jpg",
+   "commons_title": "File:Beijing CBD Core Area (20241103190801).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg",
+   "commons_title": "File:Skyline of Beijing CBD from the southeast (20210907094201).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "DvTor8303",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_night_from_Huangpu_River_20260417_(1).jpg",
+   "commons_title": "File:Pudong skyline at night from Huangpu River 20260417 (1).jpg",
+   "credit": "ภาพ: DvTor8303 / Wikimedia Commons (CC0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "DvTor8303",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_night_from_Huangpu_River_20260417_(2).jpg",
+   "commons_title": "File:Pudong skyline at night from Huangpu River 20260417 (2).jpg",
+   "credit": "ภาพ: DvTor8303 / Wikimedia Commons (CC0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Fumikas Sagisavas",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Skyline_in_Shenzhen_(20250327).jpg",
+   "commons_title": "File:Skyline in Shenzhen (20250327).jpg",
+   "credit": "ภาพ: Fumikas Sagisavas / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dinkun Chen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TOP_OF_THE_DIWANG_BUILDING_SEE_SHENZHEN_SKYLINE_(17).jpg",
+   "commons_title": "File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (17).jpg",
+   "credit": "ภาพ: Dinkun Chen / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Justin Sijbolts",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xiaomi_Headquarters.jpg",
+   "commons_title": "File:Xiaomi Headquarters.jpg",
+   "credit": "ภาพ: Justin Sijbolts / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "D Coetzee",
+   "source_page": "https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_(2).jpg",
+   "commons_title": "File:UPS Power Management Module, iDataPlex racks with network cabling in NERSC data center (2).jpg",
+   "credit": "ภาพ: D Coetzee / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Derrick Coetzee from Berkeley, CA, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+   "commons_title": "File:Rear of rack at NERSC data center - closeup.jpg",
+   "credit": "ภาพ: Derrick Coetzee from Berkeley, CA, USA / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: mx.ibtimes.com",
+   "source_page": "https://mx.ibtimes.com/china-generative-ai-users-711-million-8725",
+   "about": "Page headline: China’s Generative AI User Base Reaches 711 Million as Internet Adoption Expands",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=brm1SWV27CE",
+   "source_page": "https://www.youtube.com/watch?v=brm1SWV27CE",
+   "title": "Inside China's AI race | On Assignment",
+   "cut": [
+    40.0,
+    46.0
+   ],
+   "about": "Reuters On Assignment report inside China's AI race",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Abstract isometric editorial illustration (not a photo of real people or events): large geometric factory hall linked by glowing lime dotted paths to three small neighborhood SME shopfronts, warm paper background",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-2.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "gemini_video",
+   "label": "วิดีโอสร้างด้วย AI",
+   "license": "Generated with Gemini (Veo) for this clip. Abstract, not footage of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Abstract animated editorial illustration, not real footage: speech bubble transforming diagonally into compass, factory gears, briefcase toolkit and shopping bag with slow pan and zoom, warm paper/lime/coral palette",
+   "made_in": "Gemini app, added by hand",
+   "seconds": 6.0,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  }
+ ]
+}

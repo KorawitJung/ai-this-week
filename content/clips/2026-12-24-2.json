@@ -1,0 +1,469 @@
+{
+ "id": "2026-12-24-2",
+ "story": {
+  "title_th": "Sam Altman เสนอสหรัฐฯ ตั้งหน่วยงานคุม AI ขั้นสูง หลัง AI เริ่มเก่งกว่าคนในบางด้าน",
+  "summary_th": "Sam Altman ซีอีโอ OpenAI โพสต์บน X เมื่อ 23 ธ.ค. 2026 เสนอให้รัฐบาลสหรัฐฯ ตั้งหน่วยงานรัฐบาลกลางกำกับ AI ขั้นสูงของบริษัทใหญ่ไม่กี่แห่ง พร้อมเสนอให้จำกัดความเก่งของ AI เทียบกับมนุษย์ได้ในที่สุด",
+  "title_en": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+  "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency",
+  "source": "Techsauce",
+  "pages": [
+   "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency",
+   "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+   "https://x.com/sama/status/2135841878721589325"
+  ],
+  "facts": [
+   {
+    "text": "OpenAI CEO Sam Altman posted on X on December 23, 2026 (US time) calling for a US federal agency to regulate advanced AI, saying AI is now smarter than people in some important ways.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "The proposed agency has 2 main duties: protect people from serious AI harm and keep the technology and its benefits widely accessible.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Altman's 5 points: regulate only a handful of top frontier labs; set shared capability limits with Safety Cases and inspections; eventually cap how smart AI gets relative to humans (raised as humans improve); use one national rule; and lead global standards.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Altman said OpenAI voluntarily slowed its own AI capability progress for safety, though he gave no numbers on how much or how it was measured.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "AP reported on December 15 that Altman and Greg Brockman planned talks with bipartisan members of Congress and Trump administration officials in Washington.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Critics warn that rules built around a handful of leading companies could give big players an advantage; whether the US will create the agency remains uncertain.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-24T13:26:33+07:00",
+ "hook": "Altman asks US for an AI *speed limit*",
+ "cards": [
+  {
+   "head": "What he asked",
+   "text": "A US federal agency with *2 main duties*: safety and access"
+  },
+  {
+   "head": "How it works",
+   "text": "Top labs pass a *Safety Case* and inspections before scaling"
+  },
+  {
+   "head": "The catch",
+   "text": "Critics warn rules for big labs could *favor* giants"
+  }
+ ],
+ "beats": [
+  "Posted on X on *Dec 23*, calling it urgent",
+  "Says AI is *smarter* than us in key ways",
+  "Wants a federal *speed limit* for top labs",
+  "Only a *handful* of frontier AI companies",
+  "Shared limits, *Safety Cases*, inspections",
+  "Even *cap* how smart AI gets vs humans",
+  "One *national* rule to lead global rules",
+  "Says OpenAI *slowed* down, with no numbers",
+  "But critics warn it may *help* big firms"
+ ],
+ "takeaway": "Altman wants a *speed limit*; critics ask who sets it",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg",
+   "commons_title": "File:Sam Altman CropEdit James Tamim.jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=P_euKVv7gE8",
+   "source_page": "https://www.youtube.com/watch?v=P_euKVv7gE8",
+   "title": "OpenAI CEO Sam Altman: Deploying A.I. into society requires government partnership and regulation",
+   "cut": [
+    15.0,
+    21.0
+   ],
+   "about": "CNBC Television clip of Sam Altman on government partnership and AI regulation",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=cbcCMyTvUew",
+   "source_page": "https://www.youtube.com/watch?v=cbcCMyTvUew",
+   "title": "'World is right to be afraid': Sam Altman backs AI regulation push",
+   "cut": [
+    10.0,
+    16.0
+   ],
+   "about": "Reuters clip of Sam Altman backing AI regulation push",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=ALygyxBzfJA",
+   "source_page": "https://www.youtube.com/watch?v=ALygyxBzfJA",
+   "title": "Sam Altman warns UN of AI’s potential for ‘renaissance’ or ‘upheaval’",
+   "cut": [
+    10.0,
+    16.0
+   ],
+   "about": "Associated Press clip of Sam Altman speaking on AI risks and benefits",
+   "seconds": 6.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Village Global",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global.jpg",
+   "commons_title": "File:“Sam Altman” by Village Global.jpg",
+   "credit": "ภาพ: Village Global / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Village Global",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg",
+   "commons_title": "File:“Sam Altman” by Village Global (Cropped).jpg",
+   "credit": "ภาพ: Village Global / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_(cropped)_(cropped).jpg",
+   "commons_title": "File:Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped) (cropped).jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Steve Jurvetson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+   "commons_title": "File:Sam Altman speaking at TED (cropped).jpg",
+   "credit": "ภาพ: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "European Commission - Photographer: Aurore Martignoni",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+   "commons_title": "File:Visit of OpenAI representatives to the European Commission - P061880-380830.jpg",
+   "credit": "ภาพ: European Commission - Photographer: Auro / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "European Commission - Photographer: Aurore Martignoni",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-498432.jpg",
+   "commons_title": "File:Visit of OpenAI representatives to the European Commission - P061880-498432.jpg",
+   "credit": "ภาพ: European Commission - Photographer: Auro / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "颐园居",
+   "source_page": "https://commons.wikimedia.org/wiki/File:America_White_House_North_side_20240601.jpg",
+   "commons_title": "File:America White House North side 20240601.jpg",
+   "credit": "ภาพ: 颐园居 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "VynedJ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:White_House_North_Side_20240627.jpg",
+   "commons_title": "File:White House North Side 20240627.jpg",
+   "credit": "ภาพ: VynedJ / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: siliconangle.com",
+   "source_page": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+   "about": "Page headline: OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+   "on": "proof",
+   "file": "img/proof-2.png"
+  }
+ ],
+ "skipped": {
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTG9Lb1NIVGlPNVlQV1VFbExlUEZxUXQzVkFLbzlHcUk4cHJrQkR1bmlyQmhHbEVPd1dOUTVEQkN4VEtDUXp1NHZURnBfT1cwWjI3UkszamdtQ2t0VlhpeDRoeEtqNzFwdVg5bUlmZHJ3VmtmdmVLbkZCb19DVzhqc01xdENuSEY1TGxBMVJNZFRyejFYSFpQc3A0T0tvS2pNMHVxVUlHMjhOV0ZidjJNSUYyQ3k2WnNYekFFTlpReDQwOUlzS29xZS1QWV9MeTlBZWxsVnRRZnA2Y1h6c2JRekdjbF9kWTk5OHE5NmhZWHZaa0Fz0gH6AUFVX3lxTE8xM3MzVFpGNTVXNmdtU0JNNWtKY2x1VzRzNjhxVGZIczNHVWVwaVBsS250TEtZeUkzMU9YT2dhQ2NvSWd3RlFBdTd3ZWRvcVVrR3N3R1BPT0xFWjU3elZFdE5TNVhhMjVBU083TG5XVzZvWW9wRUFHSVFScXE0TTlYczhVeEZWemJXbDNvazNWbU9VYWhPQWVDXzFoUzREOFpTaFU2a0RyNGlCaWMtZXlXd0RXU1ZuOHg0WE5ZYXlmVThrRDBKREtENnpmSWRudVhiOVkwdUdPc1V0QkMzXzFqRy15bmlueHJoMmp0eUxyb1pTVGpHbTdwOEE?oc=5": "no usable image on the page",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hLTNIRXc0a28zcF9wdmVfaFZhbWVqeUJhYkNKZnpYNkozTG1CQmN0RTVCQ0lCQm1rMi1nRlVycGh1cHdiN0cyX2N2V0VWUnFUMWJFUzFtd3doc1E2clV2VHpKM1FndU9BcUxBMDJR?oc=5": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-24T13:30:24+07:00",
+ "title": "Sam Altman asks US for an AI regulator",
+ "caption_th": {
+  "hook": "Altman เสนอตั้งหน่วยงานคุม AI ขั้นสูง!",
+  "cards": [
+   {
+    "head": "ข้อเสนอหลัก",
+    "text": "หน่วยงานรัฐบาลกลาง 2 หน้าที่: กันอันตรายและให้ทุกคนเข้าถึงได้"
+   },
+   {
+    "head": "วิธีคุม",
+    "text": "คุมเฉพาะค่ายใหญ่ไม่กี่แห่ง ต้องมี Safety Case และตรวจในบริษัทได้"
+   },
+   {
+    "head": "ข้อกังขา",
+    "text": "มีเสียงวิจารณ์ว่ากฎที่อิงรายใหญ่ อาจยิ่งทำให้รายใหญ่ได้เปรียบ"
+   }
+  ],
+  "takeaway": "Altman อยากจำกัดความเร็ว AI แต่ต้องจับตาว่าใครเป็นคนคุมกฎ"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "โพสต์บน X เมื่อ *23 ธ.ค.* บอกเป็นเรื่องด่วน",
+  "ชี้ AI *เก่งกว่าคน* แล้วในบางด้านสำคัญ",
+  "เสนอตั้งหน่วยงานคุม *ความเร็ว* AI",
+  "คุมเฉพาะบริษัทใหญ่ *ไม่กี่แห่ง* ที่ล้ำสุด",
+  "ต้องมี *Safety Case* และให้ตรวจในบริษัท",
+  "เสนอ *จำกัดความเก่ง* AI เทียบกับมนุษย์",
+  "ใช้ *กฎเดียว* ทั้งประเทศ นำมาตรฐานโลก",
+  "อ้าง OpenAI *ชะลอเอง* แต่ไม่ให้ตัวเลข",
+  "แต่เสียงวิจารณ์ห่วง *เอื้อรายใหญ่*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The call",
+   "label_th": "ข้อเสนอใหม่"
+  },
+  {
+   "beat": 3,
+   "label": "The 5 points",
+   "label_th": "หลัก 5 ข้อ"
+  },
+  {
+   "beat": 7,
+   "label": "Open questions",
+   "label_th": "ข้อกังขา"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chat",
+     "label": "Dec 23 X post"
+    },
+    {
+     "icon": "shield",
+     "label": "US agency call"
+    },
+    {
+     "icon": "check",
+     "label": "Urgent shift"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "23",
+    "สหรัฐ",
+    "เร่งด่วน"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Human pace",
+   "heavy": "Top AI models"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Speed limit"
+    },
+    {
+     "icon": "check",
+     "label": "Cut harm"
+    },
+    {
+     "icon": "globe",
+     "label": "Keep access"
+    }
+   ],
+   "hot": 0,
+   "cues": [
+    "หน่วยงาน",
+    "ป้องกัน",
+    "เข้าถึง"
+   ]
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "All AI apps",
+   "heavy": "Top frontier"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Shared capability limits",
+    "Safety Case required",
+    "Agency lab inspections"
+   ],
+   "cues": [
+    "ขีดจำกัด",
+    "Safety",
+    "ตรวจสอบ"
+   ]
+  },
+  "beat5": {
+   "type": "goal",
+   "label": "AI vs humans",
+   "goal": "Speed limit"
+  },
+  "beat6": {
+   "type": "spread",
+   "from": "One US rule",
+   "label": "Speed limit",
+   "to": "Global standard"
+  },
+  "beat7": {
+   "type": "gauge",
+   "from": "Self-slowed",
+   "to": "No data given"
+  },
+  "beat8": {
+   "type": "balance",
+   "light": "Small rivals",
+   "heavy": "Big lab rules"
+  }
+ },
+ "say": {
+  "hook": "ขอป้ายจำกัดความเร็ว! Sam Altman ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานกลางมาคุม AI ขั้นสูง",
+  "beat0": "เขาโพสต์บน X เมื่อ 23 ธันวาคม ตามเวลาสหรัฐฯ บอกว่านี่คือช่วงเวลาเร่งด่วน",
+  "beat1": "เหตุผลเพราะโมเดล AI เก่งกว่าคนแล้วในบางด้านที่สำคัญ",
+  "beat2": "หน่วยงานใหม่นี้จะมี 2 หน้าที่ คือป้องกันอันตรายร้ายแรง และให้ทุกคนเข้าถึงประโยชน์ได้",
+  "beat3": "เขาเสนอให้คุมเฉพาะบริษัทชั้นนำไม่กี่แห่ง ที่สร้างระบบซึ่งอาจก่อความเสียหายระดับหายนะ",
+  "beat4": "ก่อนจะเก่งเกินขีดจำกัด บริษัทต้องส่ง Safety Case พิสูจน์ความปลอดภัย และยอมให้เข้าตรวจสอบ",
+  "beat5": "ยังไม่จบแค่นี้! เขายังเสนอให้จำกัดความเก่งของ AI เทียบกับคนได้ เพื่อไม่ให้มนุษย์หลุดการควบคุม",
+  "beat6": "และใช้กฎเดียวทั้งสหรัฐฯ เพื่อนำไปสู่มาตรฐานโลก ก่อนจะชี้ว่าตั้งหน่วยงานใหม่ปรับตัวได้ทันกว่ากฎหมายตายตัว",
+  "beat7": "เขาบอกว่า OpenAI ชะลอการเพิ่มความสามารถเองแล้ว แต่ไม่ได้ให้ตัวเลขว่าชะลอลงแค่ไหน",
+  "beat8": "แต่... มีเสียงวิจารณ์ว่ากฎที่อิงบริษัทใหญ่ไม่กี่ราย อาจยิ่งทำให้รายใหญ่ได้เปรียบ",
+  "card0": "สรุปประเด็น! หนึ่ง Altman เสนอหน่วยงานกลาง 2 หน้าที่ ดูแลความปลอดภัยและการเข้าถึง",
+  "card1": "สอง ค่ายใหญ่ต้องมี Safety Case และยอมให้เข้าตรวจก่อนพัฒนาต่อ",
+  "card2": "สาม นักวิจารณ์ห่วงว่ากฎอาจเอื้อรายใหญ่ และยังไม่แน่นอนว่าจะเกิดขึ้นจริง",
+  "close": "ข้อเสนอป้ายจำกัดความเร็ว AI มาแล้ว แต่โจทย์ใหญ่คือใครจะเป็นคนตัดสินว่าปลอดภัยพอ"
+ },
+ "say_en": {
+  "hook": "Altman asks Washington for an AI speed limit and a new federal agency!",
+  "beat0": "He posted on X on December 23, calling it an urgent moment.",
+  "beat1": "He says models are now smarter than people in some key ways.",
+  "beat2": "The agency would have two jobs: prevent serious harm and keep AI accessible.",
+  "beat3": "It would cover only a handful of top labs building frontier systems.",
+  "beat4": "Firms would need Safety Cases and allow inspections before passing limits.",
+  "beat5": "And it could even cap how smart AI gets relative to humans.",
+  "beat6": "He favors one national rule to help set global standards.",
+  "beat7": "Altman says OpenAI slowed its own progress, though he gave no numbers.",
+  "beat8": "But critics warn rules built around top labs could favor big companies.",
+  "card0": "Recap! One: Altman proposed a federal agency with two duties.",
+  "card1": "Two: top labs would face Safety Cases and inspections.",
+  "card2": "Three: critics warn it could favor giants, and action is uncertain.",
+  "close": "Altman wants a speed limit, but the question is who sets the bar."
+ },
+ "say_zh": {
+  "hook": "呼吁给AI限速！Sam Altman提议美国设立联邦监管机构！",
+  "beat0": "他12月23日在X发帖，称这是紧迫时刻。",
+  "beat1": "他说AI在一些重要方面已比人类更聪明。",
+  "beat2": "新机构两大职责：防严重风险、保广泛使用。",
+  "beat3": "只监管少数研发前沿系统的头部公司。",
+  "beat4": "跨越能力上限前，须提交安全论证并接受检查。",
+  "beat5": "还没完！他还建议最终限制AI相对人类的智能上限。",
+  "beat6": "他主张全国统一规则，并引领全球标准。",
+  "beat7": "他称OpenAI已主动放慢进展，但未给出数据。",
+  "beat8": "但批评者担心，围绕大厂定规则会让巨头更占优。",
+  "card0": "总结一下！第一，提议设立双职责联邦机构。",
+  "card1": "第二，头部厂商须提交安全论证并受检。",
+  "card2": "第三，外界担心偏向大厂，落地仍存变数。",
+  "close": "AI限速提议来了，关键是谁来定安全标准。"
+ }
+}
