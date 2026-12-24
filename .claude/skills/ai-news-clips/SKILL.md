@@ -20,7 +20,7 @@ Clips dated before 2026-12-19 are frozen: `check` only loads them; `render`, `en
 **Length and shape**
 - 45 to 70 seconds: `render` refuses under 45 or over 70, `check` a rendered clip over 70. Fill with sourced background and footage, never padding.
 - `fit <spec>` prints each slot's seconds, the English words and Mandarin characters that fit, and `_total_seconds`, and warns over 67 s. Write to 67 s; over it, cut the weakest beats (every per-beat field, renumbered).
-- About 8 to 10 beats, including background, causes and what comes next. A `#number#` goes first; every beat reads alone.
+- About 6 to 7 beats, including background, causes and what comes next. A `#number#` goes first; every beat reads alone.
 - Order: hook, story, three recap cards, close. The close reads the takeaway and ends the clip: no question, no call to comment.
 - 2 to 5 `topics` (`beat`, `label` up to 16 characters, `label_th`) name what the beats cover; never tease.
 - Hook: the hook's `say` gives the outcome within about 2 seconds, after one short opener at most.
@@ -45,7 +45,7 @@ Clips dated before 2026-12-19 are frozen: `check` only loads them; `render`, `en
 - Thai (`say`) and English (`say_en`) subtitles are burned in for the whole clip.
 
 **Voice**
-- All tracks: Andrew (`en-US-AndrewMultilingualNeural`, edge-tts), `"voice": "edge"`, read at 1.25x throughout (`"speed": 1.5` in a spec changes one clip, only when the owner asks). Thai main from `say`, `english.mp3` from `say_en`, `mandarin.mp3` from `say_zh`: one line per slot (hook, beats, card0-2, close), same facts and certainty.
+- All tracks: Andrew (`en-US-AndrewMultilingualNeural`, edge-tts), `"voice": "edge"`, read at 1x throughout (`"speed": 1.25` in a spec changes one clip, only when the owner asks). Thai main from `say`, `english.mp3` from `say_en`, `mandarin.mp3` from `say_zh`: one line per slot (hook, beats, card0-2, close), same facts and certainty.
 - The Thai voice says English names, acronyms and figures the Thai way: `thai_accent.accent()` with `pipeline/say_th.json`. `check` lists unknown English words; add them there. Screen and subtitles keep the English spelling.
 - `say`: exciting lines end with `!`, the turn line starts with `แต่` (its English beat opens with `But` and gets the red card), card0 starts `สรุปประเด็น! หนึ่ง`, then `สอง`, `สาม`. Story lines explain the detail the story gives, not just the beat.
 - `say_en`: plain spoken English, never more than `say`; shorten lines `render` flags as too fast. card0 starts `Recap! One:`, then `Two:`, `Three:`.
