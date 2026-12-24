@@ -1,0 +1,244 @@
+{
+ "story": {
+  "title_th": "Sam Altman เสนอสหรัฐฯ ตั้งหน่วยงานคุม AI ขั้นสูง หลัง AI เริ่มเก่งกว่าคนในบางด้าน",
+  "summary_th": "Sam Altman ซีอีโอ OpenAI โพสต์บน X เมื่อ 23 ธ.ค. 2026 เสนอให้รัฐบาลสหรัฐฯ ตั้งหน่วยงานรัฐบาลกลางกำกับ AI ขั้นสูงของบริษัทใหญ่ไม่กี่แห่ง พร้อมเสนอให้จำกัดความเก่งของ AI เทียบกับมนุษย์ได้ในที่สุด",
+  "title_en": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+  "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency",
+  "source": "Techsauce",
+  "pages": [
+   "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency",
+   "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+   "https://x.com/sama/status/2135841878721589325"
+  ],
+  "facts": [
+   {
+    "text": "OpenAI CEO Sam Altman posted on X on December 23, 2026 (US time) calling for a US federal agency to regulate advanced AI, saying AI is now smarter than people in some important ways.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "The proposed agency has 2 main duties: protect people from serious AI harm and keep the technology and its benefits widely accessible.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Altman's 5 points: regulate only a handful of top frontier labs; set shared capability limits with Safety Cases and inspections; eventually cap how smart AI gets relative to humans (raised as humans improve); use one national rule; and lead global standards.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Altman said OpenAI voluntarily slowed its own AI capability progress for safety, though he gave no numbers on how much or how it was measured.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "AP reported on December 15 that Altman and Greg Brockman planned talks with bipartisan members of Congress and Trump administration officials in Washington.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   },
+   {
+    "text": "Critics warn that rules built around a handful of leading companies could give big players an advantage; whether the US will create the agency remains uncertain.",
+    "url": "https://techsauce.co/ai/sam-altman-proposes-federal-ai-agency"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-24T13:26:33+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg",
+   "commons_title": "File:Sam Altman CropEdit James Tamim.jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=P_euKVv7gE8",
+   "source_page": "https://www.youtube.com/watch?v=P_euKVv7gE8",
+   "title": "OpenAI CEO Sam Altman: Deploying A.I. into society requires government partnership and regulation",
+   "cut": [
+    15.0,
+    21.0
+   ],
+   "about": "CNBC Television clip of Sam Altman on government partnership and AI regulation",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=cbcCMyTvUew",
+   "source_page": "https://www.youtube.com/watch?v=cbcCMyTvUew",
+   "title": "'World is right to be afraid': Sam Altman backs AI regulation push",
+   "cut": [
+    10.0,
+    16.0
+   ],
+   "about": "Reuters clip of Sam Altman backing AI regulation push",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=ALygyxBzfJA",
+   "source_page": "https://www.youtube.com/watch?v=ALygyxBzfJA",
+   "title": "Sam Altman warns UN of AI’s potential for ‘renaissance’ or ‘upheaval’",
+   "cut": [
+    10.0,
+    16.0
+   ],
+   "about": "Associated Press clip of Sam Altman speaking on AI risks and benefits",
+   "seconds": 6.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat7"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Village Global",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global.jpg",
+   "commons_title": "File:“Sam Altman” by Village Global.jpg",
+   "credit": "ภาพ: Village Global / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Village Global",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg",
+   "commons_title": "File:“Sam Altman” by Village Global (Cropped).jpg",
+   "credit": "ภาพ: Village Global / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "TechCrunch",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_(cropped)_(cropped).jpg",
+   "commons_title": "File:Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped) (cropped).jpg",
+   "credit": "ภาพ: TechCrunch / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Steve Jurvetson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+   "commons_title": "File:Sam Altman speaking at TED (cropped).jpg",
+   "credit": "ภาพ: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "FoxTPNL",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "commons_title": "File:Person holding the OpenAI icon.jpg",
+   "credit": "ภาพ: FoxTPNL / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "European Commission - Photographer: Aurore Martignoni",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+   "commons_title": "File:Visit of OpenAI representatives to the European Commission - P061880-380830.jpg",
+   "credit": "ภาพ: European Commission - Photographer: Auro / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat8"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "European Commission - Photographer: Aurore Martignoni",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-498432.jpg",
+   "commons_title": "File:Visit of OpenAI representatives to the European Commission - P061880-498432.jpg",
+   "credit": "ภาพ: European Commission - Photographer: Auro / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "颐园居",
+   "source_page": "https://commons.wikimedia.org/wiki/File:America_White_House_North_side_20240601.jpg",
+   "commons_title": "File:America White House North side 20240601.jpg",
+   "credit": "ภาพ: 颐园居 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "VynedJ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:White_House_North_Side_20240627.jpg",
+   "commons_title": "File:White House North Side 20240627.jpg",
+   "credit": "ภาพ: VynedJ / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: siliconangle.com",
+   "source_page": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+   "about": "Page headline: OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+   "on": "proof",
+   "file": "img/proof-2.png"
+  }
+ ]
+}
