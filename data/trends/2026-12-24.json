@@ -2,73 +2,73 @@
  "date": "2026-12-24",
  "items": [
   {
-   "term": "กันจอมพลัง",
-   "traffic": 2000,
-   "news_title": "ด่วน ปอศ.-DSI จับ \"กัน จอมพลัง\" ข้อหาร่วมกันฉ้อโกงประชาชน",
-   "news_url": "https://www.thaipbs.or.th/news/content/574709",
+   "term": "เลเกอส์ พบ นักเก็ตส์",
+   "traffic": 500,
+   "news_title": "Preview: New Nuggets get a real test in LA against Luka and the surging Lakers",
+   "news_url": "https://www.denverstiffs.com/preview-new-nuggets-get-a-real-test-in-la-against-luka-and-the-surging-lakers/",
    "rank": 1
   },
   {
-   "term": "สลากกินแบ่ง",
-   "traffic": 1000,
-   "news_title": "แปลปกสลาก 2/1/70 เปิดความหมายภาพส่งท้ายปีเก่า ต้อนรับปีใหม่ มีอะไรซ่อนอยู่?",
-   "news_url": "https://www.sanook.com/news/9916422/",
+   "term": "งบประมาณ",
+   "traffic": 200,
+   "news_title": "ครม. เคาะกรอบงบปี 71 เข้มลดรายจ่ายประจำ ชะลอบรรจุ ขรก.ใหม่ ไม่เพิ่มค่าตอบแทนบุคลากรรัฐ",
+   "news_url": "https://www.thecoverage.info/news/content/12851",
    "rank": 2
-  },
-  {
-   "term": "ธนบัตร",
-   "traffic": 1000,
-   "news_title": "วิธีแลกธนบัตรที่ระลึกพระองค์ภาฯ เริ่ม 21 ธ.ค. 69 แลกได้ที่ไหนบ้าง",
-   "news_url": "https://www.sanook.com/money/963151/",
-   "rank": 3
-  },
-  {
-   "term": "ภาษี",
-   "traffic": 500,
-   "news_title": "ยื่นภาษี 2570 ได้ถึงวันไหน? เช็กวันสุดท้ายยื่นภาษีออนไลน์ ภ.ง.ด.90/91",
-   "news_url": "https://www.sanook.com/money/963351/",
-   "rank": 4
   },
   {
    "term": "กพ",
    "traffic": 200,
    "news_title": "",
    "news_url": "",
-   "rank": 5
-  },
-  {
-   "term": "เลเกอส์ พบ นักเก็ตส์",
-   "traffic": 100,
-   "news_title": "Today's top games to watch, best bets, odds: Nuggets vs. Lakers, Poinsettia Bowl and more",
-   "news_url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
-   "rank": 6
+   "rank": 3
   },
   {
    "term": "เพลงคริสต์มาส",
+   "traffic": 200,
+   "news_title": "6 เพลงคริสต์มาสจากศิลปินรุ่นใหม่ ถูกใจคนเทสดีทั่วโลกฟังยาวฉลองเทศกาลแห่งความสุขสุดปัง",
+   "news_url": "https://www.dailynews.co.th/articles/6452455/",
+   "rank": 4
+  },
+  {
+   "term": "นิคเคอิ 225",
    "traffic": 100,
-   "news_title": "ผู้ว่าฯ ชลบุรีเปิดบ้านต้อนรับน้อง ๆ พงศ์สิริวิทยา ขับเพลงคริสต์มาสส่งความสุขรับปีใหม่ 2570",
-   "news_url": "https://www.topnews.co.th/news/1781816",
+   "news_title": "Japan stocks higher at close of trade; Nikkei 225 up 0.77%",
+   "news_url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+   "rank": 5
+  },
+  {
+   "term": "พิธีกรพีเค",
+   "traffic": 100,
+   "news_title": "",
+   "news_url": "",
+   "rank": 6
+  },
+  {
+   "term": "clippers vs warriors",
+   "traffic": 100,
+   "news_title": "How to watch Warriors vs. Clippers",
+   "news_url": "https://www.goldenstateofmind.com/warriors-game-previews/114273/how-to-watch-warriors-vs-clippers",
    "rank": 7
+  },
+  {
+   "term": "เตอร์กิช คัพ",
+   "traffic": 100,
+   "news_title": "Jayden Oosterwolde, back on the field after 139 days",
+   "news_url": "https://www.fanatik.com.tr/en/jayden-oosterwolde-back-on-the-field-after-139-days-2649206",
+   "rank": 8
+  },
+  {
+   "term": "kex",
+   "traffic": 100,
+   "news_title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "news_url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
+   "rank": 9
   },
   {
    "term": "คลับอเมริกา",
    "traffic": 100,
-   "news_title": "Ángel Villacampa: From Heartbreak Finals to a Trophy Bonanza with Club América Women",
-   "news_url": "https://www.soyfutbol.com/en/news/angel-villacampa-from-heartbreak-finals-to-a-trophy-bonanza-with-club-america-women-20261223-0071.html",
-   "rank": 8
-  },
-  {
-   "term": "share2trade",
-   "traffic": 100,
-   "news_title": "ลุ้น ‘Santa Rally’ หุ้นไทยยาก โบรกชี้ดัชนีขึ้น ‘จำกัด’ แนะช้อป ‘ปันผล-อิเล็กทรอนิกส์’",
-   "news_url": "https://www.bangkokbiznews.com/finance/stock/1265986",
-   "rank": 9
-  },
-  {
-   "term": "หลัก",
-   "traffic": 100,
-   "news_title": "\"อนุทิน\" ย้ำ! ยังไม่คิดเปิดด่าน เปิดทางคนไทยในกัมพูชากลับบ้าน \"ผมจะเปิดประตูให้เอง หรือ ปีนรั้วเข้ามาได้เลย\"",
-   "news_url": "https://www.thaich8.com/news_detail/145449",
+   "news_title": "คลับอเมริกา แชมป์ 2 สมัยติด จากพระรองสู่ราชินีบอลเม็กซิโก",
+   "news_url": "https://sport.trueid.net/detail/enYY9gdKx86n",
    "rank": 10
   }
  ]

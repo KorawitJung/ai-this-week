@@ -3,10 +3,10 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-24",
- "days_with_headlines": 4,
- "total": 513,
+ "days_with_headlines": 5,
+ "total": 688,
  "total_last": 1080,
- "sources": 282,
+ "sources": 349,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -52,30 +52,30 @@
   },
   {
    "date": "2026-12-23",
-   "total": 39,
+   "total": 140,
    "counts": {
-    "Business": 4,
-    "Models & Research": 3,
-    "Policy & Society": 8,
-    "Products": 4,
-    "Health & Science": 1,
-    "Chips & Hardware": 3,
-    "Thailand": 5,
-    "General": 11
+    "Business": 13,
+    "Models & Research": 12,
+    "Policy & Society": 20,
+    "Products": 10,
+    "Health & Science": 4,
+    "Chips & Hardware": 9,
+    "Thailand": 30,
+    "General": 42
    }
   },
   {
    "date": "2026-12-24",
-   "total": 0,
+   "total": 74,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 7,
+    "Models & Research": 9,
+    "Policy & Society": 7,
+    "Products": 3,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 4,
+    "Thailand": 26,
+    "General": 18
    }
   },
   {
@@ -110,63 +110,63 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 39,
+   "this": 55,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 46,
+   "this": 64,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 64,
+   "this": 83,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 49,
+   "this": 58,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 15,
+   "this": 18,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 29,
+   "this": 39,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 136,
+   "this": 187,
    "last": 314
   },
   {
    "name": "General",
-   "this": 135,
+   "this": 184,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 25,
+   "this": 31,
    "last": 27,
    "top": {
-    "date": "2026-12-23",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "source": "OpenAI",
-    "category": "Products",
+    "date": "2026-12-24",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch",
+    "category": "Policy & Society",
     "coverage": 1,
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "title_th": "OpenAI อัปเดต ChatGPT for Financial Services ด้วย GPT-6.3 Astra"
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "title_th": "แซม ออลต์แมนเสนอตั้งหน่วยงานรัฐบาลกลางใหม่ ชี้ความปลอดภัยของ AI ต้องได้รับความสนใจจากรัฐบาลกลาง"
    }
   },
   {
    "name": "Anthropic",
-   "this": 18,
+   "this": 26,
    "last": 37,
    "top": {
     "date": "2026-12-22",
@@ -180,7 +180,7 @@
   },
   {
    "name": "Google",
-   "this": 13,
+   "this": 14,
    "last": 53,
    "top": {
     "date": "2026-12-20",
@@ -194,7 +194,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 11,
+   "this": 12,
    "last": 29,
    "top": {
     "date": "2026-12-23",
@@ -207,20 +207,20 @@
   },
   {
    "name": "Amazon",
-   "this": 8,
+   "this": 10,
    "last": 10,
    "top": {
-    "date": "2026-12-22",
-    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore | Amazon Web Services",
-    "source": "Amazon Web Services",
-    "category": "General",
+    "date": "2026-12-23",
+    "title": "Rezolve Ai (RZLV) หุ้นที่มีโอกาสเติบโต 10 เท่า เตรียมท้าชน Shopify, Salesforce และ Adobe ก่อนงานโชว์เคส Agentic Commerce ครั้งสำคัญของ Infosys และ AWS ที่ NRF 2027",
+    "source": "Moomoo",
+    "category": "Thailand",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQW9yd2laQmJvWFhyOFNMd0pKOWRLLUI1LTQyOFE2RVkyWndOT2tCRHM4amMxRmVzTlJNUGpBMGg5NWFjbmZmb2swd2Uyb3pTV0ZWNGs2NVFNZFhjcjdUZV9RQzA5Vmt5ZGdVV2xCVV80TFlFZ3I3TnVyTzctV0d3NVdVekJWdTg1VkhZZ0h5VjZtTGMwZzN3OEFBd1pobkFSNjd5ZlhQYml0MUVzR3I3TA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaUZMWi01YjYwS3lsOTUyVnNWTU1rQzJVMnlKUHNZTEM5dlZZWUczaDdCWFJxdHRWTXZQX3Z3cHdobmhReC12eWlSaHhBNkRPUkQ4RWxsQS0taDR6Zl9POUx4ZUNKYVpMR2N3aEEtR0hWbUQ0MTZJQWFHN0RfUUhrS3FnM2R0RVNpWDFaWC0yTGZaMGNnZE5tb3hBRWh0RkEwdEdSdW90cVJmUQ?oc=5"
    }
   },
   {
    "name": "Microsoft",
-   "this": 7,
+   "this": 8,
    "last": 4,
    "top": {
     "date": "2026-12-21",
@@ -233,8 +233,21 @@
    }
   },
   {
+   "name": "Meta",
+   "this": 7,
+   "last": 15,
+   "top": {
+    "date": "2026-12-24",
+    "title": "หมดยุคพิมพ์สั่ง AI? OpenAI-Anthropic-Meta เปิดศึก 'Voice AI' ชิงตลาดใหม่ เมื่อผู้ใช้เริ่มสั่งงานด้วยเสียงแทนการพิมพ์",
+    "source": "Positioningmag",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PejRMMDkyY3R4aU9USkhyeFZYU0JqNkRqa3JFUzR1dTZuWTNuTUtLZFJZOEVTMEp0LXpzeUNESFpIVkxnUDBROTR3X0Naam5GUFVj?oc=5"
+   }
+  },
+  {
    "name": "Huawei",
-   "this": 4,
+   "this": 5,
    "last": 5,
    "top": {
     "date": "2026-12-22",
@@ -247,16 +260,16 @@
    }
   },
   {
-   "name": "Meta",
+   "name": "DeepSeek",
    "this": 4,
-   "last": 15,
+   "last": 6,
    "top": {
-    "date": "2026-12-22",
-    "title": "Meta เปิดตัว Muse Network ให้ AI ประจำตัวของผู้ใช้ทำงานร่วมกันได้",
-    "source": "iMoD",
-    "category": "Thailand",
+    "date": "2026-12-24",
+    "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT",
+    "source": "Pandaily",
+    "category": "Models & Research",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFBqLWJrLU4yRXlvcnRkX1EzY2Z0aVVoMGl2UnBOXzUxS1k5dkw0OGk4LVh0ZXUzM2NRTDZkbWhVRDJZeG1JMGhObjlwQVNUcnFnNGEySTZRSDdKT2hMZGc1RDRKNVFlY0MtbHo3bjhPS0RScU9RYVNhcHV3STE4TXpZbk0tMkho?oc=5"
+    "url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source"
    }
   },
   {
@@ -271,25 +284,12 @@
     "coverage": 1,
     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
    }
-  },
-  {
-   "name": "DeepSeek",
-   "this": 3,
-   "last": 6,
-   "top": {
-    "date": "2026-12-22",
-    "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
-    "source": "SCMP Tech",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents"
-   }
   }
  ],
  "rising_words": [
   {
    "word": "next",
-   "this": 10,
+   "this": 11,
    "last": 2
   },
   {
@@ -298,9 +298,19 @@
    "last": 0
   },
   {
+   "word": "bdi",
+   "this": 7,
+   "last": 0
+  },
+  {
    "word": "chalamet",
    "this": 7,
    "last": 0
+  },
+  {
+   "word": "guardrails",
+   "this": 8,
+   "last": 2
   },
   {
    "word": "snl",
@@ -308,34 +318,24 @@
    "last": 0
   },
   {
-   "word": "guardrails",
+   "word": "complaints",
+   "this": 5,
+   "last": 0
+  },
+  {
+   "word": "laws",
    "this": 7,
    "last": 2
+  },
+  {
+   "word": "ai-powered",
+   "this": 4,
+   "last": 0
   },
   {
    "word": "air",
    "this": 6,
    "last": 2
-  },
-  {
-   "word": "americans",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "bdi",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "complaints",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "during",
-   "this": 4,
-   "last": 0
   }
  ],
  "top_stories": [
@@ -440,6 +440,42 @@
  ],
  "briefed": [
   {
+   "date": "2026-12-24",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "title_th": "แซม ออลต์แมนเสนอตั้งหน่วยงานรัฐบาลกลางใหม่ ชี้ความปลอดภัยของ AI ต้องได้รับความสนใจจากรัฐบาลกลาง"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "source": "MIT Tech Review",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "title_th": "วิดีโอกล้องวงจรปิดของรัฐบาลกลางอาจเผยความจริงเรื่องผู้เสียชีวิตที่ชายแดน แต่ผู้ตรวจสอบท้องถิ่นไม่เห็น"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "source": "Ars Technica",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "title_th": "ชิปขาดแคลนจะหนักขึ้นในปี 2027 ขณะทรัมป์เตือนสงครามการค้าครั้งใหญ่"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "source": "Ars Technica",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "title_th": "ผู้พิพากษาอังกฤษแนะวิธีเขียนพรอมป์ต์ที่ดีขึ้น หลังเจอคำร้องที่เขียนด้วย AI ท่วมศาล"
+  },
+  {
    "date": "2026-12-23",
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
    "source": "Wired",
@@ -474,6 +510,15 @@
    "coverage": 2,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+   "title_th": "5 เทรนด์ที่กำหนดอุตสาหกรรม AI ของจีนในปี 2026 และสิ่งที่ต้องจับตาปีหน้า"
   },
   {
    "date": "2026-12-22",
@@ -616,7 +661,7 @@
    },
    {
     "date": "2026-12-24",
-    "term": "อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
+    "term": "กันจอมพลัง",
     "traffic": 5000
    },
    {
@@ -630,19 +675,9 @@
     "traffic": 5000
    },
    {
-    "date": "2026-12-24",
-    "term": "กันจอมพลัง",
-    "traffic": 2000
-   },
-   {
     "date": "2026-12-23",
     "term": "การพยากรณ์อากาศ",
     "traffic": 2000
-   },
-   {
-    "date": "2026-12-24",
-    "term": "อัลนาสเซอร์",
-    "traffic": 1000
    },
    {
     "date": "2026-12-24",
@@ -657,6 +692,16 @@
    {
     "date": "2026-12-23",
     "term": "สปอร์ติงลิสบอน พบ เอสโตริล",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "น้ำมัน",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-22",
+    "term": "ความหนาวเย็น",
     "traffic": 1000
    }
   ]
