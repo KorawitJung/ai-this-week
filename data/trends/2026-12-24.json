@@ -4,71 +4,71 @@
   {
    "term": "เลเกอส์ พบ นักเก็ตส์",
    "traffic": 500,
-   "news_title": "Preview: New Nuggets get a real test in LA against Luka and the surging Lakers",
-   "news_url": "https://www.denverstiffs.com/preview-new-nuggets-get-a-real-test-in-la-against-luka-and-the-surging-lakers/",
+   "news_title": "Lakers' Luka Doncic injures right quad against Nuggets",
+   "news_url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
    "rank": 1
   },
   {
    "term": "งบประมาณ",
    "traffic": 200,
-   "news_title": "ครม. เคาะกรอบงบปี 71 เข้มลดรายจ่ายประจำ ชะลอบรรจุ ขรก.ใหม่ ไม่เพิ่มค่าตอบแทนบุคลากรรัฐ",
-   "news_url": "https://www.thecoverage.info/news/content/12851",
+   "news_title": "ใต้ตัวเลขงบประมาณ เงินรัฐค้างเบิก 1.73 แสนล้าน",
+   "news_url": "https://spacebar.th/infographic/thailand-government-budget-pending-disbursement-2026",
    "rank": 2
+  },
+  {
+   "term": "lakers vs nuggets",
+   "traffic": 200,
+   "news_title": "Preview: New Nuggets get a real test in LA against Luka and the surging Lakers",
+   "news_url": "https://www.denverstiffs.com/preview-new-nuggets-get-a-real-test-in-la-against-luka-and-the-surging-lakers/",
+   "rank": 3
   },
   {
    "term": "กพ",
    "traffic": 200,
    "news_title": "",
    "news_url": "",
-   "rank": 3
+   "rank": 4
   },
   {
-   "term": "เพลงคริสต์มาส",
-   "traffic": 200,
-   "news_title": "6 เพลงคริสต์มาสจากศิลปินรุ่นใหม่ ถูกใจคนเทสดีทั่วโลกฟังยาวฉลองเทศกาลแห่งความสุขสุดปัง",
-   "news_url": "https://www.dailynews.co.th/articles/6452455/",
-   "rank": 4
+   "term": "happy new year",
+   "traffic": 100,
+   "news_title": "Mayor Sherburne wishes Olean residents Happy Holidays and Best Wishes for a New Year -",
+   "news_url": "https://oleanstar.com/mayor-sherburne-wishes-olean-residents-happy-holidays-and-best-wishes-for-a-new-year/",
+   "rank": 5
   },
   {
    "term": "นิคเคอิ 225",
    "traffic": 100,
    "news_title": "Japan stocks higher at close of trade; Nikkei 225 up 0.77%",
    "news_url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
-   "rank": 5
+   "rank": 6
   },
   {
    "term": "พิธีกรพีเค",
    "traffic": 100,
    "news_title": "",
    "news_url": "",
-   "rank": 6
+   "rank": 7
   },
   {
    "term": "clippers vs warriors",
    "traffic": 100,
-   "news_title": "How to watch Warriors vs. Clippers",
-   "news_url": "https://www.goldenstateofmind.com/warriors-game-previews/114273/how-to-watch-warriors-vs-clippers",
-   "rank": 7
+   "news_title": "What we learned as injured Steph Curry starts slow in Warriors' loss to Clippers",
+   "news_url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-elbow-injury-los-angeles-clippers/1990679/",
+   "rank": 8
   },
   {
    "term": "เตอร์กิช คัพ",
    "traffic": 100,
    "news_title": "Jayden Oosterwolde, back on the field after 139 days",
    "news_url": "https://www.fanatik.com.tr/en/jayden-oosterwolde-back-on-the-field-after-139-days-2649206",
-   "rank": 8
+   "rank": 9
   },
   {
    "term": "kex",
    "traffic": 100,
    "news_title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "news_url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
-   "rank": 9
-  },
-  {
-   "term": "คลับอเมริกา",
-   "traffic": 100,
-   "news_title": "คลับอเมริกา แชมป์ 2 สมัยติด จากพระรองสู่ราชินีบอลเม็กซิโก",
-   "news_url": "https://sport.trueid.net/detail/enYY9gdKx86n",
    "rank": 10
   }
  ]
