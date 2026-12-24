@@ -273,8 +273,8 @@ def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
 
 LEVEL = "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=6,dynaudnorm=f=100:g=5:m=8,loudnorm=I=-16:TP=-1.5:LRA=4"
 LEVEL_TAG = "lv2"
-# Every part is read at 1.25x, one smooth pace for the whole clip and all three tracks (owner, 2026-12-22; was 1.5).
-VOICE_SPEED = 1.25
+# Every part is read at 1x, one smooth pace for the whole clip and all three tracks (owner, 2026-12-24; was 1.25).
+VOICE_SPEED = 1.0
 
 
 def speed_of(spec: dict) -> float:
