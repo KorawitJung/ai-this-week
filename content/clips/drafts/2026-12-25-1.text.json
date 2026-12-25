@@ -1,0 +1,229 @@
+{
+ "title": "Dutch court orders Meta to halt smart glasses sales",
+ "hook": "Dutch court halts Meta *camera glasses*",
+ "cards": [
+  {
+   "head": "The ruling",
+   "text": "Interim order: Meta must stop *selling* in the Netherlands"
+  },
+  {
+   "head": "Why",
+   "text": "Glasses that make *covert filming* easier, the court said"
+  },
+  {
+   "head": "Meta's answer",
+   "text": "It *disagrees* and says it will appeal"
+  }
+ ],
+ "beats": [
+  "Amsterdam court: *stop sales now*, interim",
+  "Discreet design, *ineffective* camera light",
+  "No processing or *AI training* on recordings",
+  "#€100,000# a day in fines if it *disobeys*",
+  "More than *7 million* pairs sold last year",
+  "But Meta *disagrees* and will appeal",
+  "Norway proposal, EU *guidance* coming"
+ ],
+ "beats_th": [
+  "ศาลอัมสเตอร์ดัมสั่งชั่วคราว *หยุดขายทันที*",
+  "ดีไซน์แนบเนียน ไฟกล้อง*ไม่ได้ผล*",
+  "ห้ามประมวลผลคลิปหรือเอาไป*ฝึก AI*",
+  "*ฝ่าฝืน* ปรับวันละ 100,000 ยูโร",
+  "ปีก่อนขายได้กว่า *7 ล้านคู่*",
+  "แต่ Meta *ไม่เห็นด้วย* และจะอุทธรณ์",
+  "นอร์เวย์เสนอห้ามชั่วคราว EU ทำ*แนวทาง*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The ruling",
+   "label_th": "คำสั่งศาล"
+  },
+  {
+   "beat": 1,
+   "label": "Why",
+   "label_th": "เพราะอะไร"
+  },
+  {
+   "beat": 5,
+   "label": "Meta replies",
+   "label_th": "Meta ตอบ"
+  },
+  {
+   "beat": 6,
+   "label": "What's next",
+   "label_th": "ต่อจากนี้"
+  }
+ ],
+ "takeaway": "Looks like *glasses*, but it films: Dutch sales halted",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Sales halted"
+    },
+    {
+     "icon": "search",
+     "label": "Camera glasses"
+    }
+   ],
+   "cues": [
+    "หยุดขาย",
+    "แว่น"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Looks ordinary"
+    },
+    {
+     "icon": "alert",
+     "label": "Ineffective light"
+    },
+    {
+     "icon": "users",
+     "label": "Filmed unaware"
+    }
+   ],
+   "cues": [
+    "ดีไซน์",
+    "ไฟ",
+    "แอบถ่าย"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "No processing recordings",
+    "No AI training on them"
+   ],
+   "cues": [
+    "ประมวลผล",
+    "ฝึก"
+   ]
+  },
+  "beat3": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 24",
+     "label": "Ruling"
+    },
+    {
+     "date": "Jan 18",
+     "label": "Fines possible"
+    }
+   ],
+   "at": 1
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "7 million+ pairs",
+   "note": "AP: glasses sold last year"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Meta disagrees"
+    },
+    {
+     "icon": "gavel",
+     "label": "Will appeal"
+    }
+   ],
+   "cues": [
+    "ไม่เห็นด้วย",
+    "อุทธรณ์"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Norway proposal"
+    },
+    {
+     "icon": "doc",
+     "label": "EU guidance"
+    }
+   ],
+   "cues": [
+    "นอร์เวย์",
+    "แนวทาง"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "ศาลดัตช์สั่ง Meta หยุดขายแว่นติดกล้อง",
+  "cards": [
+   {
+    "head": "คำสั่งศาล",
+    "text": "คำสั่งชั่วคราว ให้ Meta หยุดขายในเนเธอร์แลนด์"
+   },
+   {
+    "head": "เหตุผล",
+    "text": "ศาลชี้ว่าแว่นทำให้แอบถ่ายคนได้ง่ายขึ้น"
+   },
+   {
+    "head": "ฝั่ง Meta",
+    "text": "ไม่เห็นด้วย และบอกว่าจะอุทธรณ์"
+   }
+  ],
+  "takeaway": "ดูเหมือนแว่น แต่ถ่ายคลิปได้ เนเธอร์แลนด์สั่งหยุดขาย"
+ },
+ "say": {
+  "hook": "หยุดขาย! ศาลเนเธอร์แลนด์เบรกแว่นติดกล้องของ Meta",
+  "beat0": "ศาลอัมสเตอร์ดัมสั่งชั่วคราว ให้หยุดขายแว่นอัจฉริยะทันที เมื่อ 24 ธันวาคม",
+  "beat1": "ศาลชี้ว่าดีไซน์แนบเนียน และไฟบอกการอัดไม่ได้ผล ทำให้แอบถ่ายง่ายขึ้น",
+  "beat2": "ห้ามประมวลผลคลิปที่อัดคนซึ่งอาศัยในประเทศ หรือเอาไปฝึก AI ด้วย",
+  "beat3": "ถ้าไม่ทำตาม ปรับวันละ 100,000 ยูโร เริ่ม 18 มกราคม สูงสุด 10 ล้าน",
+  "beat4": "ยังไม่จบแค่นี้! สำนักข่าว AP รายงานว่าปีก่อน แว่น AI ของ Meta ขายได้กว่า 7 ล้านคู่",
+  "beat5": "แต่... Meta ไม่เห็นด้วย บอกว่าแว่นมีระบบป้องกันเหนือกว่ามือถือมาก และจะอุทธรณ์",
+  "beat6": "ส่วนนอร์เวย์เสนอห้ามชั่วคราวในบางสถานที่ EU ก็กำลังทำแนวทางเรื่องความโปร่งใส",
+  "card0": "สรุปประเด็น! หนึ่ง ศาลสั่งชั่วคราว ให้ Meta หยุดขายในเนเธอร์แลนด์",
+  "card1": "สอง ศาลมองว่าแว่นทำให้แอบถ่ายคนได้ง่ายขึ้น",
+  "card2": "สาม Meta ไม่เห็นด้วย และจะอุทธรณ์",
+  "close": "หน้าตาเหมือนแว่น แต่มีกล้อง ตอนนี้เนเธอร์แลนด์สั่งหยุดขายแล้ว"
+ },
+ "say_en": {
+  "hook": "Stop sales! A Dutch court hits Meta's camera glasses.",
+  "beat0": "On December 24, Amsterdam's court ordered an immediate interim halt.",
+  "beat1": "It said discreet design and an ineffective light ease covert filming.",
+  "beat2": "Meta also can't process recordings of residents or train AI on them.",
+  "beat3": "Disobey, and it's 100,000 euros daily from January 18, capped at 10 million.",
+  "beat4": "And get this: AP says over 7 million pairs sold last year!",
+  "beat5": "But Meta disagrees, says its safeguards far beat phones, and will appeal.",
+  "beat6": "Norway proposed a temporary ban in some places; EU guidance is coming.",
+  "card0": "Recap! One: an interim halt on Dutch sales.",
+  "card1": "Two: the court says covert filming gets easier.",
+  "card2": "Three: Meta disagrees and will appeal.",
+  "close": "Looks like glasses, holds a camera, and Dutch sales are halted."
+ },
+ "say_zh": {
+  "hook": "停售！荷兰法院叫停Meta拍摄眼镜！",
+  "beat0": "12月24日，阿姆斯特丹法院临时下令立即停售。",
+  "beat1": "法院称设计隐蔽、指示灯无效，偷拍更容易。",
+  "beat2": "也禁止处理荷兰居民录像或用来训练AI。",
+  "beat3": "违令每天罚10万欧元，1月18日起，上限1000万。",
+  "beat4": "还没完！美联社称去年售出超过700万副！",
+  "beat5": "但Meta不认同，称保护远超手机，将上诉。",
+  "beat6": "挪威提议部分场所暂禁，欧盟正制定指引。",
+  "card0": "总结一下！第一，荷兰临时停售。",
+  "card1": "第二，法院称偷拍更容易。",
+  "card2": "第三，Meta将上诉。",
+  "close": "看着像眼镜，却有摄像头，荷兰已叫停销售。"
+ },
+ "voice": "edge"
+}

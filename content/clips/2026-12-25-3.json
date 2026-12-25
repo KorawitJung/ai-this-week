@@ -1,0 +1,506 @@
+{
+ "id": "2026-12-25-3",
+ "story": {
+  "title_th": "ยุโรปและสหรัฐฯ เตือนแฮกเกอร์ใช้ AI โจมตีช่วงวันหยุดปีใหม่",
+  "summary_th": "CERT-EU หน่วยไซเบอร์ของสหภาพยุโรปเตือนเมื่อ 16 ธ.ค. 2026 ว่าการโจมตีที่ใช้ AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้นในช่วงวันหยุดที่คนเฝ้าระบบน้อย เครื่องมือที่ถูกพูดถึงคือ ARTEX ซึ่งเป็นเครื่องมือโอเพนซอร์ส",
+  "title_en": "Cyberattack warnings issued for Christmas holidays",
+  "url": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174",
+  "source": "Newsweek",
+  "pages": [
+   "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174",
+   "https://www.thaipbs.or.th/sciandtech/ai/global-cyberattacks-ai-2026",
+   "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html",
+   "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+   "https://gazewire.com/technology-innovation/cybersecurity/european-cyber-agencies-warn-ai-driven-attacks-will-not-pause-for-the-holidays",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9felAzMzFNelppZEVMb0lVdnY2bmlLV2swM0VFLUlJV3FGRWY2cEZNYjY4R1pnMlhLNHVDM3EzMXRvd3ZhbnpCSGdLc0RVQnRZZlJYNlRiaTltUkIyY18tZTJwTjRBZ19rNXNQWDRkMDN3NE9RelE?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "CERT-EU, the EU institutions' cybersecurity service, warned on December 16, 2026 that AI-driven attacks on EU institutions and their ecosystem are highly likely to increase in the coming weeks.",
+    "url": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
+   },
+   {
+    "text": "CERT-EU said attackers now use AI to run intrusions largely on their own, from reconnaissance to data theft, with humans likely keeping an oversight role.",
+    "url": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
+   },
+   {
+    "text": "CERT-EU stressed that AI agents do not take holidays, and asked for on-call staff with authority to act without waiting for approval.",
+    "url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
+   },
+   {
+    "text": "ARTEX is an open-source framework. CrowdStrike reported a campaign using ARTEX against some 290 organizations in almost 60 countries and territories.",
+    "url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
+   },
+   {
+    "text": "In that campaign the first serious flaw was found between 11 minutes and 2.5 hours after the task was launched, according to CrowdStrike.",
+    "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones"
+   },
+   {
+    "text": "Entry points are common ones: default passwords, forgotten applications exposed to the internet and unused accounts.",
+    "url": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
+   },
+   {
+    "text": "CERT-EU asks for internet-facing systems to be patched in a day or less, compared with several days advised in April.",
+    "url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
+   },
+   {
+    "text": "The European Commission confirmed on November 19 a cyberattack campaign against its systems, detected on October 22 and generated with AI. It has not attributed it to anyone.",
+    "url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
+   },
+   {
+    "text": "Italy's cybersecurity agency warned on December 22, and the FBI on December 5 said threat actors had used ARTEX.",
+    "url": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
+   },
+   {
+    "text": "Australian government agencies have closed some online services until January 4, 2027 to lower the risk while staff are away.",
+    "url": "https://www.thaipbs.or.th/sciandtech/ai/global-cyberattacks-ai-2026"
+   },
+   {
+    "text": "None of the agencies has said that a specific campaign against a named target was detected for this holiday.",
+    "url": "https://gazewire.com/technology-innovation/cybersecurity/european-cyber-agencies-warn-ai-driven-attacks-will-not-pause-for-the-holidays"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "hook": "Lock up: *AI attacks* very likely to rise",
+ "cards": [
+  {
+   "head": "The warning",
+   "text": "CERT-EU: AI attacks on EU bodies *highly likely* to rise"
+  },
+  {
+   "head": "Open doors",
+   "text": "*Default passwords*, forgotten apps and unused accounts"
+  },
+  {
+   "head": "What to do",
+   "text": "Patch internet systems in a *day* and keep staff on call"
+  }
+ ],
+ "beats": [
+  "Dec 16: AI attacks *highly likely* to rise",
+  "AI runs break-ins *largely on its own*",
+  "#~290# groups targeted in an *ARTEX* campaign",
+  "First serious flaw: *11 min to 2.5 hours*",
+  "Open doors: *default passwords*, old apps",
+  "Patch in a *day*, keep staff on call",
+  "But no *named target* for this holiday"
+ ],
+ "takeaway": "Lock the *doors* before the holiday: patch and stay ready",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Amio Cajander",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg",
+   "commons_title": "File:Banderas europeas en la Comisión Europea.jpg",
+   "credit": "ภาพ: Amio Cajander / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=NxeTXvW8HiU",
+   "source_page": "https://www.youtube.com/watch?v=NxeTXvW8HiU",
+   "title": "EU lawmakers clinch provisional deal on watered-down AI rules",
+   "cut": [
+    0.2,
+    6.2
+   ],
+   "about": "Archive footage (Reuters, May 2026): EU flags outside the European Commission's Berlaymont building in Brussels, the institution CERT-EU protects",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Johann A. J. Gutmann (Kaap bij Sneeuw)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_April_of_2026.jpg",
+   "commons_title": "File:Berlaymont building in April of 2026.jpg",
+   "credit": "ภาพ: Johann A. J. Gutmann (Kaap bij Sneeuw) / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=2_f7PG39Y8o",
+   "source_page": "https://www.youtube.com/watch?v=2_f7PG39Y8o",
+   "title": "Cyberattacks: companies use AI to strengthen defense and fight back",
+   "cut": [
+    118.5,
+    124.5
+   ],
+   "about": "Reuters report on AI cyberattacks (Nov 2026): illustration shot of a person working at a computer in the dark; not a named attacker",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: Newsweek",
+   "source_page": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174",
+   "image_url": "https://assets.newsweek.com/wp-content/uploads/2026/12/AI-attack-illustration.jpg?w=1200&crop=1",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:150_Mathilda_Place.jpg",
+   "commons_title": "File:150 Mathilda Place.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Ecole polytechnique Université Paris-Saclay",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Datacenter_informatique_de_l%27Ecole_Polytechnique_(32544959853).jpg",
+   "commons_title": "File:Datacenter informatique de l'Ecole Polytechnique (32544959853).jpg",
+   "credit": "ภาพ: Ecole polytechnique Université Paris-Sac / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Santeri Viinamäki",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Username_and_password_20170626.jpg",
+   "commons_title": "File:Username and password 20170626.jpg",
+   "credit": "ภาพ: Santeri Viinamäki / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=2_f7PG39Y8o",
+   "source_page": "https://www.youtube.com/watch?v=2_f7PG39Y8o",
+   "title": "Cyberattacks: companies use AI to strengthen defense and fight back",
+   "cut": [
+    178.0,
+    184.5
+   ],
+   "about": "Reuters report on AI cyberattacks (Nov 2026): network cable plugged into a server rack in a data center",
+   "seconds": 6.51,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Nick-D",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ATO_building_and_carpark_in_Civic_April_2021.jpg",
+   "commons_title": "File:ATO building and carpark in Civic April 2021.jpg",
+   "credit": "ภาพ: Nick-D / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "G. Edward Johnson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Building_diagonal_Washington_DC_2026-01-11_13-34-52.jpg",
+   "commons_title": "File:FBI Building diagonal Washington DC 2026-01-11 13-34-52.jpg",
+   "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-5.jpg",
+   "credit": "ภาพ: xataka.com",
+   "source_page": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+   "image_url": "https://i.blogs.es/29a568/alerta-cibernetica-en-edificio-europeo/840_560.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.jpg",
+   "credit": "ภาพ: en.ara.cat",
+   "source_page": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html",
+   "image_url": "https://static1.ara.cat/clip/ea87b5df-57fc-449c-89a8-c69572e63fe0_facebook-aspect-ratio_default_0.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ivo Kruusamägi",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chemicumi_serverid_03.jpg",
+   "commons_title": "File:Chemicumi serverid 03.jpg",
+   "credit": "ภาพ: Ivo Kruusamägi / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: newsweek.com",
+   "source_page": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174",
+   "about": "Page headline: Cyberattack Warnings Issued for Christmas Holidays",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:40:10+07:00",
+ "title": "EU cyber team warns of more AI attacks over the holidays",
+ "caption_th": {
+  "hook": "ล็อกให้ดี! เตือน AI โจมตีช่วงวันหยุด",
+  "cards": [
+   {
+    "head": "คำเตือน",
+    "text": "CERT-EU: การโจมตีหน่วยงาน EU ด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น"
+   },
+   {
+    "head": "ประตูที่เปิด",
+    "text": "รหัสผ่านเริ่มต้น แอปที่ถูกลืม และบัญชีที่ไม่ใช้"
+   },
+   {
+    "head": "ต้องทำ",
+    "text": "อุดช่องโหว่ระบบออนไลน์ใน 1 วัน และมีเจ้าหน้าที่พร้อม"
+   }
+  ],
+  "takeaway": "ล็อกประตูก่อนหยุดยาว อุดช่องโหว่และมีคนพร้อมรับมือ"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "16 ธ.ค. เตือน AI โจมตี *โอกาสเพิ่มสูงมาก*",
+  "AI บุกรุกได้*เกือบเองทั้งหมด*",
+  "แคมเปญใช้ ARTEX เล็งราว *290* องค์กร",
+  "เจอช่องโหว่ร้ายแรกใน *11 นาที-2.5 ชม.*",
+  "ประตูที่เปิดไว้: *รหัสเริ่มต้น* แอปลืม",
+  "อุดช่องโหว่ใน *1 วัน* มีเวรพร้อม",
+  "แต่ยังไม่มี*เป้าที่ระบุชื่อ*ช่วงวันหยุดนี้"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The warning",
+   "label_th": "คำเตือน"
+  },
+  {
+   "beat": 2,
+   "label": "One tool",
+   "label_th": "เครื่องมือ"
+  },
+  {
+   "beat": 4,
+   "label": "Lock the doors",
+   "label_th": "ล็อกประตู"
+  },
+  {
+   "beat": 6,
+   "label": "So far",
+   "label_th": "ตอนนี้"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Holiday: lock up"
+    },
+    {
+     "icon": "alert",
+     "label": "AI attacks"
+    }
+   ],
+   "cues": [
+    "เตือน",
+    "โจมตี"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Scout"
+    },
+    {
+     "icon": "bolt",
+     "label": "Break in"
+    },
+    {
+     "icon": "doc",
+     "label": "Take data"
+    }
+   ],
+   "cues": [
+    "สำรวจ",
+    "เจาะ",
+    "ขโมย"
+   ]
+  },
+  "beat2": {
+   "type": "stamp",
+   "text": "About 290 orgs",
+   "note": "Almost 60 countries"
+  },
+  "beat3": {
+   "type": "stamp",
+   "text": "11 min to 2.5 hours",
+   "note": "First serious flaw found"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Door: default password",
+    "Door: forgotten app",
+    "Door: unused account"
+   ],
+   "cues": [
+    "รหัส",
+    "แอป",
+    "บัญชี"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Patch in a day"
+    },
+    {
+     "icon": "users",
+     "label": "Staff on call"
+    }
+   ],
+   "cues": [
+    "อุด",
+    "เวร"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Doors to lock"
+    },
+    {
+     "icon": "search",
+     "label": "No named target"
+    }
+   ],
+   "cues": [
+    "หน่วยงาน",
+    "เป้าหมาย"
+   ]
+  }
+ },
+ "say": {
+  "hook": "ล็อกให้ดี! การโจมตีด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น",
+  "beat0": "16 ธันวาคม CERT-EU เตือนว่าไม่กี่สัปดาห์นี้ การโจมตีหน่วยงาน EU ด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น",
+  "beat1": "AI สำรวจ เจาะระบบ จนถึงขโมยข้อมูลได้เกือบเอง โดยคนน่าจะคอยกำกับ",
+  "beat2": "CrowdStrike พบแคมเปญใช้ ARTEX โอเพนซอร์ส มุ่งเป้าราว 290 องค์กร",
+  "beat3": "ยังไม่จบแค่นี้! แคมเปญนั้นเจอช่องโหว่ร้ายแรกใน 11 นาทีถึง 2.5 ชั่วโมง",
+  "beat4": "ประตูที่มักเปิดทิ้งไว้ คือรหัสผ่านเริ่มต้น แอปที่ถูกลืม และบัญชีที่ไม่ได้ใช้",
+  "beat5": "ให้อุดช่องโหว่ใน 1 วัน มีเวรตัดสินใจได้ หน่วยงานรัฐออสเตรเลียปิดบางบริการออนไลน์ถึง 4 มกราคม",
+  "beat6": "แต่... ยังไม่มีหน่วยงานไหนบอกว่าพบการโจมตีเป้าหมายที่ระบุชื่อในวันหยุดนี้",
+  "card0": "สรุปประเด็น! หนึ่ง AI โจมตีมีแนวโน้มเพิ่มสูงมาก",
+  "card1": "สอง ระวังรหัสเริ่มต้น แอปที่ลืม และบัญชีร้าง",
+  "card2": "สาม อุดช่องโหว่ใน 1 วัน และมีเจ้าหน้าที่พร้อม",
+  "close": "ก่อนหยุดยาว ล็อกประตูให้ครบ และมีคนพร้อมรับมือ"
+ },
+ "say_en": {
+  "hook": "Lock up! AI attacks are very likely to rise.",
+  "beat0": "On December 16, CERT-EU warned AI-driven attacks on EU bodies are highly likely to increase.",
+  "beat1": "AI runs break-ins largely alone, from scouting to data theft, humans likely overseeing.",
+  "beat2": "CrowdStrike saw a campaign using open-source ARTEX against about 290 organizations.",
+  "beat3": "And get this: its first serious flaw took 11 minutes to 2.5 hours!",
+  "beat4": "The open doors: default passwords, forgotten apps and unused accounts.",
+  "beat5": "Patch within a day and keep staff on call. Some Australian government online services are shut until January 4.",
+  "beat6": "But no agency has reported a named target for this holiday.",
+  "card0": "Recap! One: AI attacks are highly likely to rise.",
+  "card1": "Two: check default passwords, old apps and unused accounts.",
+  "card2": "Three: patch in a day and keep people ready.",
+  "close": "Lock the doors before the holiday: patch, and stay ready."
+ },
+ "say_zh": {
+  "hook": "锁好门！假期AI攻击很可能增加！",
+  "beat0": "12月16日，CERT-EU警告针对欧盟机构的AI攻击极可能增加。",
+  "beat1": "AI基本能自行入侵，从侦察到窃取数据，人类大概在监督。",
+  "beat2": "CrowdStrike：ARTEX行动攻击约290机构。",
+  "beat3": "还没完！首个严重漏洞在11分钟到2.5小时内被发现！",
+  "beat4": "敞开的门：默认密码、遗忘的应用、闲置账户。",
+  "beat5": "一天内打补丁、安排值班。澳洲政府部分网上服务停到1月4日。",
+  "beat6": "但尚无机构称本次假期发现针对指名目标的攻击。",
+  "card0": "总结一下！第一，AI攻击极可能增加。",
+  "card1": "第二，检查默认密码、旧应用和账户。",
+  "card2": "第三，一天内打补丁，有人值守。",
+  "close": "假期前锁好门：打好补丁，有人值守。"
+ }
+}

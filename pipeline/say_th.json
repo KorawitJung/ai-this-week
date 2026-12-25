@@ -20,5 +20,13 @@
   "security": "ซีเคียวริตี้", "smart": "สมาร์ต",
   "anthropic": "แอนโทรปิก", "declaude": "ดีคล็อด", "face": "เฟซ", "hugging": "ฮักกิง", "lecun": "เลอคุน", "opus": "โอปุส", "pretraining": "พรีเทรนนิง", "yann": "ยาน",
   "atlas": "แอตลาส", "fortinet": "ฟอร์ติเน็ต", "gallup": "แกลลัป", "gleb": "เกล็บ", "liangxi": "เหลียงซี", "patheos": "พาธีออส", "tsipursky": "ซิเพอร์สกี",
-  "case": "เคส", "generative": "เจเนอเรทีฟ", "safety": "เซฟตี้"
+  "case": "เคส", "generative": "เจเนอเรทีฟ", "safety": "เซฟตี้",
+  "fal.ai": "ฟาล ดอท เอไอ", "jfrog": "เจ ฟร็อก",
+  "artex": "อาร์เท็กซ์", "cert": "เซิร์ต", "crowdstrike": "คราวด์สไตรก์",
+  "meta": "เมตา",
+  "one": "วัน", "report": "รีพอร์ต",
+  "financial": "ไฟแนนเชียล", "interact": "อินเทอร์แอกต์",
+  "adobe": "อะโดบี", "after": "อาฟเตอร์", "effects": "เอฟเฟกต์", "expand": "เอ็กซ์แพนด์", "fill": "ฟิลล์", "illustrator": "อิลลัสเทรเตอร์", "indesign": "อินดีไซน์", "lightroom": "ไลต์รูม", "masking": "มาสกิง", "photoshop": "โฟโต้ชอป", "preferences": "เพรฟเฟอเรนซ์", "premiere": "พรีเมียร์", "remove": "รีมูฟ", "select": "ซีเลกต์", "subject": "ซับเจกต์",
+  "agibot": "อะจิบอต", "galaxy": "กาแล็กซี", "micron": "ไมครอน", "pi": "พาย", "raspberry": "ราสป์เบอร์รี", "samsung": "ซัมซุง",
+  "unitree": "ยูนิทรี"
 }

@@ -1,0 +1,502 @@
+{
+ "id": "2026-12-25-1",
+ "story": {
+  "title_th": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นอัจฉริยะ เหตุเสี่ยงละเมิดความเป็นส่วนตัว",
+  "summary_th": "ศาลแขวงอัมสเตอร์ดัมมีคำสั่งชั่วคราวเมื่อ 24 ธ.ค. 2026 ให้ Meta หยุดขายแว่นอัจฉริยะติดกล้องในเนเธอร์แลนด์ทันที เพราะเปิดทางให้แอบถ่ายคนได้ ฝ่าฝืนปรับวันละ 100,000 ยูโร สูงสุด 10 ล้านยูโร เริ่ม 18 ม.ค. Meta ไม่เห็นด้วยและจะอุทธรณ์",
+  "title_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
+  "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+  "source": "CNBC",
+  "pages": [
+   "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0RyRUNoak5INzIxcVpkd29ERk1qQ01Sd3ZfVlc1dlp1WE9ZcG1DNWtYNkJyaHg3elNtZnowOFdYcnQtckdmN1VLXzlsdjNjUjl2MWRVUzZJRFRxVC0wVG51STNvemE4WkhndGpKcGZTZktIMGdTWFg5aXFiMGRtaFZSVUR1TDFsTTZOUVZXVnltek5SeVF1ejJNdmtEeWF2OWJkdUhtdzdCS2t2dE9iYTg4dw?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "On Thursday, December 24, 2026 the Amsterdam District Court issued an interim ruling ordering Meta to immediately halt sales of its smart glasses in the Netherlands, saying they enable widespread covert filming.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The court also barred Meta from processing recordings of people living in the Netherlands or using them to train AI models.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Penalties are 100,000 euros a day, capped at 10 million euros, for non-compliance, starting January 18.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The court said the glasses' discreet design and an ineffective recording light make it easier to film people without their knowledge. It rejected Meta's argument that users should bear responsibility for misuse.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Meta said it fundamentally disagrees, that its glasses have privacy safeguards that go way beyond what any smartphone offers, and that it will appeal.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The case was brought by consumer association Consumentenbond and rights groups Offlimits and The Firewall. Claims against eyewear partner EssilorLuxottica were dismissed.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Meta began selling smart glasses with Ray-Ban in 2021. More than 7 million pairs of its AI glasses were sold last year, according to AP.",
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+   },
+   {
+    "text": "In October, Norway proposed temporarily banning smart glasses in sensitive places such as schools, healthcare facilities and gyms with changing rooms.",
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+   },
+   {
+    "text": "The European Commission is preparing guidance with the European Data Protection Board on how companies can comply with transparency rules under the AI Act and GDPR.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "hook": "Dutch court halts Meta *camera glasses*",
+ "cards": [
+  {
+   "head": "The ruling",
+   "text": "Interim order: Meta must stop *selling* in the Netherlands"
+  },
+  {
+   "head": "Why",
+   "text": "Glasses that make *covert filming* easier, the court said"
+  },
+  {
+   "head": "Meta's answer",
+   "text": "It *disagrees* and says it will appeal"
+  }
+ ],
+ "beats": [
+  "Amsterdam court: *stop sales now*, interim",
+  "Discreet design, *ineffective* camera light",
+  "No processing or *AI training* on recordings",
+  "#€100,000# a day in fines if it *disobeys*",
+  "More than *7 million* pairs sold last year",
+  "But Meta *disagrees* and will appeal",
+  "Norway proposal, EU *guidance* coming"
+ ],
+ "takeaway": "Looks like *glasses*, but it films: Dutch sales halted",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "image_url": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ceescamel",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2021_Rechtbank_Amsterdam,_Parnassusweg_280_(3).jpg",
+   "commons_title": "File:2021 Rechtbank Amsterdam, Parnassusweg 280 (3).jpg",
+   "credit": "ภาพ: Ceescamel / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Glasses_-_4.jpg",
+   "commons_title": "File:Meta Glasses - 4.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=RF9uCRd5Ta4",
+   "source_page": "https://www.youtube.com/watch?v=RF9uCRd5Ta4",
+   "title": "Meta's smart glasses spark interest but face concerns | REUTERS",
+   "cut": [
+    13.8,
+    19.2
+   ],
+   "about": "Close-up of Ray-Ban Meta glasses on a store shelf in New York, the small camera visible in the corner of the frame (Reuters, November 2025)",
+   "seconds": 5.41,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+   "source_page": "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+   "title": "Smart glasses spread, but privacy groups want them banned",
+   "cut": [
+    168.0,
+    174.9
+   ],
+   "about": "People walking on busy streets in Amsterdam, from Reuters' report on privacy groups and smart glasses (December 2026)",
+   "seconds": 6.91,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "CCadio",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+   "commons_title": "File:Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+   "credit": "ภาพ: CCadio / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=FN9amrSc61Q",
+   "source_page": "https://www.youtube.com/watch?v=FN9amrSc61Q",
+   "title": "AI gadgets have a privacy problem",
+   "cut": [
+    33.2,
+    38.4
+   ],
+   "about": "Shoppers try on and buy Meta smart glasses in a Meta store (Reuters)",
+   "seconds": 5.21,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Tzim78",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ray_Ban_Meta_at_the_2025_Bild_Expo_Presented_by_B%26H_Photo.jpg",
+   "commons_title": "File:Ray Ban Meta at the 2025 Bild Expo Presented by B&H Photo.jpg",
+   "credit": "ภาพ: Tzim78 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Nokia621",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+   "commons_title": "File:Meta Headquarters Sign.jpg",
+   "credit": "ภาพ: Nokia621 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Bair175",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%B8vebakken.jpg",
+   "commons_title": "File:Løvebakken.jpg",
+   "credit": "ภาพ: Bair175 / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Fred Romero from Paris, France",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg",
+   "commons_title": "File:Bruxelles - Commission Européenne Berlaymont (23191436909).jpg",
+   "credit": "ภาพ: Fred Romero from Paris, France / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Glasses_-_1.jpg",
+   "commons_title": "File:Meta Glasses - 1.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camera_of_Meta_Glasses.jpg",
+   "commons_title": "File:Camera of Meta Glasses.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "ItzANormalFioko",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg",
+   "commons_title": "File:Rayban x Meta glasses Generazione 2 con lenti Polaroid, wayfarer.jpg",
+   "credit": "ภาพ: ItzANormalFioko / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "about": "Page headline: The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:39:55+07:00",
+ "title": "Dutch court orders Meta to halt smart glasses sales",
+ "caption_th": {
+  "hook": "ศาลดัตช์สั่ง Meta หยุดขายแว่นติดกล้อง",
+  "cards": [
+   {
+    "head": "คำสั่งศาล",
+    "text": "คำสั่งชั่วคราว ให้ Meta หยุดขายในเนเธอร์แลนด์"
+   },
+   {
+    "head": "เหตุผล",
+    "text": "ศาลชี้ว่าแว่นทำให้แอบถ่ายคนได้ง่ายขึ้น"
+   },
+   {
+    "head": "ฝั่ง Meta",
+    "text": "ไม่เห็นด้วย และบอกว่าจะอุทธรณ์"
+   }
+  ],
+  "takeaway": "ดูเหมือนแว่น แต่ถ่ายคลิปได้ เนเธอร์แลนด์สั่งหยุดขาย"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "ศาลอัมสเตอร์ดัมสั่งชั่วคราว *หยุดขายทันที*",
+  "ดีไซน์แนบเนียน ไฟกล้อง*ไม่ได้ผล*",
+  "ห้ามประมวลผลคลิปหรือเอาไป*ฝึก AI*",
+  "*ฝ่าฝืน* ปรับวันละ 100,000 ยูโร",
+  "ปีก่อนขายได้กว่า *7 ล้านคู่*",
+  "แต่ Meta *ไม่เห็นด้วย* และจะอุทธรณ์",
+  "นอร์เวย์เสนอห้ามชั่วคราว EU ทำ*แนวทาง*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The ruling",
+   "label_th": "คำสั่งศาล"
+  },
+  {
+   "beat": 1,
+   "label": "Why",
+   "label_th": "เพราะอะไร"
+  },
+  {
+   "beat": 5,
+   "label": "Meta replies",
+   "label_th": "Meta ตอบ"
+  },
+  {
+   "beat": 6,
+   "label": "What's next",
+   "label_th": "ต่อจากนี้"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Sales halted"
+    },
+    {
+     "icon": "search",
+     "label": "Camera glasses"
+    }
+   ],
+   "cues": [
+    "หยุดขาย",
+    "แว่น"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Looks ordinary"
+    },
+    {
+     "icon": "alert",
+     "label": "Ineffective light"
+    },
+    {
+     "icon": "users",
+     "label": "Filmed unaware"
+    }
+   ],
+   "cues": [
+    "ดีไซน์",
+    "ไฟ",
+    "แอบถ่าย"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "No processing recordings",
+    "No AI training on them"
+   ],
+   "cues": [
+    "ประมวลผล",
+    "ฝึก"
+   ]
+  },
+  "beat3": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Dec 24",
+     "label": "Ruling"
+    },
+    {
+     "date": "Jan 18",
+     "label": "Fines possible"
+    }
+   ],
+   "at": 1
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "7 million+ pairs",
+   "note": "AP: glasses sold last year"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Meta disagrees"
+    },
+    {
+     "icon": "gavel",
+     "label": "Will appeal"
+    }
+   ],
+   "cues": [
+    "ไม่เห็นด้วย",
+    "อุทธรณ์"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Norway proposal"
+    },
+    {
+     "icon": "doc",
+     "label": "EU guidance"
+    }
+   ],
+   "cues": [
+    "นอร์เวย์",
+    "แนวทาง"
+   ]
+  }
+ },
+ "say": {
+  "hook": "หยุดขาย! ศาลเนเธอร์แลนด์เบรกแว่นติดกล้องของ Meta",
+  "beat0": "ศาลอัมสเตอร์ดัมสั่งชั่วคราว ให้หยุดขายแว่นอัจฉริยะทันที เมื่อ 24 ธันวาคม",
+  "beat1": "ศาลชี้ว่าดีไซน์แนบเนียน และไฟบอกการอัดไม่ได้ผล ทำให้แอบถ่ายง่ายขึ้น",
+  "beat2": "ห้ามประมวลผลคลิปที่อัดคนซึ่งอาศัยในประเทศ หรือเอาไปฝึก AI ด้วย",
+  "beat3": "ถ้าไม่ทำตาม ปรับวันละ 100,000 ยูโร เริ่ม 18 มกราคม สูงสุด 10 ล้าน",
+  "beat4": "ยังไม่จบแค่นี้! สำนักข่าว AP รายงานว่าปีก่อน แว่น AI ของ Meta ขายได้กว่า 7 ล้านคู่",
+  "beat5": "แต่... Meta ไม่เห็นด้วย บอกว่าแว่นมีระบบป้องกันเหนือกว่ามือถือมาก และจะอุทธรณ์",
+  "beat6": "ส่วนนอร์เวย์เสนอห้ามชั่วคราวในบางสถานที่ EU ก็กำลังทำแนวทางเรื่องความโปร่งใส",
+  "card0": "สรุปประเด็น! หนึ่ง ศาลสั่งชั่วคราว ให้ Meta หยุดขายในเนเธอร์แลนด์",
+  "card1": "สอง ศาลมองว่าแว่นทำให้แอบถ่ายคนได้ง่ายขึ้น",
+  "card2": "สาม Meta ไม่เห็นด้วย และจะอุทธรณ์",
+  "close": "หน้าตาเหมือนแว่น แต่มีกล้อง ตอนนี้เนเธอร์แลนด์สั่งหยุดขายแล้ว"
+ },
+ "say_en": {
+  "hook": "Stop sales! A Dutch court hits Meta's camera glasses.",
+  "beat0": "On December 24, Amsterdam's court ordered an immediate interim halt.",
+  "beat1": "It said discreet design and an ineffective light ease covert filming.",
+  "beat2": "Meta also can't process recordings of residents or train AI on them.",
+  "beat3": "Disobey, and it's 100,000 euros daily from January 18, capped at 10 million.",
+  "beat4": "And get this: AP says over 7 million pairs sold last year!",
+  "beat5": "But Meta disagrees, says its safeguards far beat phones, and will appeal.",
+  "beat6": "Norway proposed a temporary ban in some places; EU guidance is coming.",
+  "card0": "Recap! One: an interim halt on Dutch sales.",
+  "card1": "Two: the court says covert filming gets easier.",
+  "card2": "Three: Meta disagrees and will appeal.",
+  "close": "Looks like glasses, holds a camera, and Dutch sales are halted."
+ },
+ "say_zh": {
+  "hook": "停售！荷兰法院叫停Meta拍摄眼镜！",
+  "beat0": "12月24日，阿姆斯特丹法院临时下令立即停售。",
+  "beat1": "法院称设计隐蔽、指示灯无效，偷拍更容易。",
+  "beat2": "也禁止处理荷兰居民录像或用来训练AI。",
+  "beat3": "违令每天罚10万欧元，1月18日起，上限1000万。",
+  "beat4": "还没完！美联社称去年售出超过700万副！",
+  "beat5": "但Meta不认同，称保护远超手机，将上诉。",
+  "beat6": "挪威提议部分场所暂禁，欧盟正制定指引。",
+  "card0": "总结一下！第一，荷兰临时停售。",
+  "card1": "第二，法院称偷拍更容易。",
+  "card2": "第三，Meta将上诉。",
+  "close": "看着像眼镜，却有摄像头，荷兰已叫停销售。"
+ }
+}
