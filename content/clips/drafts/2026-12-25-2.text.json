@@ -1,0 +1,208 @@
+{
+ "title": "China reportedly to ship 50,000+ humanoids, few to factories",
+ "hook": "*50,000* robots due, few get factory jobs",
+ "cards": [
+  {
+   "head": "The forecast",
+   "text": "Over *50,000* humanoids to ship in 2026, the FT reported"
+  },
+  {
+   "head": "The job hunt",
+   "text": "Fewer than *1 in 5* expected to do factory or warehouse work"
+  },
+  {
+   "head": "Why",
+   "text": "AI *can't yet* handle the tasks, and payback isn't there"
+  }
+ ],
+ "beats": [
+  "#50,000+# humanoids due in 2026, *FT* says",
+  "Under *1 in 5* to get factory-type work",
+  "Most go to *shows and education*",
+  "AI *can't yet* cope; no payback so far",
+  "#95%+# of world shipments, Jan-Sep: *China*",
+  "But *estimates* show some real work",
+  "Many factories already use *robot arms*"
+ ],
+ "beats_th": [
+  "FT: คาดส่งมอบกว่า 50,000 ตัวในปี 2026",
+  "ไม่ถึง *1 ใน 5* จะได้งานโรงงานหรือโกดัง",
+  "ส่วนใหญ่ไปงาน*บันเทิงและการศึกษา*",
+  "AI ยังรับงานหลากหลาย*ไม่ได้* ไม่คุ้มทุน",
+  "ม.ค.-ก.ย. จีนครอง*กว่า 95%* ของโลก",
+  "แต่*ตัวเลขประเมิน*ชี้ว่ามีงานจริงบ้าง",
+  "หลายโรงงานจีนใช้*แขนกล*อยู่แล้ว"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Job seekers",
+   "label_th": "หุ่นหางาน"
+  },
+  {
+   "beat": 3,
+   "label": "Why",
+   "label_th": "เพราะอะไร"
+  },
+  {
+   "beat": 5,
+   "label": "Real work",
+   "label_th": "งานจริง"
+  },
+  {
+   "beat": 6,
+   "label": "Competition",
+   "label_th": "คู่แข่ง"
+  }
+ ],
+ "takeaway": "Lots of *job seekers*, but most miss the factory job",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Job seekers"
+    },
+    {
+     "icon": "doc",
+     "label": "50,000+ due"
+    }
+   ],
+   "cues": [
+    "หุ่น",
+    "50,000"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Factory job",
+   "heavy": "Other places"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Classrooms"
+    },
+    {
+     "icon": "star",
+     "label": "Robot rock band"
+    }
+   ],
+   "cues": [
+    "การศึกษา",
+    "วงร็อก"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Skills: not enough yet",
+    "Pay: not worth it yet"
+   ],
+   "cues": [
+    "AI",
+    "คุ้ม"
+   ]
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "China: 95%+",
+   "note": "World shipments, Jan-Sep 2026"
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "2025 output: about 10% in use",
+    "Shipments: about 20% at work"
+   ],
+   "cues": [
+    "10",
+    "20"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Job seeker"
+    },
+    {
+     "icon": "bolt",
+     "label": "Robot arm has job"
+    }
+   ],
+   "cues": [
+    "ฮิวแมนนอยด์",
+    "แขนกล"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "จีนจ่อส่งหุ่นฮิวแมนนอยด์กว่า 50,000 ตัว",
+  "cards": [
+   {
+    "head": "คาดการณ์",
+    "text": "FT รายงานว่าปี 2026 จีนจะส่งมอบหุ่นกว่า 50,000 ตัว"
+   },
+   {
+    "head": "หางาน",
+    "text": "คาดว่าไม่ถึง 1 ใน 5 จะได้ทำงานโรงงานหรือคลังสินค้า"
+   },
+   {
+    "head": "เพราะอะไร",
+    "text": "AI ยังรับงานหลากหลายไม่ได้ และยังไม่คุ้มทุน"
+   }
+  ],
+  "takeaway": "หุ่นหางานเพียบ แต่ส่วนใหญ่ยังไม่ได้งานโรงงาน"
+ },
+ "say": {
+  "hook": "หุ่นหางาน! จีนจ่อส่งกว่า 50,000 ตัว แต่น้อยตัวได้เข้าโรงงาน",
+  "beat0": "มีรายงานจาก Financial Times ว่าปีนี้จีนจะส่งมอบหุ่นฮิวแมนนอยด์กว่า 50,000 ตัว",
+  "beat1": "และคาดว่าไม่ถึง 1 ใน 5 จะได้ทำงานในโรงงานหรือคลังสินค้า",
+  "beat2": "ส่วนใหญ่ไปงานบันเทิงและการศึกษา อย่างวงร็อกหุ่นยนต์ในปักกิ่ง",
+  "beat3": "เพราะ AI ยังรับงานหลากหลายในสายผลิตไม่ได้ และงานซ้ำ ๆ ก็ยังไม่คุ้มทุน",
+  "beat4": "ยังไม่จบแค่นี้! สามไตรมาสแรกของปี 2026 จีนครองยอดส่งมอบโลกกว่า 95%",
+  "beat5": "แต่บางส่วนได้งานจริง Interact Analysis ประเมินราว 10% ของที่ผลิตทั่วโลกปี 2025 และอีกค่าราว 20% ของที่ส่งมอบ",
+  "beat6": "คู่แข่งของฮิวแมนนอยด์คือแขนกล ผู้เชี่ยวชาญรายหนึ่งชี้ว่าหลายโรงงานจีนใช้อยู่แล้ว",
+  "card0": "สรุปประเด็น! หนึ่ง มีรายงานว่าปีนี้จีนจะส่งหุ่นกว่า 50,000 ตัว",
+  "card1": "สอง คาดว่าไม่ถึง 1 ใน 5 จะได้งานโรงงานหรือคลังสินค้า",
+  "card2": "สาม AI ยังไม่เก่งพอ และหุ่นยังไม่คุ้มทุน",
+  "close": "หุ่นหางานกันเพียบ แต่ส่วนใหญ่ยังไม่ได้งานโรงงาน"
+ },
+ "say_en": {
+  "hook": "Robot job hunt! China's due to ship 50,000, few for factories.",
+  "beat0": "The Financial Times reports over 50,000 humanoids are due this year.",
+  "beat1": "Fewer than one in five are expected to do factory or warehouse work.",
+  "beat2": "Most go to entertainment and education, like a Beijing robot band.",
+  "beat3": "AI can't yet handle varied tasks, and robots don't pay off yet.",
+  "beat4": "China made up over 95% of world shipments in the first three quarters of 2026!",
+  "beat5": "But Interact Analysis estimates about 10% of 2025 global output and, separately, about 20% of shipments do real work.",
+  "beat6": "Their rival: robot arms many Chinese factories already use, one expert says.",
+  "card0": "Recap! One: over 50,000 humanoids are reportedly due.",
+  "card1": "Two: under one in five are expected in factory-type work.",
+  "card2": "Three: the skills and the payback aren't there yet.",
+  "close": "Lots of robot job seekers, but most miss the factory job."
+ },
+ "say_zh": {
+  "hook": "机器人求职难！中国预计出5万台，进厂少！",
+  "beat0": "金融时报报道，今年中国预计出货超5万台人形机器人。",
+  "beat1": "但预计不到五分之一进工厂或仓库。",
+  "beat2": "多数用于娱乐和教育，比如北京的机器人乐队。",
+  "beat3": "AI还应付不了多样任务，机器人也还不划算。",
+  "beat4": "还没完！2026年前三季度，中国占全球出货超95%！",
+  "beat5": "但据Interact Analysis估计，2025年产量约10%、出货约20%在实际应用。",
+  "beat6": "对手是机械臂，一位专家说许多中国工厂早已在用。",
+  "card0": "总结一下！第一，据报道预计出货超5万台。",
+  "card1": "第二，预计不到五分之一进厂。",
+  "card2": "第三，能力和回报都还不够。",
+  "close": "机器人求职者多，多数没进工厂。"
+ },
+ "voice": "edge"
+}

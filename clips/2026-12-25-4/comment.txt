@@ -1,0 +1,17 @@
+ที่มา
+- https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+- https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/
+- https://www.scworld.com/brief/coordinated-campaign-targets-artificial-intelligence-infrastructure-via-hugging-face
+- https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5
+- https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg (Jernej Furman from Slovenia, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:Hand_holds_house_keys_near_door_lock,_symbolizing_new_beginnings_and_homeownership_journey_in_a_modern_setting.jpg (Shixart1985, CC BY 2.0)
+- https://www.youtube.com/watch?v=GQ1B2xJrUbU
+- https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg (Markus Spiske markusspiske, CC0)
+- https://www.youtube.com/watch?v=ayM8YAqq9GE
+- https://www.youtube.com/watch?v=avP5d16wEp0
+- https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg (Tedder, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Programming_code.jpg (Martin Vorel, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg (Trougnouf, CC BY 4.0)
+- https://commons.wikimedia.org/wiki/File:Padlock_Skeleton_Keys.jpg (Willh26, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg (Chad Davis, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:Google_Datacenter_-_The_Dalles,_Oregon_(17832143871).jpg (Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0)

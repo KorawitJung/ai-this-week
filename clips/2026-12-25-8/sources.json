@@ -1,0 +1,267 @@
+{
+ "story": {
+  "title_th": "Micron ชี้หน่วยความจำขาดตลาดยาวถึงปี 2028 เพราะความต้องการจาก AI",
+  "summary_th": "Micron รายงานเมื่อ 17 ธ.ค. 2026 ว่ารายได้ไตรมาสล่าสุดอยู่ที่ 63.61 พันล้านดอลลาร์ มากกว่า 4 เท่าของปีก่อน หน่วยความจำ HBM สำหรับชิป AI ของปี 2027 ขายหมดแล้ว และคาดว่าหน่วยความจำจะตึงตัวต่อในปี 2027 และ 2028",
+  "title_en": "Micron Revenue Hits $63.6 Billion as Memory Shortage Set to Last Into 2028",
+  "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/",
+  "source": "B2BNN",
+  "pages": [
+   "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/",
+   "https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "Micron reported revenue of $63.61 billion for the quarter ended December 3, 2026, more than 4 times the $13.64 billion of a year earlier.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "Micron's CEO said it is sold out of high-bandwidth memory (HBM), the stacked memory used in AI accelerators, for calendar 2027, with pricing and volumes already set.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "Micron expects supply and demand to remain tight in 2027 and 2028.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "Its two data center units brought in $41.8 billion, almost two-thirds of the total.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "DRAM prices rose by about 10% from the previous quarter.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "Micron expects PC unit shipments to fall by a low double-digit percentage in both 2026 and 2027.",
+    "url": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/"
+   },
+   {
+    "text": "Memory makers give priority to AI and server customers, which leaves less for consumer devices. The 2GB Raspberry Pi 4, once a $35 computer, now costs $67.50.",
+    "url": "https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028"
+   },
+   {
+    "text": "Samsung added $100 to most of its Galaxy S26 range.",
+    "url": "https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028"
+   },
+   {
+    "text": "Micron plans new factory clean rooms in 2028, and output from them ramps up only gradually.",
+    "url": "https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jeff Geerling from St. Louis, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_8GB_Memory_Chip_(50120709591).jpg",
+   "commons_title": "File:Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+   "credit": "ภาพ: Jeff Geerling from St. Louis, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Thingreenline4546",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+   "commons_title": "File:Micron Fab in Taichung, Taiwan.jpeg",
+   "credit": "ภาพ: Thingreenline4546 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "C. Spille/pcgameshardware.de",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg",
+   "commons_title": "File:AMD Fiji GPU package with GPU, HBM memory and interposer.jpg",
+   "credit": "ภาพ: C. Spille/pcgameshardware.de / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Fritzchens Fritz",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AMD@14nm@GCN_5th_gen@Vega10@Radeon_RX_Vega_64@HBM_DRAM_Die@_Stack-DSC08974-DSC09078_-_ZS-retouched.jpg",
+   "commons_title": "File:AMD@14nm@GCN 5th gen@Vega10@Radeon RX Vega 64@HBM DRAM Die@ Stack-DSC08974-DSC09078 - ZS-retouched.jpg",
+   "credit": "ภาพ: Fritzchens Fritz / Wikimedia Commons (CC0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=0UIVO8yjh7k",
+   "source_page": "https://www.youtube.com/watch?v=0UIVO8yjh7k",
+   "title": "Micron joins $1 trillion club as AI race powers chip boom",
+   "cut": [
+    3.0,
+    10.0
+   ],
+   "about": "Micron's sign on a building, then a Micron X100 solid state drive (Reuters, May 2026)",
+   "seconds": 7.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Robert.Harker",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cabinet_Asile.jpg",
+   "commons_title": "File:Cabinet Asile.jpg",
+   "credit": "ภาพ: Robert.Harker / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Suyash.dwivedi",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4,_2_GB_RAM_version_2.jpg",
+   "commons_title": "File:Raspberry Pi 4, 2 GB RAM version 2.jpg",
+   "credit": "ภาพ: Suyash.dwivedi / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Laserlicht",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg",
+   "commons_title": "File:Raspberry Pi 4 Model B - Top.jpg",
+   "credit": "ภาพ: Laserlicht / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=RgPs01fNjvU",
+   "source_page": "https://www.youtube.com/watch?v=RgPs01fNjvU",
+   "title": "This year’s Samsung Galaxy S26 and S26 Plus are mostly software upgrades.",
+   "cut": [
+    2.0,
+    9.0
+   ],
+   "about": "Samsung Galaxy S26 and S26 Plus on display (The Verge, February 2026)",
+   "seconds": 7.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Galaxy_S26_series.jpg",
+   "commons_title": "File:Galaxy S26 series.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=0UIVO8yjh7k",
+   "source_page": "https://www.youtube.com/watch?v=0UIVO8yjh7k",
+   "title": "Micron joins $1 trillion club as AI race powers chip boom",
+   "cut": [
+    34.0,
+    39.1
+   ],
+   "about": "Wafer-handling machines in a chip factory, from a Reuters report on Micron (May 2026); the report doesn't name the factory",
+   "seconds": 5.11,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028",
+   "image_url": "https://media.thenextweb.com/2026/10/micron-logo-office-building-folsom-california.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "ITEagle Europe - Sebastiaan Broekhoven",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Micron_Crucial_32GB_DDR4-2666_LRDIMM_ECC_MTA36ASF4G72LZ-2G6D1SG_-_rear_view.jpg",
+   "commons_title": "File:Micron Crucial 32GB DDR4-2666 LRDIMM ECC MTA36ASF4G72LZ-2G6D1SG - rear view.jpg",
+   "credit": "ภาพ: ITEagle Europe - Sebastiaan Broekhoven / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "ITEagle Europe - Sebastiaan Broekhoven",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crucial_32GB_DDR5-4800_SODIMM_CT32G48C40S5.M16A1_-_front_view.jpg",
+   "commons_title": "File:Crucial 32GB DDR5-4800 SODIMM CT32G48C40S5.M16A1 - front view.jpg",
+   "credit": "ภาพ: ITEagle Europe - Sebastiaan Broekhoven / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: b2bnn.com",
+   "source_page": "https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/",
+   "about": "Page headline: Micron Revenue Hits $63.6 Billion as Memory Shortage Set to Last Into 2028",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

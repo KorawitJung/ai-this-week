@@ -686,7 +686,7 @@
  ],
  "thai_trends": {
   "days_with_data": 6,
-  "searches": 100,
+  "searches": 99,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -711,11 +711,6 @@
     "traffic": 5000
    },
    {
-    "date": "2026-12-25",
-    "term": "ดวงจันทร์ full moon",
-    "traffic": 5000
-   },
-   {
     "date": "2026-12-24",
     "term": "กันจอมพลัง",
     "traffic": 5000
@@ -729,6 +724,11 @@
     "date": "2026-12-20",
     "term": "weather tomorrow",
     "traffic": 5000
+   },
+   {
+    "date": "2026-12-25",
+    "term": "กรมสอบสวนคดีพิเศษ",
+    "traffic": 2000
    },
    {
     "date": "2026-12-24",

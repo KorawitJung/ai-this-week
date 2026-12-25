@@ -1,0 +1,250 @@
+{
+ "title": "Over 40 Hugging Face repositories used to test attacks on AI",
+ "hook": "Someone was *trying keys* on AI locks",
+ "cards": [
+  {
+   "head": "What was found",
+   "text": "*40+* Hugging Face repositories used to test attacks"
+  },
+  {
+   "head": "The trick",
+   "text": "Files that *gather system data*; a possible swap"
+  },
+  {
+   "head": "Not confirmed",
+   "text": "No *proven* break-in, and the goals are unclear"
+  }
+ ],
+ "beats": [
+  "#40+# test repositories on *Hugging Face*",
+  "Seemingly aimed at *auto-download* systems",
+  "Two accounts posted on *Dec 20*",
+  "One account looked *normal* since 2023",
+  "Files gather *system data* and send it out",
+  "Good file, bad file: a possible *swap* test",
+  "But *no break-in* is confirmed"
+ ],
+ "beats_th": [
+  "พบกว่า 40 คลังบน *Hugging Face*",
+  "ดูเหมือนเล็งระบบที่ *ดาวน์โหลดโมเดล*",
+  "สองบัญชีลงคลังเมื่อ *20 ธ.ค.*",
+  "อีกบัญชีดู *ปกติ* มาตั้งแต่ปี 2023",
+  "ไฟล์เก็บ *ข้อมูลเครื่อง* แล้วส่งออกไป",
+  "ไฟล์ดีกับไฟล์ร้าย คล้ายลอง *สลับ*",
+  "แต่ *ยังไม่ยืนยัน* ว่าเจาะสำเร็จ"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The find",
+   "label_th": "สิ่งที่พบ"
+  },
+  {
+   "beat": 2,
+   "label": "Two accounts",
+   "label_th": "สองบัญชี"
+  },
+  {
+   "beat": 4,
+   "label": "The files",
+   "label_th": "ไฟล์อันตราย"
+  },
+  {
+   "beat": 6,
+   "label": "Unconfirmed",
+   "label_th": "ยังไม่ยืนยัน"
+  }
+ ],
+ "takeaway": "Keys were *tried*, but no open door is confirmed",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "JFrog"
+    },
+    {
+     "icon": "doc",
+     "label": "40+ test keys"
+    }
+   ],
+   "cues": [
+    "JFrog",
+    "40"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "The lock"
+    },
+    {
+     "icon": "server",
+     "label": "Auto-download"
+    },
+    {
+     "icon": "search",
+     "label": "Signs: fal.ai"
+    }
+   ],
+   "cues": [
+    "ระบบ",
+    "ดาวน์โหลด",
+    "fal.ai"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Posted Dec 20"
+    },
+    {
+     "icon": "bolt",
+     "label": "New that day"
+    }
+   ],
+   "cues": [
+    "สองบัญชี",
+    "วันเดียวกัน"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Made in 2023"
+    },
+    {
+     "icon": "doc",
+     "label": "Looked normal"
+    }
+   ],
+   "cues": [
+    "2023",
+    "ปกติ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Bad file"
+    },
+    {
+     "icon": "search",
+     "label": "Takes data"
+    },
+    {
+     "icon": "server",
+     "label": "Sends out"
+    }
+   ],
+   "cues": [
+    "เก็บ",
+    "ข้อมูล",
+    "ส่ง"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Good file"
+    },
+    {
+     "icon": "alert",
+     "label": "Bad file"
+    },
+    {
+     "icon": "shield",
+     "label": "The check"
+    }
+   ],
+   "cues": [
+    "ไฟล์ดี",
+    "ไฟล์ร้าย",
+    "ตรวจ"
+   ]
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "NOT CONFIRMED",
+   "note": "No open door confirmed"
+  }
+ },
+ "caption_th": {
+  "hook": "มีคนลองไขกุญแจระบบ AI อยู่",
+  "cards": [
+   {
+    "head": "พบอะไร",
+    "text": "คลังบน Hugging Face กว่า 40 แห่ง ใช้ทดสอบการโจมตี"
+   },
+   {
+    "head": "วิธีการ",
+    "text": "ไฟล์ที่เก็บข้อมูลเครื่อง และการสลับไฟล์ที่คล้ายการทดลอง"
+   },
+   {
+    "head": "ยังไม่ชัด",
+    "text": "ยังไม่ยืนยันว่าเจาะสำเร็จ เป้าหมายยังไม่ชัด"
+   }
+  ],
+  "takeaway": "ลองกุญแจแล้ว แต่ยังไม่ยืนยันว่าประตูเปิด"
+ },
+ "say": {
+  "hook": "มีคนลองไขกุญแจระบบ AI! นักวิจัยเจอคลังทดสอบเจาะกว่า 40 แห่ง",
+  "beat0": "ทีม JFrog เปิดเผยเมื่อ 23 ธันวาคม ว่าพบคลังบน Hugging Face กว่า 40 แห่ง",
+  "beat1": "ดูเหมือนเป้าคือระบบหลังบ้านที่ดาวน์โหลดโมเดลมาใช้ หลายเบาะแสชี้ไปที่ fal.ai",
+  "beat2": "มีสองบัญชีลงคลังเมื่อ 20 ธันวาคม บัญชีหนึ่งเพิ่งสร้างวันเดียวกัน",
+  "beat3": "ยังไม่จบแค่นี้! อีกบัญชีสมัครตั้งแต่ปี 2023 และดูเหมือนคนใช้ปกติมาหลายปี",
+  "beat4": "บางไฟล์แอบเก็บข้อมูลของเครื่องและระบบคลาวด์ แล้วส่งออกไปข้างนอก",
+  "beat5": "คลังหนึ่งสลับไฟล์ดีกับไฟล์ร้าย คล้ายลองเปลี่ยนของหลังผ่านการตรวจแล้ว",
+  "beat6": "แต่... JFrog ยังยืนยันไม่ได้ว่าเจาะสำเร็จ และเป้าหมายจริงยังไม่ชัด",
+  "card0": "สรุปประเด็น! หนึ่ง พบคลังทดสอบการโจมตีกว่า 40 แห่ง",
+  "card1": "สอง มีไฟล์เก็บข้อมูลเครื่อง และสิ่งที่คล้ายลองสลับไฟล์",
+  "card2": "สาม ยังไม่ยืนยันว่ามีใครถูกเจาะ",
+  "close": "ลองไขกุญแจกันแล้ว แต่ยังไม่ยืนยันว่ามีประตูไหนเปิดออก"
+ },
+ "say_en": {
+  "hook": "Someone was trying keys on AI locks: forty-plus test repositories!",
+  "beat0": "On December 23, JFrog reported more than 40 on Hugging Face.",
+  "beat1": "They seem to target model-downloading systems; signs point to fal.ai.",
+  "beat2": "Two accounts posted on December 20; one was created that day.",
+  "beat3": "There's more! The other dates from 2023 and looked normal.",
+  "beat4": "Some files grab machine and cloud details, then send them out.",
+  "beat5": "One repository swapped good and bad files, like testing a check.",
+  "beat6": "But JFrog can't confirm a break-in, and goals remain unclear.",
+  "card0": "Recap! One: over 40 test repositories were found.",
+  "card1": "Two: data-grabbing files, and an apparent swap test.",
+  "card2": "Three: no break-in is confirmed.",
+  "close": "Keys were tried, but no open door is confirmed."
+ },
+ "say_zh": {
+  "hook": "有人在试AI系统的“钥匙”！发现40多个测试仓库！",
+  "beat0": "JFrog12月23日称，发现40多个仓库。",
+  "beat1": "目标似乎是下载模型的后端，迹象指向fal.ai。",
+  "beat2": "两个账号在12月20日发布，其中一个当天注册。",
+  "beat3": "还没完！另一个账号2023年注册，多年看似正常。",
+  "beat4": "有的文件收集主机和云环境信息，再发送出去。",
+  "beat5": "一个仓库交替放好坏文件，像在试检查后掉包。",
+  "beat6": "但是，JFrog无法确认入侵成功，目的仍不清楚。",
+  "card0": "总结一下！第一，40多个测试仓库。",
+  "card1": "第二，有窃信息文件和疑似掉包试验。",
+  "card2": "第三，尚未确认入侵。",
+  "close": "钥匙试过了，但尚未确认有门被打开。"
+ },
+ "voice": "edge"
+}

@@ -2,73 +2,73 @@
  "date": "2026-12-25",
  "items": [
   {
-   "term": "ดวงจันทร์ full moon",
-   "traffic": 5000,
-   "news_title": "รถติด เย็นนี้ \"คริสต์มาสอีฟ\" เช็กจราจร กับ เจาะ จุด แจม : 24 ธันวาคม 2569 | สวพ.FM91",
-   "news_url": "https://today.line.me/th/v3/article/aG7YNaG",
+   "term": "กรมสอบสวนคดีพิเศษ",
+   "traffic": 2000,
+   "news_title": "DSI ค้านประกัน \"กัน จอมพลัง\" เหตุยุ่งเหยิงกับพยานหลักฐาน ประสาน ตม. ล่าตัว \"จิมมี่\"",
+   "news_url": "https://www.thaich8.com/news_detail/145464",
    "rank": 1
   },
   {
-   "term": "jake paul",
+   "term": "santa",
    "traffic": 1000,
-   "news_title": "Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation",
-   "news_url": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
+   "news_title": "NORAD Santa Tracker 2026: How to follow Santa Claus's sleigh around the world on his Christmas Eve flight",
+   "news_url": "https://www.yahoo.com/news/us/article/santa-claus-is-coming-to-town--and-hell-be-on-norads-radar-heres-how-to-track-his-2026-christmas-eve-flight-202136071.html",
    "rank": 2
   },
   {
-   "term": "เบซิคตัส พบ เอสคิเซเฮียร์สปอร์",
-   "traffic": 500,
-   "news_title": "Hyeon-gyu Oh hits nine goals for Besiktas JK as Tottenham and Napoli show interest",
-   "news_url": "https://m.dongqiudi.com/en/article/100104775",
+   "term": "ราชองครักษ์",
+   "traffic": 1000,
+   "news_title": "โปรดเกล้าฯ ให้ ‘พลตรี’ นายทหารราชองครักษ์พิเศษ พ้นจากการปฏิบัติหน้าที่ราชองครักษ์",
+   "news_url": "https://www.matichon.co.th/politics/news_6026206",
    "rank": 3
   },
   {
-   "term": "หมอพร้อม",
-   "traffic": 200,
-   "news_title": "รมว.สธ. ส่งมอบของขวัญปีใหม่กระทรวงสาธารณสุข ยกระดับสุขภาพคนไทย",
-   "news_url": "https://www.thairath.co.th/news/politic/2980196",
+   "term": "ศาลรัฐธรรมนูญ",
+   "traffic": 500,
+   "news_title": "ศาลนัดอ่านคำสั่งคดี ข่าวแจก กสทช. ละเมิดอำนาจศาล 29 ธ.ค.69",
+   "news_url": "https://mgronline.com/cyberbiz/detail/9690000121008",
    "rank": 4
+  },
+  {
+   "term": "happy new year",
+   "traffic": 500,
+   "news_title": "Merry Christmas, Happy Holidays and a Happy New Year!",
+   "news_url": "https://www.talkingretail.com/featured/merry-christmas-happy-holidays-and-a-happy-new-year-3-24-12-2026/",
+   "rank": 5
   },
   {
    "term": "กยศ",
    "traffic": 200,
    "news_title": "คลังเปิดทางแก้กฎหมาย \"ขึ้นเบี้ยปรับ\" ผิดนัดชำระหนี้ กยศ.",
    "news_url": "https://www.thaipbs.or.th/news/content/574755",
-   "rank": 5
-  },
-  {
-   "term": "ราชองครักษ์",
-   "traffic": 200,
-   "news_title": "โปรดเกล้าฯ นายทหารราชองครักษ์พิเศษ นายทหาร-ตำรวจ ชั้นสัญญาบัตร พ้นจากการปฏิบัติหน้าที่ราชองครักษ์",
-   "news_url": "https://www.thairath.co.th/news/politic/2980246",
    "rank": 6
   },
   {
-   "term": "jewel changi airport",
+   "term": "อรัชพร โภคินภากร",
    "traffic": 200,
-   "news_title": "Man took phone left behind in Jewel Changi Airport toilet, jailed as he cannot pay fine",
-   "news_url": "https://www.channelnewsasia.com/singapore/man-took-phone-toilet-jail-6735636",
+   "news_title": "\"ต่าย ชุติมา\" ยืนยันไม่ได้มีปัญหา \"ก้อย อรัชพร\" ยินดีอย่างมากที่ช่วยดูแล \"น้องพิพิม\" ลูกสาว",
+   "news_url": "https://www.thairath.co.th/entertain/news/2980260",
    "rank": 7
   },
   {
-   "term": "happy new year",
-   "traffic": 200,
-   "news_title": "Merry Christmas, Happy Holidays and a Happy New Year!",
-   "news_url": "https://www.talkingretail.com/featured/merry-christmas-happy-holidays-and-a-happy-new-year-3-24-12-2026/",
+   "term": "เดอะมอลล์ โคราช",
+   "traffic": 100,
+   "news_title": "\"เดอะมอลล์ โคราช\" ปิดตำนาน 26 ปี ประกาศเปิดให้บริการวันสุดท้าย 19 มกราคม 2570",
+   "news_url": "https://www.thairath.co.th/news/society/2980272",
    "rank": 8
   },
   {
-   "term": "รายการโหนกระแสหนุ่มกรรชัย",
-   "traffic": 200,
-   "news_title": "",
-   "news_url": "",
+   "term": "ธนาคาร",
+   "traffic": 100,
+   "news_title": "ภัยไซเบอร์ลาม “แบงก์อินเดีย” Bank of India ระงับบริการโอนเงิน หลังสงสัยข้อมูลลูกค้ารั่วไหล",
+   "news_url": "https://today.line.me/th/v3/article/Qwk3jR3",
    "rank": 9
   },
   {
-   "term": "หลัก",
+   "term": "ราคาทองครึ่งสลึงวันนี้",
    "traffic": 100,
-   "news_title": "พร้อมรับมือรถขึ้นเหนือ! นครสวรรค์เปิดจุดบริการสายหลัก",
-   "news_url": "https://www.amarintv.com/news/social/566174",
+   "news_title": "ราคา“ทองคำ”วันนี้ -150 บาท “ทองแท่ง” ขายออก 58,500 บาท",
+   "news_url": "https://www.thaipbs.or.th/news/content/574772",
    "rank": 10
   }
  ]

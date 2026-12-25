@@ -1,0 +1,241 @@
+{
+ "title": "Photoshop and Lightroom add a switch to turn off generative AI",
+ "hook": "Photoshop gets an *AI off switch*",
+ "cards": [
+  {
+   "head": "One switch",
+   "text": "Turns off *all* generative AI in Photoshop and Lightroom"
+  },
+  {
+   "head": "Still works",
+   "text": "Non-generative tools like *Select Subject* and *Masking*"
+  },
+  {
+   "head": "The catch",
+   "text": "It is *on* by default; you have to turn it off yourself"
+  }
+ ],
+ "beats": [
+  "*Dec 16*: one switch for all generative AI",
+  "Update, open Preferences, *uncheck* it",
+  "Fill, Expand and Remove go *dark*",
+  "*Select Subject* and *Masking* still work",
+  "Even a *top-5* feature can be switched off",
+  "But the switch is *on* by default",
+  "Next: *January* and *spring* for more apps"
+ ],
+ "beats_th": [
+  "*16 ธ.ค.* สวิตช์เดียวปิด AI สร้างภาพ",
+  "อัปเดต เข้า Preferences แล้ว *เอาติ๊กออก*",
+  "Fill, Expand และ Remove จะ *ดับ*",
+  "*Select Subject* และ *Masking* ยังใช้ได้",
+  "ฟีเจอร์ *ท็อป 5* ก็ปิดได้",
+  "แต่ค่าเริ่มต้นสวิตช์ยัง *เปิด* อยู่",
+  "คิวต่อไป *ม.ค.* และ *ฤดูใบไม้ผลิ*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "New switch",
+   "label_th": "สวิตช์ใหม่"
+  },
+  {
+   "beat": 2,
+   "label": "On and off",
+   "label_th": "อะไรดับ อะไรติด"
+  },
+  {
+   "beat": 5,
+   "label": "The catch",
+   "label_th": "ข้อจำกัด"
+  },
+  {
+   "beat": 6,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "takeaway": "One switch turns *generative AI* off, but you must flip it",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "AI switch"
+    },
+    {
+     "icon": "shield",
+     "label": "All off"
+    }
+   ],
+   "cues": [
+    "สวิตช์",
+    "ปิด"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Update"
+    },
+    {
+     "icon": "search",
+     "label": "Preferences"
+    },
+    {
+     "icon": "bolt",
+     "label": "Uncheck"
+    }
+   ],
+   "cues": [
+    "อัปเดต",
+    "Preferences",
+    "ติ๊ก"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Generative Fill",
+    "Generative Expand",
+    "Generative Remove"
+   ],
+   "cues": [
+    "Fill",
+    "Expand",
+    "Remove"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Select Subject",
+    "Masking"
+   ],
+   "cues": [
+    "Subject",
+    "Masking"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "Top-5 feature"
+    },
+    {
+     "icon": "book",
+     "label": "Photo news"
+    },
+    {
+     "icon": "bolt",
+     "label": "Switch off"
+    }
+   ],
+   "cues": [
+    "ท็อป",
+    "ข่าว",
+    "ปิด"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "Switch starts ON",
+    "Old AI data stays",
+    "Plugins not covered"
+   ],
+   "cues": [
+    "เปิด",
+    "ข้อมูล",
+    "ปลั๊กอิน"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "bolt",
+     "label": "Jan: Illustrator"
+    },
+    {
+     "icon": "star",
+     "label": "Spring: Premiere"
+    }
+   ],
+   "cues": [
+    "Illustrator",
+    "Premiere"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "Photoshop มีสวิตช์ปิด AI สร้างภาพแล้ว",
+  "cards": [
+   {
+    "head": "สวิตช์เดียว",
+    "text": "ปิด Generative AI ทั้งหมดใน Photoshop และ Lightroom"
+   },
+   {
+    "head": "ยังใช้ได้",
+    "text": "เครื่องมือที่ไม่สร้างภาพ เช่น Select Subject และ Masking"
+   },
+   {
+    "head": "ข้อแม้",
+    "text": "ค่าเริ่มต้นยังเปิดอยู่ ต้องเข้าไปปิดเอง"
+   }
+  ],
+  "takeaway": "สวิตช์เดียวปิด AI สร้างภาพได้ แต่ต้องกดปิดเอง"
+ },
+ "say": {
+  "hook": "ปิดได้แล้ว! Photoshop กับ Lightroom มีสวิตช์ปิด AI สร้างภาพ",
+  "beat0": "Adobe เปิดตัวเมื่อ 16 ธันวาคม สวิตช์เดียวปิดฟีเจอร์ Generative AI ได้ทั้งหมด",
+  "beat1": "วิธีปิดคือ อัปเดตแอป เข้าไปที่ Preferences แล้วเอาติ๊กเปิดใช้ Generative AI ออก",
+  "beat2": "ที่จะดับคือ Generative Fill และ Expand ใน Photoshop กับ Remove ใน Lightroom",
+  "beat3": "ส่วนเครื่องมือที่ไม่สร้างภาพ อย่าง Select Subject และ Masking ยังใช้ได้ตามเดิม",
+  "beat4": "ยังไม่จบแค่นี้! Fill ติดท็อป 5 ของ Photoshop แต่ Adobe บอกว่าช่างภาพข่าวอาจต้องปิด AI ให้ตรงกฎกองบรรณาธิการ",
+  "beat5": "แต่... สวิตช์นี้เปิดอยู่เป็นค่าเริ่มต้น ไม่ลบข้อมูล AI เดิมในไฟล์ และไม่ปิดปลั๊กอินเจ้าอื่น",
+  "beat6": "ส่วน Illustrator กับ InDesign จะได้สวิตช์ในเดือนมกราคม Premiere และ After Effects ตามมาช่วงฤดูใบไม้ผลิ",
+  "card0": "สรุปประเด็น! หนึ่ง สวิตช์เดียวปิด AI สร้างภาพได้ทั้งหมด",
+  "card1": "สอง เครื่องมือที่ไม่สร้างภาพยังใช้ได้",
+  "card2": "สาม ค่าเริ่มต้นยังเปิด ต้องกดปิดเอง",
+  "close": "มีสวิตช์ปิด AI สร้างภาพแล้ว แต่จะดับได้ เราต้องกดเอง"
+ },
+ "say_en": {
+  "hook": "Lights out! Photoshop and Lightroom get an AI off switch!",
+  "beat0": "On December 16, Adobe added one setting to turn all generative AI off.",
+  "beat1": "Update, open Preferences, and uncheck Enable generative AI features.",
+  "beat2": "Fill and Expand go dark in Photoshop, and Remove in Lightroom.",
+  "beat3": "Select Subject and Masking are not generative, so they keep working.",
+  "beat4": "There's more! Fill is a top-five feature, yet Adobe says photojournalists may need AI off.",
+  "beat5": "But it's on by default, old AI metadata stays, and third-party plugins aren't covered.",
+  "beat6": "Illustrator and InDesign get it in January, Premiere and After Effects in spring.",
+  "card0": "Recap! One: one switch turns all generative AI off.",
+  "card1": "Two: non-generative tools still work.",
+  "card2": "Three: it starts switched on.",
+  "close": "The AI off switch is here. You flip it."
+ },
+ "say_zh": {
+  "hook": "能关了！修图软件有了AI开关！",
+  "beat0": "12月16日，Adobe推出开关，可关全部生成式AI。",
+  "beat1": "更新后打开Preferences，取消勾选即可。",
+  "beat2": "生成填充、扩展和移除都会停用。",
+  "beat3": "选择主体、蒙版这类工具照常可用。",
+  "beat4": "还没完！生成填充是前五功能；Adobe称新闻摄影师可能得关掉AI。",
+  "beat5": "但它默认开启，不清除旧AI元数据，也不管第三方插件。",
+  "beat6": "Illustrator等一月跟进，Premiere等到春季。",
+  "card0": "总结一下！第一，一个开关全关掉。",
+  "card1": "第二，非生成式工具照常用。",
+  "card2": "第三，默认是开的。",
+  "close": "AI开关来了，要自己关。"
+ },
+ "voice": "edge"
+}

@@ -1,0 +1,487 @@
+{
+ "id": "2026-12-25-2",
+ "story": {
+  "title_th": "จีนจ่อส่งมอบหุ่นยนต์ฮิวแมนนอยด์กว่า 50,000 ตัวปีนี้ แต่น้อยตัวได้ทำงานโรงงาน",
+  "summary_th": "มีรายงานจาก Financial Times ว่าจีนจะส่งมอบหุ่นยนต์ฮิวแมนนอยด์มากกว่า 50,000 ตัวในปี 2026 แต่ไม่ถึง 1 ใน 5 จะได้ทำงานในโรงงานหรือคลังสินค้า ส่วนใหญ่ไปอยู่ในงานบันเทิงและการศึกษา",
+  "title_en": "China expected to ship over 50,000 humanoid robots this year, but few will do factory work",
+  "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/",
+  "source": "Crypto Briefing",
+  "pages": [
+   "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/",
+   "https://www.techtimes.com/articles/326382/20260902/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.htm",
+   "https://www.wsls.com/business/2026/06/06/china-can-build-humanoids-at-scale-the-hard-part-is-finding-enough-buyers/",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlBIUmZlVjhoVXYtdTh4Z0pkTUZZY3BJZmo4ZTZHbHdkVGNFb3g3eTZtMGo5cWZJcnF5QWN4d05vaTVXVGhMbno1aVdLdHNzNEpvVy1DbDFnYWtLNXU1eU0zcDN4Y0xLd3drRHFOUVlBdEdvOFNna1VMNnd4bmhOYnRnSQ?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "China is expected to ship more than 50,000 humanoid robots in 2026, but fewer than one in five (1 in 5) will handle factory or warehouse work, the Financial Times reported.",
+    "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/"
+   },
+   {
+    "text": "Interact Analysis estimates only about 20% of humanoid robot shipments have been deployed in practical settings like manufacturing or logistics. Most of the volume goes to entertainment and education.",
+    "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/"
+   },
+   {
+    "text": "Two problems: AI still cannot handle the range of tasks real production demands, and the machines do not yet pay for themselves on repetitive industrial jobs.",
+    "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/"
+   },
+   {
+    "text": "China accounted for more than 95% of worldwide humanoid robot shipments in the first three quarters of 2026.",
+    "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/"
+   },
+   {
+    "text": "More than 20,000 humanoid robots were produced globally in 2025, up from under 2,000 in 2024; only about 10% reached real-world applications, according to Interact Analysis.",
+    "url": "https://www.techtimes.com/articles/326382/20260902/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.htm"
+   },
+   {
+    "text": "At the World Robot Conference in Beijing in August 2026, a rock band of four CASBOT robots performed Chinese classics.",
+    "url": "https://www.techtimes.com/articles/326382/20260902/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.htm"
+   },
+   {
+    "text": "Many Chinese factories already use non-humanoid robotic arms for repetitive single functions and may not need many humanoids, said Samm Sacks of New America.",
+    "url": "https://www.wsls.com/business/2026/06/06/china-can-build-humanoids-at-scale-the-hard-part-is-finding-enough-buyers/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "hook": "*50,000* robots due, few get factory jobs",
+ "cards": [
+  {
+   "head": "The forecast",
+   "text": "Over *50,000* humanoids to ship in 2026, the FT reported"
+  },
+  {
+   "head": "The job hunt",
+   "text": "Fewer than *1 in 5* expected to do factory or warehouse work"
+  },
+  {
+   "head": "Why",
+   "text": "AI *can't yet* handle the tasks, and payback isn't there"
+  }
+ ],
+ "beats": [
+  "#50,000+# humanoids due in 2026, *FT* says",
+  "Under *1 in 5* to get factory-type work",
+  "Most go to *shows and education*",
+  "AI *can't yet* cope; no payback so far",
+  "#95%+# of world shipments, Jan-Sep: *China*",
+  "But *estimates* show some real work",
+  "Many factories already use *robot arms*"
+ ],
+ "takeaway": "Lots of *job seekers*, but most miss the factory job",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "TurnOnTheNight",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robot_in_7Fresh_Kitchen%26Coffee,_Changying_Paradise_Walk_20261121193405.jpg",
+   "commons_title": "File:Robot in 7Fresh Kitchen&Coffee, Changying Paradise Walk 20261121193405.jpg",
+   "credit": "ภาพ: TurnOnTheNight / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=QuVVkg4cfdQ",
+   "source_page": "https://www.youtube.com/watch?v=QuVVkg4cfdQ",
+   "title": "World AI Conference: Humanoid robots play table tennis, do laundry in China",
+   "cut": [
+    13.6,
+    19.0
+   ],
+   "about": "JAKA humanoid robots dance for visitors at the World AI Conference in Shanghai, July 2026",
+   "seconds": 5.4,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=2caAJ_o9IqU",
+   "source_page": "https://www.youtube.com/watch?v=2caAJ_o9IqU",
+   "title": "Humanoid robots perform tasks at the World Robot Conference in China",
+   "cut": [
+    28.6,
+    34.6
+   ],
+   "about": "A wheeled UBTECH robot stacks cardboard boxes in a demo at the World Robot Conference in Beijing, August 2026",
+   "seconds": 6.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Cybularny",
+   "source_page": "https://commons.wikimedia.org/wiki/File:29-04-2026_Edward_Warchocki_na_PW,_5.jpg",
+   "commons_title": "File:29-04-2026 Edward Warchocki na PW, 5.jpg",
+   "credit": "ภาพ: Cybularny / Wikimedia Commons (CC0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=zFtLm_XqZD0",
+   "source_page": "https://www.youtube.com/watch?v=zFtLm_XqZD0",
+   "title": "Beijing store stocks humanoid robots from over 40 Chinese brands | REUTERS",
+   "cut": [
+    72.5,
+    78.8
+   ],
+   "about": "A band of humanoid robots plays at a robot store in Beijing, August 2025. Not the CASBOT band from the 2026 World Robot Conference.",
+   "seconds": 6.31,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=-7ASfRSXnHE",
+   "source_page": "https://www.youtube.com/watch?v=-7ASfRSXnHE",
+   "title": "Inside China’s humanoid robot boom",
+   "cut": [
+    9.2,
+    15.2
+   ],
+   "about": "EngineAI humanoid robots box in front of a crowd, and one falls over, at a robot show in China",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tim Wu",
+   "source_page": "https://commons.wikimedia.org/wiki/File:XPeng_PX5_at_Auto_Guangzhou_2023_20231126-D.jpg",
+   "commons_title": "File:XPeng PX5 at Auto Guangzhou 2023 20231126-D.jpg",
+   "credit": "ภาพ: Tim Wu / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2025-RuinDig_0564.jpg",
+   "commons_title": "File:Japan-Mobility-Show-2025-RuinDig 0564.jpg",
+   "credit": "ภาพ: RuinDig/Yuki Uchida / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "SABAIEE HuangChuis MMADEEG",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E6%99%AF%E5%BE%9E%E8%B7%AF_Jingcong_Road_n_%E5%92%8C%E5%8C%AF%E8%B7%AF_HeHui_Road_shop_%E9%8A%80%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%89%99_Galbot_Store_beverage_booth_HooLoo_Coffee_October_2025_R12S_03.jpg",
+   "commons_title": "File:SZ 深圳 Shenzhen 寶安 BaoAn 景從路 Jingcong Road n 和匯路 HeHui Road shop 銀河太空艙 Galbot Store beverage booth HooLoo Coffee October 2025 R12S 03.jpg",
+   "credit": "ภาพ: SABAIEE HuangChuis MMADEEG / Wikimedia Commons (CC0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "TurnOnTheNight",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robot_in_7Fresh_Kitchen%26Coffee,_Changying_Paradise_Walk_20261121193312.jpg",
+   "commons_title": "File:Robot in 7Fresh Kitchen&Coffee, Changying Paradise Walk 20261121193312.jpg",
+   "credit": "ภาพ: TurnOnTheNight / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Cory M. Grenier",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Automated_Robots_Replace_Workers_in_China.jpg",
+   "commons_title": "File:Automated Robots Replace Workers in China.jpg",
+   "credit": "ภาพ: Cory M. Grenier / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tim Wu",
+   "source_page": "https://commons.wikimedia.org/wiki/File:XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+   "commons_title": "File:XPeng Iron at Auto Guangzhou 2025 20251123.jpg",
+   "credit": "ภาพ: Tim Wu / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card0",
+   "focus": "50% 8%"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "SABAIEE HuangChuis MMADEEG",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E6%99%AF%E5%BE%9E%E8%B7%AF_Jingcong_Road_outdoor_booth_Galbot_HOOLOO_Coffee_Beverage_October_2025_R12S_01.jpg",
+   "commons_title": "File:SZ 深圳 Shenzhen 寶安 BaoAn 景從路 Jingcong Road outdoor booth Galbot HOOLOO Coffee Beverage October 2025 R12S 01.jpg",
+   "credit": "ภาพ: SABAIEE HuangChuis MMADEEG / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Enric",
+   "source_page": "https://commons.wikimedia.org/wiki/File:044_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_robot_androide_LimX_Luna.jpg",
+   "commons_title": "File:044 MNACTEC (Terrassa), exposició temporal Robots, robot androide LimX Luna.jpg",
+   "credit": "ภาพ: Enric / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card2",
+   "focus": "50% 21%"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: techtimes.com",
+   "source_page": "https://www.techtimes.com/articles/326382/20260902/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.htm",
+   "about": "Page headline: China Builds Humanoid Robots Faster Than Any Factory Can Actually Use Them",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://d.techtimes.com/en/full/474478/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.jpg": "HTTP Error 403: Forbidden",
+  "https://d.techtimes.com/en/full/474478/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.jpg?w=836&f": "HTTP Error 403: Forbidden",
+  "https://www.techtimes.com/articles/326382/20260902/china-builds-humanoid-robots-faster-any-factory-can-actually-use-them.htm": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:40:00+07:00",
+ "title": "China reportedly to ship 50,000+ humanoids, few to factories",
+ "caption_th": {
+  "hook": "จีนจ่อส่งหุ่นฮิวแมนนอยด์กว่า 50,000 ตัว",
+  "cards": [
+   {
+    "head": "คาดการณ์",
+    "text": "FT รายงานว่าปี 2026 จีนจะส่งมอบหุ่นกว่า 50,000 ตัว"
+   },
+   {
+    "head": "หางาน",
+    "text": "คาดว่าไม่ถึง 1 ใน 5 จะได้ทำงานโรงงานหรือคลังสินค้า"
+   },
+   {
+    "head": "เพราะอะไร",
+    "text": "AI ยังรับงานหลากหลายไม่ได้ และยังไม่คุ้มทุน"
+   }
+  ],
+  "takeaway": "หุ่นหางานเพียบ แต่ส่วนใหญ่ยังไม่ได้งานโรงงาน"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "FT: คาดส่งมอบกว่า 50,000 ตัวในปี 2026",
+  "ไม่ถึง *1 ใน 5* จะได้งานโรงงานหรือโกดัง",
+  "ส่วนใหญ่ไปงาน*บันเทิงและการศึกษา*",
+  "AI ยังรับงานหลากหลาย*ไม่ได้* ไม่คุ้มทุน",
+  "ม.ค.-ก.ย. จีนครอง*กว่า 95%* ของโลก",
+  "แต่*ตัวเลขประเมิน*ชี้ว่ามีงานจริงบ้าง",
+  "หลายโรงงานจีนใช้*แขนกล*อยู่แล้ว"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Job seekers",
+   "label_th": "หุ่นหางาน"
+  },
+  {
+   "beat": 3,
+   "label": "Why",
+   "label_th": "เพราะอะไร"
+  },
+  {
+   "beat": 5,
+   "label": "Real work",
+   "label_th": "งานจริง"
+  },
+  {
+   "beat": 6,
+   "label": "Competition",
+   "label_th": "คู่แข่ง"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Job seekers"
+    },
+    {
+     "icon": "doc",
+     "label": "50,000+ due"
+    }
+   ],
+   "cues": [
+    "หุ่น",
+    "50,000"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Factory job",
+   "heavy": "Other places"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "book",
+     "label": "Classrooms"
+    },
+    {
+     "icon": "star",
+     "label": "Robot rock band"
+    }
+   ],
+   "cues": [
+    "การศึกษา",
+    "วงร็อก"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Skills: not enough yet",
+    "Pay: not worth it yet"
+   ],
+   "cues": [
+    "AI",
+    "คุ้ม"
+   ]
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "China: 95%+",
+   "note": "World shipments, Jan-Sep 2026"
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "2025 output: about 10% in use",
+    "Shipments: about 20% at work"
+   ],
+   "cues": [
+    "10",
+    "20"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Job seeker"
+    },
+    {
+     "icon": "bolt",
+     "label": "Robot arm has job"
+    }
+   ],
+   "cues": [
+    "ฮิวแมนนอยด์",
+    "แขนกล"
+   ]
+  }
+ },
+ "say": {
+  "hook": "หุ่นหางาน! จีนจ่อส่งกว่า 50,000 ตัว แต่น้อยตัวได้เข้าโรงงาน",
+  "beat0": "มีรายงานจาก Financial Times ว่าปีนี้จีนจะส่งมอบหุ่นฮิวแมนนอยด์กว่า 50,000 ตัว",
+  "beat1": "และคาดว่าไม่ถึง 1 ใน 5 จะได้ทำงานในโรงงานหรือคลังสินค้า",
+  "beat2": "ส่วนใหญ่ไปงานบันเทิงและการศึกษา อย่างวงร็อกหุ่นยนต์ในปักกิ่ง",
+  "beat3": "เพราะ AI ยังรับงานหลากหลายในสายผลิตไม่ได้ และงานซ้ำ ๆ ก็ยังไม่คุ้มทุน",
+  "beat4": "ยังไม่จบแค่นี้! สามไตรมาสแรกของปี 2026 จีนครองยอดส่งมอบโลกกว่า 95%",
+  "beat5": "แต่บางส่วนได้งานจริง Interact Analysis ประเมินราว 10% ของที่ผลิตทั่วโลกปี 2025 และอีกค่าราว 20% ของที่ส่งมอบ",
+  "beat6": "คู่แข่งของฮิวแมนนอยด์คือแขนกล ผู้เชี่ยวชาญรายหนึ่งชี้ว่าหลายโรงงานจีนใช้อยู่แล้ว",
+  "card0": "สรุปประเด็น! หนึ่ง มีรายงานว่าปีนี้จีนจะส่งหุ่นกว่า 50,000 ตัว",
+  "card1": "สอง คาดว่าไม่ถึง 1 ใน 5 จะได้งานโรงงานหรือคลังสินค้า",
+  "card2": "สาม AI ยังไม่เก่งพอ และหุ่นยังไม่คุ้มทุน",
+  "close": "หุ่นหางานกันเพียบ แต่ส่วนใหญ่ยังไม่ได้งานโรงงาน"
+ },
+ "say_en": {
+  "hook": "Robot job hunt! China's due to ship 50,000, few for factories.",
+  "beat0": "The Financial Times reports over 50,000 humanoids are due this year.",
+  "beat1": "Fewer than one in five are expected to do factory or warehouse work.",
+  "beat2": "Most go to entertainment and education, like a Beijing robot band.",
+  "beat3": "AI can't yet handle varied tasks, and robots don't pay off yet.",
+  "beat4": "China made up over 95% of world shipments in the first three quarters of 2026!",
+  "beat5": "But Interact Analysis estimates about 10% of 2025 global output and, separately, about 20% of shipments do real work.",
+  "beat6": "Their rival: robot arms many Chinese factories already use, one expert says.",
+  "card0": "Recap! One: over 50,000 humanoids are reportedly due.",
+  "card1": "Two: under one in five are expected in factory-type work.",
+  "card2": "Three: the skills and the payback aren't there yet.",
+  "close": "Lots of robot job seekers, but most miss the factory job."
+ },
+ "say_zh": {
+  "hook": "机器人求职难！中国预计出5万台，进厂少！",
+  "beat0": "金融时报报道，今年中国预计出货超5万台人形机器人。",
+  "beat1": "但预计不到五分之一进工厂或仓库。",
+  "beat2": "多数用于娱乐和教育，比如北京的机器人乐队。",
+  "beat3": "AI还应付不了多样任务，机器人也还不划算。",
+  "beat4": "还没完！2026年前三季度，中国占全球出货超95%！",
+  "beat5": "但据Interact Analysis估计，2025年产量约10%、出货约20%在实际应用。",
+  "beat6": "对手是机械臂，一位专家说许多中国工厂早已在用。",
+  "card0": "总结一下！第一，据报道预计出货超5万台。",
+  "card1": "第二，预计不到五分之一进厂。",
+  "card2": "第三，能力和回报都还不够。",
+  "close": "机器人求职者多，多数没进工厂。"
+ }
+}
