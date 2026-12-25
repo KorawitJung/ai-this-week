@@ -1,0 +1,16 @@
+ที่มา
+- https://www.b2bnn.com/2026/12/micron-quarterly-results-memory-shortage/
+- https://thenextweb.com/news/micron-record-quarter-memory-shortage-2028
+- https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5
+- https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_8GB_Memory_Chip_(50120709591).jpg (Jeff Geerling from St. Louis, USA, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg (Thingreenline4546, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg (C. Spille/pcgameshardware.de, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:AMD@14nm@GCN_5th_gen@Vega10@Radeon_RX_Vega_64@HBM_DRAM_Die@_Stack-DSC08974-DSC09078_-_ZS-retouched.jpg (Fritzchens Fritz, CC0)
+- https://www.youtube.com/watch?v=0UIVO8yjh7k
+- https://commons.wikimedia.org/wiki/File:Cabinet_Asile.jpg (Robert.Harker, CC BY-SA 3.0)
+- https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4,_2_GB_RAM_version_2.jpg (Suyash.dwivedi, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg (Laserlicht, CC BY-SA 4.0)
+- https://www.youtube.com/watch?v=RgPs01fNjvU
+- https://commons.wikimedia.org/wiki/File:Galaxy_S26_series.jpg (Kyu3a, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Micron_Crucial_32GB_DDR4-2666_LRDIMM_ECC_MTA36ASF4G72LZ-2G6D1SG_-_rear_view.jpg (ITEagle Europe - Sebastiaan Broekhoven, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Crucial_32GB_DDR5-4800_SODIMM_CT32G48C40S5.M16A1_-_front_view.jpg (ITEagle Europe - Sebastiaan Broekhoven, CC BY-SA 4.0)

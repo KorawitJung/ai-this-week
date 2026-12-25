@@ -1,0 +1,255 @@
+{
+ "title": "Micron says its 2027 AI memory is already sold out",
+ "hook": "Micron's *2027 AI memory* is sold out",
+ "cards": [
+  {
+   "head": "Booked out",
+   "text": "Micron's *HBM* for calendar 2027 is sold out, its CEO said"
+  },
+  {
+   "head": "Latest quarter",
+   "text": "*$63.61 billion*, more than 4 times a year earlier"
+  },
+  {
+   "head": "For buyers",
+   "text": "Less memory is left for *consumer* devices"
+  }
+ ],
+ "beats": [
+  "CEO: all of *2027* HBM is already sold",
+  "HBM is *stacked* memory for AI chips",
+  "#$63.61 billion# in *one quarter*",
+  "Data centers: almost *two-thirds* of it",
+  "A 2GB Pi 4: $35 before, now *$67.50*",
+  "But *PCs* and *phones* feel the squeeze",
+  "Tight supply seen into *2028*"
+ ],
+ "beats_th": [
+  "ซีอีโอ: HBM ปี *2027* ขายหมดแล้ว",
+  "HBM คือหน่วยความจำ *ซ้อนชั้น* ของชิป AI",
+  "ไตรมาสเดียว *63.61 พันล้านดอลลาร์*",
+  "ศูนย์ข้อมูลทำได้เกือบ *2 ใน 3*",
+  "Pi 4 รุ่น 2GB จาก $35 เป็น *$67.50*",
+  "แต่ *พีซี* และ *มือถือ* เจอของตึง",
+  "คาดของตึงตัวยาวถึง *2028*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "Booked out",
+   "label_th": "ถูกจองหมด"
+  },
+  {
+   "beat": 2,
+   "label": "The numbers",
+   "label_th": "ตัวเลข"
+  },
+  {
+   "beat": 4,
+   "label": "Your gadgets",
+   "label_th": "ของใกล้ตัว"
+  },
+  {
+   "beat": 6,
+   "label": "What's next",
+   "label_th": "ขั้นต่อไป"
+  }
+ ],
+ "takeaway": "Micron's AI memory *shelf* is booked ahead",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "AI memory shelf"
+    },
+    {
+     "icon": "book",
+     "label": "2027 booked"
+    }
+   ],
+   "cues": [
+    "HBM",
+    "2027"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Memory"
+    },
+    {
+     "icon": "server",
+     "label": "Stacked"
+    },
+    {
+     "icon": "bolt",
+     "label": "AI chip"
+    }
+   ],
+   "cues": [
+    "หน่วยความจำ",
+    "ซ้อน",
+    "ชิป"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "$63.61B"
+    },
+    {
+     "icon": "bolt",
+     "label": "Over 4x a year ago"
+    }
+   ],
+   "cues": [
+    "63.61",
+    "4"
+   ]
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "Other units",
+   "heavy": "Data centers"
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "2GB Pi 4"
+    },
+    {
+     "icon": "doc",
+     "label": "Once $35"
+    },
+    {
+     "icon": "alert",
+     "label": "Now higher"
+    }
+   ],
+   "cues": [
+    "2GB",
+    "35",
+    "67.50"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Shelf: AI first"
+    },
+    {
+     "icon": "users",
+     "label": "PCs, phones"
+    },
+    {
+     "icon": "chip",
+     "label": "Less left"
+    }
+   ],
+   "cues": [
+    "AI",
+    "พีซี",
+    "น้อย"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Shelf: tight 2028"
+    },
+    {
+     "icon": "home",
+     "label": "New clean rooms"
+    },
+    {
+     "icon": "seed",
+     "label": "Slow ramp-up"
+    }
+   ],
+   "cues": [
+    "ตึง",
+    "ห้องผลิต",
+    "ค่อย"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "HBM ปี 2027 ของ Micron ขายหมดแล้ว",
+  "cards": [
+   {
+    "head": "จองหมดแล้ว",
+    "text": "ซีอีโอ Micron บอกว่า HBM ของบริษัทสำหรับปี 2027 ขายหมดแล้ว"
+   },
+   {
+    "head": "ไตรมาสล่าสุด",
+    "text": "รายได้ 63.61 พันล้านดอลลาร์ มากกว่า 4 เท่าของปีก่อน"
+   },
+   {
+    "head": "ฝั่งคนซื้อของ",
+    "text": "หน่วยความจำเหลือให้อุปกรณ์ทั่วไปน้อยลง"
+   }
+  ],
+  "takeaway": "ชั้นวาง HBM ของ Micron ถูกจองก่อนของจะมา"
+ },
+ "say": {
+  "hook": "ชั้นวางเกลี้ยง! HBM ปี 2027 ของ Micron ถูกจองหมดแล้ว",
+  "beat0": "ซีอีโอบอกว่า HBM ของบริษัทสำหรับปี 2027 ตกลงราคาและจำนวนแล้ว",
+  "beat1": "HBM คือหน่วยความจำที่วางซ้อนกันเป็นชั้น ใช้อยู่ในชิปเร่งงาน AI",
+  "beat2": "ไตรมาสล่าสุดรายได้ 63.61 พันล้านดอลลาร์ มากกว่า 4 เท่าของปีก่อน",
+  "beat3": "ศูนย์ข้อมูลทำได้เกือบ 2 ใน 3 ของทั้งหมด",
+  "beat4": "ยังไม่จบแค่นี้! Raspberry Pi 4 รุ่น 2GB จาก 35 ดอลลาร์ ตอนนี้ 67.50",
+  "beat5": "แต่... AI ได้ของก่อน พีซีและมือถือเหลือน้อยลง ส่วน Samsung ขึ้นราคา S26 รุ่นส่วนใหญ่ 100 ดอลลาร์",
+  "beat6": "Micron คาดว่าจะตึงถึงปี 2028 ห้องผลิตใหม่ปีนั้นจะค่อย ๆ เพิ่มผลผลิต",
+  "card0": "สรุปประเด็น! หนึ่ง HBM ปี 2027 ของ Micron ขายหมดแล้ว",
+  "card1": "สอง รายได้ไตรมาสมากกว่า 4 เท่าของปีก่อน",
+  "card2": "สาม ของสำหรับอุปกรณ์ทั่วไปเหลือน้อยลง",
+  "close": "ชั้นวางหน่วยความจำ AI ของ Micron ถูกจองล่วงหน้าแล้ว"
+ },
+ "say_en": {
+  "hook": "Shelf cleared! Micron's 2027 AI memory is sold out!",
+  "beat0": "Its CEO says 2027 HBM prices and volumes are set.",
+  "beat1": "HBM is memory stacked in layers, used in AI accelerators.",
+  "beat2": "Last quarter's revenue was $63.61 billion, over four times a year earlier.",
+  "beat3": "Data centers brought in almost two-thirds.",
+  "beat4": "There's more! A 2GB Raspberry Pi 4, once $35, is now $67.50.",
+  "beat5": "But AI comes first, PCs and phones get less, and Samsung added $100 to most S26 models.",
+  "beat6": "Micron expects tight supply into 2028, with new clean rooms ramping slowly.",
+  "card0": "Recap! One: Micron's 2027 HBM is sold out.",
+  "card1": "Two: quarterly revenue is over four times last year's.",
+  "card2": "Three: less memory is left for consumer devices.",
+  "close": "Micron's AI memory shelf is already booked ahead."
+ },
+ "say_zh": {
+  "hook": "货架订空了！美光2027年AI内存售罄！",
+  "beat0": "CEO称，2027年HBM价量已定。",
+  "beat1": "HBM是层层堆叠的内存，用于AI加速芯片。",
+  "beat2": "上季营收636.1亿美元，是一年前的4倍多。",
+  "beat3": "数据中心占近三分之二。",
+  "beat4": "还没完！2GB树莓派4从35美元涨到67.50。",
+  "beat5": "但AI优先，电脑手机分到更少，三星多数S26涨价100美元。",
+  "beat6": "美光预计紧张持续到2028年，新产能爬坡缓慢。",
+  "card0": "总结一下！第一，美光2027年HBM售罄。",
+  "card1": "第二，季度营收是去年4倍多。",
+  "card2": "第三，消费设备分得更少。",
+  "close": "美光AI内存货架早订走了。"
+ },
+ "voice": "edge"
+}

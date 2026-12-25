@@ -1,0 +1,267 @@
+{
+ "story": {
+  "title_th": "Photoshop และ Lightroom เพิ่มสวิตช์ปิดฟีเจอร์ Generative AI ทั้งหมด",
+  "summary_th": "Adobe ประกาศเมื่อ 16 ธ.ค. 2026 เพิ่มตัวเลือกปิดฟีเจอร์ Generative AI ทั้งหมดใน Photoshop 28.1, Lightroom 10.1 และ Lightroom Classic 16.1 ค่าเริ่มต้นยังเปิดอยู่ ผู้ใช้ต้องเอาเครื่องหมายออกเอง",
+  "title_en": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+  "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+  "source": "Adobe Blog",
+  "pages": [
+   "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+   "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/",
+   "https://fstoppers.com/artificial-intelligence/photoshop-and-lightroom-now-have-generative-ai-switch-and-photoshop-it-also-906044",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2FJdnFEMFJXT1V0N21kam41c2hNbmNiRHB0RzA4MU9jUGk1QVpBQjI2cjNaTEo3Q1lqWjZaWDFSaHNHRVFGVkNTNExOeEt3T2JUTkFYUTJCdm9YcUk4VnlpNDQ1RGZSTlE4OWpDUFB3Y2pUaklObC05ZlFqVk5TTWlQTnhXWDViOXVWdE1yRk9Fdw?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "On December 16, 2026 Adobe introduced a setting that turns off all generative AI features in Photoshop and Lightroom. It covers Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom.",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   },
+   {
+    "text": "Users uncheck \"Enable generative AI features\" in Preferences after updating to Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1.",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   },
+   {
+    "text": "Generative AI stays on by default. Photoshop keeps the tools visible but grayed out.",
+    "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
+   },
+   {
+    "text": "Generative Fill is one of the 5 most-used features in Photoshop, and nearly a third of users use Lightroom's generative AI features, Adobe says.",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   },
+   {
+    "text": "Adobe says a photojournalist may need to work without generative AI altogether to meet editorial requirements.",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   },
+   {
+    "text": "Non-generative AI such as Select Subject in Photoshop and Masking in Lightroom keeps working.",
+    "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
+   },
+   {
+    "text": "The setting does not remove generative AI metadata already in files and does not turn off generative AI in third-party plugins.",
+    "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
+   },
+   {
+    "text": "Illustrator and InDesign get the setting in January, Premiere and After Effects in spring.",
+    "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "images": [
+  {
+   "kind": "page_image",
+   "file": "img/2-3.webp",
+   "credit": "ภาพ: ghacks.net",
+   "source_page": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/",
+   "image_url": "https://www.ghacks.net/wp-content/uploads/2026/12/photoshop-enable-generative-ai-features-setting.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adobe_HQ_-_2.jpg",
+   "commons_title": "File:Adobe HQ - 2.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.webp",
+   "credit": "ภาพ: fstoppers.com",
+   "source_page": "https://fstoppers.com/artificial-intelligence/photoshop-and-lightroom-now-have-generative-ai-switch-and-photoshop-it-also-906044",
+   "image_url": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/adobe-hq-2009-lead.jpg.webp?itok=SELD5Tk1",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/2-2.webp",
+   "credit": "ภาพ: ghacks.net",
+   "source_page": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/",
+   "image_url": "https://www.ghacks.net/wp-content/uploads/2026/12/photoshop-lightroom-turn-off-generative-ai.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "source_page": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "title": "This system could help detect AI fakes if we can get everyone onboard",
+   "cut": [
+    150.3,
+    156.3
+   ],
+   "about": "A photo open in Photoshop on a computer, with the export menu and Content Credentials panel (The Verge, 2024)",
+   "seconds": 6.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Monmar Comunicació from Vic",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lightroom_br_(37527831821).jpg",
+   "commons_title": "File:Lightroom br (37527831821).jpg",
+   "credit": "ภาพ: Monmar Comunicació from Vic / Wikimedia Commons (CC BY-SA 2.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "source_page": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "title": "This system could help detect AI fakes if we can get everyone onboard",
+   "cut": [
+    184.9,
+    190.1
+   ],
+   "about": "A photographer shoots a portrait on a New York street, then a close-up of the camera (The Verge, 2024)",
+   "seconds": 5.2,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tiponjugu",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photojournalists_covering_Rugby_Africa.jpg",
+   "commons_title": "File:Photojournalists covering Rugby Africa.jpg",
+   "credit": "ภาพ: Tiponjugu / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "source_page": "https://www.youtube.com/watch?v=itBu_g0TGgA",
+   "title": "This system could help detect AI fakes if we can get everyone onboard",
+   "cut": [
+    217.0,
+    223.8
+   ],
+   "about": "The Content Credentials panel in Photoshop, listing the edits and AI tools recorded in a file (The Verge, 2024)",
+   "seconds": 6.8,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Adobe_Illustrator_CC_icon.svg",
+   "author": "™/®Adobe Inc.",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adobe_Illustrator_CC_icon.svg",
+   "commons_title": "File:Adobe Illustrator CC icon.svg",
+   "credit": "ภาพ: ™/®Adobe Inc. / Wikimedia Commons (Public domain)",
+   "file": "img/commons-10.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Adobe_After_Effects_CC_icon.svg",
+   "author": "™/®Adobe Inc.",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adobe_After_Effects_CC_icon.svg",
+   "commons_title": "File:Adobe After Effects CC icon.svg",
+   "credit": "ภาพ: ™/®Adobe Inc. / Wikimedia Commons (Public domain)",
+   "file": "img/commons-11.png",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Xnatedawgx",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adobe_Systems_East_Tower,_San_Jose,_CA,_SW_corner_2024-02-28.jpg",
+   "commons_title": "File:Adobe Systems East Tower, San Jose, CA, SW corner 2024-02-28.jpg",
+   "credit": "ภาพ: Xnatedawgx / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Dinkun Chen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LG_gram_Pro_16_(2024)_16Z90SPG_(4).jpg",
+   "commons_title": "File:LG gram Pro 16 (2024) 16Z90SPG (4).jpg",
+   "credit": "ภาพ: Dinkun Chen / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Pedro Ribeiro Simões from Lisboa, Portugal",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_digital_photojournalist_(50383451427).jpg",
+   "commons_title": "File:A digital photojournalist (50383451427).jpg",
+   "credit": "ภาพ: Pedro Ribeiro Simões from Lisboa, Portug / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2",
+   "focus": "50% 14%"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: blog.adobe.com",
+   "source_page": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+   "about": "Page headline: Expanding choice, control and transparency over Generative AI across Creative Cloud",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

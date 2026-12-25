@@ -1,0 +1,512 @@
+{
+ "id": "2026-12-25-9",
+ "story": {
+  "title_th": "Unitree ส่งหุ่นยนต์ฮิวแมนนอยด์เข้าทำงานในโรงงานชิ้นส่วนรถยนต์",
+  "summary_th": "Unitree ประกาศเมื่อ 23 ธ.ค. 2026 ว่าส่งหุ่นยนต์สองแขนรุ่น G1-D เข้าโรงงานชิ้นส่วนภายในรถยนต์ในจีน ทำหน้าที่หยิบชิ้นงานเข้าออกเครื่อง แต่บริษัทยอมรับว่าประสิทธิภาพและความเสถียรระยะยาวยังต้องปรับปรุง",
+  "title_en": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+  "source": "SCMP Tech",
+  "pages": [
+   "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+   "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87",
+   "https://que.com/unitree-puts-dual-arm-g1-d-humanoids-on-an-auto-parts-line-and-the-real-test-is-changeover-not-the-grasp/",
+   "https://finance.biggo.com/news/27a09db2-0846-4d59-9c92-2443e14db5e1"
+  ],
+  "facts": [
+   {
+    "text": "Unitree said on December 23, 2026 it deployed its dual-arm G1-D humanoid at a car parts factory. The unnamed Chinese customer makes interior parts such as seats, headrests and armrests.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "The robot loads and unloads several kinds of workpieces.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "Flexible sheet parts bend when lifted, and shells with openings must be gripped at the right spot to enter the fixture at the correct angle.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "A Code Agent writes the work sequence, position checks and retry conditions; an embodied model handles grasping and alignment.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "After a failed task a cloud agent relocates the part, adjusts the gripper angle and tries again, and the failure is stored as training data.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "A lifting column gives a vertical working range of 0 to 2 meters.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "Unitree says precision, control speed and service life basically met the needs of the tested workstations, but efficiency and long-term stability still need improvement.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "Unitree did not disclose how many robots were deployed, cycle times or uptime.",
+    "url": "https://letsdatascience.com/news/unitree-deploys-g1-d-humanoid-robot-at-auto-parts-factory-bda3fc87"
+   },
+   {
+    "text": "China accounted for about 97 per cent of humanoid robot shipments in the third quarter of 2026.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+   }
+  ]
+ },
+ "from": "named by the owner in chat, 2026-12-25",
+ "hook": "Unitree humanoid: *new hire* on probation",
+ "cards": [
+  {
+   "head": "The job",
+   "text": "*G1-D* loads and unloads parts at a car parts factory"
+  },
+  {
+   "head": "How it works",
+   "text": "Code sets the steps, an *AI model* handles the grip"
+  },
+  {
+   "head": "Not there yet",
+   "text": "Unitree says *efficiency* and stability need work"
+  }
+ ],
+ "beats": [
+  "*Dec 23*: Unitree reveals a factory job",
+  "Its job: *load* and *unload* parts",
+  "Soft sheets *bend*, shells need the right grip",
+  "Code plans the steps, *AI* grips",
+  "Fail? It *retries* and saves the lesson",
+  "But Unitree says it still *needs work*",
+  "China: about *97%* of humanoid shipments"
+ ],
+ "takeaway": "The new hire is working, but *probation* is not over",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Sayanesy",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+   "commons_title": "File:Unitree G1.jpg",
+   "credit": "ภาพ: Sayanesy / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=1kV53MouGiU",
+   "source_page": "https://www.youtube.com/watch?v=1kV53MouGiU",
+   "title": "Robot leader Unitree soars in Shanghai stock debut",
+   "cut": [
+    22.0,
+    28.0
+   ],
+   "about": "Unitree humanoid robots at the company's stand at a robot show. Not the G1-D and not the car parts factory.",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Faurecia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Autositze.jpeg",
+   "commons_title": "File:Autositze.jpeg",
+   "credit": "ภาพ: Faurecia / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Pava",
+   "source_page": "https://commons.wikimedia.org/wiki/File:-_01_Alfa_Romeo_Giulietta_Car_seat_(_seats_).jpg",
+   "commons_title": "File:- 01 Alfa Romeo Giulietta Car seat ( seats ).jpg",
+   "credit": "ภาพ: Pava / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Santeri Viinamäki",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Car_head_restraint.jpg",
+   "commons_title": "File:Car head restraint.jpg",
+   "credit": "ภาพ: Santeri Viinamäki / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Faurecia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Innenraumsysteme.jpeg",
+   "commons_title": "File:Innenraumsysteme.jpeg",
+   "credit": "ภาพ: Faurecia / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=jLUUxVg53vE",
+   "source_page": "https://www.youtube.com/watch?v=jLUUxVg53vE",
+   "title": "Robots welcome German chancellor on second day of China visit",
+   "cut": [
+    38.4,
+    44.0
+   ],
+   "about": "Unitree's showroom in Hangzhou, February 2026: its humanoid robots on display, then its robot hands on a table. Not the G1-D and not the car parts factory.",
+   "seconds": 5.61,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=W8mMYraYUIU",
+   "source_page": "https://www.youtube.com/watch?v=W8mMYraYUIU",
+   "title": "China's Unitree Robotics eyeing $7 billion IPO valuation | REUTERS",
+   "cut": [
+    19.6,
+    25.6
+   ],
+   "about": "A Unitree G1 humanoid is knocked down in a boxing demo and gets back up. Not the G1-D and not the car parts factory.",
+   "seconds": 6.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Huandy618",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Unitree_Building_02.jpg",
+   "commons_title": "File:Unitree Building 02.jpg",
+   "credit": "ภาพ: Huandy618 / Wikimedia Commons (CC0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Huandy618",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Unitree_Building_04.jpg",
+   "commons_title": "File:Unitree Building 04.jpg",
+   "credit": "ภาพ: Huandy618 / Wikimedia Commons (CC0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2025-RuinDig_0545.jpg",
+   "commons_title": "File:Japan-Mobility-Show-2025-RuinDig 0545.jpg",
+   "credit": "ภาพ: RuinDig/Yuki Uchida / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2025-RuinDig_0542.jpg",
+   "commons_title": "File:Japan-Mobility-Show-2025-RuinDig 0542.jpg",
+   "credit": "ภาพ: RuinDig/Yuki Uchida / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Windmemories",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20260425_Unitree_Headquarter_02.jpg",
+   "commons_title": "File:20260425 Unitree Headquarter 02.jpg",
+   "credit": "ภาพ: Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: que.com",
+   "source_page": "https://que.com/unitree-puts-dual-arm-g1-d-humanoids-on-an-auto-parts-line-and-the-real-test-is-changeover-not-the-grasp/",
+   "about": "Page headline: Unitree Puts Dual-Arm G1-D Humanoids on an Auto Parts Line — and the Real Test Is Changeover, Not the Grasp",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://i0.wp.com/que.com/wp-content/uploads/2026/12/unitree-g1-d-humanoid-auto-parts-line-2026.jpg?resize=800%2C445&ssl": "HTTP Error 404: Not Found",
+  "https://que.com/unitree-puts-dual-arm-g1-d-humanoids-on-an-auto-parts-line-and-the-real-test-is-changeover-not-the-grasp/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:40:51+07:00",
+ "title": "Unitree puts its G1-D humanoid to work at a car parts factory",
+ "caption_th": {
+  "hook": "หุ่นฮิวแมนนอยด์เริ่มงานในโรงงานอะไหล่รถ",
+  "cards": [
+   {
+    "head": "งานที่ทำ",
+    "text": "G1-D หยิบชิ้นงานเข้าออกในโรงงานชิ้นส่วนรถยนต์"
+   },
+   {
+    "head": "ทำยังไง",
+    "text": "โค้ดวางขั้นตอน โมเดล AI คุมการหยิบจับ"
+   },
+   {
+    "head": "ยังไม่ครบ",
+    "text": "Unitree ยอมรับว่าประสิทธิภาพและความเสถียรต้องปรับ"
+   }
+  ],
+  "takeaway": "พนักงานใหม่เริ่มงานแล้ว แต่ยังไม่พ้นโปร"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "*23 ธ.ค.* Unitree เผยหุ่นเข้าโรงงานแล้ว",
+  "หน้าที่: *หยิบเข้า* และ *หยิบออก*",
+  "แผ่นอ่อน *งอได้* เปลือกต้องจับให้ถูกจุด",
+  "โค้ดวางขั้นตอน *AI* คุมการจับ",
+  "พลาดก็ *ลองใหม่* และเก็บเป็นบทเรียน",
+  "แต่ Unitree บอกว่า *ยังต้องปรับ*",
+  "จีนส่งมอบราว *97%* ของหุ่นฮิวแมนนอยด์"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "New hire",
+   "label_th": "พนักงานใหม่"
+  },
+  {
+   "beat": 2,
+   "label": "The hard part",
+   "label_th": "งานยากตรงไหน"
+  },
+  {
+   "beat": 5,
+   "label": "Still to fix",
+   "label_th": "ยังต้องปรับ"
+  },
+  {
+   "beat": 6,
+   "label": "Big picture",
+   "label_th": "ภาพใหญ่"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "New hire: G1-D"
+    },
+    {
+     "icon": "home",
+     "label": "Parts factory"
+    }
+   ],
+   "cues": [
+    "G1-D",
+    "โรงงาน"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Pick up part"
+    },
+    {
+     "icon": "server",
+     "label": "Load"
+    },
+    {
+     "icon": "bolt",
+     "label": "Unload"
+    }
+   ],
+   "cues": [
+    "หยิบ",
+    "เข้า",
+    "ออก"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Soft sheets bend",
+    "Shells need exact grip"
+   ],
+   "cues": [
+    "แผ่น",
+    "เปลือก"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "New hire"
+    },
+    {
+     "icon": "doc",
+     "label": "Code: steps"
+    },
+    {
+     "icon": "chip",
+     "label": "AI: grip"
+    }
+   ],
+   "cues": [
+    "พนักงาน",
+    "โค้ด",
+    "โมเดล"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Miss"
+    },
+    {
+     "icon": "search",
+     "label": "Retry"
+    },
+    {
+     "icon": "book",
+     "label": "Saved"
+    }
+   ],
+   "cues": [
+    "พลาด",
+    "ลองใหม่",
+    "เก็บ"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "Probation: efficiency",
+    "Long-term stability",
+    "Robot count: not given"
+   ],
+   "cues": [
+    "ประสิทธิภาพ",
+    "เสถียร",
+    "จำนวน"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "China"
+    },
+    {
+     "icon": "star",
+     "label": "About 97%"
+    }
+   ],
+   "cues": [
+    "จีน",
+    "97"
+   ]
+  }
+ },
+ "say": {
+  "hook": "ยังไม่พ้นโปร! หุ่นสองแขนของ Unitree เข้าโรงงานอะไหล่รถแล้ว",
+  "beat0": "Unitree ประกาศเมื่อ 23 ธันวาคม ว่าหุ่น G1-D เข้าโรงงานจีนที่ทำเบาะและที่พักแขน",
+  "beat1": "งานของมันคือหยิบชิ้นงานใส่เข้าเครื่อง แล้วหยิบออก เสาปรับระดับทำงานได้ 0 ถึง 2 เมตร",
+  "beat2": "ที่ยากคือแผ่นอ่อนจะงอตอนยก เปลือกที่มีช่องก็ต้องจับให้ถูกจุด",
+  "beat3": "เหมือนสอนพนักงานใหม่ โค้ดวางลำดับงาน โมเดล AI คุมการจับ",
+  "beat4": "ยังไม่จบแค่นี้! ถ้าพลาด มันปรับมือจับแล้วลองใหม่ พร้อมเก็บเป็นข้อมูลฝึก",
+  "beat5": "แต่... Unitree ยอมรับว่าประสิทธิภาพและความเสถียรยังต้องปรับ และไม่บอกจำนวนหุ่น",
+  "beat6": "ภาพใหญ่คือ ไตรมาสที่ 3 ปี 2026 จีนครองการส่งมอบหุ่นฮิวแมนนอยด์ราว 97%",
+  "card0": "สรุปประเด็น! หนึ่ง G1-D เริ่มงานในโรงงานอะไหล่รถ",
+  "card1": "สอง โค้ดวางขั้นตอน โมเดลคุมการจับ",
+  "card2": "สาม ประสิทธิภาพและความเสถียรยังต้องปรับ",
+  "close": "พนักงานใหม่ตัวนี้เริ่มงานแล้ว แต่ยังไม่พ้นโปร"
+ },
+ "say_en": {
+  "hook": "Still on probation! Unitree's humanoid is in a car parts factory!",
+  "beat0": "On December 23, Unitree said G1-D is at a Chinese car interior factory.",
+  "beat1": "It loads and unloads workpieces, with a working height of 0 to 2 meters.",
+  "beat2": "Soft sheets bend, and open shells need gripping at the right spot.",
+  "beat3": "Like a new hire: code sets steps, a model grasps.",
+  "beat4": "There's more! After a miss, it adjusts, retries, and saves training data.",
+  "beat5": "But Unitree says efficiency and long-term stability need work, and gave no robot count.",
+  "beat6": "In the third quarter of 2026, China had about 97% of humanoid shipments.",
+  "card0": "Recap! One: G1-D now handles parts at a factory.",
+  "card1": "Two: code plans, a model grips.",
+  "card2": "Three: efficiency and stability need work.",
+  "close": "This new hire has started work, but probation isn't over."
+ },
+ "say_zh": {
+  "hook": "试用中！宇树机器人进了汽车零件厂！",
+  "beat0": "宇树12月23日称，G1-D已进中国一家汽车内饰厂。",
+  "beat1": "它负责工件上下料，作业高度0到2米。",
+  "beat2": "软片一抬就弯，开口外壳要抓准位置。",
+  "beat3": "像带新人：代码定步骤，模型管抓取。",
+  "beat4": "还没完！失手后调整重试，并存为训练数据。",
+  "beat5": "但宇树称效率和长期稳定性仍需改进，也没公布数量。",
+  "beat6": "2026年第三季度，中国约占人形机器人出货量97%。",
+  "card0": "总结一下！第一，G1-D进厂上下料。",
+  "card1": "第二，代码定步，模型抓取。",
+  "card2": "第三，效率和稳定性待改进。",
+  "close": "这位新员工上岗了，但试用期还没过。"
+ }
+}

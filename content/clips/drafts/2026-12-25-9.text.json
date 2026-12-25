@@ -1,0 +1,251 @@
+{
+ "title": "Unitree puts its G1-D humanoid to work at a car parts factory",
+ "hook": "Unitree humanoid: *new hire* on probation",
+ "cards": [
+  {
+   "head": "The job",
+   "text": "*G1-D* loads and unloads parts at a car parts factory"
+  },
+  {
+   "head": "How it works",
+   "text": "Code sets the steps, an *AI model* handles the grip"
+  },
+  {
+   "head": "Not there yet",
+   "text": "Unitree says *efficiency* and stability need work"
+  }
+ ],
+ "beats": [
+  "*Dec 23*: Unitree reveals a factory job",
+  "Its job: *load* and *unload* parts",
+  "Soft sheets *bend*, shells need the right grip",
+  "Code plans the steps, *AI* grips",
+  "Fail? It *retries* and saves the lesson",
+  "But Unitree says it still *needs work*",
+  "China: about *97%* of humanoid shipments"
+ ],
+ "beats_th": [
+  "*23 ธ.ค.* Unitree เผยหุ่นเข้าโรงงานแล้ว",
+  "หน้าที่: *หยิบเข้า* และ *หยิบออก*",
+  "แผ่นอ่อน *งอได้* เปลือกต้องจับให้ถูกจุด",
+  "โค้ดวางขั้นตอน *AI* คุมการจับ",
+  "พลาดก็ *ลองใหม่* และเก็บเป็นบทเรียน",
+  "แต่ Unitree บอกว่า *ยังต้องปรับ*",
+  "จีนส่งมอบราว *97%* ของหุ่นฮิวแมนนอยด์"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "New hire",
+   "label_th": "พนักงานใหม่"
+  },
+  {
+   "beat": 2,
+   "label": "The hard part",
+   "label_th": "งานยากตรงไหน"
+  },
+  {
+   "beat": 5,
+   "label": "Still to fix",
+   "label_th": "ยังต้องปรับ"
+  },
+  {
+   "beat": 6,
+   "label": "Big picture",
+   "label_th": "ภาพใหญ่"
+  }
+ ],
+ "takeaway": "The new hire is working, but *probation* is not over",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "New hire: G1-D"
+    },
+    {
+     "icon": "home",
+     "label": "Parts factory"
+    }
+   ],
+   "cues": [
+    "G1-D",
+    "โรงงาน"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Pick up part"
+    },
+    {
+     "icon": "server",
+     "label": "Load"
+    },
+    {
+     "icon": "bolt",
+     "label": "Unload"
+    }
+   ],
+   "cues": [
+    "หยิบ",
+    "เข้า",
+    "ออก"
+   ]
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Soft sheets bend",
+    "Shells need exact grip"
+   ],
+   "cues": [
+    "แผ่น",
+    "เปลือก"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "New hire"
+    },
+    {
+     "icon": "doc",
+     "label": "Code: steps"
+    },
+    {
+     "icon": "chip",
+     "label": "AI: grip"
+    }
+   ],
+   "cues": [
+    "พนักงาน",
+    "โค้ด",
+    "โมเดล"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "alert",
+     "label": "Miss"
+    },
+    {
+     "icon": "search",
+     "label": "Retry"
+    },
+    {
+     "icon": "book",
+     "label": "Saved"
+    }
+   ],
+   "cues": [
+    "พลาด",
+    "ลองใหม่",
+    "เก็บ"
+   ]
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "Probation: efficiency",
+    "Long-term stability",
+    "Robot count: not given"
+   ],
+   "cues": [
+    "ประสิทธิภาพ",
+    "เสถียร",
+    "จำนวน"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "China"
+    },
+    {
+     "icon": "star",
+     "label": "About 97%"
+    }
+   ],
+   "cues": [
+    "จีน",
+    "97"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "หุ่นฮิวแมนนอยด์เริ่มงานในโรงงานอะไหล่รถ",
+  "cards": [
+   {
+    "head": "งานที่ทำ",
+    "text": "G1-D หยิบชิ้นงานเข้าออกในโรงงานชิ้นส่วนรถยนต์"
+   },
+   {
+    "head": "ทำยังไง",
+    "text": "โค้ดวางขั้นตอน โมเดล AI คุมการหยิบจับ"
+   },
+   {
+    "head": "ยังไม่ครบ",
+    "text": "Unitree ยอมรับว่าประสิทธิภาพและความเสถียรต้องปรับ"
+   }
+  ],
+  "takeaway": "พนักงานใหม่เริ่มงานแล้ว แต่ยังไม่พ้นโปร"
+ },
+ "say": {
+  "hook": "ยังไม่พ้นโปร! หุ่นสองแขนของ Unitree เข้าโรงงานอะไหล่รถแล้ว",
+  "beat0": "Unitree ประกาศเมื่อ 23 ธันวาคม ว่าหุ่น G1-D เข้าโรงงานจีนที่ทำเบาะและที่พักแขน",
+  "beat1": "งานของมันคือหยิบชิ้นงานใส่เข้าเครื่อง แล้วหยิบออก เสาปรับระดับทำงานได้ 0 ถึง 2 เมตร",
+  "beat2": "ที่ยากคือแผ่นอ่อนจะงอตอนยก เปลือกที่มีช่องก็ต้องจับให้ถูกจุด",
+  "beat3": "เหมือนสอนพนักงานใหม่ โค้ดวางลำดับงาน โมเดล AI คุมการจับ",
+  "beat4": "ยังไม่จบแค่นี้! ถ้าพลาด มันปรับมือจับแล้วลองใหม่ พร้อมเก็บเป็นข้อมูลฝึก",
+  "beat5": "แต่... Unitree ยอมรับว่าประสิทธิภาพและความเสถียรยังต้องปรับ และไม่บอกจำนวนหุ่น",
+  "beat6": "ภาพใหญ่คือ ไตรมาสที่ 3 ปี 2026 จีนครองการส่งมอบหุ่นฮิวแมนนอยด์ราว 97%",
+  "card0": "สรุปประเด็น! หนึ่ง G1-D เริ่มงานในโรงงานอะไหล่รถ",
+  "card1": "สอง โค้ดวางขั้นตอน โมเดลคุมการจับ",
+  "card2": "สาม ประสิทธิภาพและความเสถียรยังต้องปรับ",
+  "close": "พนักงานใหม่ตัวนี้เริ่มงานแล้ว แต่ยังไม่พ้นโปร"
+ },
+ "say_en": {
+  "hook": "Still on probation! Unitree's humanoid is in a car parts factory!",
+  "beat0": "On December 23, Unitree said G1-D is at a Chinese car interior factory.",
+  "beat1": "It loads and unloads workpieces, with a working height of 0 to 2 meters.",
+  "beat2": "Soft sheets bend, and open shells need gripping at the right spot.",
+  "beat3": "Like a new hire: code sets steps, a model grasps.",
+  "beat4": "There's more! After a miss, it adjusts, retries, and saves training data.",
+  "beat5": "But Unitree says efficiency and long-term stability need work, and gave no robot count.",
+  "beat6": "In the third quarter of 2026, China had about 97% of humanoid shipments.",
+  "card0": "Recap! One: G1-D now handles parts at a factory.",
+  "card1": "Two: code plans, a model grips.",
+  "card2": "Three: efficiency and stability need work.",
+  "close": "This new hire has started work, but probation isn't over."
+ },
+ "say_zh": {
+  "hook": "试用中！宇树机器人进了汽车零件厂！",
+  "beat0": "宇树12月23日称，G1-D已进中国一家汽车内饰厂。",
+  "beat1": "它负责工件上下料，作业高度0到2米。",
+  "beat2": "软片一抬就弯，开口外壳要抓准位置。",
+  "beat3": "像带新人：代码定步骤，模型管抓取。",
+  "beat4": "还没完！失手后调整重试，并存为训练数据。",
+  "beat5": "但宇树称效率和长期稳定性仍需改进，也没公布数量。",
+  "beat6": "2026年第三季度，中国约占人形机器人出货量97%。",
+  "card0": "总结一下！第一，G1-D进厂上下料。",
+  "card1": "第二，代码定步，模型抓取。",
+  "card2": "第三，效率和稳定性待改进。",
+  "close": "这位新员工上岗了，但试用期还没过。"
+ },
+ "voice": "edge"
+}
