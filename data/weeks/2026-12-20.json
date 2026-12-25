@@ -2,7 +2,7 @@
  "week_start": "2026-12-20",
  "week_end": "2026-12-26",
  "complete": false,
- "computed": "2026-12-25",
+ "computed": "2026-12-26",
  "days_with_headlines": 6,
  "total": 797,
  "total_last": 1080,
@@ -685,8 +685,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 6,
-  "searches": 99,
+  "days_with_data": 7,
+  "searches": 108,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -704,6 +704,11 @@
     "date": "2026-12-22",
     "term": "พยากรณ์อากาศ",
     "traffic": 10000
+   },
+   {
+    "date": "2026-12-26",
+    "term": "weather tomorrow",
+    "traffic": 5000
    },
    {
     "date": "2026-12-25",
@@ -743,11 +748,6 @@
    {
     "date": "2026-12-24",
     "term": "ปัตตานี พบ ชลบุรี",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-23",
-    "term": "การพยากรณ์อากาศ",
     "traffic": 2000
    }
   ]
