@@ -686,7 +686,7 @@
  ],
  "thai_trends": {
   "days_with_data": 6,
-  "searches": 106,
+  "searches": 99,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -708,11 +708,6 @@
    {
     "date": "2026-12-25",
     "term": "weather tomorrow",
-    "traffic": 5000
-   },
-   {
-    "date": "2026-12-25",
-    "term": "ดวงจันทร์ full moon",
     "traffic": 5000
    },
    {
@@ -748,6 +743,11 @@
    {
     "date": "2026-12-24",
     "term": "ปัตตานี พบ ชลบุรี",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-23",
+    "term": "การพยากรณ์อากาศ",
     "traffic": 2000
    }
   ]
