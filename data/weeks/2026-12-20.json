@@ -3,10 +3,10 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-25",
- "days_with_headlines": 5,
- "total": 688,
+ "days_with_headlines": 6,
+ "total": 797,
  "total_last": 1080,
- "sources": 349,
+ "sources": 389,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -66,30 +66,30 @@
   },
   {
    "date": "2026-12-24",
-   "total": 74,
+   "total": 164,
    "counts": {
-    "Business": 7,
-    "Models & Research": 9,
-    "Policy & Society": 7,
-    "Products": 3,
-    "Health & Science": 0,
-    "Chips & Hardware": 4,
-    "Thailand": 26,
-    "General": 18
+    "Business": 11,
+    "Models & Research": 17,
+    "Policy & Society": 13,
+    "Products": 9,
+    "Health & Science": 2,
+    "Chips & Hardware": 10,
+    "Thailand": 52,
+    "General": 50
    }
   },
   {
    "date": "2026-12-25",
-   "total": 0,
+   "total": 19,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
+    "Business": 1,
+    "Models & Research": 1,
     "Policy & Society": 0,
-    "Products": 0,
+    "Products": 3,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 2,
+    "Thailand": 5,
+    "General": 7
    }
   },
   {
@@ -110,63 +110,62 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 55,
+   "this": 60,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 64,
+   "this": 73,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 83,
+   "this": 89,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 58,
+   "this": 67,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 18,
+   "this": 20,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 39,
+   "this": 47,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 187,
+   "this": 218,
    "last": 314
   },
   {
    "name": "General",
-   "this": 184,
+   "this": 223,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 31,
+   "this": 39,
    "last": 27,
    "top": {
-    "date": "2026-12-24",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "source": "TechCrunch",
-    "category": "Policy & Society",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "title_th": "แซม ออลต์แมนเสนอตั้งหน่วยงานรัฐบาลกลางใหม่ ชี้ความปลอดภัยของ AI ต้องได้รับความสนใจจากรัฐบาลกลาง"
+    "date": "2026-12-25",
+    "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+    "source": "NBC Montana",
+    "category": "General",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDFZc1cycW9QbDdNRzBJeEhEMmpIZHRDejBQVldEUGZ0aGxCOXdROXI2NGZyZ2ZnbDgzQ05RR0dTb0lidXhvTVVPb3hwVk52T2NLN2dTZ0J6dzNLN0hNVXl2VUJ4LUp6Nm0tOC1KUV90a0E3R2RhVmR3dmFWWlNoX1RaUXpxRTY5VkNmWGpqV2FmX2VIM0R2V2VzeVVnRlkwZDRTVnUtVTVfQW42R1hqNnZ1ZjFzLTMySWNGT2I3M2J2RTNIOUJsdUg2X0w1OGZZUnd1UkpfRTIyVEQycTZ1OHBR?oc=5"
    }
   },
   {
    "name": "Anthropic",
-   "this": 26,
+   "this": 28,
    "last": 37,
    "top": {
     "date": "2026-12-22",
@@ -180,7 +179,7 @@
   },
   {
    "name": "Google",
-   "this": 14,
+   "this": 15,
    "last": 53,
    "top": {
     "date": "2026-12-20",
@@ -194,7 +193,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 12,
+   "this": 14,
    "last": 29,
    "top": {
     "date": "2026-12-23",
@@ -207,20 +206,34 @@
   },
   {
    "name": "Amazon",
-   "this": 10,
+   "this": 11,
    "last": 10,
    "top": {
-    "date": "2026-12-23",
-    "title": "Rezolve Ai (RZLV) หุ้นที่มีโอกาสเติบโต 10 เท่า เตรียมท้าชน Shopify, Salesforce และ Adobe ก่อนงานโชว์เคส Agentic Commerce ครั้งสำคัญของ Infosys และ AWS ที่ NRF 2027",
+    "date": "2026-12-24",
+    "title": "โพสต์ 9: วิเคราะห์มูลค่าของ Amazon ด้วย Moomoo AI Flash",
     "source": "Moomoo",
     "category": "Thailand",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaUZMWi01YjYwS3lsOTUyVnNWTU1rQzJVMnlKUHNZTEM5dlZZWUczaDdCWFJxdHRWTXZQX3Z3cHdobmhReC12eWlSaHhBNkRPUkQ4RWxsQS0taDR6Zl9POUx4ZUNKYVpMR2N3aEEtR0hWbUQ0MTZJQWFHN0RfUUhrS3FnM2R0RVNpWDFaWC0yTGZaMGNnZE5tb3hBRWh0RkEwdEdSdW90cVJmUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnBwdzBlSFg3NUcyb2lwcW15SUVvdjgtY3JCSHBIcGxhN3pHZkJYbVpIX3p6TVVZMExJeDcwZHdQeUdZOWNfRjRnVlFfQk1SWUZkMlFvLUdDZDE1SUhITTlWTXIyTGpnLUFiM0RjTXdNYkJJV1RRMC1UUnl1Z1VPYUVzdmpoVFA4czVBZVlvUUFBLUk4X2ZqVHlZa3I4MFM3R2hDUTJVVDB6S2xCbWZUSVA4RQ?oc=5"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 9,
+   "last": 15,
+   "top": {
+    "date": "2026-12-24",
+    "title": "Dutch court orders Meta to halt smart glasses sales, citing privacy risks",
+    "source": "China Labour Bulletin",
+    "category": "Policy & Society",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0RyRUNoak5INzIxcVpkd29ERk1qQ01Sd3ZfVlc1dlp1WE9ZcG1DNWtYNkJyaHg3elNtZnowOFdYcnQtckdmN1VLXzlsdjNjUjl2MWRVUzZJRFRxVC0wVG51STNvemE4WkhndGpKcGZTZktIMGdTWFg5aXFiMGRtaFZSVUR1TDFsTTZOUVZXVnltek5SeVF1ejJNdmtEeWF2OWJkdUhtdzdCS2t2dE9iYTg4dw?oc=5",
+    "title_th": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นตาอัจฉริยะ อ้างความเสี่ยงด้านความเป็นส่วนตัว"
    }
   },
   {
    "name": "Microsoft",
-   "this": 8,
+   "this": 9,
    "last": 4,
    "top": {
     "date": "2026-12-21",
@@ -230,19 +243,6 @@
     "coverage": 1,
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
     "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI"
-   }
-  },
-  {
-   "name": "Meta",
-   "this": 7,
-   "last": 15,
-   "top": {
-    "date": "2026-12-24",
-    "title": "หมดยุคพิมพ์สั่ง AI? OpenAI-Anthropic-Meta เปิดศึก 'Voice AI' ชิงตลาดใหม่ เมื่อผู้ใช้เริ่มสั่งงานด้วยเสียงแทนการพิมพ์",
-    "source": "Positioningmag",
-    "category": "Thailand",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PejRMMDkyY3R4aU9USkhyeFZYU0JqNkRqa3JFUzR1dTZuWTNuTUtLZFJZOEVTMEp0LXpzeUNESFpIVkxnUDBROTR3X0Naam5GUFVj?oc=5"
    }
   },
   {
@@ -289,7 +289,7 @@
  "rising_words": [
   {
    "word": "next",
-   "this": 11,
+   "this": 13,
    "last": 2
   },
   {
@@ -308,9 +308,19 @@
    "last": 0
   },
   {
+   "word": "altman",
+   "this": 6,
+   "last": 0
+  },
+  {
    "word": "guardrails",
    "this": 8,
    "last": 2
+  },
+  {
+   "word": "sam",
+   "this": 6,
+   "last": 0
   },
   {
    "word": "snl",
@@ -325,16 +335,6 @@
   {
    "word": "laws",
    "this": 7,
-   "last": 2
-  },
-  {
-   "word": "ai-powered",
-   "this": 4,
-   "last": 0
-  },
-  {
-   "word": "air",
-   "this": 6,
    "last": 2
   }
  ],
@@ -406,6 +406,15 @@
    "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์"
   },
   {
+   "date": "2026-12-24",
+   "title": "China expected to ship over 50,000 humanoid robots this year, but few will do factory work",
+   "source": "Crypto Briefing",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlBIUmZlVjhoVXYtdTh4Z0pkTUZZY3BJZmo4ZTZHbHdkVGNFb3g3eTZtMGo5cWZJcnF5QWN4d05vaTVXVGhMbno1aVdLdHNzNEpvVy1DbDFnYWtLNXU1eU0zcDN4Y0xLd3drRHFOUVlBdEdvOFNna1VMNnd4bmhOYnRnSQ?oc=5",
+   "title_th": "จีนคาดส่งหุ่นยนต์ฮิวมานอยด์เกิน 50,000 ตัวปีนี้ แต่ส่วนน้อยจะทำงานในโรงงาน"
+  },
+  {
    "date": "2026-12-20",
    "title": "US mulls artificial intelligence role in air traffic control",
    "source": "Hürriyet Daily News",
@@ -428,17 +437,27 @@
    "category": "Thailand",
    "coverage": 2,
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZE5ucTVuU2Z5VGpzaTlpVC1TQzZvNVpONmZfd0FIZzVPMldKUHZXWEpaYmNWQzI1R1NBQTRXQkd4V0w3VTVFNlhEbl9wb1Vqem54WGVjVUhhdHYyTGxxZ0JOWmcwV21yQlc4?oc=5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "source": "TechCrunch",
-   "category": "Policy & Society",
-   "coverage": 2,
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-25",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "source": "The Verge",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "title_th": "Rabbit อัปเดต R1 ด้วยซอฟต์แวร์ OS3 ที่เรียกว่า “การเกิดใหม่”"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
+   "source": "SC Media",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
+   "title_th": "พบแคมเปญโจมตีประสานงานมุ่งเป้าโครงสร้างพื้นฐาน AI ผ่าน Hugging Face"
+  },
   {
    "date": "2026-12-24",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -447,6 +466,15 @@
    "coverage": 1,
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "title_th": "แซม ออลต์แมนเสนอตั้งหน่วยงานรัฐบาลกลางใหม่ ชี้ความปลอดภัยของ AI ต้องได้รับความสนใจจากรัฐบาลกลาง"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "title_th": "แอปจัดการงาน Things ใช้งานร่วมกับ ChatGPT และ Claude ได้แล้ว"
   },
   {
    "date": "2026-12-24",
@@ -459,12 +487,30 @@
   },
   {
    "date": "2026-12-24",
+   "title": "Dutch court orders Meta to halt smart glasses sales, citing privacy risks",
+   "source": "China Labour Bulletin",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0RyRUNoak5INzIxcVpkd29ERk1qQ01Sd3ZfVlc1dlp1WE9ZcG1DNWtYNkJyaHg3elNtZnowOFdYcnQtckdmN1VLXzlsdjNjUjl2MWRVUzZJRFRxVC0wVG51STNvemE4WkhndGpKcGZTZktIMGdTWFg5aXFiMGRtaFZSVUR1TDFsTTZOUVZXVnltek5SeVF1ejJNdmtEeWF2OWJkdUhtdzdCS2t2dE9iYTg4dw?oc=5",
+   "title_th": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นตาอัจฉริยะ อ้างความเสี่ยงด้านความเป็นส่วนตัว"
+  },
+  {
+   "date": "2026-12-24",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
    "source": "Ars Technica",
    "category": "Chips & Hardware",
    "coverage": 1,
    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
    "title_th": "ชิปขาดแคลนจะหนักขึ้นในปี 2027 ขณะทรัมป์เตือนสงครามการค้าครั้งใหญ่"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "China expected to ship over 50,000 humanoid robots this year, but few will do factory work",
+   "source": "Crypto Briefing",
+   "category": "Chips & Hardware",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlBIUmZlVjhoVXYtdTh4Z0pkTUZZY3BJZmo4ZTZHbHdkVGNFb3g3eTZtMGo5cWZJcnF5QWN4d05vaTVXVGhMbno1aVdLdHNzNEpvVy1DbDFnYWtLNXU1eU0zcDN4Y0xLd3drRHFOUVlBdEdvOFNna1VMNnd4bmhOYnRnSQ?oc=5",
+   "title_th": "จีนคาดส่งหุ่นยนต์ฮิวมานอยด์เกิน 50,000 ตัวปีนี้ แต่ส่วนน้อยจะทำงานในโรงงาน"
   },
   {
    "date": "2026-12-24",
@@ -640,7 +686,7 @@
  ],
  "thai_trends": {
   "days_with_data": 6,
-  "searches": 91,
+  "searches": 100,
   "ai_touched": [
    {
     "date": "2026-12-22",
