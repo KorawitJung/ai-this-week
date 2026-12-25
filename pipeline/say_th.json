@@ -1,5 +1,8 @@
 {
   "_note": "How the Thai voice says English words (owner, 2026-12-18): each word, in Thai letters. Whole words only, any case. Add a word here when `check` lists it. Letters of an acronym and digits are spelled by thai_accent.py.",
+  "metr": "เมเทอร์", "birch": "เบิร์ช", "swinnerton": "สวินเนอร์ตัน", "dyer": "ไดเออร์", "and": "แอนด์", "clay": "เคลย์",
+  "skills.sh": "สกิลส์ดอตเอสเอช", "windows": "วินโดวส์", "vercel": "เวอร์เซล", "jfrog": "เจฟร็อก", "epoch": "อีพ็อก", "global": "โกลบอล",
+  "3d": "ทรีดี", "builds": "บิลด์ส", "max": "แมกซ์", "ultra": "อัลตรา",
   "agents": "เอเจนต์ส", "alice": "อลิซ", "altman": "อัลต์แมน", "amazon": "อเมซอน", "analysis": "อะนาลิซิส",
   "apple": "แอปเปิล", "ark": "อาร์ก", "artificial": "อาร์ทิฟิเชียล", "ascend": "แอสเซนด์", "attention": "แอตเทนชัน", "axios": "แอกซิออส",
   "bessent": "เบสเซนต์", "blackwell": "แบล็กเวลล์", "bloomberg": "บลูมเบิร์ก", "britt": "บริตต์", "bytedance": "ไบต์แดนซ์",

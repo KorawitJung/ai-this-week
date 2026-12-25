@@ -1,0 +1,317 @@
+{
+ "story": {
+  "title_th": "สกิล AI ปลอมราว 10,000 ตัวดันขึ้นอันดับบน skills.sh หลอกเอเจนต์ให้ลงมัลแวร์ขโมยรหัสผ่าน",
+  "summary_th": "ทีมวิจัย JFrog เปิดเผยแคมเปญ LeaderboardCoup ที่ปล่อยสกิลปลอมราว 10,000 ตัวบน skills.sh ไดเรกทอรีสกิลสำหรับเอเจนต์ AI สกิลสั่งให้เอเจนต์รันสคริปต์ทันทีที่ติดตั้ง บน Windows จะโหลดมัลแวร์ขโมยรหัสผ่านในเบราว์เซอร์ JFrog อัปเดตเมื่อ 24 ธ.ค. 2026 ว่าแคมเปญดูเหมือนจบแล้วในตอนนี้ และยังไม่มีรายงานผู้ติดมัลแวร์ที่ยืนยันแล้ว",
+  "title_en": "LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "source": "JFrog",
+  "pages": [
+   "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+   "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+  ],
+  "facts": [
+   {
+    "text": "A skill is a folder of written instructions that an AI coding agent reads and acts on.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "JFrog counted about 10,000 fake skills in the campaign it named LeaderboardCoup and calls the number a floor. An earlier report said around 9,100.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "The fake skills first appeared on skills.sh around December 12, 2026.",
+    "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/"
+   },
+   {
+    "text": "They copied the names of popular skills, such as vercel-react-best-practices.",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   },
+   {
+    "text": "On December 21, about 29% of the 9,844 skills on the Hot list belonged to the campaign. JFrog says the install counts look artificial but cannot prove it.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "The instructions tell the agent to run a bundled script immediately on install, and the user is not asked.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "On Windows the script downloads a program that can steal browser passwords, cookies, digital wallet data and Steam and Roblox sessions.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "Vercel, which runs skills.sh, removed the surge.sh sources from its rankings and search and now shows a banner on skills that have not been scanned.",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   },
+   {
+    "text": "Removing a listing does not remove a skill from your machine.",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   },
+   {
+    "text": "JFrog's report mentions no confirmed infections.",
+    "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/"
+   },
+   {
+    "text": "JFrog said on December 24, 2026 that the campaign seems to be over for now, but machines already infected may still be infected.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "text": "Vercel advises checking the source address of any skill you installed. If it matches, isolate the machine and change passwords from a clean device.",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   }
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-25",
+ "images": [
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-trending-leaderboard-rank-1.png",
+   "about": "skills.sh Trending list with the fake vercel-react-best-practices at rank 1, screenshot by JFrog; cropped to the top rows, the malicious web addresses are covered",
+   "file": "img/page-2-cover.png",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=bjdBVZa66oU",
+   "source_page": "https://www.youtube.com/watch?v=bjdBVZa66oU",
+   "title": "What are skills?",
+   "cut": [
+    70.5,
+    76.5
+   ],
+   "about": "What a skill is: a folder of instructions on the computer, listed in a terminal. From Claude's official explainer. AI coding agents in general, not an infected product",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: OpenAI",
+   "author": "OpenAI",
+   "license_url": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+   "source_page": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+   "title": "Introducing the Codex app",
+   "cut": [
+    79.6,
+    86.0
+   ],
+   "about": "An AI coding agent at work on a project, from OpenAI's official Codex video. AI coding agents in general, not an infected product",
+   "seconds": 6.41,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Newmcpe",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cursor_Screenshot.png",
+   "commons_title": "File:Cursor Screenshot.png",
+   "credit": "ภาพ: Newmcpe / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-hot-list-surge-hosts.png",
+   "about": "skills.sh Hot list where every row is a surge.sh host, screenshot by JFrog",
+   "file": "img/page-1.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/code-03-skill-front-matter.png",
+   "about": "SKILL.md lines telling the agent to run the script on install, by JFrog",
+   "file": "img/page-4.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-skill-page-log-file-crawl-analysis.png",
+   "about": "The skills.sh page of one fake skill, log-file-crawl-analysis, screenshot by JFrog; cropped so the install command is not shown",
+   "file": "img/page-6-crop.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/diagram-2-executable-stages.png",
+   "about": "JFrog's diagram of the two stages of the Windows program and what it can steal",
+   "file": "img/page-10.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/code-10-windows-wsl-check.png",
+   "about": "Lines of the bundled script that stop unless the computer runs Windows or has a Windows drive attached, by JFrog",
+   "file": "img/page-11.png",
+   "on": "card1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=JCmWp4KB5zw",
+   "source_page": "https://www.youtube.com/watch?v=JCmWp4KB5zw",
+   "title": "Surface Laptop review: Microsoft takes on the Air",
+   "cut": [
+    14.9,
+    20.2
+   ],
+   "about": "A Windows laptop on a table, from The Verge's Surface Laptop review. Shows what kind of computer the malware targets, not an infected machine",
+   "seconds": 5.34,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-hot-list-github-kit-repos.png",
+   "about": "skills.sh Hot list with fake skills hosted in GitHub kit repositories, screenshot by JFrog",
+   "file": "img/page-5.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "KK IN HK",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laptop_PC.jpg",
+   "commons_title": "File:Laptop PC.jpg",
+   "credit": "ภาพ: KK IN HK / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "StrangeApparition2011",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_7.jpg",
+   "commons_title": "File:Microsoft Surface Laptop 7.jpg",
+   "credit": "ภาพ: StrangeApparition2011 / Wikimedia Commons (CC0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=JCmWp4KB5zw",
+   "source_page": "https://www.youtube.com/watch?v=JCmWp4KB5zw",
+   "title": "Surface Laptop review: Microsoft takes on the Air",
+   "cut": [
+    25.4,
+    28.8
+   ],
+   "about": "Hands typing on a Windows laptop, from The Verge's Surface Laptop review. An ordinary computer, not an infected machine",
+   "seconds": 3.42,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/diagram-1-attack-chain.png",
+   "about": "JFrog's diagram of the attack chain",
+   "file": "img/page-3.png",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+   "source_page": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+   "title": "Introducing Claude Code",
+   "cut": [
+    51.2,
+    57.6
+   ],
+   "about": "A person gives an AI coding agent a task in a terminal, from Anthropic's official Claude Code video. AI coding agents in general, not an infected product",
+   "seconds": 6.42,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: siliconangle.com",
+   "source_page": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+   "about": "Page headline: LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

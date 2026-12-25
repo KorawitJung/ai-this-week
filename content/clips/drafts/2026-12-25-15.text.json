@@ -1,0 +1,187 @@
+{
+ "title": "How US adults who asked AI say it affected their midterm vote",
+ "hook": "US: *half* who asked AI say vote changed",
+ "cards": [
+  {
+   "head": "The number",
+   "text": "*51%* of voters who used AI say it likely or surely changed a vote"
+  },
+  {
+   "head": "Who used it",
+   "text": "*27%* of US adults used AI on at least 1 of 8 midterm topics"
+  },
+  {
+   "head": "The caveat",
+   "text": "*Self-reported*, not a random sample, no proof AI caused a vote"
+  }
+ ],
+ "beats": [
+  "*#2,114#* US adults, asked after midterms",
+  "*#51%#* say AI likely or surely changed it",
+  "*#68%#* among those weighing how to vote",
+  "Only *#7%#* asked AI who to vote for",
+  "But it's *self-reported*, by 497 people",
+  "Epoch: AI played a *supporting* role"
+ ],
+ "beats_th": [
+  "ถามผู้ใหญ่สหรัฐฯ *2,114* คน หลังกลางเทอม",
+  "*51%* บอก AI น่าจะหรือเปลี่ยนการโหวตแน่",
+  "กลุ่มที่ค้นเรื่องตัดสินใจโหวต สูงถึง *68%*",
+  "มีแค่ *7%* ที่ถาม AI ว่าควรโหวตใคร",
+  "แต่เป็นการ *ประเมินตัวเอง* ของ 497 คน",
+  "Epoch ชี้ AI เป็นแค่ *ตัวช่วยเสริม*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The survey",
+   "label_th": "ผลสำรวจ"
+  },
+  {
+   "beat": 3,
+   "label": "How common",
+   "label_th": "ใช้กันแค่ไหน"
+  },
+  {
+   "beat": 4,
+   "label": "Caveats",
+   "label_th": "ข้อควรระวัง"
+  }
+ ],
+ "takeaway": "AI can be a friend to ask, not the *only* one",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "US adults"
+    },
+    {
+     "icon": "search",
+     "label": "2,114 asked"
+    },
+    {
+     "icon": "doc",
+     "label": "After midterms"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "ผู้ใหญ่",
+    "2114",
+    "กลางเทอม"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Other answers",
+   "heavy": "Changed: 51%"
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "Voting decisions: 68%",
+    "Other topics only: 38%"
+   ],
+   "cues": [
+    "68",
+    "38"
+   ]
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "Ask a bot: 11%",
+   "heavy": "Social: 43%"
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "SELF-REPORTED",
+   "note": "No proof AI caused a vote"
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "AI helps"
+    },
+    {
+     "icon": "chat",
+     "label": "Chatbot users"
+    },
+    {
+     "icon": "book",
+     "label": "Ask others too"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "เสริม",
+    "แชตบอต",
+    "แหล่งอื่น"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "คนสหรัฐฯ ถาม AI ครึ่งหนึ่งบอกโหวตเปลี่ยน",
+  "cards": [
+   {
+    "head": "ตัวเลข",
+    "text": "51% ของคนโหวตที่ใช้ AI บอกว่าน่าจะหรือเปลี่ยนวิธีโหวตแน่นอน"
+   },
+   {
+    "head": "ใครใช้บ้าง",
+    "text": "ผู้ใหญ่สหรัฐฯ 27% ใช้ AI กับอย่างน้อย 1 ใน 8 หัวข้อโหวตกลางเทอม"
+   },
+   {
+    "head": "ข้อควรระวัง",
+    "text": "ประเมินตัวเอง ไม่ใช่การสุ่ม และไม่พิสูจน์ว่า AI เป็นสาเหตุ"
+   }
+  ],
+  "takeaway": "AI เป็นเพื่อนไว้ถามได้ แต่อย่าถามแค่คนเดียว"
+ },
+ "say": {
+  "hook": "คนสหรัฐฯ ที่ถาม AI ก่อนโหวต ครึ่งหนึ่งบอกว่าโหวตเปลี่ยน! เหมือนถามเพื่อนเลย",
+  "beat0": "Epoch AI กับ PF Global ถามผู้ใหญ่ 2114 คน หลังโหวตกลางเทอม",
+  "beat1": "คนที่ใช้ AI หาข้อมูล 51% บอกว่าน่าจะ หรือเปลี่ยนการโหวตแน่นอน!",
+  "beat2": "ถ้าใช้หาว่าจะโหวตยังไง ขึ้นเป็น 68% หาแต่เรื่องอื่นอยู่ที่ 38%",
+  "beat3": "ยังไม่จบแค่นี้! ผู้ใหญ่แค่ 7% ถาม AI ว่าควรโหวตใคร ส่วนแหล่งข้อมูล โซเชียลยังนำแชตบอตไกล",
+  "beat4": "แต่... นี่คน 497 คนประเมินตัวเอง ไม่พิสูจน์ว่า AI เป็นสาเหตุ และอาจหมายถึงเปลี่ยนแค่วิธีลงคะแนน",
+  "beat5": "Epoch มองว่า AI แค่ช่วยเสริม คนใช้แชตบอตส่วนใหญ่ดูแหล่งอื่นด้วย",
+  "card0": "สรุปประเด็น! หนึ่ง คนใช้ AI ครึ่งหนึ่งบอกว่าเปลี่ยน",
+  "card1": "สอง ผู้ใหญ่ 27% ใช้ AI เรื่องนี้",
+  "card2": "สาม ยังไม่ใช่ข้อพิสูจน์",
+  "close": "ถาม AI ได้ แต่อย่าถามแค่คนเดียว!"
+ },
+ "say_en": {
+  "hook": "Half of US voters who asked AI say it changed their vote!",
+  "beat0": "Epoch AI and PF Global asked 2,114 adults after the midterms.",
+  "beat1": "51% of AI-using voters say it likely or surely changed their vote!",
+  "beat2": "68% for voting choices, 38% for other topics only.",
+  "beat3": "Only 7% of adults asked AI who to vote for. As sources, social leads.",
+  "beat4": "But it's 497 self-reports, not proof, and may mean how they cast ballots.",
+  "beat5": "Epoch calls AI a helper, since most chatbot users checked other sources.",
+  "card0": "Recap! One: half say their vote changed.",
+  "card1": "Two: 27% of adults used AI.",
+  "card2": "Three: self-reported, not proof.",
+  "close": "Ask AI, but not only AI!"
+ },
+ "say_zh": {
+  "hook": "投票前问过AI的美国选民，一半说投票变了！",
+  "beat0": "Epoch与PF Global选后调查2114人。",
+  "beat1": "用AI查资料者，51%称可能或肯定改变投票！",
+  "beat2": "查投票决定者68%，只查其他的38%。",
+  "beat3": "还没完！仅7%成年人问AI投给谁，论信源社交媒体领先。",
+  "beat4": "但这是497人自评，不能证明因果，改变也可能指投票方式。",
+  "beat5": "Epoch认为AI只是辅助，多数人还看别处。",
+  "card0": "总结一下！第一，半数称变。",
+  "card1": "第二，27%成年人用过AI。",
+  "card2": "第三，非证明。",
+  "close": "可以问AI，但别只问它！"
+ },
+ "hashtags": "#ข่าวAI #AI #แชตบอต #โหวตกลางเทอมสหรัฐ #ผลสำรวจ #EpochAI #AIChatbot #USMidterms2026",
+ "voice": "edge"
+}

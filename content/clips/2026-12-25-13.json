@@ -1,0 +1,500 @@
+{
+ "id": "2026-12-25-13",
+ "story": {
+  "title_th": "OpenAI อ้างว่า AI พิสูจน์โจทย์คณิตศาสตร์รางวัล 1 ล้านดอลลาร์ได้ แต่ยังไม่มีใครรับรอง",
+  "summary_th": "OpenAI เผยแพร่บทพิสูจน์เมื่อ 19 ธ.ค. 2026 โดยอ้างว่าโมเดลภายในที่ยังไม่เปิดตัวพิสูจน์ส่วนอันดับ (rank) ของข้อคาดการณ์ Birch and Swinnerton-Dyer ได้ โจทย์นี้มีรางวัล 1 ล้านดอลลาร์ คอมพิวเตอร์ตรวจแล้วผ่านครบ แต่นักคณิตศาสตร์ยังไม่ได้ตรวจเหตุผลทั้งหมด และสถาบัน Clay ยังไม่รับรอง",
+  "title_en": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+  "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+  "source": "The Next Web",
+  "pages": [
+   "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+   "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201",
+   "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer",
+   "https://math.mit.edu/~drew/openai-bsd/"
+  ],
+  "facts": [
+   {
+    "text": "OpenAI posted the proof to its public math repository on December 19, 2026, and says an unreleased internal model produced it.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "The claim covers the rank part of the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rational numbers. OpenAI has not had it peer reviewed.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "In everyday words, the conjecture says that how many independent rational points a curve has can be read from a related function at one special point.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "The main paper runs to about 900 pages.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "Lean is a programming language that checks every step of a proof.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "MIT mathematician Andrew Sutherland ran 48 checks on six formal statements, 8 checks each, and all 48 passed. Only one of the six is the rank statement.",
+    "url": "https://math.mit.edu/~drew/openai-bsd/"
+   },
+   {
+    "text": "The software check does not confirm that the formal statement captures the intended problem, and the full mathematical review is still pending.",
+    "url": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201"
+   },
+   {
+    "text": "No outside mathematician has publicly confirmed the written argument, and the Clay Mathematics Institute has not commented.",
+    "url": "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer"
+   },
+   {
+    "text": "The problem is 1 of the Millennium Prize Problems and carries a prize of $1 million.",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   },
+   {
+    "text": "Clay considers a solution only after publication in a qualifying outlet, at least 2 years, and general acceptance by mathematicians.",
+    "url": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201"
+   },
+   {
+    "text": "The full formula, which predicts the leading coefficient, is still unproved in general over the rational numbers.",
+    "url": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201"
+   },
+   {
+    "text": "The only Millennium problem Clay recognises as solved is the Poincare conjecture, by Grigori Perelman, who declined the prize.",
+    "url": "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer"
+   }
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-25",
+ "hook": "OpenAI says AI cracked $1M *maths* puzzle",
+ "cards": [
+  {
+   "head": "The claim",
+   "text": "OpenAI says an unreleased model proved the *rank* part"
+  },
+  {
+   "head": "The check",
+   "text": "*48 checks* passed on six statements, one of them this claim"
+  },
+  {
+   "head": "The wait",
+   "text": "Mathematicians are still *reviewing*; Clay hasn't commented"
+  }
+ ],
+ "beats": [
+  "#~900# pages of proof, posted *Dec 19*",
+  "The puzzle: *Birch and Swinnerton-Dyer*",
+  "*48 checks* on six statements all passed",
+  "But software can't vet the *question*",
+  "The prize needs at least *2 years*",
+  "Only the *rank* part; the formula is open"
+ ],
+ "takeaway": "The homework is in; the *teachers* are still marking it",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "William Stein",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bryan_Birch_2011.png",
+   "commons_title": "File:Bryan Birch 2011.png",
+   "credit": "ภาพ: William Stein / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-1.png",
+   "on": "hook",
+   "about": "Bryan Birch explaining the Birch and Swinnerton-Dyer conjecture at the University of Cambridge, 4 May 2011"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=ywxesaLpmdI",
+   "source_page": "https://www.youtube.com/watch?v=ywxesaLpmdI",
+   "title": "OpenAI discloses 6 reports of 'unexpected or concerning' behavior in AI models",
+   "cut": [
+    3.2,
+    7.7
+   ],
+   "about": "Associated Press footage of a phone showing the OpenAI logo; company footage, not of this proof",
+   "seconds": 4.5,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+   "commons_title": "File:1515 Third Street.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat0",
+   "about": "1515 Third Street, San Francisco: OpenAI's headquarters when photographed in June 2025"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Googolplexian1221",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elliptic-Curve-y%5E2%3Dx%5E3%2Bx%5E2-x.svg",
+   "commons_title": "File:Elliptic-Curve-y^2=x^3+x^2-x.svg",
+   "credit": "ภาพ: Googolplexian1221 / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.png",
+   "on": "beat1",
+   "about": "An elliptic curve with rational points marked on it (cropped, white ground added)"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "RobHar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BSD_data_plot_for_elliptic_curve_800h1.png",
+   "commons_title": "File:BSD data plot for elliptic curve 800h1.png",
+   "credit": "ภาพ: RobHar / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-5.png",
+   "on": "beat1",
+   "about": "The kind of data Birch and Swinnerton-Dyer used to support their conjecture, for one curve"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Peacearth",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Great_dome_of_MIT,_Feb_2021_(2)_(cropped).jpg",
+   "commons_title": "File:Great dome of MIT, Feb 2021 (2) (cropped).jpg",
+   "credit": "ภาพ: Peacearth / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat2",
+   "about": "The Great Dome at MIT, where Andrew Sutherland works"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Lean_logo2.svg",
+   "author": "Lean",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lean_logo2.svg",
+   "commons_title": "File:Lean logo2.svg",
+   "credit": "ภาพ: Lean / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.png",
+   "on": "beat2",
+   "about": "Logo of Lean, the language that checks each step of a proof (margin and white ground added)"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=wGTpOPBYHDI",
+   "source_page": "https://www.youtube.com/watch?v=wGTpOPBYHDI",
+   "title": "Young mathematicians wonder where they fit in as AI upends their field",
+   "cut": [
+    51.2,
+    55.8
+   ],
+   "about": "Reuters footage of a mathematician's hands working on paper, from a December 2026 report on AI and mathematicians; not a review of this proof",
+   "seconds": 4.6,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Clay_Mathematics_Institute_CMI_Logo.svg",
+   "author": "Clay Mathematics Institute",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clay_Mathematics_Institute_CMI_Logo.svg",
+   "commons_title": "File:Clay Mathematics Institute CMI Logo.svg",
+   "credit": "ภาพ: Clay Mathematics Institute / Wikimedia Commons (Public domain)",
+   "file": "img/commons-10.png",
+   "on": "beat4",
+   "about": "Logo of the Clay Mathematics Institute, which sets the prize rules (margin and white ground added)"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Googolplexian1221",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L-Function-of-y%5E2%3Dx%5E3-16x%2B16.svg",
+   "commons_title": "File:L-Function-of-y^2=x^3-16x+16.svg",
+   "credit": "ภาพ: Googolplexian1221 / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.png",
+   "on": "beat5",
+   "about": "The related function of one elliptic curve, with the special point marked (margin and white ground added)"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Next Web",
+   "source_page": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+   "image_url": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0",
+   "about": "The OpenAI logo on a phone lying on a laptop keyboard"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=JE7Tqx5A-0w",
+   "source_page": "https://www.youtube.com/watch?v=JE7Tqx5A-0w",
+   "title": "OpenAI to unveil GPT-5.6 after delaying launch",
+   "cut": [
+    0.5,
+    5.5
+   ],
+   "about": "Reuters footage of the OpenAI logo over moving lines of light; company footage, not of this proof",
+   "seconds": 5.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+   "commons_title": "File:OpenAI logo with magnifying glass (52916339167).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "card1",
+   "about": "OpenAI's website under a magnifying glass"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=wGTpOPBYHDI",
+   "source_page": "https://www.youtube.com/watch?v=wGTpOPBYHDI",
+   "title": "Young mathematicians wonder where they fit in as AI upends their field",
+   "cut": [
+    91.4,
+    95.0
+   ],
+   "about": "Reuters footage of a mathematician's hands writing notes, seen from above, from a December 2026 report on AI and mathematicians; not a review of this proof",
+   "seconds": 3.6,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+   "about": "Page headline: OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://d.latintimes.com/en/full/596840/illustration-shows-openais-logo.jpg": "HTTP Error 403: Forbidden",
+  "https://d.latintimes.com/en/full/596840/illustration-shows-openais-logo.jpg?w=736&f=423aff160b4e4f13b706b30ae7569a7d": "HTTP Error 403: Forbidden",
+  "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201": "no usable image on the page",
+  "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer": "HTTP Error 403: Forbidden",
+  "https://math.mit.edu/~drew/openai-bsd/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T12:05:53+07:00",
+ "title": "OpenAI claims its AI proved a $1M maths problem",
+ "caption_th": {
+  "hook": "OpenAI อ้าง AI แก้โจทย์เลขล้านดอลลาร์",
+  "cards": [
+   {
+    "head": "คำอ้าง",
+    "text": "OpenAI อ้างว่าโมเดลที่ยังไม่เปิดตัวพิสูจน์ส่วนอันดับได้"
+   },
+   {
+    "head": "การตรวจ",
+    "text": "ผ่าน 48 ครั้ง จาก 6 ข้อความ มีข้อนี้อยู่ 1 ข้อ"
+   },
+   {
+    "head": "ยังต้องรอ",
+    "text": "นักคณิตศาสตร์ยังตรวจไม่จบ และ Clay ยังไม่แสดงความเห็น"
+   }
+  ],
+  "takeaway": "การบ้านส่งแล้ว แต่ครูยังตรวจไม่เสร็จ"
+ },
+ "beats_th": [
+  "19 ธ.ค. บทพิสูจน์ราว *900 หน้า*",
+  "โจทย์ *Birch and Swinnerton-Dyer*",
+  "ตรวจ *48 ครั้ง* จาก 6 ข้อความ ผ่านหมด",
+  "แต่คอมไม่ยืนยันว่า*ตั้งโจทย์*ถูก",
+  "รางวัลต้องรออย่างน้อย *2 ปี*",
+  "อ้างแค่ส่วน*อันดับ* สูตรเต็มยังเปิดอยู่"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The homework",
+   "label_th": "ส่งการบ้าน"
+  },
+  {
+   "beat": 2,
+   "label": "The check",
+   "label_th": "การตรวจ"
+  },
+  {
+   "beat": 4,
+   "label": "The wait",
+   "label_th": "รอครูตรวจ"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Internal model"
+    },
+    {
+     "icon": "doc",
+     "label": "900 pages"
+    },
+    {
+     "icon": "book",
+     "label": "Posted Dec 19"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "โมเดล",
+    "900",
+    "โพสต์"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "A function"
+    },
+    {
+     "icon": "star",
+     "label": "One point"
+    },
+    {
+     "icon": "doc",
+     "label": "Curve count"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "ฟังก์ชัน",
+    "จุดเดียว",
+    "เส้นโค้ง"
+   ]
+  },
+  "beat2": {
+   "type": "dots",
+   "count": 48,
+   "one": "1 check",
+   "all": "48 passed"
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "Software check",
+   "heavy": "Human review"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Published properly",
+    "At least 2 years",
+    "Accepted by mathematicians"
+   ],
+   "cues": [
+    "ตีพิมพ์",
+    "2 ปี",
+    "ยอมรับ"
+   ]
+  },
+  "beat5": {
+   "type": "goal",
+   "label": "Rank part claimed",
+   "goal": "Full formula"
+  }
+ },
+ "say": {
+  "hook": "ส่งการบ้านล้านดอลลาร์! OpenAI อ้างว่า AI พิสูจน์โจทย์เลขระดับโลกได้แล้ว",
+  "beat0": "โมเดลภายในที่ยังไม่เปิดตัว เขียนบทพิสูจน์ยาวราว 900 หน้า โพสต์เมื่อ 19 ธันวาคม",
+  "beat1": "โจทย์ Birch and Swinnerton-Dyer คาดว่า ดูฟังก์ชันที่จุดเดียว ก็รู้ว่าเส้นโค้งมีจุดอิสระกี่จุด",
+  "beat2": "นักคณิตศาสตร์จาก MIT รันตรวจ 48 ครั้ง บน 6 ข้อความ ผ่านหมด มี 1 ข้อเป็นโจทย์นี้",
+  "beat3": "แต่... คอมพิวเตอร์ไม่ได้ยืนยันว่าตั้งโจทย์ถูก และคนยังตรวจเหตุผลไม่จบ",
+  "beat4": "ยังไม่จบแค่นี้! จะได้รางวัลต้องตีพิมพ์ รออย่างน้อย 2 ปี และวงการต้องยอมรับ",
+  "beat5": "ที่อ้างคือแค่ส่วนอันดับ สูตรเต็มยังเปิดอยู่ สถาบัน Clay ยังเงียบ",
+  "card0": "สรุปประเด็น! หนึ่ง OpenAI อ้างว่าพิสูจน์ส่วนอันดับได้",
+  "card1": "สอง คอมตรวจผ่าน แต่ยังไม่ใช่คำตัดสิน",
+  "card2": "สาม ต้องรอนักคณิตศาสตร์ตรวจ และรอสถาบันรับรอง",
+  "close": "การบ้านส่งแล้ว ตอนนี้รอครูตรวจก่อน อย่าเพิ่งให้คะแนน"
+ },
+ "say_en": {
+  "hook": "A million dollar homework! OpenAI says its AI cracked a famous puzzle!",
+  "beat0": "An unreleased model wrote about 900 pages, posted December 19.",
+  "beat1": "Birch and Swinnerton-Dyer links a curve's independent points to one function.",
+  "beat2": "An MIT mathematician ran 48 checks on six statements; all passed.",
+  "beat3": "But software can't confirm the question is right, and review isn't finished.",
+  "beat4": "And there's more! The prize needs publication, two years minimum, and acceptance.",
+  "beat5": "Only rank is claimed; full formula's open. Clay hasn't commented.",
+  "card0": "Recap! One: OpenAI claims a proof of the rank part.",
+  "card1": "Two: software checks passed, but that's no final verdict.",
+  "card2": "Three: mathematicians must review it, and Clay hasn't endorsed it.",
+  "close": "The homework is in. Wait for the teachers before grading it."
+ },
+ "say_zh": {
+  "hook": "交上百万美元作业！OpenAI称AI破解了著名数学难题！",
+  "beat0": "未发布的内部模型写出约900页证明，12月19日公开。",
+  "beat1": "BSD猜想：曲线独立有理点数，可从函数一个特殊点读出。",
+  "beat2": "MIT数学家对6条形式化命题跑了48次检查，全部通过。",
+  "beat3": "但软件不能确认题目表述正确，人工审阅还没完成。",
+  "beat4": "还没完！拿奖须先发表、至少等2年并获数学界认可。",
+  "beat5": "仅称证秩部分，Clay未表态。",
+  "card0": "总结一下！第一，OpenAI称破秩题。",
+  "card1": "第二，软件通过，非最终结论。",
+  "card2": "第三，还要等数学家审阅和机构认可。",
+  "close": "作业交了，等老师批完再打分。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #OpenAI #คณิตศาสตร์ #Math #MillenniumPrize #TechNews"
+}

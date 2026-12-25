@@ -1,0 +1,8 @@
+ที่มา
+- https://openai.com/index/surprising-agent-behavior-in-eim1
+- https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+- https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+- https://www.youtube.com/watch?v=cZPaArVqXaA
+- https://www.youtube.com/watch?v=7JizuHa9NtE
+- https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg (Coolcaesar, CC BY 4.0)
+- https://commons.wikimedia.org/wiki/File:OpenAI_OpenAI_on_a_phone.jpg (Focal Foto, CC BY-SA 4.0)

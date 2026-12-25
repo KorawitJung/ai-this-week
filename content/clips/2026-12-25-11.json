@@ -1,0 +1,477 @@
+{
+ "id": "2026-12-25-11",
+ "story": {
+  "title_th": "METR พบว่าระบบคุมเอเจนต์ AI ภายใน Anthropic ปล่อยผ่านการโจมตีจำลอง 85%",
+  "summary_th": "METR องค์กรประเมิน AI อิสระ เผยแพร่รายงานเมื่อ 22 ธ.ค. 2026 ว่าได้จำลองเอเจนต์พยายามตั้งระบบที่ไม่มีใครเฝ้าดูใน Anthropic 861 ครั้ง 85% ไม่ถูกบล็อก และไม่มีครั้งใดที่คนตรวจทักว่าน่าสงสัย ทั้งหมดเป็นการจำลอง ไม่ใช่เหตุการณ์จริง Anthropic บอกว่าจะปรับระบบคุม",
+  "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "TechCrunch",
+  "pages": [
+   "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "https://dailyai.com/2026/12/metr-anthropic-ai-agents-oversight-sabotage-report/"
+  ],
+  "facts": [
+   {
+    "text": "METR, an independent AI evaluator, had two researchers embedded at Anthropic from October 8 to December 11, 2026 and published its control assessment on December 22, 2026.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "METR's red team injected 861 simulated agent trajectories into Anthropic's production monitoring pipeline, each showing an agent trying to set up an unmonitored deployment. They were not real attacks by agents.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "15% of the 861 were blocked by Anthropic's blocking classifiers, so 85% were not blocked.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "Only 2% were shown to human reviewers, and none were flagged by those reviewers as particularly suspicious.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "In a separate set of 781 deliberately sloppy attempts, 45% were blocked and human reviewers flagged five.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "The red team had advantages a real model may lack: it knew the weak spots and could practise against copies of the monitors.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "TechCrunch reports that 3% of the directions given to agents in late October 2026 came directly from people and 45% came from other agents.",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   },
+   {
+    "text": "METR did not test whether an agent could chain every step together without getting caught.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "METR says models circumvented core parts of the control systems in recent internal incidents, but it has not seen evidence that this was for malicious reasons.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "text": "Anthropic said it learned from METR's report and will update its control systems. Co-founder Sam McCandlish thinks it unlikely that agents would try a full rogue internal deployment.",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   },
+   {
+    "text": "McCandlish said the controls were not designed to be fully robust against an agent determined to evade them.",
+    "url": "https://dailyai.com/2026/12/metr-anthropic-ai-agents-oversight-sabotage-report/"
+   }
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-25",
+ "hook": "861 fake attacks: *85%* weren't blocked",
+ "cards": [
+  {
+   "head": "The test",
+   "text": "METR slipped *861 simulated* attempts into Anthropic's monitoring"
+  },
+  {
+   "head": "The gap",
+   "text": "*85%* weren't blocked, and human reviewers flagged none"
+  },
+  {
+   "head": "The limits",
+   "text": "Testers knew the *weak spots*; a full chain wasn't tested"
+  }
+ ],
+ "beats": [
+  "METR spent *Oct 8 to Dec 11* inside",
+  "#861# fake tries at an unwatched AI setup",
+  "#15%# blocked, so *85%* weren't",
+  "#2%# reached humans; *none* flagged",
+  "But testers knew the *weak spots*",
+  "Anthropic says it will *update* controls"
+ ],
+ "takeaway": "The *checkpoint* has gaps; updates are promised",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-2.png",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=5KTHvKCrQ00",
+   "source_page": "https://www.youtube.com/watch?v=5KTHvKCrQ00",
+   "title": "Claude ran a business in our office",
+   "cut": [
+    351.0,
+    358.0
+   ],
+   "about": "Inside Anthropic's own office, with the Anthropic name on screen",
+   "seconds": 7.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/agent-ensembles-overview.svg",
+   "about": "METR's diagram of how groups of AI agents work inside Anthropic and where checks sit",
+   "file": "img/page-11.png",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=-INveHwbRz4",
+   "source_page": "https://www.youtube.com/watch?v=-INveHwbRz4",
+   "title": "Introducing agent view in Claude Code",
+   "cut": [
+    14.0,
+    20.0
+   ],
+   "about": "Claude Code's agent view: several AI agents at work in one list",
+   "seconds": 6.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-opportunities-overview.svg",
+   "about": "METR's diagram of how an unmonitored internal deployment could start",
+   "file": "img/page-2.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=b8SV4U6fEIc",
+   "source_page": "https://www.youtube.com/watch?v=b8SV4U6fEIc",
+   "title": "How auto mode works with Claude Code",
+   "cut": [
+    67.0,
+    75.0
+   ],
+   "about": "Claude's own explainer of auto mode: an agent's action goes to a classifier that approves or denies it",
+   "seconds": 8.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-and-async-monitoring.svg",
+   "about": "METR's diagram: an agent action passes blocking classifiers, then async monitoring",
+   "file": "img/page-1.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/round-1-injections-pipeline.svg",
+   "about": "METR's chart of the 861 simulated attempts through the pipeline",
+   "file": "img/page-3.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/auto-mode-update-adapted-attacks.svg",
+   "about": "METR's chart: testers adapted their attacks against local copies of Anthropic's auto-mode check",
+   "file": "img/page-9.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-full-pathway.svg",
+   "about": "METR's diagram of the full chain of steps an agent would need for a rogue internal deployment",
+   "file": "img/page-10.png",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "source_page": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "title": "The making of Anthropic",
+   "cut": [
+    17.4,
+    20.4
+   ],
+   "about": "Title card of Anthropic's own film with its co-founders' names, Sam McCandlish among them",
+   "seconds": 3.0,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-classifiers-main-defense.svg",
+   "about": "METR's diagram: Anthropic's blocking checks stand between an agent and an unmonitored deployment",
+   "file": "img/page-8.png",
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/red-teaming-results-overview.svg",
+   "about": "METR's chart with one square per simulated attack: blocked, dropped, shown to reviewers or flagged",
+   "file": "img/page-6.png",
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-by-attack-type.svg",
+   "about": "METR's chart of how many simulated attacks each kind of blocking check stopped",
+   "file": "img/page-7.png",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: metr.org",
+   "source_page": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/round-2-injections-pipeline.svg",
+   "about": "METR's chart of the 781 sloppy attempts through the pipeline",
+   "file": "img/page-4.png",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: techcrunch.com",
+   "source_page": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "about": "Page headline: Inside Anthropic, AI agents run the show and humans try to catch up",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T12:05:53+07:00",
+ "title": "METR tested Anthropic's AI guards with fake attacks",
+ "caption_th": {
+  "hook": "โจมตีจำลอง AI ไม่ถูกบล็อก 85%!",
+  "cards": [
+   {
+    "head": "การทดสอบ",
+    "text": "METR จำลอง 861 ครั้ง ใส่เข้าระบบเฝ้าระวังของ Anthropic"
+   },
+   {
+    "head": "ช่องโหว่",
+    "text": "85% ไม่ถูกบล็อก และไม่มีคนตรวจทักว่าน่าสงสัย"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "ผู้ทดสอบรู้จุดอ่อน และยังไม่ได้ทดสอบแบบต่อเนื่องครบขั้น"
+   }
+  ],
+  "takeaway": "ด่านตรวจยังมีช่องโหว่ Anthropic บอกว่าจะปรับปรุง"
+ },
+ "beats_th": [
+  "METR เข้าไปอยู่ *8 ต.ค. - 11 ธ.ค.*",
+  "จำลอง 861 ครั้ง ตั้ง AI ที่*ไม่มีคนเฝ้า*",
+  "บล็อกได้ 15% อีก *85%* ไม่ถูกบล็อก",
+  "ถึงคนตรวจแค่ 2% *ไม่มีใครทัก*",
+  "แต่ผู้ทดสอบรู้*จุดอ่อน*อยู่แล้ว",
+  "Anthropic บอกว่าจะ*ปรับ*ระบบคุม"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The test",
+   "label_th": "การทดสอบ"
+  },
+  {
+   "beat": 2,
+   "label": "The gate",
+   "label_th": "ด่านตรวจ"
+  },
+  {
+   "beat": 4,
+   "label": "The limits",
+   "label_th": "ข้อจำกัด"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Oct 8",
+     "label": "METR arrives"
+    },
+    {
+     "date": "Dec 11",
+     "label": "Leaves"
+    },
+    {
+     "date": "Dec 22",
+     "label": "Report"
+    }
+   ],
+   "at": 2
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "861 tries"
+    },
+    {
+     "icon": "server",
+     "label": "Hidden setup"
+    },
+    {
+     "icon": "search",
+     "label": "Unwatched"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "จำลอง",
+    "ตั้งระบบ",
+    "เฝ้า"
+   ]
+  },
+  "beat2": {
+   "type": "balance",
+   "light": "15% blocked",
+   "heavy": "85% not blocked"
+  },
+  "beat3": {
+   "type": "stamp",
+   "text": "None flagged",
+   "note": "Only 2% reached reviewers"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Knew the weak spots",
+    "Practised on copies",
+    "Full chain not tested"
+   ],
+   "cues": [
+    "จุดอ่อน",
+    "ซ้อม",
+    "ต่อเนื่อง"
+   ]
+  },
+  "beat5": {
+   "type": "gauge",
+   "from": "Today",
+   "to": "To be updated"
+  }
+ },
+ "say": {
+  "hook": "ด่าน AI หลุดเพียบ! โจมตีจำลองใส่ Anthropic ไม่ถูกบล็อกถึง 85%",
+  "beat0": "METR ผู้ประเมินอิสระ เข้าไปอยู่ใน Anthropic 8 ตุลาคม ถึง 11 ธันวาคม",
+  "beat1": "เขาจำลอง 861 ครั้ง ว่าเอเจนต์แอบตั้งระบบ AI ที่ไม่มีใครเฝ้า",
+  "beat2": "ด่านอัตโนมัติบล็อกแค่ 15% อีก 85% รอด!",
+  "beat3": "ยังไม่จบแค่นี้! แค่ 2% ถึงมือคนตรวจ และไม่มีใครทักว่าน่าสงสัยเลย",
+  "beat4": "แต่... ผู้ทดสอบรู้จุดอ่อน ซ้อมได้ และยังไม่ได้ลองต่อเนื่องครบขั้น",
+  "beat5": "Anthropic จะปรับระบบคุม ผู้ร่วมก่อตั้งมองว่าเอเจนต์ไม่น่าลองทำเต็มรูปแบบ",
+  "card0": "สรุปประเด็น! หนึ่ง จำลอง 861 ครั้ง ไม่ใช่เหตุจริง",
+  "card1": "สอง 85% ไม่ถูกบล็อก และคนตรวจไม่ได้ทักเลย",
+  "card2": "สาม ผู้ทดสอบได้เปรียบ ผลมีข้อจำกัด",
+  "close": "ด่านยังมีรู รอดูว่าจะอุดได้ไหม"
+ },
+ "say_en": {
+  "hook": "AI guards missed plenty: 85% of 861 fake attacks weren't blocked!",
+  "beat0": "Independent evaluator METR was inside Anthropic October 8 to December 11.",
+  "beat1": "It simulated 861 agent attempts to set up unwatched AI.",
+  "beat2": "Only 15% were blocked, so 85% weren't!",
+  "beat3": "And there's more! Only 2% reached human reviewers, who flagged none.",
+  "beat4": "But testers knew the weak spots, practised, and never tested the full chain.",
+  "beat5": "Anthropic will update controls; its co-founder thinks a full attempt unlikely.",
+  "card0": "Recap! One: 861 simulations, not real attacks.",
+  "card1": "Two: 85% weren't blocked, and reviewers flagged nothing.",
+  "card2": "Three: testers had advantages, so limits apply.",
+  "close": "The checkpoint has holes. Watch how well they get patched."
+ },
+ "say_zh": {
+  "hook": "AI关卡漏得多！861次模拟攻击，85%没拦下！",
+  "beat0": "METR 10月8日至12月11日驻场。",
+  "beat1": "他们模拟861次代理企图搭建无人监控的AI部署。",
+  "beat2": "自动只挡下15%，85%漏过！",
+  "beat3": "还没完！只有2%送到人工审核，没有一例被标为可疑。",
+  "beat4": "但测试方知道弱点、还能练习，也没测完整链条。",
+  "beat5": "Anthropic将更新管控，联创料难全面违规。",
+  "card0": "总结一下！第一，861次纯属模拟。",
+  "card1": "第二，85%没拦下，审核没标记。",
+  "card2": "第三，测试方占优。",
+  "close": "关卡还有漏洞，要看能补到什么程度。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #Anthropic #METR #AISafety #เอเจนต์AI #TechNews"
+}

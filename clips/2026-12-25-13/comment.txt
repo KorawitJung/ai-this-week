@@ -1,0 +1,17 @@
+ที่มา
+- https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof
+- https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201
+- https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer
+- https://math.mit.edu/~drew/openai-bsd/
+- https://commons.wikimedia.org/wiki/File:Bryan_Birch_2011.png (William Stein, CC BY 3.0)
+- https://www.youtube.com/watch?v=ywxesaLpmdI
+- https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg (Coolcaesar, CC BY 4.0)
+- https://commons.wikimedia.org/wiki/File:Elliptic-Curve-y%5E2%3Dx%5E3%2Bx%5E2-x.svg (Googolplexian1221, CC0)
+- https://commons.wikimedia.org/wiki/File:BSD_data_plot_for_elliptic_curve_800h1.png (RobHar, CC BY-SA 3.0)
+- https://commons.wikimedia.org/wiki/File:Great_dome_of_MIT,_Feb_2021_(2)_(cropped).jpg (Peacearth, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Lean_logo2.svg (Lean, Public domain)
+- https://www.youtube.com/watch?v=wGTpOPBYHDI
+- https://commons.wikimedia.org/wiki/File:Clay_Mathematics_Institute_CMI_Logo.svg (Clay Mathematics Institute, Public domain)
+- https://commons.wikimedia.org/wiki/File:L-Function-of-y%5E2%3Dx%5E3-16x%2B16.svg (Googolplexian1221, CC0)
+- https://www.youtube.com/watch?v=JE7Tqx5A-0w
+- https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg (Jernej Furman from Slovenia, CC BY 2.0)
