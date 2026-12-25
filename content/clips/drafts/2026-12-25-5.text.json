@@ -1,0 +1,243 @@
+{
+ "title": "China's robot makers hunt for better training data",
+ "hook": "China's robot *school* needs textbooks",
+ "cards": [
+  {
+   "head": "The need",
+   "text": "*Tens of millions* of hours of training data"
+  },
+  {
+   "head": "The classrooms",
+   "text": "*70+* training grounds where people show the moves"
+  },
+  {
+   "head": "The hard part",
+   "text": "Telling *usable* video from the rest"
+  }
+ ],
+ "beats": [
+  "Robot brains need *tens of millions* of hours",
+  "Movement data was never *systematically* kept",
+  "#70+# training grounds by *June 2026*",
+  "People fold laundry, robots *repeat* moves",
+  "#~200# robots in AgiBot's *data factory*",
+  "But *usable* video is hard to sort out",
+  "A *quality* standard was slated for Nov 1"
+ ],
+ "beats_th": [
+  "สมองหุ่นยนต์ต้องการ *หลายสิบล้าน* ชั่วโมง",
+  "ข้อมูลท่าทางจริง ยังไม่เคยเก็บเป็น *ระบบ*",
+  "สนามฝึกกว่า 70 แห่ง ณ *มิ.ย. 2026*",
+  "คนพับผ้า หุ่นยนต์ฝึก *ทำซ้ำ*",
+  "โรงงานข้อมูล AgiBot มีหุ่นราว *200* ตัว",
+  "แต่คัดวิดีโอที่ *ใช้ได้จริง* ยังยาก",
+  "ร่างมาตรฐาน *คุณภาพ* กำหนดใช้ 1 พ.ย."
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The need",
+   "label_th": "สิ่งที่ขาด"
+  },
+  {
+   "beat": 2,
+   "label": "Classrooms",
+   "label_th": "ห้องเรียน"
+  },
+  {
+   "beat": 5,
+   "label": "The catch",
+   "label_th": "ปัญหา"
+  },
+  {
+   "beat": 6,
+   "label": "Standard",
+   "label_th": "มาตรฐาน"
+  }
+ ],
+ "takeaway": "A robot school is only as good as its *textbooks*",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Robot brain"
+    },
+    {
+     "icon": "book",
+     "label": "Textbooks"
+    }
+   ],
+   "cues": [
+    "หุ่นยนต์",
+    "ชั่วโมง"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Physical moves",
+   "heavy": "Internet text"
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "70+ training grounds open",
+    "40+ more building or planned"
+   ],
+   "cues": [
+    "70",
+    "40"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Motion suit"
+    },
+    {
+     "icon": "home",
+     "label": "Folds laundry"
+    },
+    {
+     "icon": "chip",
+     "label": "Robot repeats"
+    }
+   ],
+   "cues": [
+    "คน",
+    "พับผ้า",
+    "ทำซ้ำ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Shanghai"
+    },
+    {
+     "icon": "users",
+     "label": "About 200 robots"
+    }
+   ],
+   "cues": [
+    "AgiBot",
+    "200"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "All video"
+    },
+    {
+     "icon": "search",
+     "label": "Sort it"
+    },
+    {
+     "icon": "book",
+     "label": "Good textbook"
+    }
+   ],
+   "cues": [
+    "ถ่าย",
+    "คัด",
+    "ดี"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "40+ groups"
+    },
+    {
+     "icon": "doc",
+     "label": "Textbook rules"
+    },
+    {
+     "icon": "star",
+     "label": "Set for Nov 1"
+    }
+   ],
+   "cues": [
+    "40",
+    "มาตรฐาน",
+    "1"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "โรงเรียนหุ่นยนต์จีน ยังขาดตำราดี",
+  "cards": [
+   {
+    "head": "ต้องการอะไร",
+    "text": "ข้อมูลฝึกหุ่นยนต์หลายสิบล้านชั่วโมง"
+   },
+   {
+    "head": "ห้องเรียน",
+    "text": "สนามฝึกกว่า 70 แห่ง ที่มีคนทำท่าให้ดู"
+   },
+   {
+    "head": "เรื่องยาก",
+    "text": "คัดวิดีโอที่ใช้ฝึกได้จริงออกจากที่ใช้ไม่ได้"
+   }
+  ],
+  "takeaway": "โรงเรียนหุ่นยนต์จะดีแค่ไหน อยู่ที่ตำรา"
+ },
+ "say": {
+  "hook": "โรงเรียนหุ่นยนต์จีนกำลังขาดตำรา! ต้องหาข้อมูลฝึกเพิ่มอีกมหาศาล",
+  "beat0": "สถาบันวิจัยจีนประเมินว่า สมองหุ่นยนต์ต้องมีข้อมูลดีอย่างน้อยหลายสิบล้านชั่วโมง",
+  "beat1": "ในอินเทอร์เน็ตมีข้อความเต็มไปหมด แต่ข้อมูลการจับต้องโลกจริง ยังไม่เคยเก็บเป็นระบบ",
+  "beat2": "ถึงสิ้นมิถุนายน 2026 จีนเปิดสนามฝึกกว่า 70 แห่ง กำลังสร้างหรือวางแผนอีกกว่า 40",
+  "beat3": "ในนั้น คนสวมชุดจับการเคลื่อนไหวพับผ้า ส่วนหุ่นยนต์ฝึกทำซ้ำ เช่น หยิบขวดน้ำ",
+  "beat4": "ยังไม่จบแค่นี้! โรงงานเก็บข้อมูลของ AgiBot ในเซี่ยงไฮ้ มีหุ่นยนต์ราว 200 ตัว",
+  "beat5": "แต่... ถ่ายมาได้ไม่ได้แปลว่าใช้ได้ การคัดวิดีโอดีออกจากที่เหลือยังเป็นเรื่องยาก",
+  "beat6": "กว่า 40 องค์กรจึงร่วมร่างมาตรฐานคุณภาพข้อมูล ซึ่งมีกำหนดใช้วันที่ 1 พฤศจิกายน",
+  "card0": "สรุปประเด็น! หนึ่ง หุ่นยนต์ต้องการข้อมูลหลายสิบล้านชั่วโมง",
+  "card1": "สอง จีนมีสนามฝึกแล้วกว่า 70 แห่ง",
+  "card2": "สาม ด่านยากคือการคัดข้อมูลที่ใช้ได้จริง",
+  "close": "โรงเรียนหุ่นยนต์มีห้องเรียนแล้ว ที่ยังต้องหาคือตำราดี ๆ"
+ },
+ "say_en": {
+  "hook": "China's robot school is short of textbooks: training data!",
+  "beat0": "A Chinese institute says robot brains need tens of millions of hours.",
+  "beat1": "The web is full of text, but physical data was never systematically collected.",
+  "beat2": "By June 2026, China had over 70 training grounds, with 40-plus being built or planned.",
+  "beat3": "People in motion suits fold laundry; robots repeat moves like lifting bottles.",
+  "beat4": "There's more! AgiBot's Shanghai data factory has about 200 robots.",
+  "beat5": "But separating usable video from the rest is still hard.",
+  "beat6": "Over 40 groups drafted a data quality standard, scheduled for November 1.",
+  "card0": "Recap! One: robots need tens of millions of hours.",
+  "card1": "Two: China has over 70 training grounds.",
+  "card2": "Three: sorting usable data is hard.",
+  "close": "The robot school has classrooms; it still needs good textbooks."
+ },
+ "say_zh": {
+  "hook": "中国机器人“学校”缺教材！急需训练数据！",
+  "beat0": "中国研究机构称，机器人大脑至少需要数千万小时优质数据。",
+  "beat1": "网上文字很多，但真实物理交互数据从未系统收集过。",
+  "beat2": "截至2026年6月底，训练场超70个，另有40多个在建或规划。",
+  "beat3": "操作员穿动捕服叠衣服，机器人反复练习拿水瓶等动作。",
+  "beat4": "还没完！AgiBot上海数据工厂约有200台机器人。",
+  "beat5": "但是，从海量视频中筛出可用部分仍然很难。",
+  "beat6": "40多家机构起草数据质量标准，计划11月1日起实施。",
+  "card0": "总结一下！第一，需要数千万小时数据。",
+  "card1": "第二，训练场超70个。",
+  "card2": "第三，难在筛出可用数据。",
+  "close": "机器人学校有了教室，还缺好教材。"
+ },
+ "voice": "edge"
+}

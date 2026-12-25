@@ -1,0 +1,527 @@
+{
+ "id": "2026-12-25-5",
+ "story": {
+  "title_th": "วงการหุ่นยนต์จีนเร่งหาข้อมูลคุณภาพสูงไปฝึกสมองหุ่นยนต์",
+  "summary_th": "อุตสาหกรรมหุ่นยนต์จีนกำลังเร่งหาข้อมูลฝึกหลายสิบล้านชั่วโมงเพื่อยกระดับสมองของหุ่นยนต์ฮิวแมนนอยด์ แต่ยังคัดแยกวิดีโอที่ใช้ฝึกได้จริงออกจากที่ใช้ไม่ได้ลำบาก",
+  "title_en": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+  "source": "SCMP Tech",
+  "pages": [
+   "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+   "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html",
+   "https://newatlas.com/ai-humanoids/humans-paid-teach-robots/",
+   "https://note.com/interactanalysis/n/n0de3a347c001?hl=en",
+   "https://siliconangle.com/2026/01/08/china-employing-armies-human-cyber-laborers-train-humanoid-robots/"
+  ],
+  "facts": [
+   {
+    "text": "China's robotics industry is racing to secure tens of millions of hours of training data to upgrade the \"brains\" of humanoid robots, but still struggles to separate usable video footage from the rest.",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth"
+   },
+   {
+    "text": "The China Academy of Information and Communications Technology says a robot model needs at least tens of millions of hours of usable data to reach a \"ChatGPT moment\", according to a 21st Century Business Herald report.",
+    "url": "https://newatlas.com/ai-humanoids/humans-paid-teach-robots/"
+   },
+   {
+    "text": "As of the end of June 2026, China had opened more than 70 embodied AI training grounds, with over 40 more under construction or planned.",
+    "url": "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html"
+   },
+   {
+    "text": "In these centres, human operators in motion-capture suits fold laundry and smooth out bedsheets, while robots repeat motions such as picking up water bottles and sliding trays into microwaves.",
+    "url": "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html"
+   },
+   {
+    "text": "The internet is full of text, but physical-world interaction data for robots has never been collected systematically.",
+    "url": "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html"
+   },
+   {
+    "text": "An industry standard on embodied AI dataset quality, drafted by more than 40 organizations, was scheduled to take effect on November 1, to shift the focus from scale to quality.",
+    "url": "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html"
+   },
+   {
+    "text": "AgiBot's data collection factory in Shanghai is the largest by robot count, with approximately 200 robots.",
+    "url": "https://note.com/interactanalysis/n/n0de3a347c001?hl=en"
+   },
+   {
+    "text": "People also film first-person video of their own chores, such as washing dishes and folding clothes, as robot training data.",
+    "url": "https://newatlas.com/ai-humanoids/humans-paid-teach-robots/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "hook": "China's robot *school* needs textbooks",
+ "cards": [
+  {
+   "head": "The need",
+   "text": "*Tens of millions* of hours of training data"
+  },
+  {
+   "head": "The classrooms",
+   "text": "*70+* training grounds where people show the moves"
+  },
+  {
+   "head": "The hard part",
+   "text": "Telling *usable* video from the rest"
+  }
+ ],
+ "beats": [
+  "Robot brains need *tens of millions* of hours",
+  "Movement data was never *systematically* kept",
+  "#70+# training grounds by *June 2026*",
+  "People fold laundry, robots *repeat* moves",
+  "#~200# robots in AgiBot's *data factory*",
+  "But *usable* video is hard to sort out",
+  "A *quality* standard was slated for Nov 1"
+ ],
+ "takeaway": "A robot school is only as good as its *textbooks*",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Runawaymo",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AGIBot_A3_at_2026_Web_Summit.jpg",
+   "commons_title": "File:AGIBot A3 at 2026 Web Summit.jpg",
+   "credit": "ภาพ: Runawaymo / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: SCMP Tech",
+   "source_page": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=MtSWf_8z&v=1798074728",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Raíssa Ruschel",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg",
+   "commons_title": "File:Body Motion Capture.jpg",
+   "credit": "ภาพ: Raíssa Ruschel / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "source_page": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "title": "These humanoid robots are learning how to make you a sandwich | REUTERS",
+   "cut": [
+    68.9,
+    73.9
+   ],
+   "about": "A mock living room at AgiBot's training site: a robot handles toys while a worker holds a controller (Reuters, March 2025)",
+   "seconds": 5.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-5.png",
+   "credit": "ภาพ: note.com",
+   "source_page": "https://note.com/interactanalysis/n/n0de3a347c001?hl=en",
+   "image_url": "https://assets.st-note.com/img/1779774054-5iP0grLtAywNZqfEpsvxX9V3.png?width=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "source_page": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "title": "These humanoid robots are learning how to make you a sandwich | REUTERS",
+   "cut": [
+    0.2,
+    7.2
+   ],
+   "about": "AgiBot's robot training site outside Shanghai (Reuters, March 2025): a robot steams a shirt while a worker moves his arms beside it",
+   "seconds": 7.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Gabriela Cybulska",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aktor_motion_capture.jpg",
+   "commons_title": "File:Aktor motion capture.jpg",
+   "credit": "ภาพ: Gabriela Cybulska / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "source_page": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "title": "These humanoid robots are learning how to make you a sandwich | REUTERS",
+   "cut": [
+    34.98,
+    40.02
+   ],
+   "about": "Wide view of AgiBot's robot training floor outside Shanghai, with many robots and workers (Reuters, March 2025)",
+   "seconds": 5.07,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-7.png",
+   "credit": "ภาพ: note.com",
+   "source_page": "https://note.com/interactanalysis/n/n0de3a347c001?hl=en",
+   "image_url": "https://assets.st-note.com/img/1779774091-kzgPL064HmR7UNF9eJZCABVt.png?width=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "source_page": "https://www.youtube.com/watch?v=dwQxLtIOzd4",
+   "title": "These humanoid robots are learning how to make you a sandwich | REUTERS",
+   "cut": [
+    90.5,
+    96.9
+   ],
+   "about": "A robot's hands moving red flowers at AgiBot's training site, filmed from the robot's side of the table (Reuters, March 2025)",
+   "seconds": 6.41,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Runawaymo",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AGIBot_at_Center_Stage_at_2026_Web_Summit.jpg",
+   "commons_title": "File:AGIBot at Center Stage at 2026 Web Summit.jpg",
+   "credit": "ภาพ: Runawaymo / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Jorge Jaramillo",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AGIBOT-X2-_by_JxFile_MWC26.jpg",
+   "commons_title": "File:AGIBOT-X2- by JxFile MWC26.jpg",
+   "credit": "ภาพ: Jorge Jaramillo / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Leiem",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Demonstration_of_motion_capture.jpg",
+   "commons_title": "File:Demonstration of motion capture.jpg",
+   "credit": "ภาพ: Leiem / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "SABAIEE HuangChuis MMADEEG",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E6%99%AF%E5%BE%9E%E8%B7%AF_Jingcong_Road_n_%E5%92%8C%E5%8C%AF%E8%B7%AF_HeHui_Road_shop_%E9%8A%80%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%89%99_Galbot_Store_beverage_booth_HooLoo_Coffee_October_2025_R12S_03.jpg",
+   "commons_title": "File:SZ 深圳 Shenzhen 寶安 BaoAn 景從路 Jingcong Road n 和匯路 HeHui Road shop 銀河太空艙 Galbot Store beverage booth HooLoo Coffee October 2025 R12S 03.jpg",
+   "credit": "ภาพ: SABAIEE HuangChuis MMADEEG / Wikimedia Commons (CC0)",
+   "file": "img/commons-7.jpg",
+   "on": "card2",
+   "focus": "50% 12%"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: note.com",
+   "source_page": "https://note.com/interactanalysis/n/n0de3a347c001?hl=en",
+   "about": "Page headline: An Overview of Over 90 Humanoid Robot Data Collection Centers in China",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://english.scio.gov.cn/chinavoices/2026-09/22/content_118708154.html": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'english.scio.gov.cn'. (_ssl.c:1032)>",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:40:22+07:00",
+ "title": "China's robot makers hunt for better training data",
+ "caption_th": {
+  "hook": "โรงเรียนหุ่นยนต์จีน ยังขาดตำราดี",
+  "cards": [
+   {
+    "head": "ต้องการอะไร",
+    "text": "ข้อมูลฝึกหุ่นยนต์หลายสิบล้านชั่วโมง"
+   },
+   {
+    "head": "ห้องเรียน",
+    "text": "สนามฝึกกว่า 70 แห่ง ที่มีคนทำท่าให้ดู"
+   },
+   {
+    "head": "เรื่องยาก",
+    "text": "คัดวิดีโอที่ใช้ฝึกได้จริงออกจากที่ใช้ไม่ได้"
+   }
+  ],
+  "takeaway": "โรงเรียนหุ่นยนต์จะดีแค่ไหน อยู่ที่ตำรา"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "สมองหุ่นยนต์ต้องการ *หลายสิบล้าน* ชั่วโมง",
+  "ข้อมูลท่าทางจริง ยังไม่เคยเก็บเป็น *ระบบ*",
+  "สนามฝึกกว่า 70 แห่ง ณ *มิ.ย. 2026*",
+  "คนพับผ้า หุ่นยนต์ฝึก *ทำซ้ำ*",
+  "โรงงานข้อมูล AgiBot มีหุ่นราว *200* ตัว",
+  "แต่คัดวิดีโอที่ *ใช้ได้จริง* ยังยาก",
+  "ร่างมาตรฐาน *คุณภาพ* กำหนดใช้ 1 พ.ย."
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The need",
+   "label_th": "สิ่งที่ขาด"
+  },
+  {
+   "beat": 2,
+   "label": "Classrooms",
+   "label_th": "ห้องเรียน"
+  },
+  {
+   "beat": 5,
+   "label": "The catch",
+   "label_th": "ปัญหา"
+  },
+  {
+   "beat": 6,
+   "label": "Standard",
+   "label_th": "มาตรฐาน"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Robot brain"
+    },
+    {
+     "icon": "book",
+     "label": "Textbooks"
+    }
+   ],
+   "cues": [
+    "หุ่นยนต์",
+    "ชั่วโมง"
+   ]
+  },
+  "beat1": {
+   "type": "balance",
+   "light": "Physical moves",
+   "heavy": "Internet text"
+  },
+  "beat2": {
+   "type": "checklist",
+   "items": [
+    "70+ training grounds open",
+    "40+ more building or planned"
+   ],
+   "cues": [
+    "70",
+    "40"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Motion suit"
+    },
+    {
+     "icon": "home",
+     "label": "Folds laundry"
+    },
+    {
+     "icon": "chip",
+     "label": "Robot repeats"
+    }
+   ],
+   "cues": [
+    "คน",
+    "พับผ้า",
+    "ทำซ้ำ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Shanghai"
+    },
+    {
+     "icon": "users",
+     "label": "About 200 robots"
+    }
+   ],
+   "cues": [
+    "AgiBot",
+    "200"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "tv",
+     "label": "All video"
+    },
+    {
+     "icon": "search",
+     "label": "Sort it"
+    },
+    {
+     "icon": "book",
+     "label": "Good textbook"
+    }
+   ],
+   "cues": [
+    "ถ่าย",
+    "คัด",
+    "ดี"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "40+ groups"
+    },
+    {
+     "icon": "doc",
+     "label": "Textbook rules"
+    },
+    {
+     "icon": "star",
+     "label": "Set for Nov 1"
+    }
+   ],
+   "cues": [
+    "40",
+    "มาตรฐาน",
+    "1"
+   ]
+  }
+ },
+ "say": {
+  "hook": "โรงเรียนหุ่นยนต์จีนกำลังขาดตำรา! ต้องหาข้อมูลฝึกเพิ่มอีกมหาศาล",
+  "beat0": "สถาบันวิจัยจีนประเมินว่า สมองหุ่นยนต์ต้องมีข้อมูลดีอย่างน้อยหลายสิบล้านชั่วโมง",
+  "beat1": "ในอินเทอร์เน็ตมีข้อความเต็มไปหมด แต่ข้อมูลการจับต้องโลกจริง ยังไม่เคยเก็บเป็นระบบ",
+  "beat2": "ถึงสิ้นมิถุนายน 2026 จีนเปิดสนามฝึกกว่า 70 แห่ง กำลังสร้างหรือวางแผนอีกกว่า 40",
+  "beat3": "ในนั้น คนสวมชุดจับการเคลื่อนไหวพับผ้า ส่วนหุ่นยนต์ฝึกทำซ้ำ เช่น หยิบขวดน้ำ",
+  "beat4": "ยังไม่จบแค่นี้! โรงงานเก็บข้อมูลของ AgiBot ในเซี่ยงไฮ้ มีหุ่นยนต์ราว 200 ตัว",
+  "beat5": "แต่... ถ่ายมาได้ไม่ได้แปลว่าใช้ได้ การคัดวิดีโอดีออกจากที่เหลือยังเป็นเรื่องยาก",
+  "beat6": "กว่า 40 องค์กรจึงร่วมร่างมาตรฐานคุณภาพข้อมูล ซึ่งมีกำหนดใช้วันที่ 1 พฤศจิกายน",
+  "card0": "สรุปประเด็น! หนึ่ง หุ่นยนต์ต้องการข้อมูลหลายสิบล้านชั่วโมง",
+  "card1": "สอง จีนมีสนามฝึกแล้วกว่า 70 แห่ง",
+  "card2": "สาม ด่านยากคือการคัดข้อมูลที่ใช้ได้จริง",
+  "close": "โรงเรียนหุ่นยนต์มีห้องเรียนแล้ว ที่ยังต้องหาคือตำราดี ๆ"
+ },
+ "say_en": {
+  "hook": "China's robot school is short of textbooks: training data!",
+  "beat0": "A Chinese institute says robot brains need tens of millions of hours.",
+  "beat1": "The web is full of text, but physical data was never systematically collected.",
+  "beat2": "By June 2026, China had over 70 training grounds, with 40-plus being built or planned.",
+  "beat3": "People in motion suits fold laundry; robots repeat moves like lifting bottles.",
+  "beat4": "There's more! AgiBot's Shanghai data factory has about 200 robots.",
+  "beat5": "But separating usable video from the rest is still hard.",
+  "beat6": "Over 40 groups drafted a data quality standard, scheduled for November 1.",
+  "card0": "Recap! One: robots need tens of millions of hours.",
+  "card1": "Two: China has over 70 training grounds.",
+  "card2": "Three: sorting usable data is hard.",
+  "close": "The robot school has classrooms; it still needs good textbooks."
+ },
+ "say_zh": {
+  "hook": "中国机器人“学校”缺教材！急需训练数据！",
+  "beat0": "中国研究机构称，机器人大脑至少需要数千万小时优质数据。",
+  "beat1": "网上文字很多，但真实物理交互数据从未系统收集过。",
+  "beat2": "截至2026年6月底，训练场超70个，另有40多个在建或规划。",
+  "beat3": "操作员穿动捕服叠衣服，机器人反复练习拿水瓶等动作。",
+  "beat4": "还没完！AgiBot上海数据工厂约有200台机器人。",
+  "beat5": "但是，从海量视频中筛出可用部分仍然很难。",
+  "beat6": "40多家机构起草数据质量标准，计划11月1日起实施。",
+  "card0": "总结一下！第一，需要数千万小时数据。",
+  "card1": "第二，训练场超70个。",
+  "card2": "第三，难在筛出可用数据。",
+  "close": "机器人学校有了教室，还缺好教材。"
+ }
+}

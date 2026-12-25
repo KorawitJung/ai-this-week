@@ -1,0 +1,290 @@
+{
+ "story": {
+  "title_th": "ก.ล.ต. ให้บริษัทจดทะเบียนเปิดเผยความเสี่ยงไซเบอร์ใน 56-1 One Report",
+  "summary_th": "ก.ล.ต. เดินหน้าแผนยุทธศาสตร์ปี 2570-2572 ให้คณะกรรมการและผู้บริหารบริษัทจดทะเบียนดูแลความเสี่ยงไซเบอร์และ AI เอง และเปิดเผยความเสี่ยงกับมาตรการรับมือในแบบ 56-1 One Report",
+  "title_en": "Thai SEC pushes listed companies to disclose cyber risk in the 56-1 One Report",
+  "url": "https://www.bangkokbiznews.com/finance/stock/1266176",
+  "source": "กรุงเทพธุรกิจ",
+  "pages": [
+   "https://www.bangkokbiznews.com/finance/stock/1266176",
+   "https://thestandard.co/sec-strategic-plan-2027-2029/",
+   "https://brickinfotv.com/news/331172",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QNHVqNnRPajVzTlpnVmROM2tQM1BBamoyblVlcXI4dzhwVEZrZS15dDBSd1ZRa2tLU2FPU3RYaTJqSm5FTklzdHVfRFJHeHhIRjZNWE5reDVhNFVPNEtmYVpn?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "ก.ล.ต. ให้บริษัทจดทะเบียนเปิดเผยความเสี่ยงด้านไซเบอร์และมาตรการรับมือผ่านแบบ 56-1 One Report เป็นส่วนหนึ่งของแผนยุทธศาสตร์ปี 2570-2572 (2027-2029)",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "ก.ล.ต. ให้คณะกรรมการและผู้บริหารระดับสูงมีบทบาทบริหารความเสี่ยงไซเบอร์และ AI ตามแนวทาง OECD ไม่ปล่อยให้เป็นหน้าที่ของฝ่ายไอทีเพียงลำพัง",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "การใช้ AI ต้องมีมนุษย์กำกับ ตรวจสอบ และรับผิดชอบการตัดสินใจขั้นสุดท้าย",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "หากข้อมูลส่วนบุคคลรั่วไหล บริษัทต้องแจ้ง สคส. ภายใน 72 ชั่วโมงนับแต่ทราบเหตุ หากเข้าเงื่อนไขตามกฎหมาย PDPA",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "ก.ล.ต. ร่วมกับ สกมช. สำรวจระบบเดิมและวางแนวทางเปลี่ยนไปใช้การเข้ารหัสที่ทนการโจมตีจากคอมพิวเตอร์ควอนตัม",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "ก.ล.ต. ประเมินว่าในปี 2570 (2027) ภัยไซเบอร์จะรุนแรงและถี่ขึ้น โดยเฉพาะการโจมตีที่ใช้ AI เป็นเครื่องมือ",
+    "url": "https://thestandard.co/sec-strategic-plan-2027-2029/"
+   },
+   {
+    "text": "ก.ล.ต. จับมือไมโครซอฟท์พัฒนาเครื่องมือตรวจจับคลิปปลอม Deepfake",
+    "url": "https://www.bangkokbiznews.com/finance/stock/1266176"
+   },
+   {
+    "text": "รายงานของ สกมช. ปี 2569 (2026) ผู้ตอบแบบสำรวจ 68.1% (160 จาก 235 ราย) ระบุว่าการโจมตีที่ใช้ AI เป็นความเสี่ยง",
+    "url": "https://brickinfotv.com/news/331172"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:SEC_Thailand_Logo.svg",
+   "author": "The Securities and Exchange Commission, Thailand",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SEC_Thailand_Logo.svg",
+   "commons_title": "File:SEC Thailand Logo.svg",
+   "credit": "ภาพ: The Securities and Exchange Commission,  / Wikimedia Commons (Public domain)",
+   "file": "img/commons-1.png",
+   "on": "hook"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Thai PBS",
+   "author": "Thai PBS",
+   "license_url": "https://www.youtube.com/watch?v=TJCrkXxFrXk",
+   "source_page": "https://www.youtube.com/watch?v=TJCrkXxFrXk",
+   "title": "ก.ล.ต.ชี้แจงปม \"ทุนเทา\" ผ่านฟินันเซีย เอ็กซ์ | จับตาสถานการณ์ | 15 พ.ค. 69",
+   "cut": [
+    150.0,
+    156.5
+   ],
+   "about": "Archive footage (Thai PBS, 15 May 2026): the sign at the Thai SEC (ก.ล.ต.) office in Bangkok",
+   "seconds": 6.52,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "kallerna",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bangkok_sunset_from_The_Speakeasy_5.jpg",
+   "commons_title": "File:Bangkok sunset from The Speakeasy 5.jpg",
+   "credit": "ภาพ: kallerna / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Thai PBS",
+   "author": "Thai PBS",
+   "license_url": "https://www.youtube.com/watch?v=v9hXCQyMXn4",
+   "source_page": "https://www.youtube.com/watch?v=v9hXCQyMXn4",
+   "title": "สกมช.พัฒนาขีดความสามารถ รับมือภัยคุกคามไซเบอร์ | สถานีเตือนภัยออนไลน์",
+   "cut": [
+    290.8,
+    296.0
+   ],
+   "about": "Archive footage (Thai PBS, Dec 2024): hands at laptops during the National Cyber Exercise run by the National Cyber Security Agency (สกมช., NCSA)",
+   "seconds": 5.2,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Florian Hirzinger - www.fh-ap.com",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+   "commons_title": "File:CERN Server 03.jpg",
+   "credit": "ภาพ: Florian Hirzinger - www.fh-ap.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Thai PBS",
+   "author": "Thai PBS",
+   "license_url": "https://www.youtube.com/watch?v=v9hXCQyMXn4",
+   "source_page": "https://www.youtube.com/watch?v=v9hXCQyMXn4",
+   "title": "สกมช.พัฒนาขีดความสามารถ รับมือภัยคุกคามไซเบอร์ | สถานีเตือนภัยออนไลน์",
+   "cut": [
+    142.5,
+    148.5
+   ],
+   "about": "Archive footage (Thai PBS, Dec 2024): Thailand's National Cyber Exercise 2024 run by the National Cyber Security Agency (สกมช., NCSA)",
+   "seconds": 6.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/3-9.webp",
+   "credit": "ภาพ: brickinfotv.com",
+   "source_page": "https://brickinfotv.com/news/331172",
+   "image_url": "https://brickinfotv.com/wp-content/uploads/2026/10/ncsa-thailand-cyber-risk-assessment-report-2026-BrickinfoNewsAgency-4.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/3-8.webp",
+   "credit": "ภาพ: brickinfotv.com",
+   "source_page": "https://brickinfotv.com/news/331172",
+   "image_url": "https://brickinfotv.com/wp-content/uploads/2026/10/ncsa-thailand-cyber-risk-assessment-report-2026-BrickinfoNewsAgency-5.webp",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Setawut",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chaeng_Watthana_Government_Complex_2026.jpg",
+   "commons_title": "File:Chaeng Watthana Government Complex 2026.jpg",
+   "credit": "ภาพ: Setawut / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google",
+   "author": "Google",
+   "license_url": "https://www.youtube.com/watch?v=2uV5XwhH6Eg",
+   "source_page": "https://www.youtube.com/watch?v=2uV5XwhH6Eg",
+   "title": "Inside Google's Quantum AI Campus",
+   "cut": [
+    182.8,
+    188.3
+   ],
+   "about": "Google video (Nov 2021): the golden wiring of a quantum computer inside Google's Quantum AI campus",
+   "seconds": 5.51,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "OJB Quantum",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg",
+   "commons_title": "File:IBM Quantum System One.jpg",
+   "credit": "ภาพ: OJB Quantum / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ragsxl",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg",
+   "commons_title": "File:IQM Quantum Computer Espoo Finland.jpg",
+   "credit": "ภาพ: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "kallerna",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bangkok_skyline_from_The_Speakeasy.jpg",
+   "commons_title": "File:Bangkok skyline from The Speakeasy.jpg",
+   "credit": "ภาพ: kallerna / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Ninara from Helsinki, Finland",
+   "source_page": "https://commons.wikimedia.org/wiki/File:4Y1A1150_Bangkok_(33536339665).jpg",
+   "commons_title": "File:4Y1A1150 Bangkok (33536339665).jpg",
+   "credit": "ภาพ: Ninara from Helsinki, Finland / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-11.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "page_image",
+   "credit": "ภาพ: thestandard.co",
+   "source_page": "https://thestandard.co/sec-strategic-plan-2027-2029/",
+   "image_url": "https://thestandard.co/wp-content/uploads/2026/12/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C-%E0%B8%81.%E0%B8%A5.%E0%B8%95.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "about": "The Thai SEC's own poster of its 2027-2029 strategic plan, as published by The Standard",
+   "file": "img/2-1.png",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: thestandard.co",
+   "source_page": "https://thestandard.co/sec-strategic-plan-2027-2029/",
+   "about": "Page headline: ก.ล.ต. กางแผนยุทธศาสตร์ปี 2570–2572 ปักธง 27 Flagship Projects พร้อมเปิดแผนรับมือภัยไซเบอร์ยุค AI–Quantum",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}
