@@ -1,0 +1,269 @@
+{
+ "story": {
+  "title_th": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นอัจฉริยะ เหตุเสี่ยงละเมิดความเป็นส่วนตัว",
+  "summary_th": "ศาลแขวงอัมสเตอร์ดัมมีคำสั่งชั่วคราวเมื่อ 24 ธ.ค. 2026 ให้ Meta หยุดขายแว่นอัจฉริยะติดกล้องในเนเธอร์แลนด์ทันที เพราะเปิดทางให้แอบถ่ายคนได้ ฝ่าฝืนปรับวันละ 100,000 ยูโร สูงสุด 10 ล้านยูโร เริ่ม 18 ม.ค. Meta ไม่เห็นด้วยและจะอุทธรณ์",
+  "title_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
+  "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+  "source": "CNBC",
+  "pages": [
+   "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0RyRUNoak5INzIxcVpkd29ERk1qQ01Sd3ZfVlc1dlp1WE9ZcG1DNWtYNkJyaHg3elNtZnowOFdYcnQtckdmN1VLXzlsdjNjUjl2MWRVUzZJRFRxVC0wVG51STNvemE4WkhndGpKcGZTZktIMGdTWFg5aXFiMGRtaFZSVUR1TDFsTTZOUVZXVnltek5SeVF1ejJNdmtEeWF2OWJkdUhtdzdCS2t2dE9iYTg4dw?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "On Thursday, December 24, 2026 the Amsterdam District Court issued an interim ruling ordering Meta to immediately halt sales of its smart glasses in the Netherlands, saying they enable widespread covert filming.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The court also barred Meta from processing recordings of people living in the Netherlands or using them to train AI models.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Penalties are 100,000 euros a day, capped at 10 million euros, for non-compliance, starting January 18.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The court said the glasses' discreet design and an ineffective recording light make it easier to film people without their knowledge. It rejected Meta's argument that users should bear responsibility for misuse.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Meta said it fundamentally disagrees, that its glasses have privacy safeguards that go way beyond what any smartphone offers, and that it will appeal.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "The case was brought by consumer association Consumentenbond and rights groups Offlimits and The Firewall. Claims against eyewear partner EssilorLuxottica were dismissed.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   {
+    "text": "Meta began selling smart glasses with Ray-Ban in 2021. More than 7 million pairs of its AI glasses were sold last year, according to AP.",
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+   },
+   {
+    "text": "In October, Norway proposed temporarily banning smart glasses in sensitive places such as schools, healthcare facilities and gyms with changing rooms.",
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+   },
+   {
+    "text": "The European Commission is preparing guidance with the European Data Protection Board on how companies can comply with transparency rules under the AI Act and GDPR.",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/3-3.jpg",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "image_url": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ceescamel",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2021_Rechtbank_Amsterdam,_Parnassusweg_280_(3).jpg",
+   "commons_title": "File:2021 Rechtbank Amsterdam, Parnassusweg 280 (3).jpg",
+   "credit": "ภาพ: Ceescamel / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-11.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Glasses_-_4.jpg",
+   "commons_title": "File:Meta Glasses - 4.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=RF9uCRd5Ta4",
+   "source_page": "https://www.youtube.com/watch?v=RF9uCRd5Ta4",
+   "title": "Meta's smart glasses spark interest but face concerns | REUTERS",
+   "cut": [
+    13.8,
+    19.2
+   ],
+   "about": "Close-up of Ray-Ban Meta glasses on a store shelf in New York, the small camera visible in the corner of the frame (Reuters, November 2025)",
+   "seconds": 5.41,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+   "source_page": "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+   "title": "Smart glasses spread, but privacy groups want them banned",
+   "cut": [
+    168.0,
+    174.9
+   ],
+   "about": "People walking on busy streets in Amsterdam, from Reuters' report on privacy groups and smart glasses (December 2026)",
+   "seconds": 6.91,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "CCadio",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+   "commons_title": "File:Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+   "credit": "ภาพ: CCadio / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=FN9amrSc61Q",
+   "source_page": "https://www.youtube.com/watch?v=FN9amrSc61Q",
+   "title": "AI gadgets have a privacy problem",
+   "cut": [
+    33.2,
+    38.4
+   ],
+   "about": "Shoppers try on and buy Meta smart glasses in a Meta store (Reuters)",
+   "seconds": 5.21,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Tzim78",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ray_Ban_Meta_at_the_2025_Bild_Expo_Presented_by_B%26H_Photo.jpg",
+   "commons_title": "File:Ray Ban Meta at the 2025 Bild Expo Presented by B&H Photo.jpg",
+   "credit": "ภาพ: Tzim78 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Nokia621",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+   "commons_title": "File:Meta Headquarters Sign.jpg",
+   "credit": "ภาพ: Nokia621 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Bair175",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%B8vebakken.jpg",
+   "commons_title": "File:Løvebakken.jpg",
+   "credit": "ภาพ: Bair175 / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Fred Romero from Paris, France",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg",
+   "commons_title": "File:Bruxelles - Commission Européenne Berlaymont (23191436909).jpg",
+   "credit": "ภาพ: Fred Romero from Paris, France / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Glasses_-_1.jpg",
+   "commons_title": "File:Meta Glasses - 1.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Kyu3a",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camera_of_Meta_Glasses.jpg",
+   "commons_title": "File:Camera of Meta Glasses.jpg",
+   "credit": "ภาพ: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "ItzANormalFioko",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg",
+   "commons_title": "File:Rayban x Meta glasses Generazione 2 con lenti Polaroid, wayfarer.jpg",
+   "credit": "ภาพ: ItzANormalFioko / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: engadget.com",
+   "source_page": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "about": "Page headline: The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

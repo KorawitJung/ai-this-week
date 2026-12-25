@@ -1,0 +1,222 @@
+{
+ "title": "EU cyber team warns of more AI attacks over the holidays",
+ "hook": "Lock up: *AI attacks* very likely to rise",
+ "cards": [
+  {
+   "head": "The warning",
+   "text": "CERT-EU: AI attacks on EU bodies *highly likely* to rise"
+  },
+  {
+   "head": "Open doors",
+   "text": "*Default passwords*, forgotten apps and unused accounts"
+  },
+  {
+   "head": "What to do",
+   "text": "Patch internet systems in a *day* and keep staff on call"
+  }
+ ],
+ "beats": [
+  "Dec 16: AI attacks *highly likely* to rise",
+  "AI runs break-ins *largely on its own*",
+  "#~290# groups targeted in an *ARTEX* campaign",
+  "First serious flaw: *11 min to 2.5 hours*",
+  "Open doors: *default passwords*, old apps",
+  "Patch in a *day*, keep staff on call",
+  "But no *named target* for this holiday"
+ ],
+ "beats_th": [
+  "16 ธ.ค. เตือน AI โจมตี *โอกาสเพิ่มสูงมาก*",
+  "AI บุกรุกได้*เกือบเองทั้งหมด*",
+  "แคมเปญใช้ ARTEX เล็งราว *290* องค์กร",
+  "เจอช่องโหว่ร้ายแรกใน *11 นาที-2.5 ชม.*",
+  "ประตูที่เปิดไว้: *รหัสเริ่มต้น* แอปลืม",
+  "อุดช่องโหว่ใน *1 วัน* มีเวรพร้อม",
+  "แต่ยังไม่มี*เป้าที่ระบุชื่อ*ช่วงวันหยุดนี้"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The warning",
+   "label_th": "คำเตือน"
+  },
+  {
+   "beat": 2,
+   "label": "One tool",
+   "label_th": "เครื่องมือ"
+  },
+  {
+   "beat": 4,
+   "label": "Lock the doors",
+   "label_th": "ล็อกประตู"
+  },
+  {
+   "beat": 6,
+   "label": "So far",
+   "label_th": "ตอนนี้"
+  }
+ ],
+ "takeaway": "Lock the *doors* before the holiday: patch and stay ready",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Holiday: lock up"
+    },
+    {
+     "icon": "alert",
+     "label": "AI attacks"
+    }
+   ],
+   "cues": [
+    "เตือน",
+    "โจมตี"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Scout"
+    },
+    {
+     "icon": "bolt",
+     "label": "Break in"
+    },
+    {
+     "icon": "doc",
+     "label": "Take data"
+    }
+   ],
+   "cues": [
+    "สำรวจ",
+    "เจาะ",
+    "ขโมย"
+   ]
+  },
+  "beat2": {
+   "type": "stamp",
+   "text": "About 290 orgs",
+   "note": "Almost 60 countries"
+  },
+  "beat3": {
+   "type": "stamp",
+   "text": "11 min to 2.5 hours",
+   "note": "First serious flaw found"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Door: default password",
+    "Door: forgotten app",
+    "Door: unused account"
+   ],
+   "cues": [
+    "รหัส",
+    "แอป",
+    "บัญชี"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "Patch in a day"
+    },
+    {
+     "icon": "users",
+     "label": "Staff on call"
+    }
+   ],
+   "cues": [
+    "อุด",
+    "เวร"
+   ]
+  },
+  "beat6": {
+   "type": "flow",
+   "join": "line",
+   "nodes": [
+    {
+     "icon": "home",
+     "label": "Doors to lock"
+    },
+    {
+     "icon": "search",
+     "label": "No named target"
+    }
+   ],
+   "cues": [
+    "หน่วยงาน",
+    "เป้าหมาย"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "ล็อกให้ดี! เตือน AI โจมตีช่วงวันหยุด",
+  "cards": [
+   {
+    "head": "คำเตือน",
+    "text": "CERT-EU: การโจมตีหน่วยงาน EU ด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น"
+   },
+   {
+    "head": "ประตูที่เปิด",
+    "text": "รหัสผ่านเริ่มต้น แอปที่ถูกลืม และบัญชีที่ไม่ใช้"
+   },
+   {
+    "head": "ต้องทำ",
+    "text": "อุดช่องโหว่ระบบออนไลน์ใน 1 วัน และมีเจ้าหน้าที่พร้อม"
+   }
+  ],
+  "takeaway": "ล็อกประตูก่อนหยุดยาว อุดช่องโหว่และมีคนพร้อมรับมือ"
+ },
+ "say": {
+  "hook": "ล็อกให้ดี! การโจมตีด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น",
+  "beat0": "16 ธันวาคม CERT-EU เตือนว่าไม่กี่สัปดาห์นี้ การโจมตีหน่วยงาน EU ด้วย AI มีแนวโน้มสูงมากที่จะเพิ่มขึ้น",
+  "beat1": "AI สำรวจ เจาะระบบ จนถึงขโมยข้อมูลได้เกือบเอง โดยคนน่าจะคอยกำกับ",
+  "beat2": "CrowdStrike พบแคมเปญใช้ ARTEX โอเพนซอร์ส มุ่งเป้าราว 290 องค์กร",
+  "beat3": "ยังไม่จบแค่นี้! แคมเปญนั้นเจอช่องโหว่ร้ายแรกใน 11 นาทีถึง 2.5 ชั่วโมง",
+  "beat4": "ประตูที่มักเปิดทิ้งไว้ คือรหัสผ่านเริ่มต้น แอปที่ถูกลืม และบัญชีที่ไม่ได้ใช้",
+  "beat5": "ให้อุดช่องโหว่ใน 1 วัน มีเวรตัดสินใจได้ หน่วยงานรัฐออสเตรเลียปิดบางบริการออนไลน์ถึง 4 มกราคม",
+  "beat6": "แต่... ยังไม่มีหน่วยงานไหนบอกว่าพบการโจมตีเป้าหมายที่ระบุชื่อในวันหยุดนี้",
+  "card0": "สรุปประเด็น! หนึ่ง AI โจมตีมีแนวโน้มเพิ่มสูงมาก",
+  "card1": "สอง ระวังรหัสเริ่มต้น แอปที่ลืม และบัญชีร้าง",
+  "card2": "สาม อุดช่องโหว่ใน 1 วัน และมีเจ้าหน้าที่พร้อม",
+  "close": "ก่อนหยุดยาว ล็อกประตูให้ครบ และมีคนพร้อมรับมือ"
+ },
+ "say_en": {
+  "hook": "Lock up! AI attacks are very likely to rise.",
+  "beat0": "On December 16, CERT-EU warned AI-driven attacks on EU bodies are highly likely to increase.",
+  "beat1": "AI runs break-ins largely alone, from scouting to data theft, humans likely overseeing.",
+  "beat2": "CrowdStrike saw a campaign using open-source ARTEX against about 290 organizations.",
+  "beat3": "And get this: its first serious flaw took 11 minutes to 2.5 hours!",
+  "beat4": "The open doors: default passwords, forgotten apps and unused accounts.",
+  "beat5": "Patch within a day and keep staff on call. Some Australian government online services are shut until January 4.",
+  "beat6": "But no agency has reported a named target for this holiday.",
+  "card0": "Recap! One: AI attacks are highly likely to rise.",
+  "card1": "Two: check default passwords, old apps and unused accounts.",
+  "card2": "Three: patch in a day and keep people ready.",
+  "close": "Lock the doors before the holiday: patch, and stay ready."
+ },
+ "say_zh": {
+  "hook": "锁好门！假期AI攻击很可能增加！",
+  "beat0": "12月16日，CERT-EU警告针对欧盟机构的AI攻击极可能增加。",
+  "beat1": "AI基本能自行入侵，从侦察到窃取数据，人类大概在监督。",
+  "beat2": "CrowdStrike：ARTEX行动攻击约290机构。",
+  "beat3": "还没完！首个严重漏洞在11分钟到2.5小时内被发现！",
+  "beat4": "敞开的门：默认密码、遗忘的应用、闲置账户。",
+  "beat5": "一天内打补丁、安排值班。澳洲政府部分网上服务停到1月4日。",
+  "beat6": "但尚无机构称本次假期发现针对指名目标的攻击。",
+  "card0": "总结一下！第一，AI攻击极可能增加。",
+  "card1": "第二，检查默认密码、旧应用和账户。",
+  "card2": "第三，一天内打补丁，有人值守。",
+  "close": "假期前锁好门：打好补丁，有人值守。"
+ },
+ "voice": "edge"
+}
