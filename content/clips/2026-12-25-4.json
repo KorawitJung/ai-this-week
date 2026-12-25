@@ -1,0 +1,504 @@
+{
+ "id": "2026-12-25-4",
+ "story": {
+  "title_th": "พบคลังโมเดลกว่า 40 แห่งบน Hugging Face ใช้ทดสอบเจาะโครงสร้างพื้นฐาน AI",
+  "summary_th": "ทีมวิจัย JFrog เปิดเผยเมื่อ 23 ธ.ค. 2026 ว่าพบคลังไฟล์กว่า 40 แห่งบน Hugging Face ที่ซ่อนไฟล์อันตรายไว้ทดสอบเจาะระบบที่ดาวน์โหลดโมเดล AI เบาะแสหลายจุดชี้ไปที่ fal.ai แต่ยังไม่ยืนยันว่ามีใครถูกเจาะสำเร็จ",
+  "title_en": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "source": "The Hacker News",
+  "pages": [
+   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "https://www.scworld.com/brief/coordinated-campaign-targets-artificial-intelligence-infrastructure-via-hugging-face",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5"
+  ],
+  "facts": [
+   {
+    "text": "JFrog Security Research said on December 23, 2026 it found more than 40 systematically named Hugging Face repositories used to test attacks on AI model infrastructure.",
+    "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+   },
+   {
+    "text": "The campaign appears designed to target backends that download and process LoRA models hosted on Hugging Face, with several indicators pointing to fal.ai as the intended target.",
+    "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+   },
+   {
+    "text": "Two accounts published campaign repositories on December 20, 2026. One was created that same day and published 40 model repositories.",
+    "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+   },
+   {
+    "text": "The other account was registered on July 30, 2023 and had years of apparently legitimate machine learning uploads. JFrog cannot tell whether one operator runs both accounts or the older account was taken over.",
+    "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+   },
+   {
+    "text": "The files included malicious pickle files that collect environment and cloud information and send it out, malformed SafeTensors files, and probes that try to reach internal services.",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   },
+   {
+    "text": "In one repository, files alternated between a legitimate model file and malicious pickle content, which resembles a test of swapping the file after it has been checked.",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   },
+   {
+    "text": "JFrog said it cannot confirm that the suspected target was successfully compromised, and the exact goals remain unclear.",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-25T06:42:45+07:00",
+ "hook": "Someone was *trying keys* on AI locks",
+ "cards": [
+  {
+   "head": "What was found",
+   "text": "*40+* Hugging Face repositories used to test attacks"
+  },
+  {
+   "head": "The trick",
+   "text": "Files that *gather system data*; a possible swap"
+  },
+  {
+   "head": "Not confirmed",
+   "text": "No *proven* break-in, and the goals are unclear"
+  }
+ ],
+ "beats": [
+  "#40+# test repositories on *Hugging Face*",
+  "Seemingly aimed at *auto-download* systems",
+  "Two accounts posted on *Dec 20*",
+  "One account looked *normal* since 2023",
+  "Files gather *system data* and send it out",
+  "Good file, bad file: a possible *swap* test",
+  "But *no break-in* is confirmed"
+ ],
+ "takeaway": "Keys were *tried*, but no open door is confirmed",
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Jernej Furman from Slovenia",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg",
+   "commons_title": "File:Homepage of HUGGING FACE Website magnified on logo with magnifying glass (53146954891).jpg",
+   "credit": "ภาพ: Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Shixart1985",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hand_holds_house_keys_near_door_lock,_symbolizing_new_beginnings_and_homeownership_journey_in_a_modern_setting.jpg",
+   "commons_title": "File:Hand holds house keys near door lock, symbolizing new beginnings and homeownership journey in a modern setting.jpg",
+   "credit": "ภาพ: Shixart1985 / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-5.jpg",
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Hacker News",
+   "source_page": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=GQ1B2xJrUbU",
+   "source_page": "https://www.youtube.com/watch?v=GQ1B2xJrUbU",
+   "title": "Why is Nvidia paying nearly $13 billion for Hugging Face?",
+   "cut": [
+    10.6,
+    15.9
+   ],
+   "about": "The Hugging Face website home page, the platform where the repositories were found",
+   "seconds": 5.31,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Markus Spiske markusspiske",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+   "commons_title": "File:Code on computer monitor (Unsplash).jpg",
+   "credit": "ภาพ: Markus Spiske markusspiske / Wikimedia Commons (CC0)",
+   "file": "img/commons-10.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=ayM8YAqq9GE",
+   "source_page": "https://www.youtube.com/watch?v=ayM8YAqq9GE",
+   "title": "A year that saw the rise of AI-powered hacking, with more to come",
+   "cut": [
+    25.0,
+    31.0
+   ],
+   "about": "Lines of code on a screen, then the Hugging Face name and logo on a phone",
+   "seconds": 6.01,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Google",
+   "author": "Google",
+   "license_url": "https://www.youtube.com/watch?v=avP5d16wEp0",
+   "source_page": "https://www.youtube.com/watch?v=avP5d16wEp0",
+   "title": "Explore a Google data center with Street View",
+   "cut": [
+    43.0,
+    49.0
+   ],
+   "about": "Rows of servers inside a Google data center in Lenoir, North Carolina",
+   "seconds": 6.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tedder",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+   "commons_title": "File:Amazon AWS us-west-2 morrow east AZ 01.jpg",
+   "credit": "ภาพ: Tedder / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Martin Vorel",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Programming_code.jpg",
+   "commons_title": "File:Programming code.jpg",
+   "credit": "ภาพ: Martin Vorel / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Trougnouf",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
+   "commons_title": "File:Solex 99 30 padlock with keys (DSCF2659).jpg",
+   "credit": "ภาพ: Trougnouf / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-6.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Willh26",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Padlock_Skeleton_Keys.jpg",
+   "commons_title": "File:Padlock Skeleton Keys.jpg",
+   "credit": "ภาพ: Willh26 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-12.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Chad Davis",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg",
+   "commons_title": "File:Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "ภาพ: Chad Davis / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-4.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Webster from Minneapolis, Minnesota, United States",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Google_Datacenter_-_The_Dalles,_Oregon_(17832143871).jpg",
+   "commons_title": "File:Google Datacenter - The Dalles, Oregon (17832143871).jpg",
+   "credit": "ภาพ: Tony Webster from Minneapolis, Minnesota / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: research.jfrog.com",
+   "source_page": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "about": "Page headline: Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/": "no usable image on the page",
+  "https://www.scworld.com/brief/coordinated-campaign-targets-artificial-intelligence-infrastructure-via-hugging-face": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T11:40:13+07:00",
+ "title": "Over 40 Hugging Face repositories used to test attacks on AI",
+ "caption_th": {
+  "hook": "มีคนลองไขกุญแจระบบ AI อยู่",
+  "cards": [
+   {
+    "head": "พบอะไร",
+    "text": "คลังบน Hugging Face กว่า 40 แห่ง ใช้ทดสอบการโจมตี"
+   },
+   {
+    "head": "วิธีการ",
+    "text": "ไฟล์ที่เก็บข้อมูลเครื่อง และการสลับไฟล์ที่คล้ายการทดลอง"
+   },
+   {
+    "head": "ยังไม่ชัด",
+    "text": "ยังไม่ยืนยันว่าเจาะสำเร็จ เป้าหมายยังไม่ชัด"
+   }
+  ],
+  "takeaway": "ลองกุญแจแล้ว แต่ยังไม่ยืนยันว่าประตูเปิด"
+ },
+ "voice": "edge",
+ "beats_th": [
+  "พบกว่า 40 คลังบน *Hugging Face*",
+  "ดูเหมือนเล็งระบบที่ *ดาวน์โหลดโมเดล*",
+  "สองบัญชีลงคลังเมื่อ *20 ธ.ค.*",
+  "อีกบัญชีดู *ปกติ* มาตั้งแต่ปี 2023",
+  "ไฟล์เก็บ *ข้อมูลเครื่อง* แล้วส่งออกไป",
+  "ไฟล์ดีกับไฟล์ร้าย คล้ายลอง *สลับ*",
+  "แต่ *ยังไม่ยืนยัน* ว่าเจาะสำเร็จ"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The find",
+   "label_th": "สิ่งที่พบ"
+  },
+  {
+   "beat": 2,
+   "label": "Two accounts",
+   "label_th": "สองบัญชี"
+  },
+  {
+   "beat": 4,
+   "label": "The files",
+   "label_th": "ไฟล์อันตราย"
+  },
+  {
+   "beat": 6,
+   "label": "Unconfirmed",
+   "label_th": "ยังไม่ยืนยัน"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "JFrog"
+    },
+    {
+     "icon": "doc",
+     "label": "40+ test keys"
+    }
+   ],
+   "cues": [
+    "JFrog",
+    "40"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "shield",
+     "label": "The lock"
+    },
+    {
+     "icon": "server",
+     "label": "Auto-download"
+    },
+    {
+     "icon": "search",
+     "label": "Signs: fal.ai"
+    }
+   ],
+   "cues": [
+    "ระบบ",
+    "ดาวน์โหลด",
+    "fal.ai"
+   ]
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Posted Dec 20"
+    },
+    {
+     "icon": "bolt",
+     "label": "New that day"
+    }
+   ],
+   "cues": [
+    "สองบัญชี",
+    "วันเดียวกัน"
+   ]
+  },
+  "beat3": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Made in 2023"
+    },
+    {
+     "icon": "doc",
+     "label": "Looked normal"
+    }
+   ],
+   "cues": [
+    "2023",
+    "ปกติ"
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Bad file"
+    },
+    {
+     "icon": "search",
+     "label": "Takes data"
+    },
+    {
+     "icon": "server",
+     "label": "Sends out"
+    }
+   ],
+   "cues": [
+    "เก็บ",
+    "ข้อมูล",
+    "ส่ง"
+   ]
+  },
+  "beat5": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Good file"
+    },
+    {
+     "icon": "alert",
+     "label": "Bad file"
+    },
+    {
+     "icon": "shield",
+     "label": "The check"
+    }
+   ],
+   "cues": [
+    "ไฟล์ดี",
+    "ไฟล์ร้าย",
+    "ตรวจ"
+   ]
+  },
+  "beat6": {
+   "type": "stamp",
+   "text": "NOT CONFIRMED",
+   "note": "No open door confirmed"
+  }
+ },
+ "say": {
+  "hook": "มีคนลองไขกุญแจระบบ AI! นักวิจัยเจอคลังทดสอบเจาะกว่า 40 แห่ง",
+  "beat0": "ทีม JFrog เปิดเผยเมื่อ 23 ธันวาคม ว่าพบคลังบน Hugging Face กว่า 40 แห่ง",
+  "beat1": "ดูเหมือนเป้าคือระบบหลังบ้านที่ดาวน์โหลดโมเดลมาใช้ หลายเบาะแสชี้ไปที่ fal.ai",
+  "beat2": "มีสองบัญชีลงคลังเมื่อ 20 ธันวาคม บัญชีหนึ่งเพิ่งสร้างวันเดียวกัน",
+  "beat3": "ยังไม่จบแค่นี้! อีกบัญชีสมัครตั้งแต่ปี 2023 และดูเหมือนคนใช้ปกติมาหลายปี",
+  "beat4": "บางไฟล์แอบเก็บข้อมูลของเครื่องและระบบคลาวด์ แล้วส่งออกไปข้างนอก",
+  "beat5": "คลังหนึ่งสลับไฟล์ดีกับไฟล์ร้าย คล้ายลองเปลี่ยนของหลังผ่านการตรวจแล้ว",
+  "beat6": "แต่... JFrog ยังยืนยันไม่ได้ว่าเจาะสำเร็จ และเป้าหมายจริงยังไม่ชัด",
+  "card0": "สรุปประเด็น! หนึ่ง พบคลังทดสอบการโจมตีกว่า 40 แห่ง",
+  "card1": "สอง มีไฟล์เก็บข้อมูลเครื่อง และสิ่งที่คล้ายลองสลับไฟล์",
+  "card2": "สาม ยังไม่ยืนยันว่ามีใครถูกเจาะ",
+  "close": "ลองไขกุญแจกันแล้ว แต่ยังไม่ยืนยันว่ามีประตูไหนเปิดออก"
+ },
+ "say_en": {
+  "hook": "Someone was trying keys on AI locks: forty-plus test repositories!",
+  "beat0": "On December 23, JFrog reported more than 40 on Hugging Face.",
+  "beat1": "They seem to target model-downloading systems; signs point to fal.ai.",
+  "beat2": "Two accounts posted on December 20; one was created that day.",
+  "beat3": "There's more! The other dates from 2023 and looked normal.",
+  "beat4": "Some files grab machine and cloud details, then send them out.",
+  "beat5": "One repository swapped good and bad files, like testing a check.",
+  "beat6": "But JFrog can't confirm a break-in, and goals remain unclear.",
+  "card0": "Recap! One: over 40 test repositories were found.",
+  "card1": "Two: data-grabbing files, and an apparent swap test.",
+  "card2": "Three: no break-in is confirmed.",
+  "close": "Keys were tried, but no open door is confirmed."
+ },
+ "say_zh": {
+  "hook": "有人在试AI系统的“钥匙”！发现40多个测试仓库！",
+  "beat0": "JFrog12月23日称，发现40多个仓库。",
+  "beat1": "目标似乎是下载模型的后端，迹象指向fal.ai。",
+  "beat2": "两个账号在12月20日发布，其中一个当天注册。",
+  "beat3": "还没完！另一个账号2023年注册，多年看似正常。",
+  "beat4": "有的文件收集主机和云环境信息，再发送出去。",
+  "beat5": "一个仓库交替放好坏文件，像在试检查后掉包。",
+  "beat6": "但是，JFrog无法确认入侵成功，目的仍不清楚。",
+  "card0": "总结一下！第一，40多个测试仓库。",
+  "card1": "第二，有窃信息文件和疑似掉包试验。",
+  "card2": "第三，尚未确认入侵。",
+  "close": "钥匙试过了，但尚未确认有门被打开。"
+ }
+}
