@@ -50,6 +50,9 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 #gfx .pan svg{width:50%}
 #story.g #gfx{display:block}
 #story.g .pic{height:372px}
+/* a drawn person stands on the panel's right side and rises over the picture's lower edge */
+#who{position:absolute;left:42px;right:42px;top:480px;height:432px;overflow:hidden}
+#who img{position:absolute;right:0;bottom:0;width:232px;display:none}
 #sub{position:absolute;left:40px;right:40px;top:940px;min-height:150px;padding:24px 26px;font-size:40px;line-height:1.4;font-weight:700;display:flex;align-items:center}
 #sub.fig{flex-direction:column;align-items:flex-start;gap:6px}
 #sub .num{font-size:110px;line-height:1;color:var(--ink);letter-spacing:-2px}
@@ -104,6 +107,7 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
   <div id="steps"></div>
   <div class="pic k" data-slot></div>
   <div id="gfx" class="k"></div>
+  <div id="who"></div>
   <div id="sub" class="k"></div>
 </section>
 <section id="close" class="scene">
@@ -145,7 +149,9 @@ const art = k => {
 };
 // Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
-note.textContent = D.images.some(i => AI.has(i.kind)) ? W.ai : "";
+const drawn = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
+who.innerHTML = drawn.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("");
+document.getElementById("note").textContent = drawn.length || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
 // A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
 const backdrop = (im, whole = im.wide) => whole ? `<img class="bg" src="${esc(/\.(mp4|webm|mov)$/i.test(im.file) ? (im.review_frames || [])[1] : im.file)}">` : "";
@@ -262,6 +268,12 @@ const renderScene = function (sec) {
   const at = local * T.beat_each[k], last = k && D.graphics ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
   gfx.innerHTML = g && last && at < 0.45
     ? `<div class="pan" style="transform:translateX(${(-50 * ease(at, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[k - 1], T.beat_each[k - 1])}${now}</div>` : now;
+  const step = ease(at, 0.15, 0.45);
+  who.querySelectorAll("img").forEach(e => {
+    e.style.display = e.dataset.beat === `beat${k}` ? "block" : "none";
+    e.style.opacity = step;
+    e.style.transform = `translateX(${90 * (1 - step)}px)`;
+  });
   const fig = D.beats[k].match(/#(.+?)#/), thb = `<span class="thb">${mark(D.beats_th[k].replace(/#/g, ""))}</span>`;
   sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${esc(fig[1])}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;
   sub.classList.toggle("fig", !!fig);

@@ -414,7 +414,7 @@ def test_a_cued_graphic_appears_when_its_word_is_spoken():
     spec["graphics"]["beat0"]["cues"] = ["TikTok"]
     assert "one spoken word for each of its 2 parts" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
     spec["graphics"]["beat0"] = {"type": "stamp", "text": "x", "cues": ["TikTok"]}
-    assert "only flow and checklist take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    assert "only flow, checklist, character take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
 
 
 def test_a_chat_graphic_needs_its_request_and_invents_no_number():
@@ -433,6 +433,79 @@ def test_a_chat_graphic_says_it_is_a_mock_up():
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
     assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)
+
+
+def _drawn(tmp_path, **graphic):
+    """GOOD with one drawn person on beat 0 and the picture in place; returns what the check says."""
+    root, spec = setup(tmp_path), copy.deepcopy(GOOD)
+    spec["story"]["facts"] = [{"url": "https://example.com/a", "text": "Sam Altman posted on X, calling for a regulator. "
+                               "Sam Altman wrote: \u201cThis is an urgent moment for AI.\u201d He said OpenAI slowed down."}]
+    g = {"type": "character", "person": "Sam Altman", "pose": "p29_phone_typing", "label": "Posted on X",
+         "because": "posted on X, calling", **graphic}
+    spec["graphics"] = {"beat0": g}
+    (root / spec["id"] / make_clip.character_file(g)).write_bytes(b"RIFF")
+    return spec, root
+
+
+def test_a_drawn_person_must_be_in_the_story_and_the_pose_rest_on_its_words(tmp_path):
+    spec, root = _drawn(tmp_path)
+    assert problems(spec, "clip", root) == []
+    for change, said in [({"person": "Elon Musk"}, "never name 'Elon Musk'"), ({"because": "signed the bill"}, "`because` must repeat"),
+                         ({"because": "X"}, "`because` must repeat"), ({"because": ""}, "`because` must repeat"),
+                         ({"pose": "e15_shocked_stunned"}, "must be a p or ref picture"), ({"pose": "p52_other"}, "is missing; run"),
+                         ({"items": ["a", "b", "c", "d"]}, "up to 3 lines"), ({"label": "Slowed 40%"}, "40 is not a figure")]:
+        bad = copy.deepcopy(spec)
+        bad["graphics"]["beat0"].update(change)
+        assert said in " ".join(problems(bad, "clip", root)), change
+
+
+def test_a_neutral_pose_needs_no_reason_and_a_misdrawn_one_is_refused(tmp_path):
+    spec, root = _drawn(tmp_path, pose="p01_neutral_idle", because="")
+    assert problems(spec, "clip", root) == []
+    spec["story"]["title_en"] = "Mark Zuckerberg"
+    spec["graphics"]["beat0"].update(person="Mark Zuckerberg", pose="p04_point_three")
+    assert "is drawn wrong" in " ".join(problems(spec, "clip", root))
+
+
+def test_a_quote_card_holds_only_words_a_page_puts_in_quotation_marks(tmp_path):
+    spec, root = _drawn(tmp_path, type="quote", pose="p01_neutral_idle", quote="This is an urgent moment for AI", **{"from": "Post on X"})
+    del spec["graphics"]["beat0"]["label"], spec["graphics"]["beat0"]["because"]
+    assert problems(spec, "clip", root) == []
+    for quote in ("OpenAI slowed down", "This is an urgent moment", "This is an urgent moment for OpenAI"):   # a paraphrase, a cut, a change
+        spec["graphics"]["beat0"]["quote"] = quote
+        assert "these exact words in quotation marks" in " ".join(problems(spec, "clip", root)), quote
+    spec["graphics"]["beat0"].update(quote="This is an urgent moment for AI.", pose="p17_table_lean_grill")
+    assert "takes a neutral pose" in " ".join(problems(spec, "clip", root))
+
+
+def test_drawn_people_are_few_never_in_a_loss_and_always_disclosed(tmp_path):
+    spec, root = _drawn(tmp_path)
+    assert "Made with AI" in make_clip.caption({**spec, "images": NEWS})
+    assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
+    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    assert 'document.getElementById("note").textContent = drawn.length ||' in page   # graphics.js has its own `note`, so the bare name set nothing
+    for kind in ("character", "quote"):
+        assert "Made with AI" in js.split(f"\n  {kind}(g, t")[1].split("\n  },")[0]
+    assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
+    spec["graphics"] = {f"beat{i}": spec["graphics"]["beat0"] for i in range(4)}
+    assert "the most is 3" in " ".join(problems(spec, "clip", root))
+
+
+def test_characters_copies_only_the_poses_a_clip_names(tmp_path):
+    (tmp_path / "lib" / "Sam_Altman").mkdir(parents=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=red:s=200x300,format=rgba,pad=1080:1920:400:1000:color=black@0",
+                    "-frames:v", "1", str(tmp_path / "lib" / "Sam_Altman" / "p01_neutral_idle.png")], check=True)
+    g = {"type": "character", "person": "Sam Altman", "pose": "p01_neutral_idle", "label": "x"}
+    for clip, pose in (("c", "p01_neutral_idle"), ("d", "p99_none")):
+        (tmp_path / f"{clip}.json").write_text(json.dumps({"id": clip, "graphics": {"beat0": {**g, "pose": pose}, "beat1": {"type": "stamp"}}}))
+    made = make_clip.add_characters("c", specs=tmp_path, out=tmp_path / "out", library=tmp_path / "lib")
+    assert made == [tmp_path / "out" / "c" / make_clip.character_file(g)]
+    size = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(made[0])],
+                          capture_output=True, text=True, check=True).stdout.strip()
+    assert size == "540,150"   # half size, full width, the empty rows gone
+    with pytest.raises(SystemExit, match="not in the library"):
+        make_clip.add_characters("d", specs=tmp_path, out=tmp_path / "out", library=tmp_path / "lib")
 
 
 def test_a_social_post_needs_the_owners_exception(tmp_path):

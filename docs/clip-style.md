@@ -31,8 +31,25 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on.
 | `loop` | two things feeding each other | `a`, `b` |
 | `sign`, `stamp`, `pulse` | a signing, a verdict, a heart that weakens | `label`; `text`, `note`; `label` |
 | `chat` | a request typed into a bare chat box and sent, marked as a mock-up | `ask`; `file` (optional) |
+| `character` | one of the owner's drawn people, with a label and up to 3 short lines | `person`, `pose`, `label`; `because` (unless the pose is neutral), `items` |
+| `quote` | a drawn person beside their exact words | `person`, `pose` (neutral), `quote`, `from` (where it was said) |
 
-`cues` on `flow` and `checklist`: one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one.
+A drawn person stands on the panel's right side and rises over the picture, sliding in 0.15 s into the beat. Labels keep to the left 340 px: about 14 characters stay large, 24 is the limit. Pick the pose by what the line says:
+
+| The line | Pose |
+|---|---|
+| Weighs two options, still undecided | `p38` |
+| Posts online | `p29`, `p30` |
+| Warns, asks to slow down or stop | `p13`, `p14` |
+| Rejects, bans | `p16` |
+| Shows a report, a rule, a document | `p25`, `p26` |
+| Launches on stage | `p09`, `p12` |
+| Testified in person | `p11` |
+| No figure given, no answer | `p41`, only when the story says so |
+
+`p49` to `p52` differ by person. The `e` close-ups are cut off at the shoulders and are refused.
+
+`cues` on `flow`, `checklist` and `character`: one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one.
 
 ## Writing
 
@@ -57,6 +74,7 @@ edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the ho
 | A beat with a `#figure#` | `data-number-land` |
 | A beat that starts with `แต่` | `impact-medium-soft` |
 | A `flow` node, the point a `timeline` reaches | `pop-small-in` |
+| A `character` line appears | `pop-small-in` |
 | A `checklist` tick | `writing-pen-tick` |
 | A `stamp` lands | `impact-light-firm` |
 | A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |

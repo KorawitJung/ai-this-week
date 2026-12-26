@@ -14,6 +14,7 @@
     python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
     python pipeline/make_clip.py add-x <id> <post url> [--n 1] [--start 0 --end 8] --about "..."   (owner's exception only)
     python pipeline/make_clip.py add-proof <id> <page>            screenshot of the source page's headline, shown in the hook
+    python pipeline/make_clip.py characters [id]                  copy the poses the clip's character and quote graphics name; no id lists them
     python pipeline/make_clip.py outliers [channel ...]           recent YouTube videos that beat their own channel's median
     python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
 
@@ -82,8 +83,14 @@ GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline":
             "dots": (("count", "one", "all"), 24), "spread": (("from", "label", "to"), 20), "pulse": (("label",), 30),
             "gauge": (("from", "to"), 16), "goal": (("label", "goal"), 20), "balance": (("light", "heavy"), 16),
             "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30),
-            "chat": (("ask",), 30)}
-CUED = {"flow": "nodes", "checklist": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
+            "chat": (("ask",), 30), "character": (("person", "pose", "label"), 24), "quote": (("person", "pose", "quote", "from"), 34)}
+CUED = {"flow": "nodes", "checklist": "items", "character": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
+# The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
+# repository, so `characters` copies only the poses a clip uses into the clip's own folder.
+CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
+MAX_CHARACTERS = 3
+NEUTRAL_POSES = ("p01", "ref01", "ref02", "ref03")
+WRONG_POSES = {("Donald Trump", "p04"), ("Mark Zuckerberg", "p04")}   # "point three" drawn with more than three fingers
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
 NOT_REAL_RE = re.compile(r"abstract|not photorealistic|nothing photorealistic|no people", re.I)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -104,7 +111,7 @@ YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
 # matters), the story line by line over one picture at a time, then a takeaway. Sources go in comment.txt.
-LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "topic": 16, "title": 70}
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "topic": 16, "title": 70, "quote": 90}
 # Every clip before this date is published and frozen: check only loads it, and render, english, mandarin and fit
 # refuse it. The rules below are those of clips from this date on.
 CURRENT_FROM = "2026-12-19"
@@ -208,6 +215,8 @@ def cued_graphics(spec: dict, t: dict) -> dict:
         if g.get("cues"):
             length = t["beat_each"][int(slot[4:])] - 0.3   # the pause timing() adds after a line
             g = {**g, "times": [round(max(0.0, s * length - 0.1), 2) for s in cue_spots(lines[slot], g["cues"])]}
+        if g.get("type") in ("character", "quote"):
+            g = {**g, "file": character_file(g)}
         out[slot] = g
     return out
 
@@ -332,6 +341,8 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
         elif kind == "checklist":
             step = min(1.3, (length - 0.8) / len(g["items"]))
             parts = [("writing-pen-tick", s + 0.3) for s in g.get("times") or [0.15 + n * step for n in range(len(g["items"]))]]
+        elif kind == "character":
+            parts = [("pop-small-in", s) for s in g.get("times") or [0.7 + n * 0.6 for n in range(len(g.get("items") or []))]]
         elif kind == "stamp":
             parts = [("impact-light-firm", 0.5)]
         elif kind == "timeline":
@@ -757,6 +768,36 @@ def add_image(clip_id: str, image: Path, prompt: str, specs: Path = SPECS, out: 
                   "prompt": prompt.strip(), "made_in": "Gemini app, added by hand"}, specs, out)
 
 
+def characters(spec: dict) -> dict[str, dict]:
+    """The graphics that show a drawn person, by slot."""
+    return {k: g for k, g in (spec.get("graphics") or {}).items()
+            if isinstance(g, dict) and g.get("type") in ("character", "quote")}
+
+
+def character_file(g: dict) -> str:
+    return f"img/{str(g.get('person')).lower().replace(' ', '_')}-{g.get('pose')}.webp"
+
+
+def add_characters(clip_id: str, specs: Path = SPECS, out: Path = OUT, library: Path = CHARACTERS) -> list[Path]:
+    """Copy each pose the spec names from the library: half size, the empty rows above and below cut off so it stands
+    on the panel's edge. The width stays, so every pose is drawn at one scale."""
+    made = []
+    for g in characters(read_json(specs / f"{clip_id}.json")).values():
+        src = library / str(g.get("person")).replace(" ", "_") / f"{g.get('pose')}.png"
+        if not src.is_file():
+            raise SystemExit(f"{src} is not in the library; `make_clip.py characters` lists the people and poses")
+        box = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-vf", "alphaextract,bbox=min_val=16", "-f", "null", "-"],
+                             capture_output=True, text=True, encoding="utf-8", check=True).stderr
+        top, bottom = (int(re.search(rf" {k}:(\d+)", box)[1]) for k in ("y1", "y2"))
+        dest = out / clip_id / character_file(g)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf",
+                        f"crop=iw:{bottom - top + 1}:0:{top},scale=iw/2:-1:flags=lanczos", "-c:v", "libwebp", "-quality", "90",
+                        str(dest)], check=True)
+        made.append(dest)
+    return made
+
+
 def add_infographic(clip_id: str, image: Path, about: str, specs: Path = SPECS, out: Path = OUT) -> Path:
     """Add a diagram Claude drew from the spec's facts."""
     if not about.strip():
@@ -1000,19 +1041,56 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
             cues, parts = g["cues"], g.get(CUED.get(g["type"], "")) or []
             line = dict(voice_lines(spec)).get(slot, "") if parts else ""
             if not parts:
-                out.append(f"{where}: only {' and '.join(CUED)} take cues")
+                out.append(f"{where}: only {', '.join(CUED)} take cues")
             elif not isinstance(cues, list) or len(cues) != len(parts) or not all(isinstance(c, str) for c in cues):
                 out.append(f"{where}: cues needs one spoken word for each of its {len(parts)} parts")
             else:
                 out += [f"{where}: cue {c!r} is not in the spoken line, in this order"
                         for c, s in zip(cues, cue_spots(line, cues)) if s is None]
-        words = [v for k, v in g.items() if isinstance(v, str) and k not in ("type", "join", "icon_a", "icon_b")]
+        words = [v for k, v in g.items() if isinstance(v, str)
+                 and k not in ("type", "join", "icon_a", "icon_b", "person", "pose", "because", "quote")]   # character_problems reads those
         for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []):
             words += [part] if isinstance(part, str) else [v for k, v in part.items() if k != "icon"]
         out += [f"{where}: {w!r} is over {limit} characters" for w in words if len(w) > limit]
         for d in re.findall(r"\d+(?:\.\d+)?", " ".join(words + [str(g.get("count", ""))]).replace(",", "")):
             if not re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said):
                 out.append(f"{where}: {d} is not a figure from the story title, summary or facts")
+    return out
+
+
+def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
+    """A drawing of a real person must not say more than the news: the story names them, a pose that shows an act or a
+    feeling rests on the story's own words, and a quote card holds only words a cited page puts in quotation marks."""
+    out, drawn = [], characters(spec)
+    if len(drawn) > MAX_CHARACTERS:
+        out.append(f"{name}: {len(drawn)} beats show a drawn person, the most is {MAX_CHARACTERS}")
+    if drawn and spec.get("tone") == "gentle":
+        out.append(f"{name}: a gentle clip shows no drawn person")
+    plain = lambda s: re.sub(r"\s+", " ", re.sub("[\"\u2018\u2019\u201c\u201d]", "'", str(s))).strip()  # noqa: E731
+    facts = [plain(f.get("text", "")) for f in (spec.get("story") or {}).get("facts") or [] if isinstance(f, dict)]
+    for slot, g in drawn.items():
+        where, person, pose = f"{name} graphic {slot}", str(g.get("person", "")), str(g.get("pose", ""))
+        if not person or person.lower() not in said.lower():
+            out.append(f"{where}: the story title, summary or facts never name {person!r}")
+        if not isinstance(g.get("items", []), list) or len(g.get("items", [])) > 3:
+            out.append(f"{where}: items is a list of up to 3 lines")
+        if not re.fullmatch(r"(p|ref)\d\d_\w+", pose):   # the e pictures are close-ups, cut off at the shoulders
+            out.append(f"{where}: pose must be a p or ref picture from the library, such as p01_neutral_idle")
+        elif (person, pose[:3]) in WRONG_POSES:
+            out.append(f"{where}: {person}'s {pose} is drawn wrong; use another pose")
+        neutral = pose.startswith(NEUTRAL_POSES)
+        if g["type"] == "quote":
+            words = plain(_text(out, f"{where} quote", g.get("quote"), LIMITS["quote"])).rstrip(".,!?")
+            if not neutral:
+                out.append(f"{where}: a quote card takes a neutral pose ({', '.join(NEUTRAL_POSES)})")
+            if not any(person.lower() in f.lower() and re.search(rf"'{re.escape(words)}[.,!?]?'", f) for f in facts):
+                out.append(f"{where}: no fact naming {person} has these exact words in quotation marks")
+        elif not neutral:
+            because = str(g.get("because", "")).replace(",", "").strip()
+            if len(because.split()) < 2 or because.lower() not in said.lower():
+                out.append(f"{where}: {pose} shows an act or a feeling; `because` must repeat the story's words for it, or use p01")
+        if not (root / str(spec.get("id")) / character_file(g)).is_file():
+            out.append(f"{where}: {character_file(g)} is missing; run `make_clip.py characters {spec.get('id')}`")
     return out
 
 
@@ -1034,8 +1112,8 @@ def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
     shown = {"title": spec.get("title"), "hook": spec.get("hook"), "takeaway": spec.get("takeaway"),
              "cards": spec.get("cards"), "beats": spec.get("beats"),
              "topics": [{k: v for k, v in tp.items() if k != "label_th"} if isinstance(tp, dict) else tp for tp in spec.get("topics") or []],
-             "graphics": {k: {f: v for f, v in g.items() if f != "cues"} if isinstance(g, dict) else g
-                          for k, g in (spec.get("graphics") or {}).items()}}   # cues are words of the Thai voice
+             "graphics": {k: {f: v for f, v in g.items() if f not in ("cues", "because")} if isinstance(g, dict) else g
+                          for k, g in (spec.get("graphics") or {}).items()}}   # cues are words of the Thai voice, because of the story
     out += [f"{name}: {k} has Thai in it; the words on screen are English" for k, v in shown.items()
             if THAI_RE.search(json.dumps(v, ensure_ascii=False))]
     for slot, g in (spec.get("graphics") or {}).items():
@@ -1136,6 +1214,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
             elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
+    out += character_problems(spec, name, said, root)
     out += lesson_problems(spec, name)
     texts += [str(t.get("label", "")) for t in spec.get("topics") or [] if isinstance(t, dict)]
     if not str(story.get("url", "")).startswith("https://"):
@@ -1215,7 +1294,7 @@ def caption(spec: dict) -> str:
     if spec.get("caption_note"):
         lines.append("")
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
-    if any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
+    if characters(spec) or any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"Made with AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", spec.get("hashtags") or HASHTAGS]
     return "\n".join(lines) + "\n"
@@ -1316,6 +1395,16 @@ def main(argv: list[str]) -> int:
         ap.add_argument("url", help="a page in the story's url, pages or facts")
         a = ap.parse_args(argv[1:])
         print(add_proof(a.clip_id, a.url))
+        return 0
+    if argv[:1] == ["characters"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py characters")
+        ap.add_argument("clip_id", nargs="?", help="leave out to list the library")
+        a = ap.parse_args(argv[1:])
+        if a.clip_id:
+            print(*add_characters(a.clip_id), sep="\n")
+        else:
+            for person in sorted(p for p in CHARACTERS.glob("*") if p.is_dir()):
+                print(f"{person.name.replace('_', ' ')}: {', '.join(f.stem for f in sorted(person.glob('*.png')) if f.stem[0] != 'e')}")
         return 0
     if argv[:1] == ["outliers"]:
         ap = argparse.ArgumentParser(prog="make_clip.py outliers")

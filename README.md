@@ -58,6 +58,7 @@ python pipeline/make_clip.py draft --url <article> --also <another outlet's page
 python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
 python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "what it shows"   # official channels only, 10 s at most
 python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
+python pipeline/make_clip.py characters [<id>]                  # copy the drawn people a clip names into it; no id lists the library
 python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
 python pipeline/make_clip.py fit content/clips/<id>.json        # seconds per slot, words that fit, _total_seconds
 python pipeline/make_clip.py check
@@ -69,6 +70,8 @@ python pipeline/make_clip.py mandarin <id>                     # mandarin.mp3 ag
 Rendering needs Playwright's Chromium, `ffmpeg` and `uvx` (for edge-tts).
 
 The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
+
+A clip can also show the owner's 2D drawings of people in the news. The library stays on the owner's computer (`D:/ai-2d-clips/alpha`, or `CHARACTER_LIBRARY`); only the poses a clip uses are copied into `clips/<id>/img/`. `check` refuses a person the story doesn't name, a pose with no words behind it, and a quote that isn't exact.
 
 ## What keeps it honest
 

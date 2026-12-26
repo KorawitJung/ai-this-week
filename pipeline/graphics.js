@@ -10,6 +10,12 @@ const note = (en, th) => window.CLIP && window.CLIP.en ? en : th;
 const fit = (s, size, room) => /[\u0e00-\u0e7f]/.test(s) ? size : Math.min(size, Math.floor(room / (0.6 * Math.max(1, String(s).length))));
 const txt = (x, y, s, size = 28, fill = INK, anchor = "middle", o = 1) =>
   `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" fill="${fill}" text-anchor="${anchor}" opacity="${o}">${xml(s)}</text>`;
+// Cut a line into rows of at most `most` letters, between words.
+const rows = (s, most) => String(s).split(" ").reduce((out, w) => {
+  const cur = out[out.length - 1];
+  if (cur && (cur + " " + w).length <= most) out[out.length - 1] = cur + " " + w; else out.push(w);
+  return out;
+}, []);
 const ICONS = {   // 48x48 line icons
   alert: "M24 6 44 42H4ZM24 19v11M24 35v1", users: "M17 22a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM4 40c0-9 6-13 13-13s13 4 13 13M33 22a6 6 0 1 0-3-11M34 28c6 0 10 4 10 11",
   shield: "M24 4 42 11v13c0 10-8 17-18 20C14 41 6 34 6 24V11ZM16 24l6 6 11-12", doc: "M10 4h20l8 8v32H10ZM30 4v8h8M17 22h14M17 29h14M17 36h9",
@@ -112,6 +118,20 @@ const GRAPHICS = {
   stamp(g, t) {
     const k = ease(t, 0.35, 0.3), s = 2.2 - 1.2 * k, size = fit(g.text, 48, 520), w = Math.min(600, Math.max(260, g.text.length * 27 * size / 48 + 60));
     return `<g opacity="${k}" transform="translate(320 108) rotate(-4) scale(${s})"><rect x="${-w / 2}" y="-52" width="${w}" height="104" rx="6" fill="${CORAL}"/>` + txt(0, 17, g.text, size, INK) + `</g>` + txt(320, 222, g.note || "", fit(g.note || "", 27, 600), INK, "middle", ease(t, 0.9, 0.5));
+  },
+  // The owner's drawn people. clip.html stands the pose on the panel's right side, so the words keep to the left 380.
+  // Both kinds always say the drawing is AI-made. Nobody's mouth moves: the voice is the narrator's.
+  character(g, t) {
+    const k = ease(t, 0.1, 0.4), at = i => g.times ? g.times[i] : 0.7 + i * 0.6;
+    return `<g opacity="${k}"><rect x="28" y="30" width="10" height="46" fill="${LIME}"/>` + txt(54, 66, g.label, fit(g.label, 38, 340), INK, "start") + `</g>` + (g.items || []).map((s, i) => {
+      const j = ease(t, at(i), 0.35), y = 116 + i * 38;
+      return `<g opacity="${seen(g, j)}" transform="translate(${-20 * (1 - j)} 0)"><rect x="28" y="${y - 16}" width="14" height="14" fill="${CORAL}"/>` + txt(54, y, s, fit(s, 25, 340), INK, "start") + `</g>`;
+    }).join("") + txt(28, 234, `${g.person} \u00b7 Made with AI`, 17, DIM, "start");
+  },
+  quote(g, t) {
+    const size = g.quote.length > 60 ? 23 : g.quote.length > 40 ? 28 : 34, k = ease(t, 0.1, 0.4);
+    return `<g opacity="${k}">` + rows(`\u201c${g.quote}\u201d`, Math.floor(372 / (0.56 * size))).map((r, i) => txt(28, 48 + i * size * 1.28, r, size, INK, "start")).join("") + `</g>` +
+      txt(28, 184, g.person, fit(g.person, 22, 372), INK, "start", ease(t, 0.5, 0.4)) + txt(28, 208, g.from, fit(g.from, 18, 372), DIM, "start", ease(t, 0.5, 0.4)) + txt(28, 236, "Made with AI", 17, DIM, "start");
   },
   // a bare chat box: a file drops in, the request types itself, a large cursor presses send. No product's logo or
   // look, and it always says it is a mock-up, so nobody takes it for a screenshot.
