@@ -748,11 +748,6 @@
     "traffic": 10000
    },
    {
-    "date": "2026-12-26",
-    "term": "weather tomorrow",
-    "traffic": 5000
-   },
-   {
     "date": "2026-12-25",
     "term": "weather tomorrow",
     "traffic": 5000
@@ -775,6 +770,11 @@
    {
     "date": "2026-12-26",
     "term": "เลเกอส์ พบ ซิกเซอร์ส",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-26",
+    "term": "ความหนาวเย็น",
     "traffic": 2000
    },
    {

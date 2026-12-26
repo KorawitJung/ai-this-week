@@ -2,73 +2,73 @@
  "date": "2026-12-26",
  "items": [
   {
-   "term": "เลเกอส์ พบ ซิกเซอร์ส",
+   "term": "ความหนาวเย็น",
    "traffic": 2000,
-   "news_title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
-   "news_url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
+   "news_title": "หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซลเซียส",
+   "news_url": "https://www.thaipbs.or.th/news/content/574825",
    "rank": 1
   },
   {
-   "term": "ตำรวจ",
+   "term": "gmmtv",
    "traffic": 1000,
-   "news_title": "‘สารวัตรดรีม’ นางฟ้าคอมมานโด อยากเป็นตำรวจตามรอยแม่ ควบอินฟลูฯทีม ‘Police New Gen’",
-   "news_url": "https://www.dailynews.co.th/articles/6464945/",
+   "news_title": "รพ.หัวเฉียว ส่งต่อพลังแห่งการให้ บริจาคโลหิตส่งท้ายปีเก่า ต้อนรับปีใหม่",
+   "news_url": "https://mgronline.com/qol/detail/9690000120704",
    "rank": 2
   },
   {
-   "term": "погода",
-   "traffic": 500,
-   "news_title": "Синоптик предупредил об аномальном тепле на Новый год",
-   "news_url": "https://snob.ru/news/sinoptik-predupredil-ob-anomalnom-teple-na-novyi-god/",
+   "term": "เปรมชัยกรรณสูต",
+   "traffic": 1000,
+   "news_title": "ศาลสั่ง 'เปรมชัย' เป็นคนไร้ความสามารถ ตั้งภรรยา-ลูกเป็นผู้อนุบาล",
+   "news_url": "https://www.thaipost.net/general-news/1135806/",
    "rank": 3
   },
   {
-   "term": "wetter",
-   "traffic": 500,
-   "news_title": "WetterTicker: Trüber und milder erster Weihnachtstag",
-   "news_url": "https://www.wetteronline.de/wetterticker/wetterticker-trueber-und-milder-erster-weihnachtstag--f06c03bb-437d-47cd-8748-443c5898d45d",
+   "term": "ทหาร",
+   "traffic": 1000,
+   "news_title": "ทหารเรือ ขี่บิ๊กไบก์ ถูกรถทับเสียชีวิตคาที่ บนถนนคู่ขนานมอเตอร์เวย์",
+   "news_url": "https://www.khaosod.co.th/around-thailand/news_10514223",
    "rank": 4
   },
   {
-   "term": "ศาล",
-   "traffic": 500,
-   "news_title": "ณรงค์ กลั่นวารินทร์: จาก ผู้ตัดสิน สู่ ผู้ถูกกล่าวหา คดีปล่อยปละละเลยให้เกิดการ “โกงเลือก สว.”",
-   "news_url": "https://www.bbc.com/thai/articles/cq7881gnxzndo",
+   "term": "สวัสดิการ",
+   "traffic": 200,
+   "news_title": "คลังเตือน \"ผู้ได้สิทธิบัตรสวัสดิการฯ\" เร่งยืนยันตัวตนก่อน 12 ม.ค.2570",
+   "news_url": "https://www.thaipbs.or.th/news/content/574840",
    "rank": 5
   },
   {
-   "term": "คริสต์มาส merry christmas",
+   "term": "เศรษฐกิจ",
    "traffic": 200,
-   "news_title": "นาซาเผยภาพ \"กระจุกดาวต้นคริสต์มาส\" ระยิบระยับห่างจากโลก 2,500 ปีแสง",
-   "news_url": "https://www.thairath.co.th/news/foreign/2980279",
+   "news_title": "\"อนุทิน\" ไม่หวั่นคะแนนนิยมตก ชี้ผลงานเศรษฐกิจ 8 เดือนเห็นผลทุกวัน",
+   "news_url": "https://www.thaipbs.or.th/news/content/574836",
    "rank": 6
   },
   {
-   "term": "aus vs nz",
+   "term": "cuba",
    "traffic": 200,
-   "news_title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 3rd Test",
-   "news_url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary",
+   "news_title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+   "news_url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
    "rank": 7
   },
   {
-   "term": "ปีใหม่",
-   "traffic": 200,
-   "news_title": "เปิดแล้ว! M6 บางปะอิน – นครราชสีมา วิ่งฟรีตลอดสาย รับการเดินทางช่วงปีใหม่ 2570",
-   "news_url": "https://today.line.me/th/v3/article/JPL93Py?referral=NewsNortheastern",
+   "term": "บาหลี ยูไนเต็ด",
+   "traffic": 100,
+   "news_title": "Bali United – Persebaya Surabaya – live · stream · lineups | Liga 1 | All Football",
+   "news_url": "https://m.dongqiudi.com/en/live/4614480",
    "rank": 8
   },
   {
-   "term": "väder",
+   "term": "sa vs eng",
    "traffic": 100,
-   "news_title": "Väderprognos för 26 december 2026: Norra Vietnam kommer att uppleva kallt och torrt väder, med Hanois lägsta temperatur på 11 grader Celsius.",
-   "news_url": "https://www.vietnam.vn/sv/du-bao-thoi-tiet-26-12-2026-mien-bac-ret-kho-ha-noi-thap-nhat-11-do",
+   "news_title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+   "news_url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
    "rank": 9
   },
   {
-   "term": "broncos vs bills",
+   "term": "ทอง",
    "traffic": 100,
-   "news_title": "AJ Barner Plunges In The Barn Yard For A Goal Line TD",
-   "news_url": "https://www.seahawks.com/video/2026-week-16-highlight-aj-barner-plunges-in-the-barn-yard-for-a-goal-line-td",
+   "news_title": "ราคาทองวันนี้ล่าสุด 26 ธันวาคม 69 เปิดตลาด คงที่ อัปเดตราคาทองล่าสุด",
+   "news_url": "https://www.sanook.com/money/963515/",
    "rank": 10
   }
  ]
