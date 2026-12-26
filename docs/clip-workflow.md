@@ -17,6 +17,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Scene order | Hook, story, recap cards, close on the takeaway | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on a blurred backdrop | `is_landscape`, `backdrop()` |
 | On screen | Logo, `Made with AI` labels, one closing disclosure line; nothing else | `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
+| Drawn people | The owner's library only, 1 to 3 beats, only people the story names; poses and quotes rest on its words | `character`, `quote` graphics, `character_problems()` |
 | References | Only in `comment.txt` | `first_comment()` |
 | Sound effects | Added by `render`; none in a gentle clip | `sound_effects()`, `pipeline/sfx/` |
 | Older clips | Before 2026-12-19: frozen, `check` only loads them | `make_clip.py` |
@@ -27,7 +28,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 |---|---|---|---|
 | 1 | Pick 2 stories from all dashboard articles (`stories`), never one clipped before, never Thai politics or lottery | Auto | Can name stories to drop or add |
 | 2 | Read the sources for background; write hook, about 6 to 7 beats, topics, 3 cards, takeaway | Auto, sourced facts only | Reviewed in the PR |
-| 3 | Collect 10+ stills, 3+ YouTube cuts and the proof shot | Auto | Reviewed in the PR |
+| 3 | Collect 10+ stills, 3+ YouTube cuts and the proof shot; copy in the pose of any drawn person (`characters <id>`) | Auto | Reviewed in the PR |
 | 4 | Write `say`, `say_en`, `say_zh` to the `fit` numbers | Auto | |
 | 5 | Render clip, tracks, cover, caption, first comment | Auto | |
 | 6 | Check: `check`, pytest, voice starts, frames | Auto | |
