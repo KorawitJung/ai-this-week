@@ -44,6 +44,7 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
+import motion_kit
 import thai_accent
 from common import compile_words, fetch_json, find_words, read_json, write_json
 from config import BKK, BLOCKED_WORDS, MONEY_WORDS, ROOT, USER_AGENT
@@ -85,6 +86,9 @@ GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline":
             "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30),
             "chat": (("ask",), 30), "character": (("person", "pose", "label"), 24), "quote": (("person", "pose", "quote", "from"), 34)}
 CUED = {"flow": "nodes", "checklist": "items", "character": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
+# The motion kit (pipeline/kit.js, scenes.js, effects.js): graphics, drawn places and effects for what the clips tell most often.
+GRAPHICS.update(motion_kit.GRAPHICS)
+CUED.update(motion_kit.CUED)
 # The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
 # repository, so `characters` copies only the poses a clip uses into the clip's own folder.
 CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
@@ -131,6 +135,7 @@ FIT_TARGET = 67            # fit warns above this, leaving room under MAX_SECOND
 PROOF_AT = 1.5             # seconds into the hook when the source page replaces the first picture; at least half the hook is left
 TOPICS = (2, 5)
 FPS = 24
+ROLL = 0.6                  # seconds a figure rolls before it lands, the length of data-countup-short; the same in clip.html
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
 GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
                  "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
@@ -219,6 +224,24 @@ def cued_graphics(spec: dict, t: dict) -> dict:
             g = {**g, "file": character_file(g)}
         out[slot] = g
     return out
+
+
+def timed_effects(spec: dict, t: dict) -> dict:
+    """The effects with `at`, the second of the beat each starts: its cue word, or its own moment, but never under the band
+    that names a new topic."""
+    lines, out = dict(voice_lines(spec)), {}
+    for slot, e in (spec.get("effects") or {}).items():
+        e, i = {"name": e} if isinstance(e, str) else dict(e), int(slot[4:])
+        at = cue_spots(lines[slot], [e["cue"]])[0] * (t["beat_each"][i] - 0.3) - 0.1 if e.get("cue") else motion_kit.EFFECTS[e["name"]][0]
+        new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []}
+        out[slot] = {**e, "at": round(max(motion_kit.AFTER_BAND if new_topic else 0.0, at), 2)}
+    return out
+
+
+def template_spec(spec: dict, t: dict) -> dict:
+    """What clip.html needs besides the spec: when each part appears, and whether a drawn picture needs its notice."""
+    return {**spec, "graphics": cued_graphics(spec, t), "effects": timed_effects(spec, t), "drawing": motion_kit.shows_drawing(spec), "timing": t,
+            "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT}
 
 
 # edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
@@ -323,19 +346,31 @@ def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
     return starts
 
 
+def effects_on(spec: dict) -> bool:
+    """The automatic effects of clip.html: on, unless the spec says "fx": false or the clip is a gentle one."""
+    return spec.get("fx") is not False and spec.get("tone") != "gentle"
+
+
 def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
     """Which sound meets which second of the clip. The times repeat those in clip.html and graphics.js, so a change
     to an animation there changes them here. A story about a loss gets none; `"sfx": false` turns them off."""
     if spec.get("tone") == "gentle" or spec.get("sfx") is False:
         return []
-    starts, graphics = voice_starts(spec, t), cued_graphics(spec, t)
+    starts, graphics, effects = voice_starts(spec, t), cued_graphics(spec, t), timed_effects(spec, t)
     out = [("whoosh-fast-soft", PROOF_AT + 0.08)] if any(im.get("on") == "proof" for im in spec["images"]) else []
     for i, beat in enumerate(spec["beats"]):
         at, length, g = starts[f"beat{i}"], t["beat_each"][i], graphics.get(f"beat{i}") or {}
-        # the turn lands, a figure lands, any other beat slides in
-        out.append(("impact-medium-soft", at) if is_turn(spec, i) else ("data-number-land", at) if "#" in beat
-                   else ("whoosh-fast-soft", at + 0.1))
-        kind, parts = g.get("type"), []
+        # the turn lands, a figure rolls up and lands, any other beat slides in; the band of a new topic sweeps across
+        new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []} and effects_on(spec)
+        if is_turn(spec, i):
+            out.append(("impact-medium-soft", at))
+        elif "#" in beat and effects_on(spec):
+            out += [("data-countup-short", at), ("data-number-land", at + ROLL)]
+        elif "#" in beat:
+            out.append(("data-number-land", at))
+        if new_topic or not (is_turn(spec, i) or "#" in beat):
+            out.append(("whoosh-fast-soft", at + 0.1))
+        kind, parts = g.get("type"), motion_kit.sounds(g)
         if kind == "flow":
             parts = [("pop-small-in", s) for s in g.get("times") or [n * 0.55 for n in range(len(g["nodes"]))]]
         elif kind == "checklist":
@@ -351,6 +386,8 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
             begin = 0.8 if g.get("file") else 0.3
             typing = min(1.8, max(0.6, length - begin - 1.4))
             parts = [("keyboard-typing-steady-medium", begin), ("click-button-medium", begin + typing + 0.6)]
+        if e := effects.get(f"beat{i}"):
+            parts = parts + [(motion_kit.EFFECTS[e["name"]][1], e["at"])] * bool(motion_kit.EFFECTS[e["name"]][1])
         out += [(name, at + s) for name, s in parts if s < length]
     out += [(f"tone-step-{i + 1}", starts[f"card{i}"]) for i in range(len(t["card_each"]))]
     return [(name, round(s, 3)) for name, s in out]
@@ -1048,14 +1085,23 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
                 out += [f"{where}: cue {c!r} is not in the spoken line, in this order"
                         for c, s in zip(cues, cue_spots(line, cues)) if s is None]
         words = [v for k, v in g.items() if isinstance(v, str)
-                 and k not in ("type", "join", "icon_a", "icon_b", "person", "pose", "because", "quote")]   # character_problems reads those
-        for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []):
+                 and k not in ("type", "join", "icon_a", "icon_b", "prop", "person", "pose", "because", "quote")]   # character_problems reads those
+        if motion_kit.spelled(g.get("value"), said):   # the story says "two-thirds", the picture counts 2 in 3
+            words.remove(g["value"])
+        for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []) + motion_kit.parts(g):
             words += [part] if isinstance(part, str) else [v for k, v in part.items() if k != "icon"]
         out += [f"{where}: {w!r} is over {limit} characters" for w in words if len(w) > limit]
         for d in re.findall(r"\d+(?:\.\d+)?", " ".join(words + [str(g.get("count", ""))]).replace(",", "")):
-            if not re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said):
+            if not re.search(rf"(?<![\d.]){re.escape(d)}(?!\.?\d)", said):
                 out.append(f"{where}: {d} is not a figure from the story title, summary or facts")
+        out += motion_kit.problems(g, where, said)
     return out
+
+
+def effect_cue_problems(spec: dict, name: str) -> list[str]:
+    cued = {slot: str(e["cue"]) for slot, e in (spec.get("effects") or {}).items() if isinstance(e, dict) and "cue" in e}
+    lines = dict(voice_lines(spec)) if cued else {}
+    return [f"{name} effect {slot}: cue {cue!r} is not in the spoken line" for slot, cue in cued.items() if cue_spots(lines.get(slot, ""), [cue]) == [None]]
 
 
 def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
@@ -1113,7 +1159,8 @@ def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
              "cards": spec.get("cards"), "beats": spec.get("beats"),
              "topics": [{k: v for k, v in tp.items() if k != "label_th"} if isinstance(tp, dict) else tp for tp in spec.get("topics") or []],
              "graphics": {k: {f: v for f, v in g.items() if f not in ("cues", "because")} if isinstance(g, dict) else g
-                          for k, g in (spec.get("graphics") or {}).items()}}   # cues are words of the Thai voice, because of the story
+                          for k, g in (spec.get("graphics") or {}).items()}, "scenes": spec.get("scenes") or {},
+             "effects": {k: {f: v for f, v in e.items() if f != "cue"} if isinstance(e, dict) else e for k, e in (spec.get("effects") or {}).items()}}   # cues are words of the Thai voice, because of the story
     out += [f"{name}: {k} has Thai in it; the words on screen are English" for k, v in shown.items()
             if THAI_RE.search(json.dumps(v, ensure_ascii=False))]
     for slot, g in (spec.get("graphics") or {}).items():
@@ -1211,9 +1258,12 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
             digits = re.findall(r"\d+(?:\.\d+)?", fig.replace(",", ""))
             if not digits:
                 out.append(f"{name} beat {i}: #{fig}# has no number in it")
-            elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?![\d.])", said) for d in digits):
+            elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?!\.?\d)", said) for d in digits):
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
+    out += motion_kit.scene_problems(spec, name, said)
+    out += motion_kit.effect_problems(spec, name, said)
+    out += effect_cue_problems(spec, name)
     out += character_problems(spec, name, said, root)
     out += lesson_problems(spec, name)
     texts += [str(t.get("label", "")) for t in spec.get("topics") or [] if isinstance(t, dict)]
@@ -1294,7 +1344,7 @@ def caption(spec: dict) -> str:
     if spec.get("caption_note"):
         lines.append("")
         lines.append(f"หมายเหตุ: {spec['caption_note']['text']}")
-    if characters(spec) or any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
+    if characters(spec) or motion_kit.shows_drawing(spec) or any(im["kind"] in ("gemini", "gemini_video", "infographic") for im in spec["images"]):
         lines.append("ภาพและวิดีโอที่มีป้าย \"Made with AI\" ไม่ใช่ภาพเหตุการณ์จริง")
     lines += ["", spec.get("hashtags") or HASHTAGS]
     return "\n".join(lines) + "\n"
@@ -1329,9 +1379,7 @@ def render(spec: dict) -> Path:
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
             wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
-            page.add_init_script("window.CLIP=" + json.dumps({**spec, "graphics": cued_graphics(spec, t), "images": wide, "timing": t,
-                                  "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT},
-                                 ensure_ascii=False))
+            page.add_init_script("window.CLIP=" + json.dumps({**template_spec(spec, t), "images": wide}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
             page.evaluate("document.fonts.ready")

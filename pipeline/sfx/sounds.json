@@ -46,5 +46,45 @@
   "tone-step-3": {
     "sync": 0,
     "under_voice_db": -2
+  },
+  "data-countup-short": {
+    "sync": 0,
+    "under_voice_db": -2
+  },
+  "props-page-turn": {
+    "sync": 0,
+    "under_voice_db": -3
+  },
+  "click-toggle-medium": {
+    "sync": 0.031,
+    "under_voice_db": -1
+  },
+  "mechanical-lock-light": {
+    "sync": 0.21,
+    "under_voice_db": -2
+  },
+  "appear-poof": {
+    "sync": 0.026,
+    "under_voice_db": -3
+  },
+  "digital-glitch-subtle": {
+    "sync": 0.02,
+    "under_voice_db": -2
+  },
+  "celebration-popper": {
+    "sync": 0.01,
+    "under_voice_db": -5
+  },
+  "notification-attention-soft": {
+    "sync": 0,
+    "under_voice_db": -3
+  },
+  "writing-marker-draw": {
+    "sync": 0,
+    "under_voice_db": -1
+  },
+  "foley-paper-touch": {
+    "sync": 0.022,
+    "under_voice_db": -2
   }
 }

@@ -50,6 +50,9 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 #gfx .pan svg{width:50%}
 #story.g #gfx{display:block}
 #story.g .pic{height:372px}
+/* effects.js draws over the picture */
+#fx{position:absolute;left:42px;right:42px;top:276px;height:636px;overflow:hidden;pointer-events:none}
+#story.g #fx{height:368px}
 /* a drawn person stands on the panel's right side and rises over the picture's lower edge */
 #who{position:absolute;left:42px;right:42px;top:480px;height:432px;overflow:hidden}
 #who img{position:absolute;right:0;bottom:0;width:232px;display:none}
@@ -58,6 +61,19 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 #sub .num{font-size:110px;line-height:1;color:var(--ink);letter-spacing:-2px}
 #sub.but{background:var(--coral);border-color:var(--coral);color:var(--ink)}
 #sub.but b{background:var(--ink);color:var(--paper)}
+/* effects every clip gets, off with "fx": false or a gentle tone: the marker sweep over a *word*, the figure that rolls up, the turn that
+   lands, and the band that names a new topic */
+.sweep b{background:linear-gradient(var(--lime),var(--lime)) left/var(--m,100%) 100% no-repeat}
+.od{position:relative;display:inline-block;height:1em;overflow:hidden;vertical-align:top}
+.od u{visibility:hidden;text-decoration:none}
+.od i{position:absolute;left:0;right:0;top:0;text-align:center;font-style:normal}
+.od i span{display:block;height:1em;line-height:1}
+#band{position:absolute;left:40px;right:40px;top:274px;height:640px;overflow:hidden;display:none}
+#story.g #band{height:372px}
+#band div{height:100%;background:var(--lime);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:0 44px;font-weight:700;border-right:26px solid var(--ink)}
+#band.but div{background:var(--coral)}
+#band small{font-size:34px;font-weight:700;margin-top:10px}
+#hit{position:absolute;inset:0;box-shadow:inset 0 0 0 18px var(--coral);opacity:0;z-index:8;pointer-events:none}
 /* bilingual text (owner, 2026-12-18): headings English then Thai, the information Thai then English, each language a size smaller */
 .th2{display:block;font-weight:500;color:var(--muted)}
 .bi .title{font-size:29px}
@@ -106,6 +122,8 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
   <div id="topic"></div>
   <div id="steps"></div>
   <div class="pic k" data-slot></div>
+  <div id="fx"></div>
+  <div id="band"></div>
   <div id="gfx" class="k"></div>
   <div id="who"></div>
   <div id="sub" class="k"></div>
@@ -117,8 +135,12 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
   <svg class="art" viewBox="0 0 640 176"></svg>
 </section>
 <div id="subs"></div>
+<div id="hit"></div>
 <div id="bar"></div>
 <script src="../../pipeline/graphics.js"></script>
+<script src="../../pipeline/kit.js"></script>
+<script src="../../pipeline/scenes.js"></script>
+<script src="../../pipeline/effects.js"></script>
 <script>
 const D = window.CLIP, T = D.timing, TOTAL = T.hook + T.cards + T.story + T.close;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -149,9 +171,9 @@ const art = k => {
 };
 // Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
-const drawn = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
-who.innerHTML = drawn.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("");
-document.getElementById("note").textContent = drawn.length || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
+const people = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
+who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("");
+document.getElementById("note").textContent = people.length || D.drawing || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
 // A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
 const backdrop = (im, whole = im.wide) => whole ? `<img class="bg" src="${esc(/\.(mp4|webm|mov)$/i.test(im.file) ? (im.review_frames || [])[1] : im.file)}">` : "";
@@ -160,14 +182,14 @@ hookpic.innerHTML = backdrop(D.images[0]) + `<img${D.images[0].wide ? ' class="w
 const picHtml = (im, whole) => media(im, whole)
   + (AI.has(im.kind) ? `<span class="lab ai">Made with AI</span>` : "");
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
-function showPic(box, i, local, slotSeconds, short) {
+function showPic(box, i, local, slotSeconds, short, still) {
   const im = D.images[i], whole = im.wide || (short && !im.focus), key = `${i}${short ? "s" : ""}`;   // the short picture shows a portrait whole too, unless `focus` names the part to keep
   if (box.dataset.i != key) { box.innerHTML = picHtml(im, whole); box.dataset.i = key; }
   const open = ease(local * slotSeconds, 0, 0.3);
   box.style.clipPath = open < 1 && local * slotSeconds < 0.3 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none";   // each picture wipes in
   const m = box.querySelector("video, img:not(.bg)");
   if (im.focus) m.style.objectPosition = im.focus;
-  m.style.transform = whole ? "none"   // no zoom or pan, so no edge is lost
+  m.style.transform = whole || still ? "none"   // no zoom or pan, so no edge is lost and a pen mark stays on its spot
     : `scale(${1.03 + 0.07 * local}) translateX(${(i % 2 ? -1 : 1) * 12 * local}px)`;
   if (m.tagName !== "VIDEO") return null;
   return new Promise(done => {
@@ -180,6 +202,27 @@ function showPic(box, i, local, slotSeconds, short) {
     m.readyState >= 1 ? go() : m.addEventListener("loadedmetadata", go, { once: true });
   });
 }
+// A drawn place (scenes.js) takes the picture box for its whole beat.
+function showScene(box, s, t, dur) {
+  const open = ease(t, 0, 0.3);
+  drawPlace(box, s, t, dur, box.clientWidth, box.clientHeight);
+  box.style.clipPath = open < 1 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none";
+  return null;
+}
+// The effects. ROLL is make_clip.py's, so the figure lands on its sound.
+const FX = D.fx !== false && D.tone !== "gentle", ROLL = 0.6;
+const sweep = (e, t, from = 0.25) => { e.classList.toggle("sweep", FX); e.style.setProperty("--m", (100 * ease(t, from, 0.45)).toFixed(1) + "%"); };
+// Each digit is a wheel that turns to its value; the rest of the figure stands still, so "331-0" and "$67.50" work too.
+const roll = (s, t) => {
+  if (!FX || t >= ROLL) return esc(s);
+  let n = 6;
+  return [...s].map(c => {
+    if (!/\d/.test(c)) return esc(c);
+    n += 4;
+    const y = n * ease(t, 0, ROLL);
+    return `<span class="od"><u>${c}</u><i style="transform:translateY(${-y.toFixed(3)}em)">${Array.from({ length: n + 1 }, (_, r) => `<span>${(Number(c) - n + r + 100) % 10}</span>`).join("")}</i></span>`;
+  }).join("");
+};
 // Which slot of a list of durations `s` falls in, and how far through it (0..1).
 function slot(each, s) {
   let k = 0;
@@ -232,12 +275,14 @@ const renderScene = function (sec) {
   const scene = sec < a ? "hook" : sec < b ? "story" : sec < c ? "cards" : "close";
   for (const s of ["hook", "cards", "story", "close"]) document.getElementById(s).classList.toggle("on", s === scene);
   mark_.style.display = scene === "close" ? "none" : "";
+  hit.style.opacity = 0;
   if (scene === "hook") {
     if (!D.images[0].wide && !hookpic.dataset.i) hookpic.lastElementChild.style.transform = `scale(${1.02 + 0.06 * sec / a})`;
     // Proof: the source page wipes in over the first picture while the claim is still being read.
     const p = D.images.findIndex(im => im.on === "proof");
     if (p > 0 && sec >= D.proof_at) showPic(hookpic, p, (sec - D.proof_at) / (a - D.proof_at), a - D.proof_at);
     document.querySelector("#hook .art").innerHTML = art(Math.min(1, sec / 1.4));
+    sweep(hooktext, sec, 0.45);
     hooktext.style.transform = `translateY(${Math.max(0, 30 - sec * 60)}px)`;
     return;
   }
@@ -245,6 +290,7 @@ const renderScene = function (sec) {
     const s = sec - c, rise = (e, at) => { const k = ease(s, at, 0.45); e.style.opacity = k; e.style.transform = `translateY(${24 * (1 - k)}px)`; };
     document.querySelector("#close .art").innerHTML = art(Math.min(1, s / 1.4));
     rise(takeaway, 0);
+    sweep(takeaway, s, 0.35);
     return;
   }
   const [k, local] = scene === "story" ? slot(T.beat_each, sec - a) : slot(T.card_each, sec - b);
@@ -254,16 +300,25 @@ const renderScene = function (sec) {
   const whole = !mine.length, set = whole ? D.images.map((_, i) => i) : mine;
   const len = whole ? T.cards + T.story : (scene === "story" ? T.beat_each : T.card_each)[k];
   const p = whole ? (sec - a) / len : local, n_ = Math.min(set.length - 1, Math.floor(p * set.length)), il = p * set.length - n_;
-  const seeking = showPic(document.querySelector(`#${scene} [data-slot]`), set[n_], il, len / set.length, !!g);
+  const box = document.querySelector(`#${scene} [data-slot]`), place = scene === "story" && (D.scenes || {})[`beat${k}`];
+  story.classList.toggle("g", !!g);   // first, since the picture's height depends on it
+  const e = scene === "story" && (D.effects || {})[`beat${k}`], since = scene === "story" ? local * T.beat_each[k] : 0;
+  const seeking = place ? showScene(box, place, since, T.beat_each[k]) : showPic(box, set[n_], il, len / set.length, !!g, e && MARKS.includes(e.name));
+  // an effect belongs to the picture it starts on, and goes when the next picture comes
+  if (scene === "story") {
+    const first = e && Math.min(set.length - 1, Math.floor((p + (e.at - since) / len) * set.length));
+    const over = e && (place || first === n_) ? drawEffect(e, since - e.at, fx.clientWidth, fx.clientHeight) : "", tag = box.querySelector(".lab.ai");
+    fx.innerHTML = over + (over && tag ? tag.outerHTML : "");   // the AI tag stays readable over an effect
+  }
   if (scene === "cards") {
     cardrow.querySelectorAll(".card").forEach((e, j) => {
       e.classList.toggle("lit", j <= k);
       const up = j === k ? ease(local * T.card_each[k], 0, 0.35) : 1;
       e.style.transform = `translateY(${22 * (1 - up)}px)`;
+      sweep(e, j === k ? local * T.card_each[k] : j < k ? 9 : 0);
     });
     return seeking;
   }
-  story.classList.toggle("g", !!g);
   // The camera pans from the last beat's finished graphic to this one, so the panel reads as one world, not a cut.
   const at = local * T.beat_each[k], last = k && D.graphics ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
   gfx.innerHTML = g && last && at < 0.45
@@ -275,17 +330,29 @@ const renderScene = function (sec) {
     e.style.transform = `translateX(${90 * (1 - step)}px)`;
   });
   const fig = D.beats[k].match(/#(.+?)#/), thb = `<span class="thb">${mark(D.beats_th[k].replace(/#/g, ""))}</span>`;
-  sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${esc(fig[1])}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;
+  sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${roll(fig[1], at)}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;
   sub.classList.toggle("fig", !!fig);
   sub.classList.toggle("but", D.turns[k]);
+  sweep(sub, D.turns[k] ? 9 : at);
   // Where we are, and what comes next: the reason to keep watching.
   if (D.topics) {
     const j = D.topics.findLastIndex(x => x.beat <= k), next = D.topics[j + 1];
     topic.innerHTML = `<span>${esc(D.topics[j].label)}${D.topics[j].label_th ? `<small>${esc(D.topics[j].label_th)}</small>` : ""}</span><span>${W.next} ${esc(next ? next.label : W.recap)}</span>`;
   }
   steps.querySelectorAll("i").forEach((e, j) => e.classList.toggle("done", j <= k));
-  sub.style.transform = `translateY(${Math.max(0, 14 - local * 120)}px)`;
+  sub.style.transform = FX && D.turns[k]   // the turn lands: the card drops in large, shakes once, and the frame flashes coral
+    ? `translateX(${(9 * Math.sin(at * 62) * Math.max(0, 1 - at / 0.4)).toFixed(2)}px) scale(${(1 + 0.14 * (1 - ease(at, 0, 0.2))).toFixed(4)})`
+    : `translateY(${Math.max(0, 14 - local * 120)}px)`;
+  if (FX && D.turns[k]) hit.style.opacity = 1 - ease(at, 0.08, 0.5);
+  // A new topic's name crosses the picture before the picture shows.
+  const chapter = FX && k && at < 0.95 && (D.topics || []).find(x => x.beat === k);
+  band.style.display = chapter ? "block" : "none";
+  if (chapter) {
+    band.classList.toggle("but", D.turns[k]);
+    band.innerHTML = `<div style="transform:translateX(${(102 * (ease(at, 0, 0.25) - 1 + Math.pow(Math.max(0, (at - 0.65) / 0.3), 2))).toFixed(2)}%)"><span style="font-size:${fit(chapter.label, 74, 520)}px;line-height:1.1">${esc(chapter.label)}</span><small>${esc(chapter.label_th || "")}</small></div>`;
+  }
   return seeking;
 };
-window.render = function (sec) { const r = renderScene(sec); showSubs(sec); return r; };
+// A frame is ready when its video has seeked and its drawings are decoded.
+window.render = function (sec) { const r = renderScene(sec); showSubs(sec); return Promise.all([r, ...Array.from(document.querySelectorAll(".on .art_"), e => e.decode ? e.decode() : null)]); };
 </script></body></html>

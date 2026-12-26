@@ -414,7 +414,7 @@ def test_a_cued_graphic_appears_when_its_word_is_spoken():
     spec["graphics"]["beat0"]["cues"] = ["TikTok"]
     assert "one spoken word for each of its 2 parts" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
     spec["graphics"]["beat0"] = {"type": "stamp", "text": "x", "cues": ["TikTok"]}
-    assert "only flow, checklist, character take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
+    assert "take cues" in " ".join(make_clip.graphic_problems(spec, "clip", ""))
 
 
 def test_a_chat_graphic_needs_its_request_and_invents_no_number():
@@ -431,8 +431,161 @@ def test_a_chat_graphic_says_it_is_a_mock_up():
 
 
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
-    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    js = "".join((CODE / "pipeline" / f).read_text(encoding="utf-8") for f in ("graphics.js", "kit.js"))
     assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)
+
+
+KIT = {
+    "bars": {"rows": [{"label": "Before", "value": "$35"}, {"label": "Now", "value": "$67.50"}]},
+    "share": {"value": "1 in 5", "label": "do factory work"},
+    "stages": {"stages": [{"label": "Senate", "state": "done"}, {"label": "President", "state": "now"}]},
+    "map": {"places": ["US", "China"], "link": True},
+    "date": {"dates": [{"top": "DEC", "big": "16", "label": "Photoshop"}]},
+    "guard": {"by": "Attackers", "what": "Banks", "held": True},
+    "switch": {"label": "Generative AI", "to": "off", "items": ["Expand", "Remove"]},
+    "claim": {"who": "Micron's CEO", "says": "2027 HBM is sold out", "level": "claimed"},
+    "prop": {"prop": "price_tag", "text": "$67.50", "label": "2GB board", "items": ["$35 before"]},
+}
+KIT_FACTS = "A 2GB board was $35 and now costs $67.50. Fewer than one in five, 1 in 5, on Dec 16, for 2027."
+
+
+def kit_problems(kind, said=KIT_FACTS, **change):
+    return " ".join(make_clip.graphic_problems({**GOOD, "graphics": {"beat0": {"type": kind, **KIT[kind], **change}}}, "clip", said))
+
+
+def test_every_kind_in_the_motion_kit_has_a_sample_that_passes_and_a_sound():
+    import motion_kit
+    assert set(KIT) == set(motion_kit.GRAPHICS)
+    for kind in KIT:
+        assert kit_problems(kind) == "", kind
+        assert motion_kit.sounds({"type": kind, **KIT[kind]}), kind
+
+
+@pytest.mark.parametrize("kind, change, says", [
+    ("bars", {"rows": [{"label": "Before", "value": "$35"}, {"label": "Now", "value": "67.50%"}]}, "share one unit"),
+    ("bars", {"rows": [{"label": "Before", "value": "$35"}, {"label": "Now", "value": "more"}]}, "needs a figure"),
+    ("bars", {"rows": [{"label": "Before", "value": "$35"}]}, "2 to 4 rows"),
+    ("bars", {"rows": [{"label": "Before", "value": "$35"}, {"label": "Now", "value": "$99"}]}, "99 is not a figure"),
+    ("share", {"value": "many"}, "like '1 in 5' or '74%'"),
+    ("share", {"value": "3 in 5"}, "3 is not a figure"),
+    ("stages", {"stages": [{"label": "Senate", "state": "passed"}, {"label": "House", "state": "now"}]}, "'passed' must be one of"),
+    ("map", {"places": ["Atlantis"]}, "'Atlantis' is not on the map"),
+    ("date", {"dates": [{"top": "DECEMBER", "big": "16"}]}, "over 7 characters"),
+    ("date", {"dates": [{"top": "DEC", "big": "17"}]}, "17 is not a figure"),
+    ("switch", {"to": "maybe"}, "'on' or 'off'"),
+    ("claim", {"level": "true"}, "level must be one of"),
+    ("claim", {"says": "2028 HBM is sold out"}, "2028 is not a figure"),
+    ("prop", {"prop": "rocket"}, "there is no prop 'rocket'"),
+    ("prop", {"text": "$99"}, "99 is not a figure"),
+    ("prop", {"text": "Far too long"}, "over 10 characters"),
+    ("prop", {"prop": "gavel"}, "have a blank face for text"),
+    ("prop", {"prop": "flag_china", "text": ""}, "the story never names it"),
+    ("prop", {"items": ["a", "b", "c", "d"]}, "up to 3 lines"),
+])
+def test_the_motion_kit_refuses_what_it_cannot_draw_or_the_story_does_not_say(kind, change, says):
+    assert says in kit_problems(kind, **change)
+
+
+def test_a_share_the_story_spells_out_may_be_counted_but_only_that_one():
+    assert kit_problems("share", said="almost two-thirds of the total", value="2 in 3") == ""
+    assert "is not a figure" in kit_problems("share", said="almost two-thirds of the total", value="1 in 3")
+
+
+def test_an_icon_that_does_not_exist_is_refused():
+    """Two clips of 2026-12-24 went out with blank boxes: their icons were never drawn."""
+    drawn = {"type": "flow", "join": "arrow", "nodes": [{"icon": "prop_gavel", "label": "a"}, {"icon": "prop_bill", "label": "b"}]}
+    check = lambda g: " ".join(make_clip.graphic_problems({**GOOD, "graphics": {"beat0": g}}, "clip", ""))
+    assert check(drawn) == ""
+    assert "all of its icons are drawn or none" in check({**drawn, "nodes": [drawn["nodes"][0], {"icon": "doc", "label": "b"}]})
+    for g in ({"type": "flow", "join": "arrow", "nodes": [{"icon": "rocket", "label": "a"}, {"icon": "chip", "label": "b"}]},
+              {"type": "guard", **KIT["guard"], "icon_a": "rocket"}):
+        assert "there is no icon 'rocket'" in " ".join(make_clip.graphic_problems({**GOOD, "graphics": {"beat0": g}}, "clip", ""))
+
+
+def test_a_figure_that_ends_a_sentence_counts_as_the_storys():
+    assert "35.5" not in kit_problems("bars", said="It was $20.1. Now it is $35.5.", rows=[{"label": "a", "value": "$20.1"}, {"label": "b", "value": "$35.5"}])
+    assert "5 is not a figure" in kit_problems("share", said="Opus 5.6 and 1 thing", value="1 in 5")
+
+
+def test_a_drawn_place_must_exist_stand_alone_and_invent_nothing():
+    import motion_kit
+    check = lambda scenes, **more: " ".join(motion_kit.scene_problems({**GOOD, "images": [], "scenes": scenes, **more}, "clip", "Nano Banana 3"))
+    assert check({"beat0": "courtroom", "beat1": {"name": "stage", "text": "Banana 3"}}) == ""
+    assert "name must be one of" in check({"beat0": "beach"})
+    assert "no such beat" in check({"beat9": "courtroom"})
+    assert "would hide it" in check({"beat0": "courtroom"}, images=[{"on": "beat0"}])
+    assert "the most is" in check({f"beat{i}": "courtroom" for i in range(4)})
+    assert "gentle clip shows no drawn place" in check({"beat0": "courtroom"}, tone="gentle")
+    assert "over 14 characters" in check({"beat0": {"name": "stage", "text": "Far too long a title"}})
+    assert "7 is not a figure" in check({"beat0": {"name": "stage", "text": "V7"}})
+    assert "only desk, newsroom, stage show text" in check({"beat0": {"name": "courtroom", "text": "Hi"}})
+    assert "the story never names it" in check({"beat0": "capitol"})   # the picture is plainly the US Capitol
+    assert "never names" not in " ".join(motion_kit.scene_problems({**GOOD, "images": [], "scenes": {"beat0": "capitol"}}, "clip", "The US Senate votes"))
+
+
+def effect_check(effects, said="It costs $67.50", **more):
+    spec = {**copy.deepcopy(GOOD), "effects": effects, **more}
+    import motion_kit
+    return " ".join(motion_kit.effect_problems(spec, "clip", said) + make_clip.effect_cue_problems(spec, "clip"))
+
+
+def test_an_effect_must_exist_point_at_something_and_invent_nothing():
+    assert effect_check({"beat0": "spark", "beat1": {"name": "circle", "x": 40, "y": 62, "size": 30}, "beat2": {"name": "card", "text": "$67.50"}}) == ""
+    assert "name must be one of" in effect_check({"beat0": "explosion"})
+    assert "no such beat" in effect_check({"beat9": "spark"})
+    assert "the most is 3" in effect_check({f"beat{i}": "spark" for i in range(4)})
+    for off in ({"tone": "gentle"}, {"fx": False}):
+        assert "plays no effects" in effect_check({"beat0": "spark"}, **off)
+    assert "needs x, y and size" in effect_check({"beat0": "arrow"})
+    assert "x must be a number from 0 to 100" in effect_check({"beat0": {"name": "arrow", "x": 140, "y": 5, "size": 30}})
+    assert "note needs text" in effect_check({"beat0": "note"}) and "spark shows no text" in effect_check({"beat0": {"name": "spark", "text": "Hi"}})
+    assert "99 is not a figure" in effect_check({"beat0": {"name": "card", "text": "$99"}})
+    assert "is not in the spoken line" in effect_check({"beat0": {"name": "spark", "cue": "ไม่มีคำนี้"}})
+
+
+def test_an_effect_starts_at_its_word_and_never_under_the_new_topics_band():
+    spec = copy.deepcopy(GOOD)
+    spec["say"] = {"beat0": "ต่อได้กับ TikTok แล้วก็ YouTube"}
+    spec["effects"] = {"beat0": {"name": "spark", "cue": "YouTube"}, "beat2": "impact"}
+    spec["topics"] = [{"beat": 0, "label": "a"}, {"beat": 2, "label": "b"}]
+    t = make_clip.timing(spec, {"beat0": 6.0})
+    got = make_clip.timed_effects(spec, t)
+    assert 2 < got["beat0"]["at"] < 6 and got["beat2"]["at"] == 1.0
+    assert ("digital-glitch-subtle", round(make_clip.voice_starts(spec, t)["beat0"] + got["beat0"]["at"], 3)) in make_clip.sound_effects(spec, t)
+
+
+def test_the_page_and_the_checks_name_the_same_pictures():
+    """Every name a spec may use has its picture, and every picture the drawing code asks for exists."""
+    import re
+
+    import motion_kit
+    js = {f: (CODE / "pipeline" / f).read_text(encoding="utf-8") for f in ("kit.js", "scenes.js", "effects.js")}
+    files = {p.stem for p in motion_kit.PICTURES.glob("*.webp")}
+    assert set(re.findall(r'pic\("(\w+)"', js["kit.js"])) | motion_kit.FACES | set(motion_kit.ACTS) <= {f[5:] for f in files if f.startswith("prop_")}
+    assert set(re.findall(r'"(fg_\w+)"', js["scenes.js"])) <= files and motion_kit.TAKES_TEXT <= motion_kit.SCENES
+    for name in motion_kit.EFFECTS:
+        assert re.search(rf"\n  {name}: |\"{name}\"|\b{name}: \[\"paper", js["effects.js"]), name
+    assert {f"fx_{n}_{i}" for n in ("impact", "puff", "spark", "confetti", "crack", "alarm") for i in range(1, 5)} <= files
+    assert {f"fx_mark_{m}" for m in motion_kit.MARKS} | {f"fx_paper_{p}" for p in ("wide", "square", "sticky", "tape")} <= files
+    assert sum(p.stat().st_size for p in motion_kit.PICTURES.glob("*.webp")) < 5e6   # they are in the repository
+
+
+def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
+    import motion_kit
+    notice = "Made with AI"
+    assert "over && tag ? tag.outerHTML" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")   # no effect covers the tag
+    assert notice in (CODE / "pipeline" / "scenes.js").read_text(encoding="utf-8") and notice in (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    plain = copy.deepcopy(GOOD)
+    plain["images"] = [{**im, "kind": "official"} for im in plain["images"]]
+    plain.pop("graphics", None)
+    assert notice not in make_clip.caption(plain) and not motion_kit.shows_drawing(plain)
+    for change in ({"scenes": {"beat0": "soc"}}, {"graphics": {"beat0": {"type": "prop", "prop": "gavel", "label": "x"}}},
+                   {"graphics": {"beat0": {"type": "flow", "nodes": [{"icon": "prop_gavel", "label": "a"}, {"icon": "prop_bill", "label": "b"}]}}}):
+        assert notice in make_clip.caption({**plain, **change}), change
+
+
+def test_the_figure_rolls_as_long_on_screen_as_in_the_sound():
+    assert f"ROLL = {make_clip.ROLL};" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
 
 
 def _drawn(tmp_path, **graphic):
@@ -484,7 +637,7 @@ def test_drawn_people_are_few_never_in_a_loss_and_always_disclosed(tmp_path):
     assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
     page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-    assert 'document.getElementById("note").textContent = drawn.length ||' in page   # graphics.js has its own `note`, so the bare name set nothing
+    assert 'document.getElementById("note").textContent = people.length || D.drawing ||' in page   # graphics.js has its own `note`, so the bare name set nothing
     for kind in ("character", "quote"):
         assert "Made with AI" in js.split(f"\n  {kind}(g, t")[1].split("\n  },")[0]
     assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
@@ -624,7 +777,10 @@ def test_each_sound_effect_lands_on_its_moment_and_exists():
     starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
     assert got[0] == ("whoosh-fast-soft", 1.58)
     assert [s for name, s in got if name == "pop-small-in"] == [starts["beat0"], round(starts["beat0"] + 0.55, 3)]
-    assert ("data-number-land", starts["beat1"]) in got and ("impact-medium-soft", starts["beat2"]) in got
+    assert ("data-countup-short", starts["beat1"]) in got and ("data-number-land", round(starts["beat1"] + make_clip.ROLL, 3)) in got
+    assert ("impact-medium-soft", starts["beat2"]) in got and ("whoosh-fast-soft", round(starts["beat2"] + 0.1, 3)) in got   # the turn, and its topic's band
+    still = make_clip.sound_effects({**spec, "fx": False}, t)
+    assert ("data-number-land", starts["beat1"]) in still and "data-countup-short" not in dict(still)
     assert ("impact-light-firm", round(starts["beat3"] + 0.5, 3)) in got
     assert ("tone-step-3", starts["card2"]) in got
     assert all(0 <= s < make_clip.scene_seconds(t) for _, s in got)
@@ -636,7 +792,8 @@ def test_every_sound_the_code_names_is_in_the_folder():
     assert {p.stem for p in make_clip.SFX.glob("*.wav")} == set(sounds)
     code = Path(make_clip.__file__).read_text(encoding="utf-8")
     body = code[code.index("def sound_effects"):code.index("def mix_audio")]
-    named = set(re.findall(r'"((?:whoosh|pop|impact|writing|data|keyboard|click)-[a-z-]+)"', body))
+    body += (CODE / "pipeline" / "motion_kit.py").read_text(encoding="utf-8")
+    named = set(re.findall(r'"((?:whoosh|pop|impact|writing|data|keyboard|click|props|mechanical|appear|digital|celebration|notification|foley)-[a-z-]+)"', body))
     unused = {"pop-medium-in"}   # the closing question's sound; no clip from 2026-12-18 on has a question
     assert named | {"tone-step-1", "tone-step-2", "tone-step-3"} == set(sounds) - unused
 

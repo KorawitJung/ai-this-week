@@ -1,6 +1,6 @@
 # Clip style guide
 
-Layout, graphics and writing craft for `pipeline/clip.html` and `pipeline/graphics.js`. Rules are in `.claude/skills/ai-news-clips/SKILL.md`. The craft comes from reference reels listed in git history.
+Layout, graphics and writing craft for `pipeline/clip.html`, `pipeline/graphics.js`, `pipeline/kit.js`, `pipeline/scenes.js` and `pipeline/effects.js`. Rules are in `.claude/skills/ai-news-clips/SKILL.md`. The craft comes from reference reels listed in git history.
 
 ## Look
 
@@ -17,10 +17,31 @@ The template's own words are `Recap`, `Next:` and `Made with AI`. An English gra
 
 ## Motion graphics
 
-Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on.
+Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what the line says, and reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
+
+| The line says | Graphic |
+|---|---|
+| Before and after, or who has more | `bars` |
+| A share: 74%, one in five | `share` |
+| A bill, a case or a product moving through steps | `stages` |
+| Countries, or something crossing borders | `map` |
+| A date that matters | `date` |
+| An attack, blocked or not | `guard` |
+| A setting or a rule turned on or off | `switch` |
+| Someone claims it, a paper reports it, it is confirmed | `claim` |
+| One thing the line is about: a ruling, a price, a leak | `prop` |
 
 | type | Shows | Fields |
 |---|---|---|
+| `bars` | 2 to 4 amounts in one unit, to scale from zero | `rows` [{label, value}], `hot` (the last) |
+| `share` | people, or 100 squares, with the part filled | `value` ("1 in 5" or "74%"), `label`, `rest` (optional) |
+| `stages` | 2 to 4 steps and where it stands | `stages` [{label, state}], state `done`, `now`, `next` or `stopped` |
+| `map` | 1 to 4 places on a world map | `places` (names in `PLACES` in `kit.js`), `link` true draws lines from the first, `hot` (the first) |
+| `date` | 1 to 3 calendar pages | `dates` [{top, big, label, note}], top and big up to 7 characters, `hot` (the last) |
+| `guard` | arrows meeting a shield | `by`, `what`, `held` (false when some got through), `icon_a`, `icon_b`, `note` |
+| `switch` | a switch flipping, and up to 3 things it turns on or off | `label`, `to` "on" or "off", `items`, `still` (true when nobody flips it) |
+| `claim` | how sure it is | `who`, `says`, `level` `alleged`, `claimed`, `reported` or `confirmed`, `icon_a`, `note` |
+| `prop` | one drawn thing doing what it does, with a label and up to 3 short lines | `prop`, `label`, `items`, `text` (only on a prop with a blank face) |
 | `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
 | `checklist` | points ticked one by one | `items` |
 | `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
@@ -49,7 +70,90 @@ A drawn person stands on the panel's right side and rises over the picture, slid
 
 `p49` to `p52` differ by person. The `e` close-ups are cut off at the shoulders and are refused.
 
-`cues` on `flow`, `checklist` and `character`: one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one.
+Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
+
+- People and law: `person` `users` `robot` `gavel` `scales` `capitol` `flag` `building` `school`
+- Devices: `phone` `laptop` `tv` `camera` `glasses` `chip` `server` `cloud` `arm` `gear` `power` `bolt`
+- Security: `shield` `lock` `unlock` `key` `eye` `bug` `alert`
+- Information: `doc` `book` `chat` `mail` `code` `search` `chart` `calendar` `clock` `globe` `play` `mic`
+- Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
+- Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
+
+`cues` on `flow`, `checklist`, `character`, `prop` (its `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
+
+## The kit's pictures
+
+`pipeline/kit/` holds 100 pictures the owner made with Gemini in the drawn people's style (2026-12-26): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
+
+To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-2d-clips/cut_kit.mjs`, then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
+
+## Drawn props
+
+`{"type": "prop", "prop": "gavel", "label": "Stop sales now"}`. The ones in bold do something at a set moment, with its sound; the others drop in and move a little.
+
+- Law: **`gavel`** (strikes), `scales`, `bill`, `ballot_box`, **`rubber_stamp`** (presses)
+- Security: **`lock_open`** (closed, then opens), **`lock_closed`** (open, then closes), **`shield_cracked`** (breaks), **`shield_whole`** (takes a blow and holds), `magnifier`
+- News: `press_mic`, `newspaper`, `dossier`, `megaphone`, `speech_bubble`\*
+- Time: **`calendar`**\* (a page tears off), `clock_face`, **`hourglass`** (turns over)
+- Money: `coin`\*, `coins_high` (a low pile grows), `coins_low` (a high pile shrinks), `price_tag`\*
+- Chips and power: `ai_chip`, `wafer`, `memory_stick`, `server_rack`, `power_plug`
+- Screens: `phone_blank`\*, `laptop_blank`\*, `window_blank`\*, `app_tile`\*, `cursor`
+- Robots and work: `robot_humanoid`, `robot_arm`, `hard_hat`, `id_badge`, **`car`** (drives in)
+- World: `globe`, `flag_us`, `flag_china`, `flag_eu`; a flag only when the story names the country
+- Results and gadgets: `trophy`, `winner_podium`, `smart_glasses`, `camera`, `grad_cap`
+
+\* has a blank face: `text`, up to 10 characters, goes on it (`"text": "$67.50"`).
+
+A prop shows what the line says and no more: no gavel before a court has ruled, no broken shield or open lock unless something got through, no trophy for a claim.
+
+## Drawn places
+
+`spec.scenes` puts a drawn place in a beat's picture box: `{"beat2": "courtroom"}`, or `{"beat3": {"name": "stage", "text": "Opus 5.6"}}`. The camera moves in for the whole beat. The right 40% is kept calm, so a drawn person can stand in front.
+
+| name | For |
+|---|---|
+| `capitol` | a US bill, vote or government; refused when the story names no US body, since it is plainly the US Capitol |
+| `courtroom` | a lawsuit, a ruling, an appeal |
+| `press_room` | a statement, a claim |
+| `newsroom` | a report, a survey; `text` goes on the big screen |
+| `stage` | a launch; `text` is the name on the screen |
+| `desk` | an app, a setting, code, a post; `text` is the window's title |
+| `datacenter` | chips, servers, cloud |
+| `soc` | an attack, a leak, a warning |
+| `chip_fab` | chip making, machines |
+| `port` | exports, tariffs, trade |
+| `robot_factory` | robots, production |
+| `office` | jobs, hiring, layoffs, AI at work |
+
+A scene is for a beat with no true picture of its own: at most 3 a clip, never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 10 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
+
+## Effects
+
+These run by themselves. `"fx": false` in the spec turns every effect off; a gentle clip has none.
+
+| When | On screen |
+|---|---|
+| A `*word*` | a lime marker sweeps over it |
+| A `#figure#` | its digits roll for 0.6 s and stop on the value |
+| A beat that starts with `แต่` | its card drops in and shakes once, and the frame flashes coral |
+| The first beat of a new topic | a lime band with the topic's name crosses the picture for 0.95 s |
+
+`spec.effects` plays one over a beat's picture, at most 3 a clip: `{"beat2": "spark"}`, or with options `{"beat4": {"name": "circle", "x": 51, "y": 34, "size": 24}}`.
+
+| name | For |
+|---|---|
+| `impact`, `crack` | a blow; something broken or banned. The crack stays |
+| `puff` | something appears or is gone |
+| `spark` | chips, power, a connection |
+| `alarm` | an attack, a leak, a warning; stays in the corner |
+| `confetti` | a launch or a record the story reports, never bad news |
+| `focus`, `speed` | look here; things speed up |
+| `circle`, `arrow`, `cross`, `underline` | a pen mark on a real picture. Needs `x`, `y` and `size` |
+| `note` (40 characters), `card` (12), `sticky` (28) | words on paper stuck over the picture. Needs `text` |
+
+`x` and `y` are the middle and `size` the width, in percent of the picture box, `turn` leans it in degrees. `cue`, one word of the spoken line, starts it on that word; otherwise it starts by itself in the first second, after a new topic's band. A mark must sit on the very thing the line names, so render and look at the frame. The picture under a mark holds still, and the effect goes when that picture does.
+
+After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn.
 
 ## Writing
 
@@ -66,15 +170,18 @@ edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the ho
 
 ## Sound effects
 
-`sound_effects()` times them from the spec, under the voice by each kit's amount (`pipeline/sfx/`). After changing when something moves in `clip.html` or `graphics.js`, change `sound_effects()` too.
+`sound_effects()` times them from the spec, under the voice by each kit's amount (`pipeline/sfx/`). After changing when something moves in `clip.html` or `graphics.js`, change `sound_effects()` too; for `kit.js`, change `sounds()` in `motion_kit.py`.
 
 | On screen | Sound |
 |---|---|
-| The proof page or a new beat slides in | `whoosh-fast-soft` |
-| A beat with a `#figure#` | `data-number-land` |
+| The proof page or a new beat slides in, or a new topic's band | `whoosh-fast-soft` |
+| A beat with a `#figure#` | `data-countup-short`, then `data-number-land` |
 | A beat that starts with `แต่` | `impact-medium-soft` |
 | A `flow` node, the point a `timeline` reaches | `pop-small-in` |
-| A `character` line appears | `pop-small-in` |
+| A `character` line, a `bars` row, a `stages` step, a `map` place, a `share` or a `claim` appears | `pop-small-in` |
+| A `date` page turns | `props-page-turn` |
+| A `switch` flips | `click-toggle-medium` |
+| A `guard` shield goes up, or lets one through | `mechanical-lock-light`, `impact-light-firm` |
 | A `checklist` tick | `writing-pen-tick` |
 | A `stamp` lands | `impact-light-firm` |
 | A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |

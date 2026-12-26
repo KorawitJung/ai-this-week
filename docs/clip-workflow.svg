@@ -51,7 +51,7 @@ text{fill:#121417}
 <text x="700" y="243" class="sub" text-anchor="middle">tell the owner why</text>
 <rect x="200" y="312" width="280" height="80" rx="6" fill="#fbf8f2" stroke="#121417" stroke-width="1"/>
 <text x="340" y="341" class="name" text-anchor="middle">Write and gather</text>
-<text x="340" y="359" class="sub" text-anchor="middle">Sonnet: script, drawn people</text>
+<text x="340" y="359" class="sub" text-anchor="middle">Sonnet: script, people, places, effects</text>
 <text x="340" y="375" class="sub" text-anchor="middle">Opus: facts, 10+ images</text>
 <polygon points="340,424 500,476 340,528 180,476" fill="#fbf8f2" stroke="#121417" stroke-width="1"/>
 <text x="340" y="476" class="name" text-anchor="middle">Every rule passes?</text>
