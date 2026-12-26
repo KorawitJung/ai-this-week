@@ -1,8 +1,8 @@
 {
  "week_start": "2026-12-20",
  "week_end": "2026-12-26",
- "complete": false,
- "computed": "2026-12-26",
+ "complete": true,
+ "computed": "2026-12-27",
  "days_with_headlines": 7,
  "total": 917,
  "total_last": 1080,
@@ -728,7 +728,7 @@
  ],
  "thai_trends": {
   "days_with_data": 7,
-  "searches": 119,
+  "searches": 118,
   "ai_touched": [
    {
     "date": "2026-12-22",
