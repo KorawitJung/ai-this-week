@@ -3,10 +3,10 @@
  "week_end": "2026-12-26",
  "complete": false,
  "computed": "2026-12-26",
- "days_with_headlines": 6,
- "total": 797,
+ "days_with_headlines": 7,
+ "total": 917,
  "total_last": 1080,
- "sources": 389,
+ "sources": 429,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -80,79 +80,79 @@
   },
   {
    "date": "2026-12-25",
-   "total": 19,
+   "total": 115,
    "counts": {
-    "Business": 1,
-    "Models & Research": 1,
-    "Policy & Society": 0,
-    "Products": 3,
-    "Health & Science": 0,
-    "Chips & Hardware": 2,
-    "Thailand": 5,
-    "General": 7
+    "Business": 6,
+    "Models & Research": 10,
+    "Policy & Society": 7,
+    "Products": 8,
+    "Health & Science": 3,
+    "Chips & Hardware": 9,
+    "Thailand": 39,
+    "General": 33
    }
   },
   {
    "date": "2026-12-26",
-   "total": 0,
+   "total": 24,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
+    "Business": 3,
+    "Models & Research": 1,
+    "Policy & Society": 4,
     "Products": 0,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 2,
+    "Thailand": 5,
+    "General": 9
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 60,
+   "this": 68,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 73,
+   "this": 83,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 89,
+   "this": 100,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 67,
+   "this": 72,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 20,
+   "this": 23,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 47,
+   "this": 56,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 218,
+   "this": 257,
    "last": 314
   },
   {
    "name": "General",
-   "this": 223,
+   "this": 258,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 39,
+   "this": 40,
    "last": 27,
    "top": {
     "date": "2026-12-25",
@@ -165,7 +165,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 28,
+   "this": 30,
    "last": 37,
    "top": {
     "date": "2026-12-22",
@@ -179,7 +179,7 @@
   },
   {
    "name": "Google",
-   "this": 15,
+   "this": 16,
    "last": 53,
    "top": {
     "date": "2026-12-20",
@@ -193,7 +193,7 @@
   },
   {
    "name": "Nvidia",
-   "this": 14,
+   "this": 16,
    "last": 29,
    "top": {
     "date": "2026-12-23",
@@ -218,6 +218,20 @@
    }
   },
   {
+   "name": "Microsoft",
+   "this": 10,
+   "last": 4,
+   "top": {
+    "date": "2026-12-21",
+    "title": "Microsoft’s Satya Nadella’s says cyberattacks are entering a dangerous new era with artificial intelligence | Hindustan Times",
+    "source": "Hindustan Times",
+    "category": "Policy & Society",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
+    "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI"
+   }
+  },
+  {
    "name": "Meta",
    "this": 9,
    "last": 15,
@@ -232,22 +246,8 @@
    }
   },
   {
-   "name": "Microsoft",
-   "this": 9,
-   "last": 4,
-   "top": {
-    "date": "2026-12-21",
-    "title": "Microsoft’s Satya Nadella’s says cyberattacks are entering a dangerous new era with artificial intelligence | Hindustan Times",
-    "source": "Hindustan Times",
-    "category": "Policy & Society",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
-    "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI"
-   }
-  },
-  {
    "name": "Huawei",
-   "this": 5,
+   "this": 6,
    "last": 5,
    "top": {
     "date": "2026-12-22",
@@ -273,24 +273,39 @@
    }
   },
   {
-   "name": "Apple",
-   "this": 3,
-   "last": 3,
+   "name": "xAI / Grok",
+   "this": 4,
+   "last": 2,
    "top": {
-    "date": "2026-12-22",
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "source": "TechCrunch",
-    "category": "Products",
+    "date": "2026-12-26",
+    "title": "Elon Musk Says 2027 Will Be Super Weird. Apparently, the Robots Have Already Started Keeping Secrets",
+    "source": "The Dark Side Of The Boom",
+    "category": "Chips & Hardware",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG56Mk1RbVMwZTYwSUcyamdoMlk2QUlqVG5QdVBQZGtZbDZRRVNOeGRvZzN0dTJmMVkxdDdMV3ZzOVRwRWdpWmdkQjU3LWRSdTFhWTI4Q0RyQXlnczJ3ckhTUGF4dUE3cm90ZUlSbkVjRmxPdGhVeUU2aXBEa3J6YjVSMA?oc=5"
    }
   }
  ],
  "rising_words": [
   {
+   "word": "christmas",
+   "this": 16,
+   "last": 0
+  },
+  {
+   "word": "pope",
+   "this": 17,
+   "last": 3
+  },
+  {
    "word": "next",
-   "this": 13,
+   "this": 14,
    "last": 2
+  },
+  {
+   "word": "leo",
+   "this": 12,
+   "last": 1
   },
   {
    "word": "timoth",
@@ -321,24 +336,81 @@
    "word": "sam",
    "this": 6,
    "last": 0
-  },
-  {
-   "word": "snl",
-   "this": 6,
-   "last": 0
-  },
-  {
-   "word": "complaints",
-   "this": 5,
-   "last": 0
-  },
-  {
-   "word": "laws",
-   "this": 7,
-   "last": 2
   }
  ],
  "top_stories": [
+  {
+   "date": "2026-12-25",
+   "title": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon",
+   "source": "Arise News",
+   "category": "Policy & Society",
+   "coverage": 9,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Pope Leo sounds alarm about Artificial Intelligence in Christmas sermon",
+   "source": "Deccan Herald",
+   "category": "General",
+   "coverage": 8,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYXZMdTktbXRlbHl0QzZkWUY5Z2Z3UXdNS0g3bW9GZlN6dkJreXdVaTFRSjZSbWRUQ05mbEVqYXhCQncwVmlWdm1BMmllcDRPUi1zTnNNUkhHazV0WElfSF9KYnM0MGFlUE5CVy1NMjgwd01yVnhEbmxyc0I2QjliWFgzc0FDYm1sR3h2Y25CSTBObTlvOXhKM2U0QUhnUzJVV0gwV2E0RGs1S1RMMDdHTEw0WGFETXJ1VktjZ3ln?oc=5"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Pope Leo XIV warns of risks of artificial intelligence in Christmas message",
+   "source": "vijesti.me",
+   "category": "Policy & Society",
+   "coverage": 8,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTE3aV96SkhqYU4xYmtNYnNyak4tX2NHTnhvMHZKNkVKcmQzVVlocTIwN3BKVm53OEt5SGEzOXFSY3BaTEdtNDY1aXBZSEE3ZWNkaTBkczcxMHBUTktoajA0cU5PNzg3LXlPck56QzFkTnN2UVZEUUJUcDhPdXhMMDNObzdIMWZ3RDhkRWc4ZzVFNllkWHVvQXVHMFEwbWs5UVJXZl90Q1k1Vmc4RlkxcGVsSEhzR0J2d3RR0gGsAUFVX3lxTE9YWEFTeUZ0b3ZiMnlGNHZlSFYySWtNXzU3Nl9RY0EwWGhoN0UxQ1VfNks0akxOVm9QMjNheGgwOHc1S0g2bEVTdnZfUTF4YkZRNzZ4TzBTWkFxakNESDB4YkF6bkN6TGRJWk1mNFZGZjRId01FQjF3Y29Xbks3QzdOZDBTc3pjMjZXd0FiRlBqbWd3YVpsMUFHYkRBMl9lYWp3cGRvVWNZTnN3bXk?oc=5"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
+   "source": "Mashable",
+   "category": "Policy & Society",
+   "coverage": 8,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
+   "source": "Mashable SEA",
+   "category": "General",
+   "coverage": 7,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZThHNkNscG1OOGRYU0x0TVpuUEUyWEdwakhaMHR1ZFNQWEZwSmRvYWlGQVhFYnQ0NVZUXzJZWEVicTdqR3puYWcyd3VoMUNFOXVQSjdjTUJnS3JVLVhKa2tkeWExRmtWbE9KVFVnYjFXcS0yWEQ0emx1aExXSlpHajEwOWtqX2wtQXp3RTV0ZUVpMHct?oc=5"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Pope Leo XIV is sounding the alarm on artificial intelligence in his Christmas message",
+   "source": "WUSA9",
+   "category": "General",
+   "coverage": 7,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Pope Leo warns of growing artificial intelligence risks in Christmas sermon",
+   "source": "HESPRESS English - Morocco News",
+   "category": "Policy & Society",
+   "coverage": 6,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWVZeGRMMEZHQ3ZKNGk4VFJNN3ZkWUpidF9OTmJabU03UmR3b3B0Y0JNWjBsZ1Bzc21PTGRBYmE1bk1va3Y1OFNrVTd2RVROR0dlamhFRl9wa1RqMHByVUEtemJnblNMYU52b0JRdWVScTJBZ2Jxdl82cDN4VExfR2h5SE1xZ3A3ODNyVVNXNnRJT0NLRGpRb1B1dlBGTzFjQ3lBWDh5eUMxenMzd3pBNA?oc=5"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Misuse of technology and power, risks of artificial intelligence flagged in Pope Leo's Christmas mes",
+   "source": "Ecumenical News",
+   "category": "Policy & Society",
+   "coverage": 5,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSWRJN0ZHeVY4T0xGWlFUOW1GdEMzZnQ1SkF2Y1RaVEtWRHJJZXMxWm82bTFhXzA3a3BncGE5QkpvS1F2OFhYWVNGcFJOdWllVmZVd0FsWUNSWkZKdE5zMGNxZjdRM2lyNThfTGo5enliUDVrcmE5N2FIM2xlWGlwTW12OTl5dm9uaVIweUdVeXVZNWJ4TnhpbElNek9zNXVoV0hiZUVudXVPOS1yMzBpRS02TkMwTjVnWVMyOGJxQkVzWnVxRUY5NFgxUTE4WVRmejZSY1Y5ZkxTb25yOUxTV0xqT0Fad9IB3wFBVV95cUxNOEk3MnRLcnVUYmhfYmJNbkxCRDdxd0dQWW9QQnhYYTZLdGY2b255d1pQZEhvakpPMXZZcW1vYXhNSUM2UWlpZkRzMzM0SnFNdHB0OTNXaHB5OURzVU4yQUkwY3BVbGo2MUR6VW8ySmRkY09WV21LY0VteVlNd1NzTC1HeWZORURJWEctMXZHbWdTY2ZwU1NmTkwxazBQclRkemxBTDBDS1lLRHBIaVgtYWhBNDJ5RWVkZml4TWdmTXU2WWNJZnRleFMxQzZYcGdCY1ZoRjFtbi1pVVllYVFN?oc=5"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address",
+   "source": "Yahoo",
+   "category": "General",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2JkTVVpRGF0Z282Sm9lOHFCUmNkMTh3d2NxTzR3QXZlWjhKRWtXVzR4bXJCLWFzYzFOdkgydkhORUZUbHBNOW10aUZDWXc3ZHJQc0huQnZjRmh4U3RLbFFMNEx4b0VCV0VXSV9jSW1vWjJwUFBZSGhWYlZSVkZjU2l6NlduYXNz?oc=5"
+  },
   {
    "date": "2026-12-20",
    "title": "FAA officials push for AI to take over some air traffic controller duties",
@@ -362,84 +434,45 @@
    "category": "General",
    "coverage": 3,
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMDhqU3pIYkx5a29UM3kyd0FVYTQ1WHo5RWljWXVCdzF0ajMzekRWVmZQOVZYWkJfblNKNDF3MGxGZUZQWnYwWEwxNVdJXzg1NzlndDVQbFZLbm9FekpNZjdyMHdnWXZDVFRlTURzZEY2bllzV2pVX0ZxcHQwSDZETUdTTTl1cm9wWllMbVJtLWJoR2tySnNXVlo3SUJ4QjBFdDh0X3FoWGFlVDVGV2ItRlRtOVdRZGtERHpXZ2d5WEpjcVBYcndUOEpZTUhaTGEtUUZwdzd0Z0k?oc=5"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "เปิดทิศทางปี 2570 ของ BDI ดันไทยใช้ Data และ AI วางโครงสร้างข้อมูลประเทศ เสริมอธิปไตย AI และพัฒนาคน",
-   "source": "Techsauce",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjFYMFJCRDhZbHdnb0k0bjFmQlZ4UlcxZE9GSkNIX2NuSm4zc0xfcnJvNzh1aXZSRG5hdWZsWDI5al9zMFZpUXRDZ01zQ0o2M19vN2FfbWloVHhzZ1h0OUhNdVlzbjYtT1lZUVBvZTRaVHJ2ekpadlJDLTRqdWllM0NEVUpUeWpf?oc=5"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "BDI เปิดทิศทาง Data & AI ไทย ปี 2570 ดัน D2 สู่โครงสร้างพื้นฐานข้อมูลชาติ หวัง Sovereign AI สร้างโอกาสเศรษฐกิจใหม่",
-   "source": "BT beartai",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Db2lwYU5KTFgxRTRMX0tqTEhCSHR1clJseUo3dTR2RVhVNlFidTRaaG8xclhfWHpuLVV4b1dCSExjUmpvVFJoOElZTWxwUQ?oc=5"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "BDI ปักธงปี 70 ดัน Big Data สู่ขุมพลังเศรษฐกิจไทย ชู อธิปไตย AI สร้างเทคโนโลยีของตัวเอง",
-   "source": "bangkokbiznews",
-   "category": "Thailand",
-   "coverage": 3,
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdTM1WmFmd3NIdl80R1owNzVZRXk4b2lwNHc2ckpXbnB1emh3THdqQ2EtZEtpdENuRFVueFRQcmFua3c2QWVRaS1pWEo2UVMxS1I5N0pIcU5VQQ?oc=5"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "source": "The Verge",
-   "category": "Models & Research",
-   "coverage": 2,
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "source": "The Verge",
-   "category": "Policy & Society",
-   "coverage": 2,
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "China expected to ship over 50,000 humanoid robots this year, but few will do factory work",
-   "source": "Crypto Briefing",
-   "category": "Chips & Hardware",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlBIUmZlVjhoVXYtdTh4Z0pkTUZZY3BJZmo4ZTZHbHdkVGNFb3g3eTZtMGo5cWZJcnF5QWN4d05vaTVXVGhMbno1aVdLdHNzNEpvVy1DbDFnYWtLNXU1eU0zcDN4Y0xLd3drRHFOUVlBdEdvOFNna1VMNnd4bmhOYnRnSQ?oc=5",
-   "title_th": "จีนคาดส่งหุ่นยนต์ฮิวมานอยด์เกิน 50,000 ตัวปีนี้ แต่ส่วนน้อยจะทำงานในโรงงาน"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "US mulls artificial intelligence role in air traffic control",
-   "source": "Hürriyet Daily News",
-   "category": "General",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXJtQkc3ZUhNbXpCSjJtSzFRRm5Ya0VSZXAwSVo0NWd5ZEQ0NE9UdFF2d2RIV2NCZlh6MktrcGdzUlNtdE9JdWFKZ1IwMmpkdTh2WTZrZldMc3hhX0ZJYm94WWJoU1l2ZFFWWUUxNTlpUlROQ0s3d1hSVC01ZjVCMXB5X3E0NUxHWnJSQnI3QkVTNUxjMEZ0S0tfNGctd25zNldZ?oc=5"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off",
-   "source": "New York Post",
-   "category": "Policy & Society",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTlGdkhmeGlwVHB2V3JZc2xueHFWbkRRdFJ4Z0lHZ1JfWDNNSC1LTGlWVjY3X050NEZJc0E2SzR2UW42ekx2LVBWbG5mM1BQb2pxaFJ3dTJZRFRnc3VmbV9rdERWNk9VajYxR2w3b3VteHI1Vlo3LUFWeEVUWlJjX0J2MHNOUDhuTGFoMmZrZkprY0taTUJiSE5uTnZjYjZtcUVwQlpMNnEyYjdfcHVfTklhS1dsb3ZxeGQwRTVvbDZ6M05aczZCZzVybzFwQQ?oc=5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Timothée Chalamet ใช้เวที SNL เรียกร้องผู้มีอำนาจวาง Guardrails คุม AI ก่อนสายเกินไป",
-   "source": "Techsauce",
-   "category": "Thailand",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZE5ucTVuU2Z5VGpzaTlpVC1TQzZvNVpONmZfd0FIZzVPMldKUHZXWEpaYmNWQzI1R1NBQTRXQkd4V0w3VTVFNlhEbl9wb1Vqem54WGVjVUhhdHYyTGxxZ0JOWmcwV21yQlc4?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-26",
+   "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "source": "Fox News",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
+   "title_th": "อิหร่านขู่ทำลายโครงสร้างพื้นฐาน AI ของสหรัฐฯ หากสงครามกลับมา"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Europe's AI investment boom: Why three-quarters of startup funding is going to artificial intelligence",
+   "source": "Digital Journal",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
+   "title_th": "สามในสี่ของเงินทุนสตาร์ทอัปยุโรปไหลเข้า AI"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "title_th": "ปี 2026 นักวิจัย AI ลาออกเพราะกังวลความปลอดภัยเพิ่มขึ้น"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+   "source": "Nasdaq",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTNwSWU5Mi1Gb2h2Y1EwMjBrQ3MxWDRjdGxUME5tbGlCd3Zrc0dqZzNvQW5ZRGE2STNHaHRQd3JnRFVwcTVwaFZPR3dwSFRGZ0pWUE1Fc0RmX2xWMmJvSUprY0FCMDBfOHV2UnlhM2RlWkNtTDlxcGVQWEZPZ1RRRGV0UldqU1RYSFJ3Mk1NSWN4Yy1qUk56TWUzcXVnSnB4RDBnSHF3LXNtQmJTRm40c3JmSXVuai1LUjhFVg?oc=5",
+   "title_th": "SpaceX รายงานซื้อชิป AI จาก Nvidia มูลค่า 2.5 แสนล้านดอลลาร์"
+  },
   {
    "date": "2026-12-25",
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -457,6 +490,15 @@
    "coverage": 1,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
    "title_th": "พบแคมเปญโจมตีประสานงานมุ่งเป้าโครงสร้างพื้นฐาน AI ผ่าน Hugging Face"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
+   "source": "SCMP Tech",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+   "title_th": "อดีตหัวหน้า AI ของ ByteDance ออกจากบริษัทและอยู่สหรัฐฯ"
   },
   {
    "date": "2026-12-24",
@@ -686,7 +728,7 @@
  ],
  "thai_trends": {
   "days_with_data": 7,
-  "searches": 108,
+  "searches": 119,
   "ai_touched": [
    {
     "date": "2026-12-22",
@@ -731,6 +773,11 @@
     "traffic": 5000
    },
    {
+    "date": "2026-12-26",
+    "term": "เลเกอส์ พบ ซิกเซอร์ส",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-25",
     "term": "กรมสอบสวนคดีพิเศษ",
     "traffic": 2000
@@ -743,11 +790,6 @@
    {
     "date": "2026-12-24",
     "term": "พระจันทร์",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-24",
-    "term": "ปัตตานี พบ ชลบุรี",
     "traffic": 2000
    }
   ]
