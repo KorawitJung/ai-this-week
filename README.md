@@ -113,5 +113,5 @@ Offline, point the sources at local copies: `AITW_ARCHIVE_API=../ai-news-archive
 
 - Word lists (companies counted, AI words, blocked topics, money words): `pipeline/config.py`.
 - Slide design: `web/carousel.html`. Text limits that keep slides readable: `pipeline/check_top5.py`.
-- Clip look: `pipeline/clip.html` and `pipeline/graphics.js`. Clip sounds: `pipeline/sfx/`.
+- Clip look: `pipeline/clip.html`, `pipeline/graphics.js`, `pipeline/kit.js` (graphics), `pipeline/scenes.js` (drawn places) and `pipeline/effects.js`; their pictures are in `pipeline/kit/`, their checks in `pipeline/motion_kit.py`. `python pipeline/preview_kit.py kit.mp4` renders them all. Clip sounds: `pipeline/sfx/`.
 - Site text in both languages: `web/i18n.js`.

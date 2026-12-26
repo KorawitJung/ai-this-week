@@ -25,8 +25,11 @@ const ICONS = {   // 48x48 line icons
   bottle: "M19 4h10v7H19ZM17 11h14l3 8v25H14V19ZM14 28h11M14 36h11", heart: "M24 42C10 31 5 24 5 17a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 7-5 14-19 25Z",
   star: "M24 5l6 12 13 2-9 9 2 14-12-6-12 6 2-14-9-9 13-2Z", book: "M24 11C18 6 11 6 5 8v31c6-2 13-2 19 3 6-5 13-5 19-3V8c-6-2-13-2-19 3ZM24 11v31", gavel: "M8 43h24M14 22 27 9M22 30 35 17M12 20l12 12M25 7l12 12M26 24l15 15",
 };
-const icon = (name, cx, cy, size, color, w = 3) =>
-  `<g transform="translate(${cx - size / 2} ${cy - size / 2}) scale(${size / 48})"><path d="${ICONS[name]}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+// An icon named prop_ is one of the drawn pictures (pipeline/kit/): larger than a line icon, and in its own colours.
+const drawn = name => String(name).startsWith("prop_");
+const icon = (name, cx, cy, size, color, w = 3) => drawn(name)
+  ? `<image class="art_" decoding="sync" href="../../pipeline/kit/${name}.webp" x="${cx - size * 1.25}" y="${cy - size * 1.25}" width="${size * 2.5}" height="${size * 2.5}"/>`
+  : `<g transform="translate(${cx - size / 2} ${cy - size / 2}) scale(${size / 48})"><path d="${ICONS[name]}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 
 // A part waiting for its spoken cue is already there, faint, so the panel is never empty.
 const seen = (g, k) => g.times ? 0.22 + 0.78 * k : k;
@@ -42,7 +45,7 @@ const GRAPHICS = {
       const arm = !g.join || i === n - 1 ? "" : `<path d="M${a} 92H${b}" stroke="${DIM}" stroke-width="4"/>` +
         (b > a + 14 && g.join === "arrow" ? `<path d="M${b - 13} 81 ${b} 92 ${b - 13} 103" fill="none" stroke="${DIM}" stroke-width="4"/>` : "");
       const beat = 1 + 0.03 * Math.sin(t * 4 + i);
-      return arm + `<g opacity="${seen(g, k)}" transform="translate(${cx} 92) scale(${(0.6 + 0.4 * k) * beat})"><rect x="-50" y="-50" width="100" height="100" rx="6" fill="${on ? LIME : HAIR}"/>` +
+      return arm + `<g opacity="${seen(g, k)}" transform="translate(${cx} 92) scale(${(0.6 + 0.4 * k) * beat})">${drawn(d.icon) ? `<rect x="-34" y="52" width="68" height="9" rx="4" fill="${on ? LIME : "none"}"/>` : `<rect x="-50" y="-50" width="100" height="100" rx="6" fill="${on ? LIME : HAIR}"/>`}` +
         icon(d.icon, 0, 0, 58, INK) + `</g>` + txt(cx, 196, d.label, fit(d.label, 28, gap - 14), INK, "middle", seen(g, k));
     }).join("");
   },
@@ -149,4 +152,7 @@ const GRAPHICS = {
       txt(22, 236, note("Mock-up, not a real screen", "ภาพจำลอง ไม่ใช่หน้าจอจริง"), 22, DIM, "start");
   },
 };
-const drawGraphic = (g, t, dur) => `<svg viewBox="0 0 640 252">${GRAPHICS[g.type](g, t, dur)}</svg>`;
+const drawGraphic = (g, t, dur) => {
+  const body = GRAPHICS[g.type](g, t, dur);
+  return `<svg viewBox="0 0 640 252">${body}${body.includes("kit/prop_") ? txt(28, 240, "Made with AI", 16, DIM, "start") : ""}</svg>`;
+};

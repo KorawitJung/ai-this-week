@@ -18,6 +18,9 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Landscape sources | Shown whole on a blurred backdrop | `is_landscape`, `backdrop()` |
 | On screen | Logo, `Made with AI` labels, one closing disclosure line; nothing else | `test_the_clip_shows_no_headline_tag_brand_or_length_promise` |
 | Drawn people | The owner's library only, 1 to 3 beats, only people the story names; poses and quotes rest on its words | `character`, `quote` graphics, `character_problems()` |
+| Motion graphics | Chosen by what the line says; icons and places only from the kit's lists | `graphics.js`, `kit.js`, `graphic_problems()` |
+| Drawn places | At most 3 beats with no true picture; never in a gentle clip; marked "Made with AI" | `scenes.js`, `spec.scenes`, `scene_problems()` |
+| Effects | Marker, rolling figure, the turn, topic band: automatic. At most 3 more from `spec.effects`. `"fx": false` turns them all off | `clip.html`, `effects.js`, `effect_problems()` |
 | References | Only in `comment.txt` | `first_comment()` |
 | Sound effects | Added by `render`; none in a gentle clip | `sound_effects()`, `pipeline/sfx/` |
 | Older clips | Before 2026-12-19: frozen, `check` only loads them | `make_clip.py` |
