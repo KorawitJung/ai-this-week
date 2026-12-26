@@ -1,0 +1,176 @@
+{
+ "title": "Claude 3D Builds turns a description into a printable 3D design",
+ "hook": "Claude turns your words into a *3D design*",
+ "cards": [
+  {
+   "head": "What it does",
+   "text": "Words, photos or sketches become an editable, printable *3D model*"
+  },
+  {
+   "head": "How to test",
+   "text": "*Try it* in a physics scene, then run a stress test on a part"
+  },
+  {
+   "head": "The limits",
+   "text": "Test results are estimates. Check *real parts* that bear weight"
+  }
+ ],
+ "beats": [
+  "In beta since *Dec 21* on Pro, Max, Ultra",
+  "*Describe* it, or add a photo or sketch",
+  "Click a spot to *edit*, or type a size",
+  "*Try it* with physics, then stress-test",
+  "But a *pass* can still fail for real",
+  "Uses more of your plan. No *weapons*"
+ ],
+ "beats_th": [
+  "เปิดเบต้า *21 ธ.ค.* บน Pro, Max, Ultra",
+  "*บรรยาย* หรือแนบรูปถ่าย ภาพสเก็ตช์",
+  "คลิกจุดที่จะ *แก้* หรือพิมพ์ขนาดเอง",
+  "*ลองใช้* ในฟิสิกส์จำลอง และทดสอบแรง",
+  "แต่ผ่านทดสอบแล้ว ก็ *ยังพังได้*",
+  "กินโควตามากกว่าแชต และไม่ทำ *อาวุธ*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The launch",
+   "label_th": "เปิดตัว"
+  },
+  {
+   "beat": 1,
+   "label": "Your order",
+   "label_th": "สั่งงาน"
+  },
+  {
+   "beat": 4,
+   "label": "The limits",
+   "label_th": "ข้อจำกัด"
+  }
+ ],
+ "takeaway": "Order like from a *craftsman*, then inspect it",
+ "graphics": {
+  "beat0": {
+   "type": "stamp",
+   "text": "BETA",
+   "note": "Pro, Max, Ultra from Dec 21"
+  },
+  "beat1": {
+   "type": "chat",
+   "ask": "Make me a bunny coat hanger",
+   "file": "sketch.jpg"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "Point at a spot"
+    },
+    {
+     "icon": "doc",
+     "label": "Say the change"
+    },
+    {
+     "icon": "check",
+     "label": "Or give a size"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "คลิก",
+    "บอก",
+    "ขนาด"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Try it in a scene",
+    "Spot where it might break"
+   ],
+   "cues": [
+    "ฟิสิกส์",
+    "ทดสอบแรง"
+   ]
+  },
+  "beat4": {
+   "type": "balance",
+   "light": "Test says pass",
+   "heavy": "Real-world use"
+  },
+  "beat5": {
+   "type": "checklist",
+   "items": [
+    "More usage than a chat",
+    "No weapons",
+    "No copyrighted characters"
+   ],
+   "cues": [
+    "โควตา",
+    "อาวุธ",
+    "ตัวละคร"
+   ]
+  }
+ },
+ "caption_th": {
+  "hook": "พิมพ์บอก Claude ได้โมเดล 3D ไปพิมพ์จริง",
+  "cards": [
+   {
+    "head": "ทำอะไรได้",
+    "text": "บรรยายหรือแนบภาพ ได้โมเดล 3D ที่แก้และส่งออกไปพิมพ์ได้"
+   },
+   {
+    "head": "ทดสอบยังไง",
+    "text": "ลองใช้ในฉากฟิสิกส์จำลอง แล้วทดสอบแรงทีละชิ้น"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "ผลทดสอบเป็นค่าประมาณ ของรับน้ำหนักต้องลองชิ้นจริง"
+   }
+  ],
+  "takeaway": "สั่งงานได้เหมือนสั่งช่าง แต่เราต้องตรวจงานเอง"
+ },
+ "say": {
+  "hook": "สั่งของเหมือนสั่งช่าง! พิมพ์บอก Claude ก็ได้โมเดล 3D ไปพิมพ์ออกมาจริง",
+  "beat0": "Anthropic เปิดตัว Claude 3D Builds รุ่นเบต้า 21 ธันวาคม ในแพ็กเกจ Pro, Max และ Ultra",
+  "beat1": "บรรยายสิ่งที่อยากได้ หรือแนบรูปถ่าย ภาพสเก็ตช์ก็ได้ แบบแรกมักใช้หลายนาที",
+  "beat2": "อยากแก้ตรงไหน คลิกจุดนั้นแล้วบอกเลย หรือจะพิมพ์ขนาดเป๊ะๆ ก็ได้!",
+  "beat3": "ยังไม่จบแค่นี้! ลองใช้ในฉากฟิสิกส์จำลองได้ และทดสอบแรงหาจุดที่อาจงอหรือหัก",
+  "beat4": "แต่... ผลเป็นแค่ค่าประมาณทีละชิ้น ผ่านแล้วก็ยังพังได้ ของรับน้ำหนักต้องลองชิ้นจริง",
+  "beat5": "และมันกินโควตามากกว่าแชตทั่วไป ส่วนอาวุธกับตัวละครติดลิขสิทธิ์ ไม่ทำให้",
+  "card0": "สรุปประเด็น! หนึ่ง บอกด้วยคำหรือภาพ ได้โมเดล 3D",
+  "card1": "สอง ลองในฉากจำลอง แล้วทดสอบแรง",
+  "card2": "สาม ผลทดสอบไม่การันตี ต้องลองของจริง",
+  "close": "ได้ช่างคนใหม่ไว้รับออเดอร์แล้ว แต่ตรวจงานยังเป็นหน้าที่เรา!"
+ },
+ "say_en": {
+  "hook": "Order it like from a craftsman! Claude turns words into a 3D design.",
+  "beat0": "Anthropic launched 3D Builds in beta on December 21, for Pro, Max and Ultra.",
+  "beat1": "Describe it, or add a photo or sketch. It usually takes minutes.",
+  "beat2": "Click a spot and say the change, or type an exact size!",
+  "beat3": "Try it with simulated physics, and stress-test where it might break.",
+  "beat4": "But the test is an estimate, one part at a time. Test weight-bearing parts for real.",
+  "beat5": "It uses more of your plan than a chat, and refuses weapons and copyrighted characters.",
+  "card0": "Recap! One: words or pictures become 3D.",
+  "card1": "Two: try it and stress-test it.",
+  "card2": "Three: a pass is no guarantee.",
+  "close": "A new craftsman, but you inspect the work!"
+ },
+ "say_zh": {
+  "hook": "像找工匠下单！跟Claude说需求，得3D模型。",
+  "beat0": "3D建模功能12月21日开测：Pro/Max/Ultra。",
+  "beat1": "用文字描述，或附照片、草图，初版通常几分钟。",
+  "beat2": "点选位置说怎么改，或直接输入精确尺寸！",
+  "beat3": "还没完！可在模拟物理中试用，并做应力测试找易断处。",
+  "beat4": "但测试只是逐个零件的估算，通过也可能坏，承重件要实测。",
+  "beat5": "它比聊天更耗额度，也不做武器和版权角色。",
+  "card0": "总结一下！第一，文字或图片变3D。",
+  "card1": "第二，先试用，再测应力。",
+  "card2": "第三，通过不代表保证。",
+  "close": "新工匠接单了，验收还得靠自己！"
+ },
+ "hashtags": "#ข่าวAI #AI #พิมพ์3มิติ #ออกแบบ3มิติ #Claude #Anthropic #3DPrinting #Claude3DBuilds",
+ "voice": "edge"
+}

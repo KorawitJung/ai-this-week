@@ -1,0 +1,511 @@
+{
+ "id": "2026-12-25-12",
+ "story": {
+  "title_th": "S&P ลดอันดับเครดิต Nvidia จาก AA เหลือ AA- เพราะการกำกับดูแลผู้บริหารและเรื่องส่งออกชิป",
+  "summary_th": "S&P Global Ratings ลดอันดับเครดิตระยะยาวของ Nvidia 1 ขั้น จาก AA เหลือ AA- เมื่อ 22 ธ.ค. 2026 แนวโน้มเป็นลบ เหตุผลคือการกำกับดูแลผู้บริหารที่บกพร่อง และความเสี่ยงจากการสอบสวนเรื่องส่งออกชิป ซึ่งยังไม่มีคดีไหนพบว่าผิดจริง S&P บอกว่าพื้นฐานธุรกิจยังแข็งแรง",
+  "title_en": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+  "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+  "source": "CNBC",
+  "pages": [
+   "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
+   "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+   "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+  ],
+  "facts": [
+   {
+    "text": "S&P Global Ratings cut Nvidia's long-term credit rating by 1 notch, from AA to AA-, on December 22, 2026.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "text": "The outlook is negative, which means another cut is possible.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "Both AA and AA- denote a very strong ability to meet financial commitments; AA- signals somewhat greater credit risk.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "AA- is the fourth-highest grade on S&P's scale.",
+    "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+   },
+   {
+    "text": "S&P's report says potential export-control violations and ongoing investigations pose downside credit risks, and cites deficiencies in executive oversight.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "text": "The oversight problem includes failing to make sure internal concerns reached the right executives.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "Nvidia faces federal and state investigations into export compliance, management conduct and internal controls. None have established a violation.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "Nvidia has disclosed that it is reviewing certain shipments of export-controlled products to Taiwan.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "Nvidia set up a board-level committee on national security and export compliance in November 2026. S&P says it is too early to assess whether it works.",
+    "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "text": "S&P says Nvidia's business and financial fundamentals remain strong.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "text": "S&P could cut again if findings show Nvidia's reputation or business prospects have been materially impaired.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "text": "Nvidia did not immediately respond to CNBC's request for comment.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   }
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-25",
+ "hook": "Nvidia's credit grade drops to *AA-*",
+ "cards": [
+  {
+   "head": "The cut",
+   "text": "S&P lowered Nvidia from AA to *AA-*, with a negative outlook"
+  },
+  {
+   "head": "The reasons",
+   "text": "Weak executive *oversight* and export-control investigations"
+  },
+  {
+   "head": "Watch next",
+   "text": "More *damage* to reputation or business could mean another cut"
+  }
+ ],
+ "beats": [
+  "S&P cut it *1 notch* on Dec 22",
+  "The grade rates ability to *pay debts*",
+  "Reason one: weak executive *oversight*",
+  "Reason two: export-control *probes*",
+  "But *no violation* has been established",
+  "New board panel: *too early* to judge"
+ ],
+ "takeaway": "The report card slipped one notch; *watch* the next one",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: asia.nikkei.com",
+   "source_page": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
+   "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F9%2F5%2F9%2F13649595-2-eng-GB%2Fd70fe074804e-2026-12-22T182909Z_671879628_RC2MICAKQJ7F_RTRMADP_3_NVIDIA-RATINGS-SPGLOBAL.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "hook"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-5.jpg",
+   "credit": "ภาพ: stockanalysis.com",
+   "source_page": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+   "image_url": "https://api.stockanalysis.com/api/assets/photo/social/9ceb732a-5103-4c5d-84ad-9c8a7168f996.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/4-7.jpg",
+   "credit": "ภาพ: stockanalysis.com",
+   "source_page": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+   "image_url": "https://api.stockanalysis.com/api/assets/cms/0144059b-9036-4d1d-bfbf-1738506ef169.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=xSq2Aeaw0Dc",
+   "source_page": "https://www.youtube.com/watch?v=xSq2Aeaw0Dc",
+   "title": "Nvidia's AI chip demand booming despite sales-growth worries | REUTERS",
+   "cut": [
+    14.9,
+    19.5
+   ],
+   "about": "Nvidia's headquarters building in Santa Clara with the logo, file footage by Reuters. Not filmed on the day of the rating cut",
+   "seconds": 4.6,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=3UP8ldTA5Yw",
+   "source_page": "https://www.youtube.com/watch?v=3UP8ldTA5Yw",
+   "title": "Nvidia results show its growing lead in AI chip race",
+   "cut": [
+    46.5,
+    51.7
+   ],
+   "about": "Close-up of Nvidia AI processors on a server board, file footage by Reuters. Shows the product only",
+   "seconds": 5.21,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=xSq2Aeaw0Dc",
+   "source_page": "https://www.youtube.com/watch?v=xSq2Aeaw0Dc",
+   "title": "Nvidia's AI chip demand booming despite sales-growth worries | REUTERS",
+   "cut": [
+    72.3,
+    78.8
+   ],
+   "about": "A data centre hall filled with Nvidia AI systems, Nvidia footage shown by Reuters. File footage",
+   "seconds": 6.51,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=3UP8ldTA5Yw",
+   "source_page": "https://www.youtube.com/watch?v=3UP8ldTA5Yw",
+   "title": "Nvidia results show its growing lead in AI chip race",
+   "cut": [
+    62.8,
+    68.8
+   ],
+   "about": "The Nvidia sign at its headquarters in Santa Clara, file footage by Reuters. Not filmed on the day of the rating cut",
+   "seconds": 6.01,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Ajay Suresh",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S%26P_Global_(55312935517).jpg",
+   "commons_title": "File:S&P Global (55312935517).jpg",
+   "credit": "ภาพ: Ajay Suresh / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Tony Webster",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S%26P_Global_-_Washington_D.C..jpg",
+   "commons_title": "File:S&P Global - Washington D.C..jpg",
+   "credit": "ภาพ: Tony Webster / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "B64",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StandardPoors_Headquarters.JPG",
+   "commons_title": "File:StandardPoors Headquarters.JPG",
+   "credit": "ภาพ: B64 / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "commons_title": "File:NVIDIA Headquarters.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Daniel J. Prostak (Crocodiletiger~commonswiki)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvdia_Endeavor_Grand_Signage_wall_Prostak.jpg",
+   "commons_title": "File:Nvdia Endeavor Grand Signage wall Prostak.jpg",
+   "credit": "ภาพ: Daniel J. Prostak / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "极客湾Geekerwan",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_026.png",
+   "commons_title": "File:NVIDIA H100 (极客湾Geekerwan) 026.png",
+   "credit": "ภาพ: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+   "file": "img/commons-6.png",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Pokiiri",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg",
+   "commons_title": "File:Nvidia DGX-B200-HGX.jpg",
+   "credit": "ภาพ: Pokiiri / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-7.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: koreatimes.co.kr",
+   "source_page": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+   "about": "Page headline: S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-25T12:06:02+07:00",
+ "title": "S&P cuts Nvidia's credit rating one notch",
+ "caption_th": {
+  "hook": "Nvidia ถูกลดเกรดเครดิตเหลือ AA-",
+  "cards": [
+   {
+    "head": "ลดเกรด",
+    "text": "S&P ลดจาก AA เหลือ AA- และให้แนวโน้มเป็นลบ"
+   },
+   {
+    "head": "เหตุผล",
+    "text": "การกำกับผู้บริหารบกพร่อง และการสอบสวนเรื่องส่งออก"
+   },
+   {
+    "head": "จับตาต่อ",
+    "text": "ถ้าชื่อเสียงหรือธุรกิจเสียหายหนัก อาจถูกลดอีก"
+   }
+  ],
+  "takeaway": "ใบเกรดตกลงหนึ่งขั้น ต้องจับตาใบต่อไป"
+ },
+ "beats_th": [
+  "S&P ลด*หนึ่งขั้น*เมื่อ 22 ธ.ค.",
+  "เกรดนี้วัด*ความสามารถชำระหนี้*",
+  "เหตุแรก *การกำกับผู้บริหาร*บกพร่อง",
+  "เหตุสอง มี*การสอบสวน*เรื่องส่งออก",
+  "แต่*ยังไม่มี*ข้อสรุปว่าทำผิด",
+  "กรรมการชุดใหม่ *ยังเร็วไป*ที่จะตัดสิน"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The report card",
+   "label_th": "ใบเกรดใหม่"
+  },
+  {
+   "beat": 2,
+   "label": "The reasons",
+   "label_th": "เหตุผล"
+  },
+  {
+   "beat": 4,
+   "label": "What's next",
+   "label_th": "ต่อจากนี้"
+  }
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "hot": 1,
+   "cues": [
+    "เอสแอนด์พี",
+    "1 ขั้น",
+    "แนวโน้ม"
+   ],
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "AA"
+    },
+    {
+     "icon": "doc",
+     "label": "AA-"
+    },
+    {
+     "icon": "alert",
+     "label": "Negative outlook"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "gauge",
+   "from": "Higher risk",
+   "to": "Very strong"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Weak oversight"
+    },
+    {
+     "icon": "alert",
+     "label": "Staff concerns"
+    },
+    {
+     "icon": "search",
+     "label": "Never got there"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "กำกับ",
+    "ความกังวล",
+    "ไปไม่ถึง"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Export compliance",
+    "Federal inquiry",
+    "State inquiry"
+   ],
+   "cues": [
+    "ส่งออก",
+    "รัฐบาลกลาง",
+    "ระดับรัฐ"
+   ]
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "No violation established",
+   "note": "S&P: business still strong"
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Nov",
+     "label": "New panel"
+    },
+    {
+     "date": "Dec 22",
+     "label": "Rating cut"
+    },
+    {
+     "date": "Next",
+     "label": "Possible cut"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "say": {
+  "hook": "สมุดพก Nvidia เกรดตก! อันดับเครดิตถูกลดจาก AA เหลือ AA ลบ",
+  "beat0": "เอสแอนด์พี โกลบอล ลดลง 1 ขั้นเมื่อ 22 ธันวาคม แนวโน้มเป็นลบ แปลว่าอาจโดนลดอีก",
+  "beat1": "เกรดนี้วัดว่าบริษัทจ่ายหนี้ได้ดีแค่ไหน AA ลบยังแข็งแกร่งมาก อยู่อันดับสี่จากบนสุด",
+  "beat2": "เหตุผลแรก การกำกับผู้บริหารบกพร่อง ความกังวลภายในไปไม่ถึงคนที่ควรรู้",
+  "beat3": "ยังไม่จบแค่นี้! ยังมีการสอบสวนเรื่องส่งออก ทั้งจากรัฐบาลกลางและระดับรัฐ",
+  "beat4": "แต่... ยังไม่มีการสอบสวนไหนสรุปว่าทำผิด และเอสแอนด์พีบอกว่าธุรกิจยังแข็งแรง",
+  "beat5": "บริษัทตั้งกรรมการชุดใหม่ตั้งแต่พฤศจิกายน แต่ยังเร็วไปที่จะบอกว่าได้ผลไหม",
+  "card0": "สรุปประเด็น! หนึ่ง เกรดลดเหลือ AA ลบ แนวโน้มเป็นลบ",
+  "card1": "สอง เหตุคือการกำกับผู้บริหาร และการสอบสวนเรื่องส่งออก",
+  "card2": "สาม ถ้าชื่อเสียงหรือธุรกิจเสียหายหนัก อาจถูกลดอีก",
+  "close": "เกรดตกหนึ่งขั้นแล้ว ต้องลุ้นกันว่าสมุดพกเล่มต่อไปจะเป็นยังไง"
+ },
+ "say_en": {
+  "hook": "Nvidia's report card slipped: its credit rating fell to AA minus!",
+  "beat0": "S&P Global cut one notch December 22, with a negative outlook.",
+  "beat1": "It rates ability to pay debts; AA minus is still very strong.",
+  "beat2": "Reason one: weak oversight, as internal concerns missed the right executives.",
+  "beat3": "And there's more! Federal and state investigators are examining export compliance.",
+  "beat4": "But no violation is established, and S&P says business remains strong.",
+  "beat5": "A new board committee started in November; it's too early to judge.",
+  "card0": "Recap! One: AA minus, outlook negative.",
+  "card1": "Two: the reasons are executive oversight and export investigations.",
+  "card2": "Three: major reputation or business damage could bring another cut.",
+  "close": "Down one notch. Now watch for the next report card."
+ },
+ "say_zh": {
+  "hook": "英伟达成绩单下滑！信用评级从AA降到AA-！",
+  "beat0": "标普全球12月22日下调一级，展望为负面，可能再降。",
+  "beat1": "评级衡量偿债能力；AA-仍然很强，排第四高。",
+  "beat2": "原因一：高管监督不足，内部担忧没传到该知道的人。",
+  "beat3": "还没完！联邦和州层面还在调查出口合规问题。",
+  "beat4": "但目前没有调查认定违规，标普称业务依然强劲。",
+  "beat5": "11月新设董事会委员会，现在评价成效还太早。",
+  "card0": "总结一下！第一，降至AA-，负面。",
+  "card1": "第二，原因是高管监督和出口调查。",
+  "card2": "第三，声誉业务重创或再降级。",
+  "close": "降了一级，接下来看下一张成绩单。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #Nvidia #SPGlobal #ชิปAI #เทคโนโลยี #TechNews"
+}

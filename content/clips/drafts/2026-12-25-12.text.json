@@ -1,0 +1,202 @@
+{
+ "title": "S&P cuts Nvidia's credit rating one notch",
+ "hook": "Nvidia's credit grade drops to *AA-*",
+ "cards": [
+  {
+   "head": "The cut",
+   "text": "S&P lowered Nvidia from AA to *AA-*, with a negative outlook"
+  },
+  {
+   "head": "The reasons",
+   "text": "Weak executive *oversight* and export-control investigations"
+  },
+  {
+   "head": "Watch next",
+   "text": "More *damage* to reputation or business could mean another cut"
+  }
+ ],
+ "beats": [
+  "S&P cut it *1 notch* on Dec 22",
+  "The grade rates ability to *pay debts*",
+  "Reason one: weak executive *oversight*",
+  "Reason two: export-control *probes*",
+  "But *no violation* has been established",
+  "New board panel: *too early* to judge"
+ ],
+ "beats_th": [
+  "S&P ลด*หนึ่งขั้น*เมื่อ 22 ธ.ค.",
+  "เกรดนี้วัด*ความสามารถชำระหนี้*",
+  "เหตุแรก *การกำกับผู้บริหาร*บกพร่อง",
+  "เหตุสอง มี*การสอบสวน*เรื่องส่งออก",
+  "แต่*ยังไม่มี*การพบว่าผิดจริง",
+  "กรรมการชุดใหม่ *ยังเร็วไป*ที่จะตัดสิน"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The report card",
+   "label_th": "ใบเกรดใหม่"
+  },
+  {
+   "beat": 2,
+   "label": "The reasons",
+   "label_th": "เหตุผล"
+  },
+  {
+   "beat": 4,
+   "label": "What's next",
+   "label_th": "ต่อจากนี้"
+  }
+ ],
+ "takeaway": "The report card slipped one notch; *watch* the next one",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "1 notch"
+    },
+    {
+     "icon": "doc",
+     "label": "Dec 22"
+    },
+    {
+     "icon": "alert",
+     "label": "Negative"
+    }
+   ],
+   "hot": 0,
+   "cues": [
+    "ลดลง",
+    "ธันวาคม",
+    "แนวโน้ม"
+   ]
+  },
+  "beat1": {
+   "type": "gauge",
+   "from": "Higher risk",
+   "to": "Very strong"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Oversight"
+    },
+    {
+     "icon": "alert",
+     "label": "Concerns"
+    },
+    {
+     "icon": "search",
+     "label": "Not reached"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "กำกับ",
+    "ความกังวล",
+    "ไปไม่ถึง"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Export compliance",
+    "Federal inquiry",
+    "State inquiry"
+   ],
+   "cues": [
+    "ส่งออก",
+    "รัฐบาลกลาง",
+    "ระดับรัฐ"
+   ]
+  },
+  "beat4": {
+   "type": "stamp",
+   "text": "No violation found",
+   "note": "S&P: business still strong"
+  },
+  "beat5": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Nov",
+     "label": "New panel"
+    },
+    {
+     "date": "Dec 22",
+     "label": "Rating cut"
+    },
+    {
+     "date": "Next",
+     "label": "Possible cut"
+    }
+   ],
+   "at": 1
+  }
+ },
+ "caption_th": {
+  "hook": "Nvidia ถูกลดเกรดเครดิตเหลือ AA-",
+  "cards": [
+   {
+    "head": "ลดเกรด",
+    "text": "S&P ลดจาก AA เหลือ AA- และให้แนวโน้มเป็นลบ"
+   },
+   {
+    "head": "เหตุผล",
+    "text": "การกำกับผู้บริหารบกพร่อง และการสอบสวนเรื่องส่งออก"
+   },
+   {
+    "head": "จับตาต่อ",
+    "text": "ถ้าชื่อเสียงหรือธุรกิจเสียหายหนัก อาจถูกลดอีก"
+   }
+  ],
+  "takeaway": "ใบเกรดตกลงหนึ่งขั้น ต้องจับตาใบต่อไป"
+ },
+ "say": {
+  "hook": "สมุดพก Nvidia เกรดตก! อันดับเครดิตถูกลดจาก AA เหลือ AA ลบ",
+  "beat0": "เอสแอนด์พี โกลบอล ลดลง 1 ขั้นเมื่อ 22 ธันวาคม แนวโน้มเป็นลบ แปลว่าอาจโดนลดอีก",
+  "beat1": "เกรดนี้วัดว่าบริษัทจ่ายหนี้ได้ดีแค่ไหน AA ลบยังแข็งแกร่งมาก อยู่อันดับสี่จากบนสุด",
+  "beat2": "เหตุผลแรก การกำกับผู้บริหารบกพร่อง ความกังวลภายในไปไม่ถึงคนที่ควรรู้",
+  "beat3": "ยังไม่จบแค่นี้! ยังมีการสอบสวนเรื่องส่งออก ทั้งจากรัฐบาลกลางและระดับรัฐ",
+  "beat4": "แต่... ยังไม่มีการสอบสวนไหนพบว่าทำผิด และเอสแอนด์พีบอกว่าธุรกิจยังแข็งแรง",
+  "beat5": "บริษัทตั้งกรรมการชุดใหม่ตั้งแต่พฤศจิกายน แต่ยังเร็วไปที่จะบอกว่าได้ผลไหม",
+  "card0": "สรุปประเด็น! หนึ่ง เกรดลดเหลือ AA ลบ แนวโน้มเป็นลบ",
+  "card1": "สอง เหตุคือการกำกับผู้บริหาร และการสอบสวนเรื่องส่งออก",
+  "card2": "สาม ถ้าชื่อเสียงหรือธุรกิจเสียหายหนัก อาจถูกลดอีก",
+  "close": "เกรดตกหนึ่งขั้นแล้ว ต้องลุ้นกันว่าสมุดพกเล่มต่อไปจะเป็นยังไง"
+ },
+ "say_en": {
+  "hook": "Nvidia's report card slipped: its credit rating fell to AA minus!",
+  "beat0": "S&P Global cut one notch December 22, with a negative outlook.",
+  "beat1": "It rates ability to pay debts; AA minus is still very strong.",
+  "beat2": "Reason one: weak oversight, as internal concerns missed the right executives.",
+  "beat3": "And there's more! Federal and state investigators are examining export compliance.",
+  "beat4": "But no violation is established, and S&P says business remains strong.",
+  "beat5": "A new board committee started in November; it's too early to judge.",
+  "card0": "Recap! One: the rating is AA minus, outlook negative.",
+  "card1": "Two: the reasons are executive oversight and export investigations.",
+  "card2": "Three: major reputation or business damage could bring another cut.",
+  "close": "Down one notch. Now watch for the next report card."
+ },
+ "say_zh": {
+  "hook": "英伟达成绩单下滑！信用评级从AA降到AA-！",
+  "beat0": "标普全球12月22日下调一级，展望为负面，可能再降。",
+  "beat1": "评级衡量偿债能力；AA-仍然很强，排第四高。",
+  "beat2": "原因一：高管监督不足，内部担忧没传到该知道的人。",
+  "beat3": "还没完！联邦和州层面还在调查出口合规问题。",
+  "beat4": "但目前没有调查认定违规，标普称业务依然强劲。",
+  "beat5": "11月新设董事会委员会，现在评价成效还太早。",
+  "card0": "总结一下！第一，降至AA-，负面。",
+  "card1": "第二，原因是高管监督和出口调查。",
+  "card2": "第三，声誉业务重创或再降级。",
+  "close": "降了一级，接下来看下一张成绩单。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #Nvidia #SP #ชิปAI #เทคโนโลยี #TechNews"
+}

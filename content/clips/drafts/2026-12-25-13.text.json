@@ -1,0 +1,190 @@
+{
+ "title": "OpenAI claims its AI proved a $1M maths problem",
+ "hook": "OpenAI says AI cracked $1M *maths* puzzle",
+ "cards": [
+  {
+   "head": "The claim",
+   "text": "OpenAI says an unreleased model proved the *rank* part"
+  },
+  {
+   "head": "The check",
+   "text": "*48 checks* passed on six statements, one of them this claim"
+  },
+  {
+   "head": "The wait",
+   "text": "Mathematicians are still *reviewing*; Clay hasn't commented"
+  }
+ ],
+ "beats": [
+  "Dec 19: a proof of about #900# pages",
+  "The puzzle: *Birch and Swinnerton-Dyer*",
+  "*48 checks* on six statements all passed",
+  "But software can't vet the *question*",
+  "The prize needs at least *2 years*",
+  "Only the *rank* part; the formula is open"
+ ],
+ "beats_th": [
+  "19 ธ.ค. บทพิสูจน์ราว *900 หน้า*",
+  "โจทย์ *Birch and Swinnerton-Dyer*",
+  "ตรวจ *48 ครั้ง* จาก 6 ข้อความ ผ่านหมด",
+  "แต่คอมไม่ยืนยันว่า*ตั้งโจทย์*ถูก",
+  "รางวัลต้องรออย่างน้อย *2 ปี*",
+  "อ้างแค่ส่วน*อันดับ* สูตรเต็มยังเปิดอยู่"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The homework",
+   "label_th": "ส่งการบ้าน"
+  },
+  {
+   "beat": 2,
+   "label": "The check",
+   "label_th": "การตรวจ"
+  },
+  {
+   "beat": 4,
+   "label": "The wait",
+   "label_th": "รอครูตรวจ"
+  }
+ ],
+ "takeaway": "The homework is in; the *teachers* are still marking it",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "chip",
+     "label": "Internal model"
+    },
+    {
+     "icon": "doc",
+     "label": "900 pages"
+    },
+    {
+     "icon": "globe",
+     "label": "Posted Dec 19"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "โมเดล",
+    "900",
+    "โพสต์"
+   ]
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "search",
+     "label": "A function"
+    },
+    {
+     "icon": "star",
+     "label": "One point"
+    },
+    {
+     "icon": "check",
+     "label": "Curve count"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "ฟังก์ชัน",
+    "จุดเดียว",
+    "เส้นโค้ง"
+   ]
+  },
+  "beat2": {
+   "type": "dots",
+   "count": 48,
+   "one": "1 check",
+   "all": "48 passed"
+  },
+  "beat3": {
+   "type": "balance",
+   "light": "Software check",
+   "heavy": "Human review"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Published properly",
+    "At least 2 years",
+    "Accepted by mathematicians"
+   ],
+   "cues": [
+    "ตีพิมพ์",
+    "2 ปี",
+    "ยอมรับ"
+   ]
+  },
+  "beat5": {
+   "type": "goal",
+   "label": "Rank part claimed",
+   "goal": "Full formula"
+  }
+ },
+ "caption_th": {
+  "hook": "OpenAI อ้าง AI แก้โจทย์เลขล้านดอลลาร์",
+  "cards": [
+   {
+    "head": "คำอ้าง",
+    "text": "OpenAI อ้างว่าโมเดลที่ยังไม่เปิดตัวพิสูจน์ส่วนอันดับได้"
+   },
+   {
+    "head": "การตรวจ",
+    "text": "ผ่าน 48 ครั้ง จาก 6 ข้อความ มีข้อนี้อยู่ 1 ข้อ"
+   },
+   {
+    "head": "ยังต้องรอ",
+    "text": "นักคณิตศาสตร์ยังตรวจไม่จบ และ Clay ยังไม่แสดงความเห็น"
+   }
+  ],
+  "takeaway": "การบ้านส่งแล้ว แต่ครูยังตรวจไม่เสร็จ"
+ },
+ "say": {
+  "hook": "ส่งการบ้านล้านดอลลาร์! OpenAI อ้างว่า AI พิสูจน์โจทย์เลขระดับโลกได้แล้ว",
+  "beat0": "โมเดลภายในที่ยังไม่เปิดตัว เขียนบทพิสูจน์ยาวราว 900 หน้า โพสต์เมื่อ 19 ธันวาคม",
+  "beat1": "โจทย์ Birch and Swinnerton-Dyer บอกว่า ดูฟังก์ชันที่จุดเดียว ก็รู้ว่าเส้นโค้งมีจุดอิสระกี่จุด",
+  "beat2": "นักคณิตศาสตร์จาก MIT รันตรวจ 48 ครั้ง บน 6 ข้อความ ผ่านหมด มี 1 ข้อเป็นโจทย์นี้",
+  "beat3": "แต่... คอมพิวเตอร์ไม่ได้ยืนยันว่าตั้งโจทย์ถูก และคนยังตรวจเหตุผลไม่จบ",
+  "beat4": "ยังไม่จบแค่นี้! จะได้รางวัลต้องตีพิมพ์ รออย่างน้อย 2 ปี และวงการต้องยอมรับ",
+  "beat5": "ที่อ้างคือแค่ส่วนอันดับ สูตรเต็มยังเปิดอยู่ สถาบัน Clay ยังเงียบ",
+  "card0": "สรุปประเด็น! หนึ่ง OpenAI อ้างว่าพิสูจน์ส่วนอันดับได้",
+  "card1": "สอง คอมตรวจผ่าน แต่ยังไม่ใช่คำตัดสิน",
+  "card2": "สาม ต้องรอนักคณิตศาสตร์ตรวจ และรอสถาบันรับรอง",
+  "close": "การบ้านส่งแล้ว ตอนนี้รอครูตรวจก่อน อย่าเพิ่งให้คะแนน"
+ },
+ "say_en": {
+  "hook": "A million dollar homework! OpenAI says its AI cracked a famous puzzle!",
+  "beat0": "An unreleased model wrote about 900 pages, posted December 19.",
+  "beat1": "Birch and Swinnerton-Dyer links a curve's independent points to one function.",
+  "beat2": "An MIT mathematician ran 48 checks on six statements; all passed.",
+  "beat3": "But software can't confirm the question is right, and review isn't finished.",
+  "beat4": "And there's more! The prize needs publication, two years minimum, and acceptance.",
+  "beat5": "Only rank is claimed; full formula's open. Clay hasn't commented.",
+  "card0": "Recap! One: OpenAI claims a proof of the rank part.",
+  "card1": "Two: software checks passed, but that's no final verdict.",
+  "card2": "Three: mathematicians must review it, and Clay hasn't endorsed it.",
+  "close": "The homework is in. Wait for the teachers before grading it."
+ },
+ "say_zh": {
+  "hook": "交上百万美元作业！OpenAI称AI破解了著名数学难题！",
+  "beat0": "未发布的内部模型写出约900页证明，12月19日公开。",
+  "beat1": "BSD猜想：曲线独立有理点数，可从函数一个特殊点读出。",
+  "beat2": "MIT数学家对6条形式化命题跑了48次检查，全部通过。",
+  "beat3": "但软件不能确认题目表述正确，人工审阅还没完成。",
+  "beat4": "还没完！拿奖须先发表、至少等2年并获数学界认可。",
+  "beat5": "仅称证秩部分，Clay未表态。",
+  "card0": "总结一下！第一，OpenAI称破秩题。",
+  "card1": "第二，软件通过，非最终结论。",
+  "card2": "第三，还要等数学家审阅和机构认可。",
+  "close": "作业交了，等老师批完再打分。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #OpenAI #คณิตศาสตร์ #Math #MillenniumPrize #TechNews"
+}

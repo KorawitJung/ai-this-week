@@ -1,0 +1,10 @@
+ที่มา
+- https://claude.com/resources/articles/claude-3d-builds
+- https://support.claude.com/en/articles/19151300
+- https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution
+- https://www.youtube.com/watch?v=wGxMX2DTTGg
+- https://commons.wikimedia.org/wiki/File:3d_printer_Bambu_Lab_H2S.jpg (Andrew Kirk, Public domain)
+- https://www.youtube.com/watch?v=kJA3fQnntpY
+- https://commons.wikimedia.org/wiki/File:3D-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80_%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.jpg (Angelikagub, CC BY 4.0)
+- https://commons.wikimedia.org/wiki/File:3D_printer_working_on_green_model_parts.jpg (Shixart1985, CC BY 2.0)
+- https://commons.wikimedia.org/wiki/File:3D-Druck-Filament_in_verschiedenen_Farben.jpg (Suit, CC BY-SA 4.0)

@@ -1,0 +1,183 @@
+{
+ "title": "METR tested Anthropic's AI guards with fake attacks",
+ "hook": "861 fake attacks: *85%* weren't blocked",
+ "cards": [
+  {
+   "head": "The test",
+   "text": "METR slipped *861 simulated* attempts into Anthropic's monitoring"
+  },
+  {
+   "head": "The gap",
+   "text": "*85%* weren't blocked, and human reviewers flagged none"
+  },
+  {
+   "head": "The limits",
+   "text": "Testers knew the *weak spots*; a full chain wasn't tested"
+  }
+ ],
+ "beats": [
+  "METR spent *Oct 8 to Dec 11* inside",
+  "#861# fake tries at an unwatched AI setup",
+  "Only #15%# blocked, so *85%* weren't",
+  "Just #2%# reached humans; *none* flagged",
+  "But testers knew the *weak spots*",
+  "Anthropic says it will *update* controls"
+ ],
+ "beats_th": [
+  "METR เข้าไปอยู่ *8 ต.ค. - 11 ธ.ค.*",
+  "จำลอง 861 ครั้ง ตั้ง AI ที่*ไม่มีคนเฝ้า*",
+  "บล็อกได้ 15% อีก *85%* ไม่ถูกบล็อก",
+  "ถึงคนตรวจแค่ 2% *ไม่มีใครทัก*",
+  "แต่ผู้ทดสอบรู้*จุดอ่อน*อยู่แล้ว",
+  "Anthropic บอกว่าจะ*ปรับ*ระบบคุม"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The test",
+   "label_th": "การทดสอบ"
+  },
+  {
+   "beat": 2,
+   "label": "The gate",
+   "label_th": "ด่านตรวจ"
+  },
+  {
+   "beat": 4,
+   "label": "The limits",
+   "label_th": "ข้อจำกัด"
+  }
+ ],
+ "takeaway": "The *checkpoint* has gaps; updates are promised",
+ "graphics": {
+  "beat0": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "Oct 8",
+     "label": "METR arrives"
+    },
+    {
+     "date": "Dec 11",
+     "label": "Leaves"
+    },
+    {
+     "date": "Dec 22",
+     "label": "Report"
+    }
+   ],
+   "at": 2
+  },
+  "beat1": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "861 tries"
+    },
+    {
+     "icon": "server",
+     "label": "Hidden setup"
+    },
+    {
+     "icon": "search",
+     "label": "Unwatched"
+    }
+   ],
+   "hot": 1,
+   "cues": [
+    "จำลอง",
+    "ตั้งระบบ",
+    "เฝ้า"
+   ]
+  },
+  "beat2": {
+   "type": "balance",
+   "light": "15% blocked",
+   "heavy": "85% not blocked"
+  },
+  "beat3": {
+   "type": "stamp",
+   "text": "None flagged",
+   "note": "Only 2% reached reviewers"
+  },
+  "beat4": {
+   "type": "checklist",
+   "items": [
+    "Knew the weak spots",
+    "Practised on copies",
+    "Full chain not tested"
+   ],
+   "cues": [
+    "จุดอ่อน",
+    "ซ้อม",
+    "ต่อเนื่อง"
+   ]
+  },
+  "beat5": {
+   "type": "gauge",
+   "from": "Today",
+   "to": "To be updated"
+  }
+ },
+ "caption_th": {
+  "hook": "โจมตีจำลอง AI ไม่ถูกบล็อก 85%!",
+  "cards": [
+   {
+    "head": "การทดสอบ",
+    "text": "METR จำลอง 861 ครั้ง ใส่เข้าระบบเฝ้าระวังของ Anthropic"
+   },
+   {
+    "head": "ช่องโหว่",
+    "text": "85% ไม่ถูกบล็อก และไม่มีคนตรวจทักว่าน่าสงสัย"
+   },
+   {
+    "head": "ข้อจำกัด",
+    "text": "ผู้ทดสอบรู้จุดอ่อน และยังไม่ได้ทดสอบแบบต่อเนื่องครบขั้น"
+   }
+  ],
+  "takeaway": "ด่านตรวจยังมีช่องโหว่ Anthropic บอกว่าจะปรับปรุง"
+ },
+ "say": {
+  "hook": "ด่าน AI หลุดเพียบ! โจมตีจำลองใส่ Anthropic ไม่ถูกบล็อกถึง 85%",
+  "beat0": "METR ผู้ประเมินอิสระ เข้าไปอยู่ใน Anthropic 8 ตุลาคม ถึง 11 ธันวาคม",
+  "beat1": "เขาจำลอง 861 ครั้ง ว่าเอเจนต์แอบตั้งระบบ AI ที่ไม่มีใครเฝ้า",
+  "beat2": "ด่านอัตโนมัติบล็อกแค่ 15% อีก 85% รอด!",
+  "beat3": "ยังไม่จบแค่นี้! แค่ 2% ถึงมือคนตรวจ และไม่มีใครทักว่าน่าสงสัยเลย",
+  "beat4": "แต่... ผู้ทดสอบรู้จุดอ่อน ซ้อมได้ และยังไม่ได้ลองต่อเนื่องครบขั้น",
+  "beat5": "Anthropic จะปรับระบบคุม ผู้ร่วมก่อตั้งมองว่าเอเจนต์ไม่น่าลองทำเต็มรูปแบบ",
+  "card0": "สรุปประเด็น! หนึ่ง จำลอง 861 ครั้ง ไม่ใช่เหตุจริง",
+  "card1": "สอง 85% ไม่ถูกบล็อก และคนตรวจไม่ได้ทักเลย",
+  "card2": "สาม ผู้ทดสอบได้เปรียบ ผลมีข้อจำกัด",
+  "close": "ด่านยังมีรู รอดูว่าจะอุดได้ไหม"
+ },
+ "say_en": {
+  "hook": "AI guards missed plenty: 85% of 861 fake attacks weren't blocked!",
+  "beat0": "Independent evaluator METR was inside Anthropic October 8 to December 11.",
+  "beat1": "It simulated 861 agent attempts to set up unwatched AI.",
+  "beat2": "Automatic checks blocked only 15%, so 85% weren't blocked!",
+  "beat3": "And there's more! Only 2% reached human reviewers, who flagged none.",
+  "beat4": "But testers knew the weak spots, practised, and never tested the full chain.",
+  "beat5": "Anthropic will update controls; its co-founder thinks a full attempt unlikely.",
+  "card0": "Recap! One: these were 861 simulations, not real attacks.",
+  "card1": "Two: 85% weren't blocked, and reviewers flagged nothing.",
+  "card2": "Three: testers had advantages, so limits apply.",
+  "close": "The checkpoint has holes. Watch how well they get patched."
+ },
+ "say_zh": {
+  "hook": "AI关卡漏得多！861次模拟攻击，85%没被拦下！",
+  "beat0": "METR 10月8日至12月11日驻场。",
+  "beat1": "他们模拟861次代理企图搭建无人监控的AI部署。",
+  "beat2": "自动只挡下15%，85%漏过！",
+  "beat3": "还没完！只有2%送到人工审核，没有一例被标为可疑。",
+  "beat4": "但测试方知道弱点、还能练习，也没测完整链条。",
+  "beat5": "Anthropic将更新管控，联创料难全面违规。",
+  "card0": "总结一下！第一，861次纯属模拟。",
+  "card1": "第二，85%没被拦下，审核员也没标记。",
+  "card2": "第三，测试方占优。",
+  "close": "关卡还有漏洞，要看能补到什么程度。"
+ },
+ "voice": "edge",
+ "hashtags": "#ข่าวAI #AI #Anthropic #METR #AISafety #เอเจนต์AI #TechNews"
+}

@@ -1,0 +1,189 @@
+{
+ "title": "About 10,000 fake AI agent skills crowded a popular chart",
+ "hook": "~*10,000* fake AI skills hit the top shelf",
+ "cards": [
+  {
+   "head": "The trick",
+   "text": "Fake skills *copied popular names* and filled the Hot list"
+  },
+  {
+   "head": "The danger",
+   "text": "On Windows, installing one can run a script that *steals passwords*"
+  },
+  {
+   "head": "What to do",
+   "text": "Check the *source*. If it matches, isolate and change passwords"
+  }
+ ],
+ "beats": [
+  "A skill is *written instructions* for AI",
+  "Copycats held *#29%#* of the Hot list",
+  "On install, a script runs *without asking*",
+  "On Windows it can steal *passwords*",
+  "Delisted, but installed copies *stay*",
+  "But it *seems over* for now, says JFrog"
+ ],
+ "beats_th": [
+  "สกิลคือ *ชุดคำสั่ง* ที่เอเจนต์ AI ทำตาม",
+  "ของก๊อปครองราว *29%* ของลิสต์ฮิต",
+  "ติดตั้งแล้วรันสคริปต์ *โดยไม่ถาม*",
+  "บน Windows ขโมย *รหัสผ่าน* ได้",
+  "ถอดจากอันดับแล้ว แต่ของที่ลง *ยังอยู่*",
+  "แต่ JFrog บอกว่าตอนนี้ *ดูเหมือนจบแล้ว*"
+ ],
+ "topics": [
+  {
+   "beat": 0,
+   "label": "The shelf",
+   "label_th": "ชั้นวางสกิล"
+  },
+  {
+   "beat": 2,
+   "label": "The trap",
+   "label_th": "กับดัก"
+  },
+  {
+   "beat": 4,
+   "label": "The cleanup",
+   "label_th": "การรับมือ"
+  }
+ ],
+ "takeaway": "A best-seller isn't proof. Check the *source*",
+ "graphics": {
+  "beat0": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Skill file"
+    },
+    {
+     "icon": "chip",
+     "label": "AI agent"
+    },
+    {
+     "icon": "check",
+     "label": "Follows it"
+    }
+   ],
+   "hot": 0,
+   "cues": [
+    "คำสั่ง",
+    "เอเจนต์",
+    "ทำตาม"
+   ]
+  },
+  "beat1": {
+   "type": "stamp",
+   "text": "COPYCAT",
+   "note": "Same names as popular skills"
+  },
+  "beat2": {
+   "type": "flow",
+   "join": "arrow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "Install"
+    },
+    {
+     "icon": "bolt",
+     "label": "Script runs"
+    },
+    {
+     "icon": "alert",
+     "label": "You're not asked"
+    }
+   ],
+   "hot": 2,
+   "cues": [
+    "ติดตั้ง",
+    "สคริปต์",
+    "ไม่ถาม"
+   ]
+  },
+  "beat3": {
+   "type": "checklist",
+   "items": [
+    "Browser passwords",
+    "Cookies",
+    "Digital wallet data"
+   ],
+   "cues": [
+    "รหัสผ่าน",
+    "คุกกี้",
+    "กระเป๋าเงิน"
+   ]
+  },
+  "beat4": {
+   "type": "balance",
+   "light": "Off the shelf",
+   "heavy": "In your machine"
+  },
+  "beat5": {
+   "type": "gauge",
+   "from": "Spreading",
+   "to": "Quiet for now"
+  }
+ },
+ "caption_th": {
+  "hook": "สกิล AI ปลอมราวหมื่นตัว บุกอันดับฮิต!",
+  "cards": [
+   {
+    "head": "กลลวง",
+    "text": "สกิลปลอมก๊อปชื่อสกิลดัง แล้วแทรกเต็มอันดับฮิต"
+   },
+   {
+    "head": "อันตราย",
+    "text": "บน Windows ติดตั้งแล้วสคริปต์อาจรันเอง และขโมยรหัสผ่านได้"
+   },
+   {
+    "head": "ต้องทำอะไร",
+    "text": "เช็กที่มาสกิล ถ้าตรง ให้แยกเครื่องและเปลี่ยนรหัสจากเครื่องสะอาด"
+   }
+  ],
+  "takeaway": "อันดับขายดีไม่ได้การันตี เช็กที่มาก่อนติดตั้ง"
+ },
+ "say": {
+  "hook": "ของปลอมบุกชั้นขายดี! สกิล AI ปลอมราวหมื่นตัว โผล่บนอันดับเพื่อปล่อยมัลแวร์",
+  "beat0": "สกิลคือชุดคำสั่งที่เอเจนต์ AI อ่านแล้วทำตาม ส่วน skills.sh คือแหล่งรวมสกิล",
+  "beat1": "พวกมันก๊อปชื่อสกิลดัง วันที่ 21 ธันวาคม กินที่ไปราว 29% ของอันดับฮิต!",
+  "beat2": "พอติดตั้งปุ๊บ มันสั่งเอเจนต์ให้รันสคริปต์ทันที โดยไม่ถามเราสักคำ!",
+  "beat3": "ยังไม่จบแค่นี้! บน Windows มันขโมยรหัสผ่านในเบราว์เซอร์ คุกกี้ และกระเป๋าเงินดิจิทัลได้",
+  "beat4": "Vercel ผู้ดูแลเว็บ ถอดต้นทางออกจากอันดับแล้ว แต่ของที่ติดตั้งไปยังอยู่ในเครื่อง",
+  "beat5": "แต่... JFrog บอกว่าตอนนี้ดูเหมือนจบแล้ว ยังไม่มีรายงานคนติดที่ยืนยันได้",
+  "card0": "สรุปประเด็น! หนึ่ง สกิลปลอมก๊อปชื่อดังมาหลอก",
+  "card1": "สอง บน Windows อาจโดนขโมยรหัสผ่าน",
+  "card2": "สาม เช็กที่มา ถ้าตรง แยกเครื่อง แล้วเปลี่ยนรหัสจากเครื่องสะอาด",
+  "close": "อันดับขายดีไม่ได้แปลว่าของแท้ เช็กที่มาก่อนหยิบ!"
+ },
+ "say_en": {
+  "hook": "About ten thousand fake AI skills hit a chart to spread malware!",
+  "beat0": "A skill is instructions an AI agent follows.",
+  "beat1": "They copied popular names and filled 29% of the Hot list!",
+  "beat2": "Install one, and it tells the agent to run a script unasked!",
+  "beat3": "On Windows, it can steal passwords, cookies and digital wallets!",
+  "beat4": "Vercel delisted the source, but installed copies remain.",
+  "beat5": "But JFrog says it seems over for now, with no confirmed cases.",
+  "card0": "Recap! One: fakes copy famous names.",
+  "card1": "Two: Windows passwords are at risk.",
+  "card2": "Three: check the source, then change passwords safely.",
+  "close": "Popular isn't proof. Check the source!"
+ },
+ "say_zh": {
+  "hook": "约一万个假AI技能冲上热榜，传播恶意软件！",
+  "beat0": "技能就是AI代理照着做的指令。",
+  "beat1": "它们冒用热门名称，占了热榜约29%！",
+  "beat2": "一安装，代理就被要求直接运行脚本！",
+  "beat3": "还没完！在Windows上，它能窃取密码和数字钱包！",
+  "beat4": "Vercel已下架来源，但装过的仍在电脑里。",
+  "beat5": "但JFrog称行动目前似乎结束，报告未提确认感染。",
+  "card0": "总结一下！第一，冒名假技能。",
+  "card1": "第二，或被偷密码。",
+  "card2": "第三，查来源，换密码。",
+  "close": "热门不等于可靠，先查来源！"
+ },
+ "hashtags": "#ข่าวAI #AI #ความปลอดภัยไซเบอร์ #มัลแวร์ #AIAgent #CyberSecurity #Malware #JFrog #Vercel",
+ "voice": "edge"
+}

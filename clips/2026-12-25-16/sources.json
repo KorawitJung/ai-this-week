@@ -1,0 +1,304 @@
+{
+ "story": {
+  "title_th": "Claude 3D Builds พิมพ์บอกสิ่งที่อยากได้ แล้วได้โมเดล 3 มิติไปพิมพ์จริง",
+  "summary_th": "Anthropic เปิดตัว Claude 3D Builds รุ่นเบต้าเมื่อ 21 ธ.ค. 2026 ให้บรรยายสิ่งที่อยากทำ หรือแนบรูปถ่ายและภาพสเก็ตช์ แล้ว Claude สร้างโมเดล 3 มิติที่แก้ ทดสอบ และส่งออกไปพิมพ์ได้ ใช้ได้ในแพ็กเกจ Pro, Max และ Ultra แต่ผลทดสอบแรงเป็นแค่ค่าประมาณ",
+  "title_en": "Turn ideas into physical objects with Claude 3D Builds",
+  "url": "https://claude.com/resources/articles/claude-3d-builds",
+  "source": "Anthropic",
+  "pages": [
+   "https://claude.com/resources/articles/claude-3d-builds",
+   "https://support.claude.com/en/articles/19151300",
+   "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+  ],
+  "facts": [
+   {
+    "text": "Anthropic launched Claude 3D Builds in beta on December 21, 2026, on the Pro, Max and Ultra plans.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "You describe an object, and Claude creates a 3D model that you can change, test and export for 3D printing. You can also attach a photo or a sketch.",
+    "url": "https://support.claude.com/en/articles/19151300"
+   },
+   {
+    "text": "A first design usually takes several minutes; complex designs take longer.",
+    "url": "https://support.claude.com/en/articles/19151300"
+   },
+   {
+    "text": "You can click or circle a spot and describe the change, or type an exact size for a part.",
+    "url": "https://support.claude.com/en/articles/19151300"
+   },
+   {
+    "text": "Try it puts the design in a scene with simulated physics, such as tugging a coat on a bunny-shaped hanger.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "A stress test gives an early estimate of where a part might bend or break.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "Stress tests check 1 part at a time and do not account for joints, tipping or sudden impacts. A design that passes can still fail.",
+    "url": "https://support.claude.com/en/articles/19151300"
+   },
+   {
+    "text": "Anthropic says to test the parts in real life for anything that holds weight or affects safety.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "Each design uses more of the plan's usage limits than a typical chat.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "Weapons and copyrighted characters are not allowed, and Claude is designed to decline those requests.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "text": "Examples shown include a wall-mounted LED display case, a birdhouse modelled on the user's own home and a low bookshelf with a shopping list and assembly steps.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   }
+  ]
+ },
+ "from": "owner's request in chat, 2026-12-25",
+ "images": [
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "Photo of the real winged unicorn toy designed with Claude 3D Builds (0:27 of the page's own video, margin cut off)",
+   "file": "img/page-1.png",
+   "on": "hook"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-2.png",
+   "credit": "ภาพ: Anthropic",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.png",
+   "credit": "ภาพ: Anthropic",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "The unicorn design in the Claude 3D Builds editor (0:01 of the page's own video, margin cut off)",
+   "file": "img/page-2.png",
+   "on": "beat1"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+   "about": "An LED wall display in the Claude 3D Builds editor, with the select, measure and Change tools (top panel of the page's own picture)",
+   "file": "img/page-7.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "The same design pulled apart into its parts in the editor (0:02 of the page's own video, margin cut off)",
+   "file": "img/page-3.png",
+   "on": "beat2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "Try it: a simulated hand pushes the toy along in a scene with physics (0:07 of the page's own video, margin cut off)",
+   "file": "img/page-4.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+   "about": "Stress test of one part of the display, marked as an unverified estimate (lower right panel of the page's own picture)",
+   "file": "img/page-8.png",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=wGxMX2DTTGg",
+   "source_page": "https://www.youtube.com/watch?v=wGxMX2DTTGg",
+   "title": "3D printing is the future — just not yet",
+   "cut": [
+    56.7,
+    61.2
+   ],
+   "about": "Everyday things made on a desktop 3D printer: wall hooks holding headphones, a pen holder (The Verge, May 2014; not made with Claude)",
+   "seconds": 4.5,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:3d_printer_Bambu_Lab_H2S.jpg",
+   "author": "Andrew Kirk",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3d_printer_Bambu_Lab_H2S.jpg",
+   "commons_title": "File:3d printer Bambu Lab H2S.jpg",
+   "credit": "ภาพ: Andrew Kirk / Wikimedia Commons (Public domain)",
+   "file": "img/commons-5.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=kJA3fQnntpY",
+   "source_page": "https://www.youtube.com/watch?v=kJA3fQnntpY",
+   "title": "Collaborate on artifacts in Claude",
+   "cut": [
+    27.0,
+    34.0
+   ],
+   "about": "Someone types an ordinary request into Claude, the kind of chat a 3D build uses more of the plan than",
+   "seconds": 7.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Angelikagub",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3D-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80_%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.jpg",
+   "commons_title": "File:3D-принтер в работе.jpg",
+   "credit": "ภาพ: Angelikagub / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "Build it: the parts laid out with a print file, shopping list and steps (0:14 of the page's own video, margin cut off)",
+   "file": "img/page-6.png",
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=wGxMX2DTTGg",
+   "source_page": "https://www.youtube.com/watch?v=wGxMX2DTTGg",
+   "title": "3D printing is the future — just not yet",
+   "cut": [
+    0.6,
+    3.9
+   ],
+   "about": "A desktop 3D printer building a red object layer by layer (The Verge, May 2014)",
+   "seconds": 3.34,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "image_url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "about": "Try it: the toy rolls and its wings move in the simulated scene (0:09 of the page's own video, margin cut off)",
+   "file": "img/page-5.png",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Shixart1985",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3D_printer_working_on_green_model_parts.jpg",
+   "commons_title": "File:3D printer working on green model parts.jpg",
+   "credit": "ภาพ: Shixart1985 / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Suit",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3D-Druck-Filament_in_verschiedenen_Farben.jpg",
+   "commons_title": "File:3D-Druck-Filament in verschiedenen Farben.jpg",
+   "credit": "ภาพ: Suit / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: claude.com",
+   "source_page": "https://claude.com/resources/articles/claude-3d-builds",
+   "about": "Page headline: Turn ideas into physical objects with Claude 3D Builds",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}
