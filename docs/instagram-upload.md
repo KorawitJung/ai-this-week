@@ -1,6 +1,6 @@
 # Post a clip to Instagram Reels
 
-`pipeline/post_instagram.py` posts a merged clip as a Reel, with its cover and caption, the AI label, and the sources in the first comment. It runs only when the owner asks. A post is public at once, and the API can't delete one, so a mistake has to be removed in the Instagram app.
+`pipeline/post_instagram.py` posts a merged clip as a Reel, with its cover and caption, the AI label, and the sources in the first comment. Claude runs it as soon as the owner says ผ่าน in chat, with `--no-sources`, unless they say to leave the clip off Instagram (owner, 2026-12-28). A post is public at once, and the API can't delete one, so a mistake has to be removed in the Instagram app.
 
 It uses the [Instagram API with Unified Login](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/get-started), the setup Meta gives new apps. It needs a business portfolio but no Facebook Page. Meta's pages say Standard Access is enough to test with accounts of people who have a role in the app, so App Review should not be needed for your own account.
 

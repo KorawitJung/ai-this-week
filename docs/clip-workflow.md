@@ -40,10 +40,10 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | 6 | Render clip (each word of the Thai line appears as the voice says it), tracks, cover, caption, first comment | Auto | |
 | 7 | Check: `check`, pytest, voice starts, frames | Auto | |
 | 8 | Push the PR and send the files | Auto | |
-| 9 | Review | **Ask** | Changes, or ผ่าน, which merges the PR and starts steps 10 to 12 at once; names any clip for Instagram |
+| 9 | Review | **Ask** | Changes, or ผ่าน, which merges the PR and starts steps 10 to 12 at once; can keep a clip off Instagram |
 | 10 | Upload at once as a public Short with its cover; the nightly queue only catches what is left | Auto | Nothing; check Studio copyright notices next morning |
 | 11 | Attach `english.mp3` and `mandarin.mp3` in Studio > Languages | Auto, Claude in Chrome | Nothing |
-| 12 | Post the clips the owner named to Instagram at once, with `--no-sources` | Auto, named clips only | The owner adds sources by hand |
+| 12 | Post to Instagram at once, with `--no-sources` | Auto | The owner adds sources by hand |
 
 ## What the agent cannot check
 
