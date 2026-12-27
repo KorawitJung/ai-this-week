@@ -199,7 +199,10 @@ const art = k => {
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
 const people = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
 const cast = Object.entries(D.graphics || {}).flatMap(([slot, g]) => castOf(g).map(c => [slot, c]));   // and with an AI's mascot
-who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("") + cast.map(([slot, c]) => `<img decoding="sync" class="${c.cls}" data-beat="${slot}" src="${esc(c.src)}">`).join("");
+who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("") + cast.map(([slot, c]) => {
+  const img = (more = "") => `<img decoding="sync" class="${c.cls}" data-beat="${slot}" src="${esc(c.src)}" ${more}>`, cut = c.wave && WAVES[c.wave] && waveCut(c.wave);   // one that says hello is two pictures: the body, and the hand that waves
+  return cut ? img(`style="clip-path:${cut.body}"`) + img(`style="clip-path:${cut.hand}" data-wave="${c.wave}"`) : img();
+}).join("");
 // A pose that reaches out has a wider picture than the usual 540: the body keeps its size and its place.
 who.querySelectorAll("img:not(.ai)").forEach(e => e.onload = () => { const w = 232 * e.naturalWidth / 540; if (w > 232) { e.style.width = `${w}px`; e.style.right = `${(232 - w) / 2}px`; } });
 document.getElementById("note").textContent = people.length || D.drawing || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
@@ -397,7 +400,7 @@ const renderScene = function (sec) {
   if (scene === "story") {
     const first = e && Math.min(set.length - 1, Math.floor((p + (e.at - since) / len) * set.length));
     const over = e && (place || first === n_) ? drawEffect(e, since - e.at, fx.clientWidth, fx.clientHeight) : "", tag = box.querySelector(".lab.ai");
-    fx.innerHTML = over + (over && tag ? tag.outerHTML : "");   // the AI tag stays readable over an effect
+    fx.innerHTML = over + (over && tag && e.name !== "peek" ? tag.outerHTML : "");   // the AI tag stays readable over an effect
   }
   if (scene === "cards") {
     cardrow.querySelectorAll(".card").forEach((e, j) => {
@@ -408,15 +411,19 @@ const renderScene = function (sec) {
     });
     return seeking;
   }
+  // `blur`: this beat leaves in a blur, and the next comes out of it
+  const gone = FX && e && e.name === "blur" ? ease(since, T.beat_each[k] - 0.26, 0.26) : 0, before = k && (D.effects || {})[`beat${k - 1}`], fresh = FX && before && before.name === "blur" ? 1 - ease(since, 0, 0.22) : 0, dim = Math.max(gone, fresh);
+  for (const part of [box, gfx, who, sub]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
   // The camera pans from the last beat's finished graphic to this one, so the panel reads as one world, not a cut.
-  const at = local * T.beat_each[k], last = k && D.graphics && !LONE(D.graphics[`beat${k - 1}`]) ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
+  const at = local * T.beat_each[k], last = k && D.graphics && !(before && before.name === "blur") && !LONE(D.graphics[`beat${k - 1}`]) ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
   gfx.innerHTML = g && last && at < 0.45
     ? `<div class="pan" style="transform:translateX(${(-50 * ease(at, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[k - 1], T.beat_each[k - 1])}${now}</div>` : now;
   const step = ease(at, 0.15, 0.45);
   who.querySelectorAll("img").forEach(e => {
     e.style.display = e.dataset.beat === `beat${k}` ? "block" : "none";
     e.style.opacity = step;
-    e.style.transform = `translateX(${(e.classList.contains("left") ? -90 : 90) * (1 - step)}px)` + (e.classList.contains("ai") && !e.classList.contains("face") ? ` scaleY(${(1 + 0.012 * Math.sin(at * 3.2)).toFixed(4)})` : "");   // a mascot breathes
+    e.style.transform = `translateX(${(e.classList.contains("left") ? -90 : 90) * (1 - step)}px)` + (e.classList.contains("ai") && !e.classList.contains("face") ? ` scaleY(${(1 + 0.012 * Math.sin(at * 3.2)).toFixed(4)})` : "") +   // a mascot breathes
+      (e.dataset.wave ? ` ${waveMove(e.dataset.wave, at)}` : "");
   });
   const fig = D.beats[k].match(/#(.+?)#/), thb = `<span class="thb">${spell(D.beats_th[k], `beat${k}`, at, T.beat_each[k])}</span>`;
   sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${roll(fig[1], at)}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;

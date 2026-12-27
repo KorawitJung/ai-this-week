@@ -2,6 +2,7 @@
 
     python pipeline/preview_kit.py kit.mp4        under two minutes to make; sound effects, no voice
     python pipeline/preview_kit.py ai.mp4 ai      the AI set: mascots, fighters, and the pictures of AI stories
+    python pipeline/preview_kit.py moves.mp4 moves   the cards, road, click, icon and phone graphics, a waving mascot, the blur and the peek
 
 Every beat is a real one from a published clip, with that clip's words, pictures and facts, redrawn with the kit."""
 
@@ -55,7 +56,17 @@ AI_SAMPLES = [
     ("2026-12-24-2", 7, {"type": "ai", "who": "ChatGPT", "pose": "think", "label": "OpenAI slowed down", "items": ["gave no numbers"]}, "zero_gravity", None),
 ]
 AI_TOPICS = [(0, "Mistral and Kimi", "Mistral กับ Kimi"), (2, "Claude", "Claude"), (5, "DeepSeek", "DeepSeek"), (8, "ChatGPT", "ChatGPT")]
-SETS = {"kit": (SAMPLES, TOPICS), "ai": (AI_SAMPLES, AI_TOPICS)}
+MOVE_SAMPLES = [
+    ("2026-12-22-1", 0, {"type": "ai", "who": "Claude", "pose": "hello", "label": "Same price", "items": ["Opus 5.6", "Sonnet 5.6"]}, None, "blur"),
+    ("2026-12-18-1", 7, {"type": "cards", "cards": [{"icon": "money", "label": "Finance"}, {"icon": "robot", "label": "Agents"}, {"icon": "shield", "label": "Cyber defense"}]}, "server_city", None),
+    ("2026-12-21-1", 8, {"type": "path", "stops": [{"icon": "gavel", "label": "Senate"}, {"icon": "users", "label": "House"}, {"icon": "doc", "label": "President"}]}, None, {"name": "peek", "prop": "gavel"}),
+    ("2026-12-25-7", 1, {"type": "click", "label": "Preferences", "then": "Uncheck generative AI"}, None, "blur"),
+    ("2026-12-24-2", 4, {"type": "icons", "lines": [{"icon": "chart", "label": "Shared capability limits"}, {"icon": "doc", "label": "Safety Case required"}, {"icon": "eye", "label": "Agency lab inspections"}]}, None, None),
+    ("2026-12-21-1", 1, {"type": "icons", "lines": [{"icon": "flag", "label": "China"}, {"icon": "flag", "label": "Iran"}, {"icon": "flag", "label": "Cuba"}, {"icon": "flag", "label": "North Korea"}]}, None, {"name": "peek", "prop": "ai_chip", "side": "left"}),
+    ("2026-12-24-2", 0, {"type": "apps", "text": "X", "cards": [{"icon": "shield", "label": "Cut harm"}, {"icon": "globe", "label": "Keep access"}, {"icon": "scales", "label": "One rule"}, {"icon": "eye", "label": "Inspections"}]}, None, None),
+]
+MOVE_TOPICS = [(0, "Claude and Mistral", "Claude กับ Mistral"), (2, "Laws and apps", "กฎหมายและแอป")]
+SETS = {"kit": (SAMPLES, TOPICS), "ai": (AI_SAMPLES, AI_TOPICS), "moves": (MOVE_SAMPLES, MOVE_TOPICS)}
 
 
 def build(clip: str, samples: list = SAMPLES, topics: list = TOPICS) -> dict:

@@ -22,7 +22,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Motion graphics | Chosen by what the line says; icons and places only from the kit's lists | `graphics.js`, `kit.js`, `graphic_problems()` |
 | AI mascots and fighters | At most 3 beats, only AIs the story names; a result, a fighter or a contest rests on its words; never in a gentle clip | `ai`, `versus` graphics, `ai_problems()`, `cast_problems()` |
 | Drawn places | At most 3 beats with no true picture; never in a gentle clip; marked "Made with AI" | `scenes.js`, `spec.scenes`, `scene_problems()` |
-| Effects | Marker, rolling figure, the turn, topic band: automatic. At most 3 more from `spec.effects`. `"fx": false` turns them all off | `clip.html`, `effects.js`, `effect_problems()` |
+| Effects | Marker, rolling figure, the turn, topic band: automatic. At most 3 more from `spec.effects`, `blur` and `peek` among them. `"fx": false` turns them all off | `clip.html`, `effects.js`, `effect_problems()` |
 | References | Only in `comment.txt` | `first_comment()` |
 | Sound effects | Added by `render`; none in a gentle clip | `sound_effects()`, `pipeline/sfx/` |
 | Older clips | Before 2026-12-19: frozen, `check` only loads them | `make_clip.py` |

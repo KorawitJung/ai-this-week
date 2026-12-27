@@ -34,6 +34,11 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | Two AIs set against each other | `versus` |
 | The one line to remember, a turn, something handed over | `solo` |
 | Who published it, and what the page says | `page` |
+| Three to five things of one kind, named in turn | `cards` |
+| A way from one place or person to the next | `path` |
+| What to press, and what happens then | `click` |
+| Things that each have a clear symbol of their own | `icons` |
+| What an app or a phone brings | `apps` |
 
 | type | Shows | Fields |
 |---|---|---|
@@ -50,6 +55,11 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | `versus` | two AIs on their name plates, a badge landing between them | `a` and `b` {who, pose, label}, `because`, `lead` ("a" or "b", only when the story puts one ahead; its plate is lime) |
 | `solo` | the whole screen: one prop and the beat's Thai line, its `*word*` large | `prop`, `text` (only on a prop with a blank face), `hands` true passes the prop from one hand to the other and needs `because` |
 | `page` | the whole screen: the proof shot, leaning and coming closer, over the Thai line | none |
+| `cards` | 3 to 5 cards on a belt, each in the middle as it is named | `cards` [{icon, label}], label up to 14 characters; a drawn `prop_` icon on every card or on none |
+| `path` | 2 to 4 stops on a dotted road, a marker walking along it | `stops` [{icon, label}], label up to 12 characters |
+| `click` | a pointer presses a drawn button, and the result drops out | `label` (the words on the button), `then`; both from the story, since it stands for a real step |
+| `icons` | 2 to 4 rows, each with its icon; four stand two by two | `lines` [{icon, label}], label up to 26 characters, 16 when there are four |
+| `apps` | a drawn phone and 2 to 4 cards coming out of it | `cards` [{icon, label}], label up to 12 characters, `text` on the phone (up to 10, optional). Never a made-up app screen |
 | `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
 | `checklist` | points ticked one by one | `items` |
 | `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
@@ -87,7 +97,7 @@ Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
 - Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
 - Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
 
-`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. The second comes from the voice itself; voice files made before 2026-12-27 have no word times, and so does a line the service would not time after three tries; there it is estimated, about 0.4 s off. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
+`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date`, `switch` (its `items`), `cards`, `path`, `icons` and `apps`: one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. The second comes from the voice itself; voice files made before 2026-12-27 have no word times, and so does a line the service would not time after three tries; there it is estimated, about 0.4 s off. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
 
 ## The whole screen
 
@@ -117,6 +127,7 @@ Four also come as fighters, whole (`fight_`) or as a face in a frame (`face_`):
 | `Gemini` | `fight_palm` `fight_stance`, `face_smirk` |
 | `Grok` | `fight_power` `fight_crouch` `fight_kick`, `face_grin` |
 
+- `hello` waves: the raised hand is cut out of the picture itself (`WAVES` in `kit.js`), so the face and the logo stay as drawn. A new mascot with a `hello` needs its line there.
 - `hello`, `explain`, `think` and `work` are plain. Every other pose, every fighter and every `versus` needs `because`: two or more of the story's own words for that result, feeling or contest.
 - Mascots suit most news. Fighters are for a contest the story reports, or an AI that blocks or refuses something. Keep the two styles apart within one `versus`.
 - `win` in a `versus` goes only to the `lead`. No `lead` when the only source is the winner's own claim; say whose test it is in the line.
@@ -202,12 +213,14 @@ These run by themselves. `"fx": false` in the spec turns every effect off; a gen
 | `send`, `tokens` | a request goes out; text turns into tokens |
 | `glitch` | an outage, a wrong answer |
 | `levelup`, `clash` | a better version the story measures; two rivals meet |
+| `blur` | a change of place or time: the whole beat leaves in a blur and the next comes out of it. Takes no `cue` |
+| `peek` | a big drawn `prop` looks round the picture's lower corner, `side` "right" (the usual) or "left". Pick the side away from a face. It says it is a drawing |
 | `circle`, `arrow`, `cross`, `underline` | a pen mark on a real picture. Needs `x`, `y` and `size` |
 | `note` (40 characters), `card` (12), `sticky` (28) | words on paper stuck over the picture. Needs `text` |
 
 `x` and `y` are the middle and `size` the width, in percent of the picture box, `turn` leans it in degrees. `cue`, one word of the spoken line, starts it on that word; otherwise it starts by itself in the first second, after a new topic's band. A mark must sit on the very thing the line names, so render and look at the frame. The picture under a mark holds still, and the effect goes when that picture does.
 
-After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn. `python pipeline/preview_kit.py ai.mp4 ai` does the same for the AIs and their pictures, with 9.
+After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn. `python pipeline/preview_kit.py ai.mp4 ai` does the same for the AIs and their pictures, with 9, and `python pipeline/preview_kit.py moves.mp4 moves` for `cards` to `apps`, the wave, `blur` and `peek`, with 7.
 
 ## Writing
 
@@ -234,7 +247,8 @@ Older clips and the extra tracks are Andrew. edge-tts can't set an emotion, so `
 | A beat with a `#figure#` | `data-countup-short`, then `data-number-land` |
 | A beat that starts with `แต่` | `impact-medium-soft` |
 | A `flow` node, the point a `timeline` reaches | `pop-small-in` |
-| A `character` line, a `bars` row, a `stages` step, a `map` place, a `share` or a `claim` appears | `pop-small-in` |
+| A `character` line, a `bars` row, a `stages` step, a `map` place, a `share`, a `claim`, or a part of `cards`, `path`, `icons` or `apps` appears | `pop-small-in` |
+| A `click` is pressed, then its result | `click-button-medium`, `pop-small-in` |
 | A `date` page turns | `props-page-turn` |
 | A `switch` flips | `click-toggle-medium` |
 | A `guard` shield goes up, or lets one through | `mechanical-lock-light`, `impact-light-firm` |

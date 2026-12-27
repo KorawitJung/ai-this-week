@@ -23,6 +23,13 @@ const EFFECTS = {
   alarm: (t, [x, y, size]) => { const k = ease(t, 0, 0.25), f = t < 0.2 ? 1 : [2, 3, 4, 3][Math.floor((t - 0.2) / 0.14) % 4]; return fxImg(`alarm_${f}`, x, y, size, `scale(${(0.6 + 0.4 * k).toFixed(3)})`, `opacity:${k.toFixed(3)}`); },
   // the lines change 6 times a second and no faster: quicker black flashes can harm people who are sensitive to them
   focus: t => t > 1 ? "" : fxImg(`focus_${Math.floor(t * 6) % 2 ? "b" : "a"}`, 50, 50, 101, "", `height:101%;opacity:${Math.min(1, (1 - t) / 0.25).toFixed(3)}`),
+  blur: () => "",   // clip.html does this one: the whole beat leaves in a blur
+  // a big drawn thing looks round the picture's lower corner. It says it is drawn, since the picture behind it may be real
+  peek: (t, at, e) => {
+    const k = Math.min(1.06, hop(t, 0, 0.5)), left = e.side === "left", s = left ? -1 : 1;
+    return `<img class="art_" decoding="sync" src="${ART}prop_${e.prop}.webp" style="position:absolute;${left ? "left" : "right"}:-9%;bottom:-16%;height:96%;width:auto;transform:translate(${(s * 80 * (1 - k)).toFixed(1)}%,${(50 * (1 - k)).toFixed(1)}%) rotate(${(-s * (9 + 2 * Math.sin(t * 2.4))).toFixed(2)}deg)">` +
+      `<span class="lab ai" style="${left ? "left:auto;right:0" : ""}">Drawing made with AI</span>`;
+  },
   speed: t => t > 0.6 ? "" : fxImg(`speed_${Math.floor(t * 12) % 2 ? "b" : "a"}`, -60 + 220 * t / 0.6, 50, 120, "", "height:104%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)"),
 };
 // the AI set: four frames once; what builds something stays on its last frame a little longer. Five wear a brand's colours
