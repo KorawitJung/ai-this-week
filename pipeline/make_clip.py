@@ -41,10 +41,12 @@ import sys
 import tempfile
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
 import motion_kit
+import reading
 import thai_accent
 from common import compile_words, fetch_json, find_words, read_json, write_json
 from config import BKK, BLOCKED_WORDS, MONEY_WORDS, ROOT, USER_AGENT
@@ -151,15 +153,16 @@ def is_turn(spec: dict, i: int) -> bool:
     return (spec.get("say") or {}).get(f"beat{i}", "").startswith("แต่")
 
 
-def timing(spec: dict, said: dict[str, float] | None = None) -> dict:
-    """Scene lengths, plus each card's and beat's own slot. With a voiceover, a slot lasts as long as its line."""
+def timing(spec: dict, said: dict[str, float] | None = None, words: dict[str, list] | None = None) -> dict:
+    """Scene lengths, plus each card's and beat's own slot. With a voiceover, a slot lasts as long as its line.
+    `words` is when each word of a line is said (word_times)."""
     said = said or {}
     fit = lambda key, least, pad: round(said[key] + pad, 2) if key in said else least  # noqa: E731
     card = [fit(f"card{i}", SECONDS["card"], 0.3) for i in range(CARDS)]
     beat = [fit(f"beat{i}", SECONDS["beat"], 0.3) for i in range(len(spec["beats"]))]
     return {"hook": max(SECONDS["hook"], fit("hook", 0, 0.4)), "cards": round(sum(card), 2),
             "story": round(sum(beat), 2), "close": max(SECONDS["close"], fit("close", 0, 0.8)),
-            "card_each": card, "beat_each": beat}
+            "card_each": card, "beat_each": beat, "words": words or {}}
 
 
 def scene_seconds(t: dict) -> float:
@@ -175,7 +178,9 @@ def require_length(clip_id: str, t: dict) -> None:
                          "add beats on the story's background, each from a fact in story.facts")
 
 
-# Voiceover through edge-tts (no key). From 2026-12-18 (owner) every track is Andrew, a multilingual voice: Thai main,
+# The Thai main track of every clip from LU_FENG_FROM on is Long An Lu Feng (owner, 2026-12-27), "voice": "lufeng": see reading.py.
+LU_FENG_FROM = "2026-12-27"
+# Voiceover through edge-tts (no key). From 2026-12-18 (owner) every track was Andrew, a multilingual voice, who still reads the extras. Thai main then,
 # English and Mandarin extras. It reads Latin text in English, so English words and Thai loanwords sound English.
 VOICE = {"voice": "en-US-AndrewMultilingualNeural", "rate": "+0%", "english_rate": "+0%"}
 SAY_EN = {"เลเยอร์": "layer", "โมเดล": "model", "สไตล์": "style", "คอมเมนต์": "comment", "โพสต์": "post",
@@ -198,28 +203,41 @@ def voice_lines(spec: dict) -> list[tuple[str, str]]:
             + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
             + [("close", plain(spec["takeaway"]))])
     say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
-    return [(key, spoken(say.get(key, text))) for key, text in lines]
+    said = reading.out_loud if spec.get("voice") == "lufeng" else spoken
+    return [(key, said(say.get(key, text))) for key, text in lines]
 
 
 def cue_spots(line: str, cues: list[str]) -> list[float | None]:
     """How far through the spoken line each cue word starts (0..1), in order; None when it isn't there."""
     out, start = [], 0
     for cue in cues:
-        word = spoken(cue)
-        i = line.find(word, start) if word else -1
+        found = [(line.find(w, start), w) for w in (spoken(cue), reading.out_loud(cue)) if w]   # each voice has its own spelling
+        i, word = next((f for f in found if f[0] >= 0), (-1, ""))
         out.append(None if i < 0 else i / len(line))
         start = i + len(word) if i >= 0 else start
     return out
 
 
+def cue_seconds(line: str, cues: list[str], length: float, words: list | None = None) -> list[float | None]:
+    """When each cue word is said. From the voice's own word times when it has them (voice files made since 2026-12-27);
+    before that, estimated from the word's place in the line, about 0.4 s off."""
+    starts, at = [], 0   # where in the line each spoken word begins, and its second
+    for sec, word in words or []:
+        i = line.find(word, at)
+        if i >= 0:
+            starts.append((i, sec))
+            at = i + len(word)
+    exact = lambda i: max((s for s in starts if s[0] <= i), default=(0, 0.0))[1]  # noqa: E731
+    return [None if s is None else exact(round(s * len(line))) if starts else s * length for s in cue_spots(line, cues)]
+
+
 def cued_graphics(spec: dict, t: dict) -> dict:
-    """The graphics with `times`, the second each part appears. Estimated from the word's place in the line,
-    because the voice files carry no word timings; a touch early, since a late picture looks like a mistake."""
+    """The graphics with `times`, the second each part appears; a touch early, since a late picture looks like a mistake."""
     lines, out = dict(voice_lines(spec)), {}
     for slot, g in (spec.get("graphics") or {}).items():
         if g.get("cues"):
             length = t["beat_each"][int(slot[4:])] - 0.3   # the pause timing() adds after a line
-            g = {**g, "times": [round(max(0.0, s * length - 0.1), 2) for s in cue_spots(lines[slot], g["cues"])]}
+            g = {**g, "times": [round(max(0.0, s - 0.1), 2) for s in cue_seconds(lines[slot], g["cues"], length, t.get("words", {}).get(slot))]}
         if g.get("type") in ("character", "quote"):
             g = {**g, "file": character_file(g)}
         out[slot] = g
@@ -232,7 +250,7 @@ def timed_effects(spec: dict, t: dict) -> dict:
     lines, out = dict(voice_lines(spec)), {}
     for slot, e in (spec.get("effects") or {}).items():
         e, i = {"name": e} if isinstance(e, str) else dict(e), int(slot[4:])
-        at = cue_spots(lines[slot], [e["cue"]])[0] * (t["beat_each"][i] - 0.3) - 0.1 if e.get("cue") else motion_kit.EFFECTS[e["name"]][0]
+        at = cue_seconds(lines[slot], [e["cue"]], t["beat_each"][i] - 0.3, t.get("words", {}).get(slot))[0] - 0.1 if e.get("cue") else motion_kit.EFFECTS[e["name"]][0]
         new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []}
         out[slot] = {**e, "at": round(max(motion_kit.AFTER_BAND if new_topic else 0.0, at), 2)}
     return out
@@ -271,10 +289,10 @@ def split_english(text: str) -> list[tuple[bool, str]]:
 
 
 def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz", voice: str | None = None) -> None:
-    for _ in range(6):   # the service sometimes drops the connection or hangs; a retry usually works
+    for n in range(6):   # the service sometimes drops the connection or hangs; a retry usually works
         try:
-            run = subprocess.run(["uvx", "edge-tts", "--voice", voice or VOICE["voice"], f"--rate={rate}",
-                                  f"--pitch={pitch}", "--text", text, "--write-media", str(dest)],
+            run = subprocess.run(["uvx", "--from", "edge-tts", "python", str(Path(__file__).with_name("edge_words.py")),
+                                  voice or VOICE["voice"], rate, pitch, text, str(dest)] + ["plain"] * (n > 2),   # better no word times than no voice
                                  capture_output=True, timeout=60)
         except subprocess.TimeoutExpired:
             continue
@@ -284,13 +302,15 @@ def _edge(text: str, rate: str, dest: Path, pitch: str = "+0Hz", voice: str | No
 
 
 def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
-    """Thai at the normal rate, English words slower so they come out clear, joined into one file."""
+    """Thai at the normal rate, English words slower so they come out clear, joined into one file. Beside it goes when each
+    word is said, [[seconds, word]]: a piece starts on its first word once its silence is trimmed."""
     delta, pitch = MOODS[feel]
     with tempfile.TemporaryDirectory() as tmp:
-        parts = []
-        for n, (english, piece) in enumerate(split_english(text)):
-            part = Path(tmp) / f"{n:02d}.mp3"
-            _edge(piece, _rate(VOICE["english_rate"] if english else VOICE["rate"], delta), part, pitch)
+        parts, words, at, pieces = [], [], 0.0, split_english(text)
+        files = [Path(tmp) / f"{n:02d}.mp3" for n in range(len(pieces))]
+        with ThreadPoolExecutor(3) as pool:
+            list(pool.map(lambda p, f: _edge(p[1], _rate(VOICE["english_rate"] if p[0] else VOICE["rate"], delta), f, pitch), pieces, files))
+        for n, part in enumerate(files):
             # each edge-tts file carries its own silence at both ends; trim it so Thai and English run on without a gap
             trimmed = Path(tmp) / f"{n:02d}.wav"
             edge = "silenceremove=start_periods=1:start_threshold=-45dB"
@@ -298,9 +318,14 @@ def edge_tts(text: str, dest: Path, feel: str = "bright") -> None:
                             f"{edge},areverse,{edge},areverse,apad=pad_dur=0.02", "-ar", "24000", "-ac", "1",
                             str(trimmed)], check=True)
             parts.append(trimmed)
+            said = read_json(Path(f"{part}.json"))
+            words = None if words is None or not said and re.search(r"\w", pieces[n][1]) else words + [[round(at + s - said[0][0], 3), w] for s, w in said]
+            at += seconds_of(trimmed)
         (Path(tmp) / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
                         str(Path(tmp) / "list.txt"), "-c:a", "libmp3lame", "-q:a", "3", str(dest)], check=True)
+    if words:   # one piece without its words, and the whole line goes back to the estimate
+        dest.with_suffix(".json").write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
 
 
 LEVEL = "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=6,dynaudnorm=f=100:g=5:m=8,loudnorm=I=-16:TP=-1.5:LRA=4"
@@ -318,22 +343,63 @@ def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float
     """One audio file per line, named by a hash of voice and text, so unchanged lines are not spoken again."""
     import hashlib
     (folder / "voice").mkdir(exist_ok=True)
-    out = []
+    out, lufeng = [], spec.get("voice") == "lufeng"
+    unread = [key for key, text in voice_lines(spec) if lufeng and not reading.file_for(folder, text).is_file()]
+    if unread:
+        raise SystemExit(f"{spec['id']}: not read yet: {', '.join(unread)}. Run `make_clip.py script {spec['id']}`, read it in chat with "
+                         f"/qwen-voice, then `make_clip.py voice {spec['id']} FILE.mp3`")
     for key, text in voice_lines(spec):
         feel = "gentle" if spec.get("tone") == "gentle" else mood(key, text)
         # the spoken file is cached apart from its speed, so changing VOICE_SPEED never pays for the voice again
         raw = folder / "voice" / (hashlib.sha1(f"trim2{VOICE}{MOODS[feel]}1.0{text}".encode()).hexdigest()[:12] + ".mp3")
+        raw = reading.file_for(folder, text) if lufeng else raw
         if not raw.is_file():
             tts(text, raw, feel)
         # every line leaves at one loudness, and dynaudnorm keeps a line's tail from fading (owner, 2026-12-11)
         dest = raw.with_name(f"{raw.stem}-x{speed_of(spec)}-{LEVEL_TAG}.mp3")
         if not dest.is_file():
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={speed_of(spec)},{LEVEL}",
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={speed_of(spec)}" + ("" if lufeng else f",{LEVEL}"),   # a reading is levelled whole
                             "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(dest)], capture_output=True, text=True, check=True)
         out.append((key, dest, float(probe.stdout.strip())))
     return out
+
+
+def word_times(spec: dict, lines: list[tuple[str, Path, float]]) -> dict[str, list]:
+    """When each word of each spoken line is said. A voice file made before 2026-12-27 has none."""
+    out = {}
+    for key, f, _ in lines:
+        saved = f.with_name(f.name.split("-x")[0] + ".json")
+        if saved.is_file():
+            out[key] = [[round(s / speed_of(spec), 3), w] for s, w in read_json(saved)]
+    return out
+
+
+def script_lines(spec: dict, only: list[str] | None = None) -> list[tuple[str, str]]:
+    """The spoken lines in the order they are heard: the hook, the story, the recap, the close."""
+    lines = dict(voice_lines(spec))
+    keys = ["hook", *(k for k in lines if k.startswith("beat")), *(k for k in lines if k.startswith("card")), "close"]
+    if set(only or []) - set(keys):
+        raise SystemExit(f"no such line: {', '.join(sorted(set(only) - set(keys)))}")
+    return [(k, lines[k]) for k in keys if not only or k in only]
+
+
+def feels(spec: dict) -> dict[str, str]:
+    """The mood tag of each line: spec["feel"] where it names one, else from the line itself."""
+    own = spec.get("feel") or {}
+    return {k: own.get(k) or reading.BY_MOOD["gentle" if spec.get("tone") == "gentle" else mood(k, text)] for k, text in voice_lines(spec)}
+
+
+def take_reading(spec: dict, file: Path, only: list[str] | None = None) -> None:
+    """Cut a finished reading into the clip's voice files, and show what was heard beside each line, for the agent to compare."""
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["uv", "run", "--script", str(Path(__file__).with_name("hear.py")), str(file.resolve()), f"{tmp}/heard.json"], check=True)
+        heard = read_json(Path(tmp) / "heard.json")
+    lines = script_lines(spec, only)
+    for row, (key, line) in zip(reading.split(OUT / spec["id"], lines, file, heard), lines):
+        ear = "".join(w for a, b, w in heard if row["from"] <= (a + b) / 2 <= row["to"]).strip()
+        print(f"{key} {row['to'] - row['from']:.1f} s, {row['heard']:.0%} of the letters heard\n  script: {line}\n  heard:  {ear}")
 
 
 def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
@@ -484,7 +550,9 @@ def fit_table(spec: dict) -> dict:
     """What fits each slot once the Thai line is voiced: seconds, and the most English words and Mandarin characters.
     Speaks the Thai lines (cached, free) so the slots are the real ones. Write say_en and say_zh to these."""
     folder = OUT / spec["id"]
-    t = timing(spec, {k: d for k, _, d in speak(spec, folder)})
+    unread = spec.get("voice") == "lufeng" and not all(reading.file_for(folder, text).is_file() for _, text in voice_lines(spec))
+    said = {k: len(text) / reading.PER_SECOND for k, text in voice_lines(spec)} if unread else {k: d for k, _, d in speak(spec, folder)}
+    t = timing(spec, said)   # before the reading is made, the slots are estimated from the length of each line
     starts, keys = voice_starts(spec, t), slot_keys(spec)
     total, rows = scene_seconds(t), {}
     for key, following in zip(keys, keys[1:] + [None]):
@@ -1165,6 +1233,13 @@ def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
         most = int((640 / len(nodes) - 14) / (0.6 * 18)) if nodes else 0   # an English label shrinks to fit; under 18 px it can't be read
         out += [f"{name} graphic {slot}: {n['label']!r} is too long for {len(nodes)} nodes, {most} characters at most"
                 for n in nodes if len(str(n.get("label", ""))) > most]
+    if spec.get("voice") not in (None, "edge", "lufeng"):
+        out.append(f"{name}: voice must be lufeng, or edge on a clip from before {LU_FENG_FROM}")
+    if spec.get("voice") == "edge" and str(spec.get("id", ""))[:10] >= LU_FENG_FROM:
+        out.append(f"{name}: clips from {LU_FENG_FROM} on have the voice lufeng")
+    feel = spec.get("feel") or {}
+    if not isinstance(feel, dict) or set(feel) - set(slot_keys(spec)) or not all(v in reading.TAGS for v in feel.values()):
+        out.append(f"{name}: feel gives spoken lines one mood each, of {', '.join(sorted(reading.TAGS))}")
     if spec.get("voice"):   # a slot with no `say` would read the English screen text in the Thai voice
         say = spec.get("say") if isinstance(spec.get("say"), dict) else {}
         out += [f"{name}: say {k} needs a Thai line" for k in slot_keys(spec) if not THAI_RE.search(str(say.get(k, "")))]
@@ -1218,7 +1293,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
         else:
             texts += [_text(out, f"{name} say_en {k}", v, EN_LIMIT) for k, v in say_en.items()]
             out += [f"{name}: say_en {k} has Thai in it" for k, v in say_en.items() if THAI_RE.search(str(v))]
-    if isinstance(spec.get("say"), dict):
+    if isinstance(spec.get("say"), dict) and spec.get("voice") != "lufeng":   # Long An Lu Feng reads names in Latin letters
         for key, line in spec["say"].items():   # the Thai voice must not meet an English word it cannot say in Thai
             left = thai_accent.unknown(str(line))
             if left:
@@ -1259,6 +1334,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
     out += motion_kit.cast_problems(spec, name)
+    out += motion_kit.lone_problems(spec, name)
     out += motion_kit.scene_problems(spec, name, said)
     out += motion_kit.effect_problems(spec, name, said)
     out += effect_cue_problems(spec, name)
@@ -1368,7 +1444,7 @@ def render(spec: dict) -> Path:
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
     lines = speak(spec, folder) if spec.get("voice") else []
-    t = timing(spec, {k: d for k, _, d in lines})
+    t = timing(spec, {k: d for k, _, d in lines}, word_times(spec, lines))
     require_length(spec["id"], t)
     frames = round(scene_seconds(t) * FPS)
     try:
@@ -1500,6 +1576,21 @@ def main(argv: list[str]) -> int:
         ap.add_argument("--prompt", required=True, help="what you asked Gemini to draw")
         a = ap.parse_args(argv[1:])
         print(add_image(a.clip_id, a.image, a.prompt))
+        return 0
+    if argv[:1] in (["script"], ["voice"]):
+        ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")
+        ap.add_argument("clip_id")
+        if argv[0] == "voice":
+            ap.add_argument("reading", type=Path, help="the mp3 /qwen-voice made")
+        ap.add_argument("--only", nargs="+", help="some lines, such as beat3 close, after a change")
+        a = ap.parse_args(argv[1:])
+        spec = read_json(SPECS / f"{a.clip_id}.json")
+        if spec.get("voice") != "lufeng":
+            raise SystemExit(f"{a.clip_id}: its voice is not lufeng")
+        if argv[0] == "voice":
+            take_reading(spec, a.reading, a.only)
+        else:
+            print(reading.sheet(script_lines(spec, a.only), feels(spec)))
         return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=("stories", "draft", "check", "render", "english", "mandarin", "fit"))

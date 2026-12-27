@@ -9,9 +9,10 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Decision | Answer | Where it lives |
 |---|---|---|
 | Video sources | `YT_CHANNELS` only (official company channels and news outlets); standard licence allowed | `YT_CHANNELS`, `YT_STANDARD` |
-| Voice | Andrew (edge-tts) for Thai, English and Mandarin; AI read เอไอ | `spec.voice`, `VOICE`, `MOODS` |
+| Thai voice | Long An Lu Feng on the owner's Qwen plan, one reading a clip, made in chat, never by a script | `spec.voice`, `spec.feel`, `reading.py` |
+| Extra tracks' voice | Andrew (edge-tts) for English and Mandarin | `EN_VOICE` |
 | Extra tracks | `say_en` -> `english.mp3`, `say_zh` -> `mandarin.mp3`, in the Thai slots | `english_track()`, `mandarin_track()` |
-| Thai accent | English names, acronyms and figures said the Thai way; `check` lists unknown words | `thai_accent.py`, `pipeline/say_th.json` |
+| Names and figures | Names read in Latin letters, figures spelled out in Thai. Clips before 2026-12-27 (Andrew) say names the Thai way | `reading.out_loud()`, `thai_accent.py` |
 | Pace and length | 1x throughout (`"speed"` in a spec overrides it for one clip); 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
 | Screen | Bilingual, Thai and English subtitles; Thai caption and YouTube title | `clip.html`, `spec.caption_th` |
 | Scene order | Hook, story, recap cards, close on the takeaway | `clip.html`, `voice_starts` |
@@ -34,14 +35,15 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | 2 | Read the sources for background; write hook, about 6 to 7 beats, topics, 3 cards, takeaway | Auto, sourced facts only | Reviewed in the PR |
 | 3 | Collect 5+ stills, 3+ YouTube cuts and the proof shot; copy in the pose of any drawn person (`characters <id>`) | Auto | Reviewed in the PR |
 | 4 | Write `say`, `say_en`, `say_zh` to the `fit` numbers | Auto | |
-| 5 | Render clip, tracks, cover, caption, first comment | Auto | |
-| 6 | Check: `check`, pytest, voice starts, frames | Auto | |
-| 7 | Push the PR and send the files | Auto | |
-| 8 | Review | **Ask** | Changes, or ผ่าน, which merges the PR at once |
-| 9 | Nightly queue uploads as a public Short with its cover | Auto | Nothing; check Studio copyright notices next morning |
-| 10 | Attach `english.mp3` and `mandarin.mp3` in Studio > Languages | Auto, Claude in Chrome | Nothing |
-| 11 | Post to Instagram with `--no-sources` | **Ask** | Which merged clips; the owner adds sources by hand |
+| 5 | Read the Thai script once in chat (`script`, /qwen-voice), cut it (`voice`) and compare what was heard | Auto | Hears it in the PR |
+| 6 | Render clip (each word of the Thai line appears as the voice says it), tracks, cover, caption, first comment | Auto | |
+| 7 | Check: `check`, pytest, voice starts, frames | Auto | |
+| 8 | Push the PR and send the files | Auto | |
+| 9 | Review | **Ask** | Changes, or ผ่าน, which merges the PR at once |
+| 10 | Nightly queue uploads as a public Short with its cover | Auto | Nothing; check Studio copyright notices next morning |
+| 11 | Attach `english.mp3` and `mandarin.mp3` in Studio > Languages | Auto, Claude in Chrome | Nothing |
+| 12 | Post to Instagram with `--no-sources` | **Ask** | Which merged clips; the owner adds sources by hand |
 
 ## What the agent cannot check
 
-Pronunciation, emotion, pacing and sound-effect loudness need the owner's ears at step 8. Timing is checked by measuring silences.
+Pronunciation, emotion, pacing and sound-effect loudness need the owner's ears at step 9. Timing is checked by measuring silences.

@@ -23,7 +23,8 @@ LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))   # 
 # As in make_clip.GRAPHICS: the fields each kind needs, and how long its words may be.
 GRAPHICS = {"bars": (("rows",), 16), "share": (("value", "label"), 26), "stages": (("stages",), 16), "map": (("places",), 16),
             "date": (("dates",), 22), "guard": (("by", "what"), 24), "switch": (("label", "to"), 24), "claim": (("who", "says", "level"), 34),
-            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18)}
+            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18), "solo": (("prop",), 24), "page": ((), 24)}
+MAX_LONE = 3                 # beats that take the whole screen, one of them at most a `page`
 CUED = {"prop": "items", "ai": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items"}
 COUNTS = {"rows": (2, 4), "stages": (2, 4), "places": (1, 4), "dates": (1, 3)}
 STATES = ("done", "now", "next", "stopped")
@@ -70,7 +71,7 @@ def names(js: Path, start: str, pattern: str) -> set[str]:
 ICONS = names(HERE / "graphics.js", "const ICONS = {", r'(\w+): "M') | names(KIT_JS, "Object.assign(ICONS, {", r'(\w+): "M')
 PLACES = names(KIT_JS, "const PLACES = {", r'"([^"]+)": \[')
 SCENES = {f.stem[6:] for f in PICTURES.glob("scene_*.webp")}
-_PROPS = {f.stem[5:] for f in PICTURES.glob("prop_*.webp")} - {"gavel_block", "calendar_page"}   # those two belong to the gavel and the calendar
+_PROPS = {f.stem[5:] for f in PICTURES.glob("prop_*.webp")} - {"gavel_block", "calendar_page", "hand_give", "hand_take"}   # these belong to the gavel, the calendar and a solo
 FILMS = {p[:-2] for p in _PROPS if p.endswith("_1") and {f"{p[:-1]}{i}" for i in (2, 3, 4)} <= _PROPS}   # props drawn as four frames
 PROPS = _PROPS - {f"{p}_{i}" for p in FILMS for i in (1, 2, 3, 4)} | FILMS
 POSES = {who: {f.stem.split("_", 2)[2] for f in PICTURES.glob(f"ai_{who.lower().replace(' ', '')}_*.webp")} for who in AIS}
@@ -126,6 +127,19 @@ def cast_problems(spec: dict, name: str) -> list[str]:
            ([f"{name}: a gentle clip shows no AI's mascot"] if n and spec.get("tone") == "gentle" else [])
 
 
+def lone_problems(spec: dict, name: str) -> list[str]:
+    """`solo` and `page` take the whole screen, so nothing else may be set on their beat."""
+    lone = {slot: g["type"] for slot, g in (spec.get("graphics") or {}).items() if isinstance(g, dict) and g.get("type") in ("solo", "page")}
+    out = [f"{name}: {len(lone)} beats take the whole screen, the most is {MAX_LONE}"] if len(lone) > MAX_LONE else []
+    if list(lone.values()).count("page") > 1:
+        out.append(f"{name}: the source page floats on one beat at most")
+    shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {}) | set(spec.get("effects") or {})
+    out += [f"{name} graphic {slot}: a {kind} takes the whole screen, and would hide this beat's picture, drawn place or effect" for slot, kind in lone.items() if slot in shown]
+    said = spec.get("beats_th") or []
+    return out + [f"{name} graphic {slot}: a {kind} needs one *word* in its Thai line, to show large" for slot, kind in lone.items()
+                  if slot[4:].isdigit() and int(slot[4:]) < len(said) and str(said[int(slot[4:])]).count("*") != 2]
+
+
 def problems(g: dict, where: str, said: str = "") -> list[str]:
     """What is wrong with one graphic, any kind: icons that don't exist, and the kit's own fields."""
     kind, out = g.get("type"), []
@@ -167,7 +181,7 @@ def problems(g: dict, where: str, said: str = "") -> list[str]:
             out.append(f"{where}: to must be 'on' or 'off'")
         if len(g.get("items") or []) > 3:
             out.append(f"{where}: a switch takes 3 items at most")
-    elif kind == "prop":
+    elif kind in ("prop", "solo"):
         prop, text = g.get("prop"), str(g.get("text", ""))
         if prop not in PROPS:
             out.append(f"{where}: there is no prop {prop!r}; use one of {', '.join(sorted(PROPS))}")
@@ -178,6 +192,8 @@ def problems(g: dict, where: str, said: str = "") -> list[str]:
             out.append(f"{where}: text {text!r} is over {PROP_TEXT} characters")
         if not isinstance(g.get("items", []), list) or len(g.get("items", [])) > 3:
             out.append(f"{where}: items is a list of up to 3 lines")
+        if g.get("hands") and not rests(g, said):
+            out.append(f"{where}: hands show something handed over; `because` must repeat the story's words for it")
     elif kind == "ai":
         out += ai_problems(g, where, said)
         if not isinstance(g.get("items", []), list) or len(g.get("items", [])) > 3:
@@ -268,7 +284,7 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
 
 def shows_drawing(spec: dict) -> bool:
     """A drawn place or prop is on screen, so the clip and its caption say what "Made with AI" means."""
-    return bool(spec.get("scenes")) or any(isinstance(g, dict) and (g.get("type") in ("prop", "ai", "versus") or '"prop_' in str(g).replace("'", '"'))
+    return bool(spec.get("scenes")) or any(isinstance(g, dict) and (g.get("type") in ("prop", "ai", "versus", "solo") or '"prop_' in str(g).replace("'", '"'))
                                            for g in (spec.get("graphics") or {}).values())
 
 
@@ -289,13 +305,17 @@ def sounds(g: dict) -> list[tuple[str, float]]:
         return [("mechanical-lock-light", 0.6) if g.get("held", True) else ("impact-light-firm", 1.2)]
     if kind == "switch":
         return [] if g.get("still") else [("click-toggle-medium", 0.85)]
-    if kind == "prop":
+    if kind == "solo" and g.get("hands"):
+        return [("pop-small-in", 0.2), ("whoosh-fast-soft", 1.2)]
+    if kind in ("prop", "solo"):
         act, items = ACTS.get(g.get("prop"), ("pop-small-in", 0.2)), g.get("items") or []
         return [act] + [("pop-small-in", s) for s in g.get("times") or [ITEMS_FROM + i * 0.5 for i in range(len(items))]]
     if kind == "ai":
         return [("pop-small-in", 0.2)] + [("pop-small-in", s) for s in g.get("times") or [0.7 + i * 0.6 for i in range(len(g.get("items") or []))]]
     if kind == "versus":
         return [("impact-light-firm", 0.45)]
+    if kind == "page":
+        return [("foley-paper-touch", 0.3)]
     return [("pop-small-in", 1.0)] if kind == "claim" else []
 
 
