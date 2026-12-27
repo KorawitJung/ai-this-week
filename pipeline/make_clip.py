@@ -823,13 +823,11 @@ def add_characters(clip_id: str, specs: Path = SPECS, out: Path = OUT, library: 
         src = library / str(g.get("person")).replace(" ", "_") / f"{g.get('pose')}.png"
         if not src.is_file():
             raise SystemExit(f"{src} is not in the library; `make_clip.py characters` lists the people and poses")
-        box = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-vf", "alphaextract,bbox=min_val=16", "-f", "null", "-"],
-                             capture_output=True, text=True, encoding="utf-8", check=True).stderr
-        top, bottom = (int(re.search(rf" {k}:(\d+)", box)[1]) for k in ("y1", "y2"))
+        _, top, _, tall = motion_kit.rows_used(src)
         dest = out / clip_id / character_file(g)
         dest.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf",
-                        f"crop=iw:{bottom - top + 1}:0:{top},scale=iw/2:-1:flags=lanczos", "-c:v", "libwebp", "-quality", "90",
+                        f"crop=iw:{tall}:0:{top},scale=iw/2:-1:flags=lanczos", "-c:v", "libwebp", "-quality", "90",
                         str(dest)], check=True)
         made.append(dest)
     return made
@@ -1085,7 +1083,7 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
                 out += [f"{where}: cue {c!r} is not in the spoken line, in this order"
                         for c, s in zip(cues, cue_spots(line, cues)) if s is None]
         words = [v for k, v in g.items() if isinstance(v, str)
-                 and k not in ("type", "join", "icon_a", "icon_b", "prop", "person", "pose", "because", "quote")]   # character_problems reads those
+                 and k not in ("type", "join", "icon_a", "icon_b", "prop", "person", "pose", "because", "quote", "lead")]   # character_problems and motion_kit read those
         if motion_kit.spelled(g.get("value"), said):   # the story says "two-thirds", the picture counts 2 in 3
             words.remove(g["value"])
         for part in (g.get("nodes") or []) + (g.get("points") or []) + (g.get("items") or []) + motion_kit.parts(g):
@@ -1131,10 +1129,8 @@ def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str
                 out.append(f"{where}: a quote card takes a neutral pose ({', '.join(NEUTRAL_POSES)})")
             if not any(person.lower() in f.lower() and re.search(rf"'{re.escape(words)}[.,!?]?'", f) for f in facts):
                 out.append(f"{where}: no fact naming {person} has these exact words in quotation marks")
-        elif not neutral:
-            because = str(g.get("because", "")).replace(",", "").strip()
-            if len(because.split()) < 2 or because.lower() not in said.lower():
-                out.append(f"{where}: {pose} shows an act or a feeling; `because` must repeat the story's words for it, or use p01")
+        elif not neutral and not motion_kit.rests(g, said):
+            out.append(f"{where}: {pose} shows an act or a feeling; `because` must repeat the story's words for it, or use p01")
         if not (root / str(spec.get("id")) / character_file(g)).is_file():
             out.append(f"{where}: {character_file(g)} is missing; run `make_clip.py characters {spec.get('id')}`")
     return out
@@ -1261,6 +1257,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
             elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?!\.?\d)", said) for d in digits):
                 out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
+    out += motion_kit.cast_problems(spec, name)
     out += motion_kit.scene_problems(spec, name, said)
     out += motion_kit.effect_problems(spec, name, said)
     out += effect_cue_problems(spec, name)
@@ -1451,7 +1448,7 @@ def main(argv: list[str]) -> int:
         if a.clip_id:
             print(*add_characters(a.clip_id), sep="\n")
         else:
-            for person in sorted(p for p in CHARACTERS.glob("*") if p.is_dir()):
+            for person in sorted(p for p in CHARACTERS.glob("*") if any(p.glob("p01_*.png"))):   # the kit's folders hold no people
                 print(f"{person.name.replace('_', ' ')}: {', '.join(f.stem for f in sorted(person.glob('*.png')) if f.stem[0] != 'e')}")
         return 0
     if argv[:1] == ["outliers"]:

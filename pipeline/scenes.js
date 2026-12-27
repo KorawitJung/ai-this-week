@@ -6,6 +6,7 @@ const ART = "../../pipeline/kit/", SCENE_W = 1360, SCENE_H = 765;
 const LOOK = {
   capitol: [400, 400], datacenter: [500, 400], courtroom: [540, 420], soc: [470, 400], stage: [545, 400], desk: [540, 330],
   press_room: [470, 440], newsroom: [430, 420], chip_fab: [450, 420], port: [430, 420], robot_factory: [500, 450], office: [420, 450],
+  arena: [420, 400], race: [430, 400], coder_room: [400, 400], agent_office: [380, 470], server_city: [400, 400], zero_gravity: [470, 400], library: [420, 420], app_street: [420, 420],
 };
 // what stands in front of a place and slides the other way, for depth
 const FRONT = { stage: "fg_audience", press_room: "fg_press_mics", courtroom: "fg_court_rail" };
@@ -14,6 +15,7 @@ const SCREENS = {
   stage: [[324, 251], [766, 140], [766, 547], [324, 547]],
   desk: [[414, 187], [675, 187], [675, 328], [414, 328]],
   newsroom: [[246, 181], [610, 197], [610, 410], [246, 415]],
+  arena: [[223, 100], [509, 124], [509, 299], [223, 291]],
 };
 const poly = (pts, fill, o) => `<path d="M${pts.map(p => p.join(" ")).join("L")}Z" fill="${fill}" opacity="${o.toFixed(3)}"/>`;
 const wave = (t, speed, from, to) => from + (to - from) * (0.5 + 0.5 * Math.sin(t * speed));

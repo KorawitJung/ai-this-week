@@ -30,6 +30,8 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | A setting or a rule turned on or off | `switch` |
 | Someone claims it, a paper reports it, it is confirmed | `claim` |
 | One thing the line is about: a ruling, a price, a leak | `prop` |
+| What one AI does, gets or refuses | `ai` |
+| Two AIs set against each other | `versus` |
 
 | type | Shows | Fields |
 |---|---|---|
@@ -42,6 +44,8 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | `switch` | a switch flipping, and up to 3 things it turns on or off | `label`, `to` "on" or "off", `items`, `still` (true when nobody flips it) |
 | `claim` | how sure it is | `who`, `says`, `level` `alleged`, `claimed`, `reported` or `confirmed`, `icon_a`, `note` |
 | `prop` | one drawn thing doing what it does, with a label and up to 3 short lines | `prop`, `label`, `items`, `text` (only on a prop with a blank face) |
+| `ai` | an AI's mascot or fighter, with a label and up to 3 short lines | `who`, `pose`, `label`, `items`; `because` (unless the pose is plain) |
+| `versus` | two AIs on their name plates, a badge landing between them | `a` and `b` {who, pose, label}, `because`, `lead` ("a" or "b", only when the story puts one ahead; its plate is lime) |
 | `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
 | `checklist` | points ticked one by one | `items` |
 | `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
@@ -79,13 +83,37 @@ Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
 - Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
 - Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
 
-`cues` on `flow`, `checklist`, `character`, `prop` (its `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
+`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
 
 ## The kit's pictures
 
-`pipeline/kit/` holds 100 pictures the owner made with Gemini in the drawn people's style (2026-12-26): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
+`pipeline/kit/` holds 301 pictures the owner made with Gemini or supplied (2026-12-26 and 27): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect, `ai_` an AI, `logo_` its brand's logo. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, an AI, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
 
-To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-2d-clips/cut_kit.mjs`, then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
+To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-2d-clips/cut_kit.mjs` (`cut_fighters.mjs` for the fighters), then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
+
+## The AIs
+
+`{"type": "ai", "who": "Claude", "pose": "work", "label": "Checks its work"}`. Each wears its brand's logo, and the logo stands beside the name again. An AI is refused unless the story names it or its company (`AIS` in `motion_kit.py`), in a gentle clip, and on more than 3 beats.
+
+| who | Mascot | Poses |
+|---|---|---|
+| `Claude`, `ChatGPT`, `Gemini`, `Grok`, `Antigravity` | a sun, a sprout in a space helmet, a star, a cat, an astronaut | `hello` `explain` `think` `work` `win` `worried` `surprised` `sleep` |
+| `Copilot`, `Cursor`, `DeepSeek`, `Perplexity`, `Meta AI`, `Qwen`, `Kimi`, `Mistral` | a pilot, a cube, a whale, an owl, a sprite, a capybara, a rabbit, a cat | `hello` `work` `win` `worried` |
+
+Four also come as fighters, whole (`fight_`) or as a face in a frame (`face_`):
+
+| who | Fighter poses |
+|---|---|
+| `Claude` | `fight_arms_crossed` `fight_block` `fight_guard` `fight_lunge` `fight_strike` `fight_back`, `face_glare` `face_smirk` `face_stern` `face_strain` |
+| `ChatGPT` | `fight_punch` `fight_back`, `face_smirk` |
+| `Gemini` | `fight_palm` `fight_stance`, `face_smirk` |
+| `Grok` | `fight_power` `fight_crouch` `fight_kick`, `face_grin` |
+
+- `hello`, `explain`, `think` and `work` are plain. Every other pose, every fighter and every `versus` needs `because`: two or more of the story's own words for that result, feeling or contest.
+- Mascots suit most news. Fighters are for a contest the story reports, or an AI that blocks or refuses something. Keep the two styles apart within one `versus`.
+- `win` in a `versus` goes only to the `lead`. No `lead` when the only source is the winner's own claim; say whose test it is in the line.
+- Pick the poses the same way for every company, Anthropic's included.
+- An AI covers the picture's lower right corner; a `versus` covers both lower corners, so its `Made with AI` tag moves to the top.
 
 ## Drawn props
 
@@ -100,11 +128,15 @@ To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts
 - Screens: `phone_blank`\*, `laptop_blank`\*, `window_blank`\*, `app_tile`\*, `cursor`
 - Robots and work: `robot_humanoid`, `robot_arm`, `hard_hat`, `id_badge`, **`car`** (drives in)
 - World: `globe`, `flag_us`, `flag_china`, `flag_eu`; a flag only when the story names the country
+- Using an AI: **`typing`**, `prompt_bar`, `chat_window`, `voice`, `video`, **`picture`** (paints itself), `research`
+- Building with AI: `code_editor`, `terminal`, `bug`, `api_key`, `connector`, `tool_belt`, `agent_boss`, `agent_team`
+- Inside a model: **`net`**, `weights`, `memory`, **`context`** (fills up and spills), `dizzy` (a made-up answer), `mask` (a fake)
+- Release, limits, ranking: **`launch`** (a box bursts open), `open_box` (opened to all), `vault` (kept closed), **`limit`** (runs into the red), `barrier`, **`versus`**, `leaderboard`, `medal`, `finish_flag`
 - Results and gadgets: `trophy`, `winner_podium`, `smart_glasses`, `camera`, `grad_cap`
 
 \* has a blank face: `text`, up to 10 characters, goes on it (`"text": "$67.50"`).
 
-A prop shows what the line says and no more: no gavel before a court has ruled, no broken shield or open lock unless something got through, no trophy for a claim.
+A prop shows what the line says and no more: no gavel before a court has ruled, no broken shield or open lock unless something got through, no trophy or medal for a claim, no `open_box` for a model whose weights stay closed. `typing`, `picture`, `net`, `context`, `launch` and `limit` are four pictures each and can't be icons.
 
 ## Drawn places
 
@@ -124,6 +156,14 @@ A prop shows what the line says and no more: no gavel before a court has ruled, 
 | `port` | exports, tariffs, trade |
 | `robot_factory` | robots, production |
 | `office` | jobs, hiring, layoffs, AI at work |
+| `arena` | models compared; `text` goes on the big screen |
+| `race` | who is ahead, release after release |
+| `coder_room` | coding with AI, one person's work |
+| `agent_office` | agents working by themselves |
+| `server_city` | computing power on a large scale |
+| `zero_gravity` | Antigravity; something put on hold |
+| `library` | training data, copyright, research |
+| `app_street` | apps, stores, a new product |
 
 A scene is for a beat with no true picture of its own: at most 3 a clip, never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 10 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
 
@@ -148,12 +188,16 @@ These run by themselves. `"fx": false` in the spec turns every effect off; a gen
 | `alarm` | an attack, a leak, a warning; stays in the corner |
 | `confetti` | a launch or a record the story reports, never bad news |
 | `focus`, `speed` | look here; things speed up |
+| `claude`, `chatgpt`, `gemini`, `grok`, `antigravity` | that AI arrives or answers, in its brand's colours; refused when the story does not name it |
+| `send`, `tokens` | a request goes out; text turns into tokens |
+| `glitch` | an outage, a wrong answer |
+| `levelup`, `clash` | a better version the story measures; two rivals meet |
 | `circle`, `arrow`, `cross`, `underline` | a pen mark on a real picture. Needs `x`, `y` and `size` |
 | `note` (40 characters), `card` (12), `sticky` (28) | words on paper stuck over the picture. Needs `text` |
 
 `x` and `y` are the middle and `size` the width, in percent of the picture box, `turn` leans it in degrees. `cue`, one word of the spoken line, starts it on that word; otherwise it starts by itself in the first second, after a new topic's band. A mark must sit on the very thing the line names, so render and look at the frame. The picture under a mark holds still, and the effect goes when that picture does.
 
-After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn.
+After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn. `python pipeline/preview_kit.py ai.mp4 ai` does the same for the AIs and their pictures, with 9.
 
 ## Writing
 
@@ -183,6 +227,7 @@ edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the ho
 | A `switch` flips | `click-toggle-medium` |
 | A `guard` shield goes up, or lets one through | `mechanical-lock-light`, `impact-light-firm` |
 | A `checklist` tick | `writing-pen-tick` |
-| A `stamp` lands | `impact-light-firm` |
+| A `stamp` or a `versus` badge lands | `impact-light-firm` |
+| An `ai` or one of its lines appears | `pop-small-in` |
 | A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |
 | Recap cards 1 to 3 | `tone-step-1` to `tone-step-3` |

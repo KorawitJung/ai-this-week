@@ -1,7 +1,7 @@
 // Effects over a beat's picture, from `effects` in the spec: the owner's pictures (pipeline/kit/fx_*.webp), played as cartoon
 // frames. x and y are the middle and `size` the width, in percent of the picture; motion_kit.py gives the start and the sound.
 const MARKS = ["circle", "arrow", "cross", "underline"];
-const FX_AT = { impact: [50, 50, 74], puff: [50, 52, 74], spark: [50, 48, 60], confetti: [50, 46, 100], crack: [50, 50, 96], alarm: [84, 24, 30], note: [50, 44, 78], card: [50, 46, 52], sticky: [50, 46, 46] };
+const FX_AT = { claude: [50, 50, 70], chatgpt: [50, 50, 70], gemini: [50, 50, 70], grok: [50, 50, 84], antigravity: [50, 48, 76], send: [50, 50, 76], tokens: [50, 50, 84], glitch: [50, 50, 90], levelup: [50, 50, 70], clash: [50, 50, 90], impact: [50, 50, 74], puff: [50, 52, 74], spark: [50, 48, 60], confetti: [50, 46, 100], crack: [50, 50, 96], alarm: [84, 24, 30], note: [50, 44, 78], card: [50, 46, 52], sticky: [50, 46, 46] };
 const fxImg = (name, x, y, size, move = "", style = "") =>
   `<img class="art_" decoding="sync" src="${ART}fx_${name}.webp" style="position:absolute;left:${x}%;top:${y}%;width:${size}%;height:auto;object-fit:fill;transform:translate(-50%,-50%) ${move};${style}">`;
 // four frames of `each` seconds; the last one stays for `hold` and fades. It grows a little inside each frame, so it never looks stuck
@@ -25,6 +25,9 @@ const EFFECTS = {
   focus: t => t > 1 ? "" : fxImg(`focus_${Math.floor(t * 6) % 2 ? "b" : "a"}`, 50, 50, 101, "", `height:101%;opacity:${Math.min(1, (1 - t) / 0.25).toFixed(3)}`),
   speed: t => t > 0.6 ? "" : fxImg(`speed_${Math.floor(t * 12) % 2 ? "b" : "a"}`, -60 + 220 * t / 0.6, 50, 120, "", "height:104%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)"),
 };
+// the AI set: four frames once; what builds something stays on its last frame a little longer. Five wear a brand's colours
+for (const [m, each, hold] of [["claude", 0.11, 0.2], ["chatgpt", 0.13, 0.25], ["gemini", 0.13, 0.25], ["grok", 0.09, 0.15], ["antigravity", 0.2, 0.35], ["send", 0.17, 0.4], ["tokens", 0.18, 0.7], ["glitch", 0.12, 0.12],
+  ["levelup", 0.17, 0.6], ["clash", 0.13, 0.25]]) EFFECTS[m] = (t, at) => play(m, t, each, hold, at);
 // a pen mark draws itself: the ring follows its own line round, the rest open from their left end
 for (const m of MARKS) EFFECTS[m] = (t, [x, y, size], e) => {
   const k = 100 * ease(t, 0, 0.55), mask = m === "circle" ? `conic-gradient(from 25deg,#000 ${k}%,transparent ${k}%)` : `linear-gradient(90deg,#000 ${k}%,transparent ${k}%)`;

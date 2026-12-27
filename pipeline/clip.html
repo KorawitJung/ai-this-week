@@ -22,6 +22,7 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 .pic .wide{object-fit:contain;position:relative}
 .pic .bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px)}
 .lab{position:absolute;left:12px;bottom:12px;font:700 16px/1.2 var(--sans);background:var(--coral);color:var(--ink);padding:6px 10px}
+.two .lab{bottom:auto;top:12px}   /* the left one of two AIs would stand on it */
 /* hook */
 #hook .pic{left:40px;right:40px;top:110px;height:600px}
 #hook h1{position:absolute;left:40px;right:40px;top:745px;font-size:62px;line-height:1.3;font-weight:700}
@@ -56,6 +57,14 @@ mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-bre
 /* a drawn person stands on the panel's right side and rises over the picture's lower edge */
 #who{position:absolute;left:42px;right:42px;top:480px;height:432px;overflow:hidden}
 #who img{position:absolute;right:0;bottom:0;width:232px;display:none}
+/* an AI's mascot or fighter; two of them stand on the name plates of a versus */
+#who img.ai{width:auto;max-width:250px;max-height:310px;transform-origin:50% 100%}
+#who img.fight{max-height:410px}
+#who img.face{width:236px;height:236px;background:var(--hair);border:4px solid var(--ink)}
+#who img.left,#who img.right{bottom:74px;max-width:252px;max-height:270px}
+#who img.fight.left,#who img.fight.right{max-height:350px}
+#who img.left{right:auto;left:14px}
+#who img.right{right:14px}
 #sub{position:absolute;left:40px;right:40px;top:940px;min-height:150px;padding:24px 26px;font-size:40px;line-height:1.4;font-weight:700;display:flex;align-items:center}
 #sub.fig{flex-direction:column;align-items:flex-start;gap:6px}
 #sub .num{font-size:110px;line-height:1;color:var(--ink);letter-spacing:-2px}
@@ -172,7 +181,10 @@ const art = k => {
 // Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
 const people = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
-who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("");
+const cast = Object.entries(D.graphics || {}).flatMap(([slot, g]) => castOf(g).map(c => [slot, c]));   // and with an AI's mascot
+who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slot}" src="${esc(g.file)}">`).join("") + cast.map(([slot, c]) => `<img decoding="sync" class="${c.cls}" data-beat="${slot}" src="${esc(c.src)}">`).join("");
+// A pose that reaches out has a wider picture than the usual 540: the body keeps its size and its place.
+who.querySelectorAll("img:not(.ai)").forEach(e => e.onload = () => { const w = 232 * e.naturalWidth / 540; if (w > 232) { e.style.width = `${w}px`; e.style.right = `${(232 - w) / 2}px`; } });
 document.getElementById("note").textContent = people.length || D.drawing || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
 // A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
@@ -302,6 +314,7 @@ const renderScene = function (sec) {
   const p = whole ? (sec - a) / len : local, n_ = Math.min(set.length - 1, Math.floor(p * set.length)), il = p * set.length - n_;
   const box = document.querySelector(`#${scene} [data-slot]`), place = scene === "story" && (D.scenes || {})[`beat${k}`];
   story.classList.toggle("g", !!g);   // first, since the picture's height depends on it
+  story.classList.toggle("two", !!g && g.type === "versus");
   const e = scene === "story" && (D.effects || {})[`beat${k}`], since = scene === "story" ? local * T.beat_each[k] : 0;
   const seeking = place ? showScene(box, place, since, T.beat_each[k]) : showPic(box, set[n_], il, len / set.length, !!g, e && MARKS.includes(e.name));
   // an effect belongs to the picture it starts on, and goes when the next picture comes
@@ -327,7 +340,7 @@ const renderScene = function (sec) {
   who.querySelectorAll("img").forEach(e => {
     e.style.display = e.dataset.beat === `beat${k}` ? "block" : "none";
     e.style.opacity = step;
-    e.style.transform = `translateX(${90 * (1 - step)}px)`;
+    e.style.transform = `translateX(${(e.classList.contains("left") ? -90 : 90) * (1 - step)}px)` + (e.classList.contains("ai") && !e.classList.contains("face") ? ` scaleY(${(1 + 0.012 * Math.sin(at * 3.2)).toFixed(4)})` : "");   // a mascot breathes
   });
   const fig = D.beats[k].match(/#(.+?)#/), thb = `<span class="thb">${mark(D.beats_th[k].replace(/#/g, ""))}</span>`;
   sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${roll(fig[1], at)}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;
