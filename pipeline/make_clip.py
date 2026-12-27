@@ -94,7 +94,10 @@ CUED.update(motion_kit.CUED)
 # The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
 # repository, so `characters` copies only the poses a clip uses into the clip's own folder.
 CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
-MAX_CHARACTERS = 3
+# Drawn people, AI mascots, drawn places and `effects`, counted together: at least this many in a clip from DRAWN_FROM on
+# (owner, 2026-12-28; before that, at most 3 of each). A gentle clip has none.
+MIN_DRAWN = 5
+DRAWN_FROM = "2026-12-28"
 NEUTRAL_POSES = ("p01", "ref01", "ref02", "ref03")
 WRONG_POSES = {("Donald Trump", "p04"), ("Mark Zuckerberg", "p04")}   # "point three" drawn with more than three fingers
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
@@ -1174,12 +1177,22 @@ def effect_cue_problems(spec: dict, name: str) -> list[str]:
     return [f"{name} effect {slot}: cue {cue!r} is not in the spoken line" for slot, cue in cued.items() if cue_spots(lines.get(slot, ""), [cue]) == [None]]
 
 
+def drawn_problems(spec: dict, name: str) -> list[str]:
+    """Too few drawn things in a clip. What each may show still rests on the story: see the checks of each kind."""
+    if spec.get("tone") == "gentle" or str(spec.get("id", ""))[:10] < DRAWN_FROM:
+        return []
+    kinds = [g.get("type") for g in (spec.get("graphics") or {}).values() if isinstance(g, dict)]
+    n = {"drawn people": sum(k in ("character", "quote") for k in kinds), "AI mascots": sum(k in ("ai", "versus") for k in kinds),
+         "drawn places": len(spec.get("scenes") or {}), "effects": len(spec.get("effects") or {})}
+    if sum(n.values()) >= MIN_DRAWN:
+        return []
+    return [f"{name}: {sum(n.values())} drawn things ({', '.join(f'{v} {k}' for k, v in n.items())}), needs at least {MIN_DRAWN} together"]
+
+
 def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
     """A drawing of a real person must not say more than the news: the story names them, a pose that shows an act or a
     feeling rests on the story's own words, and a quote card holds only words a cited page puts in quotation marks."""
     out, drawn = [], characters(spec)
-    if len(drawn) > MAX_CHARACTERS:
-        out.append(f"{name}: {len(drawn)} beats show a drawn person, the most is {MAX_CHARACTERS}")
     if drawn and spec.get("tone") == "gentle":
         out.append(f"{name}: a gentle clip shows no drawn person")
     plain = lambda s: re.sub(r"\s+", " ", re.sub("[\"\u2018\u2019\u201c\u201d]", "'", str(s))).strip()  # noqa: E731
@@ -1342,6 +1355,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
     out += motion_kit.effect_problems(spec, name, said)
     out += effect_cue_problems(spec, name)
     out += character_problems(spec, name, said, root)
+    out += drawn_problems(spec, name)
     out += lesson_problems(spec, name)
     texts += [str(t.get("label", "")) for t in spec.get("topics") or [] if isinstance(t, dict)]
     if not str(story.get("url", "")).startswith("https://"):

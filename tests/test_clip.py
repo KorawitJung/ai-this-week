@@ -524,11 +524,10 @@ def test_a_pose_that_shows_a_result_is_allowed_on_the_storys_words():
     assert kit_problems("ai", who="ChatGPT", said="OpenAI said so on Dec 16") == ""   # the company's news may show its product
 
 
-def test_ai_mascots_are_few_and_never_in_a_loss():
+def test_ai_mascots_are_never_in_a_loss():
     import motion_kit
     ai = lambda n: {f"beat{i}": {"type": "ai", **KIT["ai"]} for i in range(n)}  # noqa: E731
-    assert motion_kit.cast_problems({"graphics": ai(3)}, "clip") == []
-    assert "the most is 3" in " ".join(motion_kit.cast_problems({"graphics": ai(4)}, "clip"))
+    assert motion_kit.cast_problems({"graphics": ai(4)}, "clip") == []
     assert "gentle clip shows no AI's mascot" in " ".join(motion_kit.cast_problems({"graphics": ai(1), "tone": "gentle"}, "clip"))
 
 
@@ -560,7 +559,7 @@ def test_a_drawn_place_must_exist_stand_alone_and_invent_nothing():
     assert "name must be one of" in check({"beat0": "beach"})
     assert "no such beat" in check({"beat9": "courtroom"})
     assert "would hide it" in check({"beat0": "courtroom"}, images=[{"on": "beat0"}])
-    assert "the most is" in check({f"beat{i}": "courtroom" for i in range(4)})
+    assert check({f"beat{i}": "courtroom" for i in range(4)}) == ""   # no most since 2026-12-28
     assert "gentle clip shows no drawn place" in check({"beat0": "courtroom"}, tone="gentle")
     assert "over 14 characters" in check({"beat0": {"name": "stage", "text": "Far too long a title"}})
     assert "7 is not a figure" in check({"beat0": {"name": "stage", "text": "V7"}})
@@ -579,7 +578,7 @@ def test_an_effect_must_exist_point_at_something_and_invent_nothing():
     assert effect_check({"beat0": "spark", "beat1": {"name": "circle", "x": 40, "y": 62, "size": 30}, "beat2": {"name": "card", "text": "$67.50"}}) == ""
     assert "name must be one of" in effect_check({"beat0": "explosion"})
     assert "no such beat" in effect_check({"beat9": "spark"})
-    assert "the most is 3" in effect_check({f"beat{i}": "spark" for i in range(4)})
+    assert effect_check({f"beat{i}": "spark" for i in range(4)}) == ""   # no most since 2026-12-28
     for off in ({"tone": "gentle"}, {"fx": False}):
         assert "plays no effects" in effect_check({"beat0": "spark"}, **off)
     assert "needs x, y and size" in effect_check({"beat0": "arrow"})
@@ -749,7 +748,7 @@ def test_a_quote_card_holds_only_words_a_page_puts_in_quotation_marks(tmp_path):
     assert "takes a neutral pose" in " ".join(problems(spec, "clip", root))
 
 
-def test_drawn_people_are_few_never_in_a_loss_and_always_disclosed(tmp_path):
+def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
     spec, root = _drawn(tmp_path)
     assert "Made with AI" in make_clip.caption({**spec, "images": NEWS})
     assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
@@ -760,7 +759,18 @@ def test_drawn_people_are_few_never_in_a_loss_and_always_disclosed(tmp_path):
         assert "Made with AI" in js.split(f"\n  {kind}(g, t")[1].split("\n  },")[0]
     assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
     spec["graphics"] = {f"beat{i}": spec["graphics"]["beat0"] for i in range(4)}
-    assert "the most is 3" in " ".join(problems(spec, "clip", root))
+    assert problems(spec, "clip", root) == []
+
+
+def test_a_clip_needs_five_drawn_things_together_unless_it_is_gentle_or_older():
+    """Owner, 2026-12-28: people, mascots, places and effects count together, at least 5 a clip."""
+    new = {"id": make_clip.DRAWN_FROM + "-1", "scenes": {"beat0": "stage"}, "effects": {"beat0": "spark", "beat1": "puff"},
+           "graphics": {"beat1": {"type": "ai", **KIT["ai"]}, "beat2": {"type": "flow"}}}
+    assert "4 drawn things (0 drawn people, 1 AI mascots, 1 drawn places, 2 effects), needs at least 5" in " ".join(make_clip.drawn_problems(new, "clip"))
+    assert make_clip.drawn_problems({**new, "graphics": {**new["graphics"], "beat3": {"type": "character"}}}, "clip") == []
+    assert make_clip.drawn_problems({**new, "tone": "gentle"}, "clip") == []
+    assert make_clip.drawn_problems({**new, "id": "2026-12-27-1"}, "clip") == []
+    assert "drawn things" in " ".join(problems({**GOOD, "id": new["id"]}, "clip"))   # the full check asks for them too
 
 
 def test_characters_copies_only_the_poses_a_clip_names(tmp_path):
