@@ -439,7 +439,10 @@ def test_a_chat_graphic_says_it_is_a_mock_up():
 
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
     js = "".join((CODE / "pipeline" / f).read_text(encoding="utf-8") for f in ("graphics.js", "kit.js"))
-    assert all(f"\n  {kind}(g, t" in js for kind in make_clip.GRAPHICS)
+    whole = {"solo", "page"}   # these two take the whole screen, so clip.html draws them
+    assert all(f"\n  {kind}(g, t" in js for kind in set(make_clip.GRAPHICS) - whole)
+    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    assert all(f'g.type === "{kind}"' in page for kind in whole)
 
 
 KIT = {
@@ -454,6 +457,8 @@ KIT = {
     "prop": {"prop": "price_tag", "text": "$67.50", "label": "2GB board", "items": ["$35 before"]},
     "ai": {"who": "Claude", "pose": "hello", "label": "Anthropic's model", "items": ["on Dec 16"]},
     "versus": {"a": {"who": "Gemini", "pose": "win", "label": "Google's Gemini"}, "b": {"who": "Claude", "pose": "fight_guard"}, "lead": "a", "because": "Gemini beats Claude"},
+    "solo": {"prop": "folder", "text": "Data"},
+    "page": {},
 }
 KIT_FACTS = "A 2GB board was $35 and now costs $67.50. Fewer than one in five, 1 in 5, on Dec 16, for 2027. Gemini beats Claude in one test."
 
@@ -589,6 +594,35 @@ def test_an_effect_starts_at_its_word_and_never_under_the_new_topics_band():
     got = make_clip.timed_effects(spec, t)
     assert 2 < got["beat0"]["at"] < 6 and got["beat2"]["at"] == 1.0
     assert ("digital-glitch-subtle", round(make_clip.voice_starts(spec, t)["beat0"] + got["beat0"]["at"], 3)) in make_clip.sound_effects(spec, t)
+
+
+def test_a_cue_takes_its_second_from_the_voice_when_the_voice_has_word_times():
+    words = [[0.0, "ต่อ"], [0.4, "ได้"], [2.5, "TikTok"], [4.1, "แล้ว"], [4.4, "ก็"], [4.9, "YouTube"]]
+    assert make_clip.cue_seconds("ต่อได้ TikTok แล้วก็ YouTube", ["TikTok", "YouTube"], 6.0, words) == [2.5, 4.9]
+    guess = make_clip.cue_seconds("ต่อได้ TikTok แล้วก็ YouTube", ["TikTok", "YouTube"], 6.0)
+    assert 0 < guess[0] < guess[1] < 6 and make_clip.cue_seconds("a", ["b"], 6.0, words) == [None]
+
+
+def test_word_times_are_read_beside_the_voice_file_and_follow_the_clips_speed(tmp_path):
+    (tmp_path / "abc.json").write_text('[[1.0, "x"]]', encoding="utf-8")
+    lines = [("beat0", tmp_path / "abc-x1.25-lv2.mp3", 3.0), ("beat1", tmp_path / "old-x1.0-lv2.mp3", 3.0)]
+    assert make_clip.word_times({"speed": 1.25}, lines) == {"beat0": [[0.8, "x"]]}
+
+
+def test_a_whole_screen_beat_stands_alone_and_hands_rest_on_the_story():
+    import motion_kit
+    solo = {"type": "solo", "prop": "folder", "text": "Data"}
+    spec = {"beats": ["a"] * 4, "beats_th": ["ก *ข*"] * 4, "graphics": {"beat0": solo, "beat2": {"type": "page"}}}
+    assert motion_kit.lone_problems(spec, "clip") == [] and make_clip.graphic_problems(spec, "clip", "") == []
+    assert motion_kit.shows_drawing(spec)
+    crowded = {**spec, "images": [{"on": "beat0"}], "scenes": {"beat2": "soc"}}
+    assert sum("takes the whole screen" in p for p in motion_kit.lone_problems(crowded, "clip")) == 2
+    assert "one *word*" in motion_kit.lone_problems({**spec, "beats_th": ["ก"] * 4}, "clip")[0]
+    found = " ".join(motion_kit.lone_problems({**spec, "graphics": {f"beat{i}": {"type": "page"} for i in range(4)}}, "clip"))
+    assert "the most is 3" in found and "one beat at most" in found
+    hands = {**solo, "hands": True, "because": "send it out"}
+    assert motion_kit.problems(hands, "x", "files send it out") == [] and "handed over" in motion_kit.problems(hands, "x", "files")[0]
+    assert "no prop" in motion_kit.problems({"type": "solo", "prop": "hand_give"}, "x")[0]
 
 
 def test_the_page_and_the_checks_name_the_same_pictures():
@@ -944,7 +978,47 @@ def test_the_mandarin_track_is_its_own_file_as_long_as_the_clip(tmp_path):
     assert abs(make_clip.seconds_of(track) - make_clip.seconds_of(tmp_path / "clip.mp4")) < 0.1
 
 
-def test_every_voice_is_andrew():
+def test_new_clips_have_the_voice_lu_feng_and_older_ones_keep_andrew():
+    spec = {**_voiced(), "id": make_clip.LU_FENG_FROM + "-1"}
+    says = lambda s: " ".join(make_clip.problems(s, "clip"))  # noqa: E731
+    assert "have the voice lufeng" in says(spec) and "voice lufeng" not in says({**spec, "voice": "lufeng"}) and "voice lufeng" not in says(_voiced())
+    assert "voice must be" in says({**spec, "voice": "x"}) and "one mood each" in says({**spec, "voice": "lufeng", "feel": {"beat0": "bored"}})
+
+
+def test_the_new_voice_keeps_names_and_spells_figures():
+    import reading
+    assert reading.out_loud("ทีม JFrog พบกว่า 40 แห่ง เมื่อ 23 ธันวาคม") == "ทีม JFrog พบกว่าสี่สิบแห่ง เมื่อยี่สิบสามธันวาคม"
+    assert reading.out_loud("GPT-5 ลด 9.6% จาก 1,200") == "GPT-5 ลดเก้าจุดหกเปอร์เซ็นต์ จากหนึ่งพันสองร้อย"
+    assert make_clip.cue_spots(reading.out_loud("พบกว่า 40 แห่งบน Hugging Face"), ["40", "Hugging Face"])[1] is not None
+
+
+def test_a_line_not_read_yet_stops_the_render_and_never_falls_back(tmp_path):
+    spec = {**_voiced(), "voice": "lufeng"}
+    with pytest.raises(SystemExit, match="not read yet: hook"):
+        make_clip.speak(spec, tmp_path, lambda *a: pytest.fail("Andrew must not read it"))
+    assert make_clip.script_lines(spec)[0][0] == "hook" and make_clip.script_lines(spec)[-1][0] == "close"
+    import reading
+    assert reading.sheet(make_clip.script_lines(spec, ["beat2"]), make_clip.feels(spec)) == "[serious] แต่ต้องดูให้ดี"
+
+
+def test_a_reading_is_cut_at_its_pauses_and_every_word_gets_its_second():
+    import reading
+    lines = [("hook", "พบ กว่าสี่สิบแห่ง"), ("close", "ยังไม่ยืนยัน")]
+    heard = [[0.0, 0.4, "พบ"], [0.5, 1.0, "กว่า"], [1.0, 1.6, " 40"], [1.6, 2.0, "แห่ง"], [3.0, 3.5, "ยัง"], [3.5, 4.5, "ไม่ยืนยัน"]]
+    one, two = reading.places(lines, heard, [(0.4, 0.5), (2.1, 3.0)], 4.6)
+    assert (one["to"], two["from"], one["heard"]) == (2.18, 2.95, 1.0)
+    assert "".join(w for _, w in one["words"]) == lines[0][1] and one["words"][1][0] == 0.5 and two["words"][0][0] == 0.05
+    with pytest.raises(SystemExit, match="no pause found"):
+        reading.places(lines, heard, [(0.4, 0.5)], 4.6)
+
+
+def test_nothing_in_the_pipeline_can_call_the_qwen_plan():
+    """The plan bans calls from scripts, and the key could be lost."""
+    code = "".join(p.read_text(encoding="utf-8") for p in (CODE / "pipeline").glob("*.py")).lower()
+    assert not any(word in code for word in ("qwencloud", "token_plan", "dashscope", "sk-sp-"))
+
+
+def test_the_extra_tracks_are_andrew():
     assert make_clip.VOICE["voice"] == make_clip.EN_VOICE == "en-US-AndrewMultilingualNeural"
 
 

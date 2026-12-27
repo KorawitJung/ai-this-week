@@ -8,7 +8,7 @@ This repository makes two things:
 **Site:** https://korawitjung.github.io/ai-this-week/
 **Studio (carousel slides and captions of past Top 5s, not linked from the site):** https://korawitjung.github.io/ai-this-week/studio.html
 
-GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with the free Andrew voice (edge-tts).
+GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with the voice Long An Lu Feng (Qwen, read in chat) in Thai and the free Andrew voice (edge-tts) on the extra tracks.
 
 ## How it works
 
@@ -34,7 +34,7 @@ Each day the 2 strongest stories among all the [AI Daily](https://github.com/Kor
 
 - **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
 - **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
-- **`pipeline/make_clip.py`** voices each line with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
+- **`pipeline/make_clip.py`** cuts the Thai reading into lines, voices the extra tracks with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. That merges the pull request and puts the clips in the YouTube queue. Claude then attaches the English and Mandarin tracks in YouTube Studio.
 
 A clip opens with a screenshot of its source, tells the story with a motion graphic per beat, recaps it in three cards and ends on its takeaway. Clips dated before 2026-12-19 are frozen; their history is in git.
@@ -67,7 +67,7 @@ python pipeline/make_clip.py english <id>                      # english.mp3 aga
 python pipeline/make_clip.py mandarin <id>                     # mandarin.mp3 again
 ```
 
-Rendering needs Playwright's Chromium, `ffmpeg` and `uvx` (for edge-tts).
+Rendering needs Playwright's Chromium, `ffmpeg` and `uv` (for edge-tts, and for the local model that times the Thai words).
 
 The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
 

@@ -99,6 +99,7 @@ const FACES = {
   price_tag: [0.37, 0.31, 0.46, 0.3, -14],
   speech_bubble: [0.18, 0.22, 0.64, 0.45],
   coin: [0.26, 0.26, 0.48, 0.48],
+  folder: [0.22, 0.44, 0.58, 0.32, 0, "#f5f1e8"],
 };
 const SIZE = 290;   // a prop's picture in the panel; the thing itself fills about three quarters of it
 const pic = (name, extra = "", s = SIZE) => `<image class="art_" decoding="sync" href="../../pipeline/kit/prop_${name}.webp" x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" ${extra}/>`;
@@ -163,8 +164,19 @@ for (const f of ["flag_us", "flag_china", "flag_eu"]) PROP_ACTS[f] = t => at_(`t
 const face = (name, t, text) => {
   const f = FACES[name], s = String(text || "");
   if (!f || !s) return "";
-  const [x, y, w, h, lean = 0] = f, size = Math.min(h * SIZE * 0.62, fit(s, 90, w * SIZE * 0.96)), cx = (x + w / 2 - 0.5) * SIZE, cy = (y + h / 2 - 0.5) * SIZE;
-  return `<g transform="translate(${cx} ${cy}) rotate(${lean})" opacity="${ease(t, name === "calendar" ? 0.7 : 0.45, 0.3)}">${txt(0, size * 0.35, s, size)}</g>`;
+  const [x, y, w, h, lean = 0, color = INK] = f, size = Math.min(h * SIZE * 0.62, fit(s, 90, w * SIZE * 0.96)), cx = (x + w / 2 - 0.5) * SIZE, cy = (y + h / 2 - 0.5) * SIZE;
+  return `<g transform="translate(${cx} ${cy}) rotate(${lean})" opacity="${ease(t, name === "calendar" ? 0.7 : 0.45, 0.3)}">${txt(0, size * 0.35, s, size, color)}</g>`;
+};
+
+// The one thing of a `solo` beat, large in the middle of the screen. With `hands` it goes from one hand to the other; the sleeves
+// run off the screen's edges. 720 wide, as the screen.
+const soloArt = (g, t) => {
+  const act = PROP_ACTS[g.prop], thing = (act ? act(t, g) : at_(`translate(0 ${3 * Math.sin(t * 2.2)})`, pic(g.prop))) + face(g.prop, t, g.text), k = ease(t, 0.05, 0.2);
+  if (!g.hands) return `<svg viewBox="0 0 720 520">${at_(`translate(360 260) scale(${(1.7 * (0.6 + 0.4 * hop(t, 0.05, 0.45))).toFixed(3)})`, `<g opacity="${k}">${thing}</g>`)}</svg>`;
+  const give = ease(t, 0, 0.5), take = ease(t, 0.35, 0.5), pass = ease(t, 1, 0.8), bob = 4 * Math.sin(t * 2);
+  const hand = (name, x) => `<image class="art_" decoding="sync" href="../../pipeline/kit/prop_hand_${name}.webp" x="${x}" y="${120 + bob}" width="430" height="430"/>`;
+  return `<svg viewBox="0 0 720 520">${hand("give", -46 - 420 * (1 - give))}${hand("take", 336 + 420 * (1 - take))}` +
+    at_(`translate(${-190 + 420 * give + 250 * pass} ${190 + bob - 46 * Math.sin(Math.PI * pass)}) rotate(${6 * Math.sin(Math.PI * pass)})`, `<g opacity="${k}">${thing}</g>`) + `</svg>`;
 };
 
 // The AIs (pipeline/kit/ai_*.webp): a mascot, a fighter (fight_) or a fighter's face (face_), each with its brand's logo. None is ever

@@ -32,6 +32,8 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | One thing the line is about: a ruling, a price, a leak | `prop` |
 | What one AI does, gets or refuses | `ai` |
 | Two AIs set against each other | `versus` |
+| The one line to remember, a turn, something handed over | `solo` |
+| Who published it, and what the page says | `page` |
 
 | type | Shows | Fields |
 |---|---|---|
@@ -46,6 +48,8 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | `prop` | one drawn thing doing what it does, with a label and up to 3 short lines | `prop`, `label`, `items`, `text` (only on a prop with a blank face) |
 | `ai` | an AI's mascot or fighter, with a label and up to 3 short lines | `who`, `pose`, `label`, `items`; `because` (unless the pose is plain) |
 | `versus` | two AIs on their name plates, a badge landing between them | `a` and `b` {who, pose, label}, `because`, `lead` ("a" or "b", only when the story puts one ahead; its plate is lime) |
+| `solo` | the whole screen: one prop and the beat's Thai line, its `*word*` large | `prop`, `text` (only on a prop with a blank face), `hands` true passes the prop from one hand to the other and needs `because` |
+| `page` | the whole screen: the proof shot, leaning and coming closer, over the Thai line | none |
 | `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
 | `checklist` | points ticked one by one | `items` |
 | `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
@@ -83,11 +87,15 @@ Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
 - Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
 - Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
 
-`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. Timing is estimated from the word's place in the line (about 0.4 s off), so check a frame. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
+`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date` and `switch` (its `items`): one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. The second comes from the voice itself; voice files made before 2026-12-27 have no word times, and so does a line the service would not time after three tries; there it is estimated, about 0.4 s off. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
+
+## The whole screen
+
+`{"beat4": {"type": "solo", "prop": "folder", "text": "Data"}}` clears the screen for one thing and one sentence (owner, 2026-12-27, after a reference Short). Use 2 or 3 a clip, `page` once at most, never side by side, so they break up the usual layout. The Thai line needs exactly one `*word*`: it stands alone, large, and the rest is small. Nothing else goes on that beat: no picture, drawn place or effect. `page` never changes the page, it only leans it.
 
 ## The kit's pictures
 
-`pipeline/kit/` holds 301 pictures the owner made with Gemini or supplied (2026-12-26 and 27): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect, `ai_` an AI, `logo_` its brand's logo. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, an AI, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
+`pipeline/kit/` holds 305 pictures the owner made with Gemini or supplied (2026-12-26 and 27): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect, `ai_` an AI, `logo_` its brand's logo. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, an AI, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
 
 To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-2d-clips/cut_kit.mjs` (`cut_fighters.mjs` for the fighters), then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
 
@@ -121,6 +129,7 @@ Four also come as fighters, whole (`fight_`) or as a face in a frame (`face_`):
 
 - Law: **`gavel`** (strikes), `scales`, `bill`, `ballot_box`, **`rubber_stamp`** (presses)
 - Security: **`lock_open`** (closed, then opens), **`lock_closed`** (open, then closes), **`shield_cracked`** (breaks), **`shield_whole`** (takes a blow and holds), `magnifier`
+- Files: `folder`\*, `folder_open`
 - News: `press_mic`, `newspaper`, `dossier`, `megaphone`, `speech_bubble`\*
 - Time: **`calendar`**\* (a page tears off), `clock_face`, **`hourglass`** (turns over)
 - Money: `coin`\*, `coins_high` (a low pile grows), `coins_low` (a high pile shrinks), `price_tag`\*
@@ -173,6 +182,7 @@ These run by themselves. `"fx": false` in the spec turns every effect off; a gen
 
 | When | On screen |
 |---|---|
+| A beat's Thai line | each word comes out of a blur as it is said; words the voice does not say come between their neighbours |
 | A `*word*` | a lime marker sweeps over it |
 | A `#figure#` | its digits roll for 0.6 s and stop on the value |
 | A beat that starts with `แต่` | its card drops in and shakes once, and the frame flashes coral |
@@ -210,7 +220,9 @@ After changing the kit, a picture, a scene or an effect, run `python pipeline/pr
 
 ## Voice processing
 
-edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and `!` lines excited, `?` asking, `แต่` serious, the rest bright. AI is spoken เอไอ. English runs inside a Thai line are spoken 20% slower and every part is trimmed of edge-tts silence, so Thai and English run on without a gap. Unchanged lines reuse their cached file. `LEVEL` (loudnorm -16 LUFS) keeps lines even.
+The Thai track is Long An Lu Feng (owner, 2026-12-27): one reading of the whole script, made in chat from `make_clip.py script <id>`, then cut by `make_clip.py voice <id> FILE.mp3` at its pauses into one file per line, with the second each word is said. The whole reading is levelled once, so its rise and fall stays. A line with no reading stops the render. Nothing in this repository calls Qwen: the owner's plan forbids scripts.
+
+Older clips and the extra tracks are Andrew. edge-tts can't set an emotion, so `MOODS` varies rate and pitch per line: the hook and `!` lines excited, `?` asking, `แต่` serious, the rest bright. AI is spoken เอไอ. English runs inside a Thai line are spoken 20% slower and every part is trimmed of edge-tts silence, so Thai and English run on without a gap. Unchanged lines reuse their cached file. `LEVEL` (loudnorm -16 LUFS) keeps lines even.
 
 ## Sound effects
 
