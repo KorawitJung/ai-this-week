@@ -102,7 +102,7 @@
     "img/video-1-review-2.jpg",
     "img/video-1-review-3.jpg"
    ],
-   "on": "beat1"
+   "on": "beat0"
   },
   {
    "kind": "commons",
@@ -140,41 +140,6 @@
    "on": "beat3"
   },
   {
-   "kind": "youtube",
-   "label": "คลิปจาก YouTube",
-   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
-   "credit": "คลิป: Google",
-   "author": "Google",
-   "license_url": "https://www.youtube.com/watch?v=avP5d16wEp0",
-   "source_page": "https://www.youtube.com/watch?v=avP5d16wEp0",
-   "title": "Explore a Google data center with Street View",
-   "cut": [
-    43.0,
-    49.0
-   ],
-   "about": "Rows of servers inside a Google data center in Lenoir, North Carolina",
-   "seconds": 6.01,
-   "file": "img/video-3.mp4",
-   "review_frames": [
-    "img/video-3-review-1.jpg",
-    "img/video-3-review-2.jpg",
-    "img/video-3-review-3.jpg"
-   ],
-   "on": "beat4"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Tedder",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
-   "commons_title": "File:Amazon AWS us-west-2 morrow east AZ 01.jpg",
-   "credit": "ภาพ: Tedder / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-8.jpg",
-   "on": "beat4"
-  },
-  {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
    "license": "CC BY-SA 4.0",
@@ -197,18 +162,6 @@
    "credit": "ภาพ: Trougnouf / Wikimedia Commons (CC BY 4.0)",
    "file": "img/commons-6.jpg",
    "on": "card0"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Willh26",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Padlock_Skeleton_Keys.jpg",
-   "commons_title": "File:Padlock Skeleton Keys.jpg",
-   "credit": "ภาพ: Willh26 / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-12.jpg",
-   "on": "beat6"
   },
   {
    "kind": "commons",

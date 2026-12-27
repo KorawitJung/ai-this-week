@@ -128,7 +128,7 @@
     "img/video-1-review-2.jpg",
     "img/video-1-review-3.jpg"
    ],
-   "on": "beat1"
+   "on": "beat0"
   },
   {
    "kind": "commons",
@@ -166,41 +166,6 @@
    "on": "beat3"
   },
   {
-   "kind": "youtube",
-   "label": "คลิปจาก YouTube",
-   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
-   "credit": "คลิป: Google",
-   "author": "Google",
-   "license_url": "https://www.youtube.com/watch?v=avP5d16wEp0",
-   "source_page": "https://www.youtube.com/watch?v=avP5d16wEp0",
-   "title": "Explore a Google data center with Street View",
-   "cut": [
-    43.0,
-    49.0
-   ],
-   "about": "Rows of servers inside a Google data center in Lenoir, North Carolina",
-   "seconds": 6.01,
-   "file": "img/video-3.mp4",
-   "review_frames": [
-    "img/video-3-review-1.jpg",
-    "img/video-3-review-2.jpg",
-    "img/video-3-review-3.jpg"
-   ],
-   "on": "beat4"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Tedder",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
-   "commons_title": "File:Amazon AWS us-west-2 morrow east AZ 01.jpg",
-   "credit": "ภาพ: Tedder / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-8.jpg",
-   "on": "beat4"
-  },
-  {
    "kind": "commons",
    "label": "ภาพจาก Wikimedia Commons",
    "license": "CC BY-SA 4.0",
@@ -223,18 +188,6 @@
    "credit": "ภาพ: Trougnouf / Wikimedia Commons (CC BY 4.0)",
    "file": "img/commons-6.jpg",
    "on": "card0"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Willh26",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Padlock_Skeleton_Keys.jpg",
-   "commons_title": "File:Padlock Skeleton Keys.jpg",
-   "credit": "ภาพ: Willh26 / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-12.jpg",
-   "on": "beat6"
   },
   {
    "kind": "commons",
@@ -297,7 +250,7 @@
   ],
   "takeaway": "ลองกุญแจแล้ว แต่ยังไม่ยืนยันว่าประตูเปิด"
  },
- "voice": "edge",
+ "voice": "lufeng",
  "beats_th": [
   "พบกว่า 40 คลังบน *Hugging Face*",
   "ดูเหมือนเล็งระบบที่ *ดาวน์โหลดโมเดล*",
@@ -331,16 +284,15 @@
  ],
  "graphics": {
   "beat0": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
+   "type": "icons",
+   "lines": [
     {
-     "icon": "search",
-     "label": "JFrog"
+     "icon": "eye",
+     "label": "JFrog Security Research"
     },
     {
-     "icon": "doc",
-     "label": "40+ test keys"
+     "icon": "box",
+     "label": "40+ test repositories"
     }
    ],
    "cues": [
@@ -349,43 +301,46 @@
    ]
   },
   "beat1": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
-    {
-     "icon": "shield",
-     "label": "The lock"
-    },
+   "type": "path",
+   "stops": [
     {
      "icon": "server",
-     "label": "Auto-download"
+     "label": "Backend"
+    },
+    {
+     "icon": "box",
+     "label": "Model file"
     },
     {
      "icon": "search",
-     "label": "Signs: fal.ai"
+     "label": "fal.ai signs"
     }
    ],
    "cues": [
     "ระบบ",
-    "ดาวน์โหลด",
+    "โมเดล",
     "fal.ai"
    ]
   },
   "beat2": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
+   "type": "cards",
+   "cards": [
     {
      "icon": "users",
-     "label": "Posted Dec 20"
+     "label": "Two accounts"
     },
     {
-     "icon": "bolt",
+     "icon": "calendar",
+     "label": "Dec 20"
+    },
+    {
+     "icon": "clock",
      "label": "New that day"
     }
    ],
    "cues": [
     "สองบัญชี",
+    "20",
     "วันเดียวกัน"
    ]
   },
@@ -408,42 +363,25 @@
    ]
   },
   "beat4": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
-    {
-     "icon": "doc",
-     "label": "Bad file"
-    },
-    {
-     "icon": "search",
-     "label": "Takes data"
-    },
-    {
-     "icon": "server",
-     "label": "Sends out"
-    }
-   ],
-   "cues": [
-    "เก็บ",
-    "ข้อมูล",
-    "ส่ง"
-   ]
+   "type": "solo",
+   "prop": "folder",
+   "text": "Data",
+   "hands": true,
+   "because": "send it out"
   },
   "beat5": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
+   "type": "cards",
+   "cards": [
     {
-     "icon": "doc",
+     "icon": "prop_folder",
      "label": "Good file"
     },
     {
-     "icon": "alert",
+     "icon": "prop_bug",
      "label": "Bad file"
     },
     {
-     "icon": "shield",
+     "icon": "prop_magnifier",
      "label": "The check"
     }
    ],
@@ -454,21 +392,20 @@
    ]
   },
   "beat6": {
-   "type": "stamp",
-   "text": "NOT CONFIRMED",
-   "note": "No open door confirmed"
+   "type": "solo",
+   "prop": "magnifier"
   }
  },
  "say": {
   "hook": "มีคนลองไขกุญแจระบบ AI! นักวิจัยเจอคลังทดสอบเจาะกว่า 40 แห่ง",
   "beat0": "ทีม JFrog เปิดเผยเมื่อ 23 ธันวาคม ว่าพบคลังบน Hugging Face กว่า 40 แห่ง",
-  "beat1": "ดูเหมือนเป้าคือระบบหลังบ้านที่ดาวน์โหลดโมเดลมาใช้ หลายเบาะแสชี้ไปที่ fal.ai",
+  "beat1": "ดูเหมือนเป้าคือระบบที่ดาวน์โหลดโมเดลมาใช้ หลายเบาะแสชี้ไปที่ fal.ai",
   "beat2": "มีสองบัญชีลงคลังเมื่อ 20 ธันวาคม บัญชีหนึ่งเพิ่งสร้างวันเดียวกัน",
-  "beat3": "ยังไม่จบแค่นี้! อีกบัญชีสมัครตั้งแต่ปี 2023 และดูเหมือนคนใช้ปกติมาหลายปี",
+  "beat3": "อีกบัญชีสมัครตั้งแต่ปี 2023 และดูเหมือนคนใช้ปกติมาหลายปี",
   "beat4": "บางไฟล์แอบเก็บข้อมูลของเครื่องและระบบคลาวด์ แล้วส่งออกไปข้างนอก",
   "beat5": "คลังหนึ่งสลับไฟล์ดีกับไฟล์ร้าย คล้ายลองเปลี่ยนของหลังผ่านการตรวจแล้ว",
-  "beat6": "แต่... JFrog ยังยืนยันไม่ได้ว่าเจาะสำเร็จ และเป้าหมายจริงยังไม่ชัด",
-  "card0": "สรุปประเด็น! หนึ่ง พบคลังทดสอบการโจมตีกว่า 40 แห่ง",
+  "beat6": "แต่ JFrog ยังยืนยันไม่ได้ว่าเจาะสำเร็จ",
+  "card0": "สรุป! หนึ่ง พบคลังทดสอบการโจมตีกว่า 40 แห่ง",
   "card1": "สอง มีไฟล์เก็บข้อมูลเครื่อง และสิ่งที่คล้ายลองสลับไฟล์",
   "card2": "สาม ยังไม่ยืนยันว่ามีใครถูกเจาะ",
   "close": "ลองไขกุญแจกันแล้ว แต่ยังไม่ยืนยันว่ามีประตูไหนเปิดออก"
@@ -478,10 +415,10 @@
   "beat0": "On December 23, JFrog reported more than 40 on Hugging Face.",
   "beat1": "They seem to target model-downloading systems; signs point to fal.ai.",
   "beat2": "Two accounts posted on December 20; one was created that day.",
-  "beat3": "There's more! The other dates from 2023 and looked normal.",
+  "beat3": "The other dates from 2023 and looked normal for years.",
   "beat4": "Some files grab machine and cloud details, then send them out.",
   "beat5": "One repository swapped good and bad files, like testing a check.",
-  "beat6": "But JFrog can't confirm a break-in, and goals remain unclear.",
+  "beat6": "But JFrog can't confirm that a break-in worked.",
   "card0": "Recap! One: over 40 test repositories were found.",
   "card1": "Two: data-grabbing files, and an apparent swap test.",
   "card2": "Three: no break-in is confirmed.",
@@ -492,13 +429,21 @@
   "beat0": "JFrog12月23日称，发现40多个仓库。",
   "beat1": "目标似乎是下载模型的后端，迹象指向fal.ai。",
   "beat2": "两个账号在12月20日发布，其中一个当天注册。",
-  "beat3": "还没完！另一个账号2023年注册，多年看似正常。",
+  "beat3": "另一个账号2023年注册，多年看似正常。",
   "beat4": "有的文件收集主机和云环境信息，再发送出去。",
   "beat5": "一个仓库交替放好坏文件，像在试检查后掉包。",
-  "beat6": "但是，JFrog无法确认入侵成功，目的仍不清楚。",
+  "beat6": "但JFrog无法确认入侵成功。",
   "card0": "总结一下！第一，40多个测试仓库。",
   "card1": "第二，有窃信息文件和疑似掉包试验。",
   "card2": "第三，尚未确认入侵。",
   "close": "钥匙试过了，但尚未确认有门被打开。"
+ },
+ "effects": {
+  "beat1": "blur",
+  "beat3": {
+   "name": "peek",
+   "prop": "id_badge"
+  },
+  "beat5": "blur"
  }
 }
