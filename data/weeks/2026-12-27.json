@@ -287,19 +287,8 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 27,
-  "ai_touched": [
-   {
-    "date": "2026-12-27",
-    "term": "หุ้น",
-    "traffic": 500,
-    "news_title": "(มิติหุ้น-หุ้นเจาะ) BBIK AI-ไซเบอร์หนุนงานล้นมือ ปี 70 รายได้ทะยาน 20% - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-    "news_url": "https://www.mitihoon.com/2026/12/27/707852/",
-    "ai_words": [
-     "ai"
-    ]
-   }
-  ],
+  "searches": 20,
+  "ai_touched": [],
   "top": [
    {
     "date": "2026-12-27",
@@ -318,12 +307,12 @@
    },
    {
     "date": "2026-12-27",
-    "term": "coventry vs chelsea",
-    "traffic": 5000
+    "term": "เชลซี",
+    "traffic": 10000
    },
    {
     "date": "2026-12-27",
-    "term": "เชลซี",
+    "term": "coventry vs chelsea",
     "traffic": 5000
    },
    {
@@ -343,12 +332,12 @@
    },
    {
     "date": "2026-12-27",
-    "term": "india vs sri lanka",
-    "traffic": 1000
+    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
+    "traffic": 2000
    },
    {
     "date": "2026-12-27",
-    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
+    "term": "the voice thailand",
     "traffic": 1000
    }
   ]
