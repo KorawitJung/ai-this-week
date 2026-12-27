@@ -287,7 +287,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 20,
+  "searches": 21,
   "ai_touched": [],
   "top": [
    {
@@ -317,17 +317,17 @@
    },
    {
     "date": "2026-12-27",
+    "term": "man utd vs nottm forest",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-27",
     "term": "บัตรสวัสดิการแห่งรัฐ",
     "traffic": 2000
    },
    {
     "date": "2026-12-27",
     "term": "newcastle vs man city",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "man utd vs nottm forest",
     "traffic": 2000
    },
    {
