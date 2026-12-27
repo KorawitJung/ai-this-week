@@ -185,7 +185,33 @@ const keyOf = who => who.toLowerCase().replace(/ /g, "");
 // the logo again, on white beside the name: the one on a fighter's forehead is too small for a phone
 const logo = (who, cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${HAIR}" stroke-width="2"/><image class="art_" decoding="sync" href="../../pipeline/kit/logo_${keyOf(who)}.webp" x="${cx - r * 0.64}" y="${cy - r * 0.64}" width="${r * 1.28}" height="${r * 1.28}"/>`;
 const castOf = g => (g.type === "ai" ? [["", g]] : g.type === "versus" ? [["left", g.a], ["right", g.b]] : []).map(([side, c]) =>
-  ({ cls: `ai ${c.pose.split("_")[0]} ${side}`, src: `../../pipeline/kit/ai_${keyOf(c.who)}_${c.pose}.webp` }));
+  ({ cls: `ai ${c.pose.split("_")[0]} ${side}`, wave: c.pose === "hello" && keyOf(c.who), src: `../../pipeline/kit/ai_${keyOf(c.who)}_${c.pose}.webp` }));
+// A mascot saying hello waves. Its own picture does it, so the face and the logo never change: the raised hand is cut out along this line
+// and turns about the wrist. Points are x and y in percent of the picture; the last three run across the arm and out; then the wrist.
+const WAVES = {
+  claude: [[0, 42, 14.5, 43.5, 15.7, 47, 15.7, 51.2, 20, 54, 12.5, 61.5, 0, 61.5], 18, 55.5],
+  chatgpt: [[0, 35.5, 14, 36.4, 16.6, 38.4, 18, 40.2, 18.4, 44.4, 21, 46.4, 11.5, 54.5, 0, 54], 18.5, 48.5],
+  gemini: [[0, 42, 12, 44, 15.2, 45.7, 16, 50.8, 20.5, 53.4, 12.5, 61.5, 0, 61], 18.5, 55],
+  grok: [[0, 40.6, 12, 40.6, 15.5, 42, 17, 45, 17.6, 48.6, 22, 51.6, 13.5, 60, 0, 59], 20, 53.3],
+  antigravity: [[0, 44, 15, 44.8, 17.3, 47, 18.4, 51.4, 19.6, 52.8, 9.8, 60, 0, 60], 16.5, 54.5],
+  copilot: [[0, 38, 16, 39, 19.4, 43, 19.4, 48.4, 20.2, 49.8, 10.5, 57, 0, 56], 17.5, 51.5],
+  cursor: [[0, 40, 14, 41, 17.6, 45, 17.6, 51.4, 19.6, 53.4, 11.5, 61.5, 0, 61], 17.5, 55.2],
+  deepseek: [[0, 41, 11, 41.5, 19, 48.6, 22.5, 51.8, 13.5, 63, 0, 62], 20.5, 54],
+  perplexity: [[0, 28, 12, 28, 19.5, 33.5, 25, 43, 30, 49.4, 30, 71, 0, 71], 29.5, 52.5],
+  metaai: [[0, 40.5, 13, 41, 17.6, 43, 19, 46, 19, 49.8, 22.8, 52.6, 14.5, 60.5, 0, 60], 20.5, 54.3],
+  qwen: [[0, 34, 9, 34, 17.6, 36.5, 19.2, 40, 19, 44.4, 21.6, 46.6, 10.8, 55.5, 0, 55], 18.5, 48.6],
+  kimi: [[0, 44.5, 14, 45, 19, 46.5, 20.2, 50, 20.2, 52.6, 23.6, 55.2, 14, 62.5, 0, 62], 21.3, 57],
+  mistral: [[0, 39, 9, 40.5, 12.3, 42, 14.6, 43.4, 16.2, 46.6, 20.7, 49.4, 13, 60, 0, 59], 18.8, 51.6],
+};
+const dots = p => p.reduce((s, v, i) => s + (i % 2 ? ` ${v}%` : `${i ? "," : ""}${v}%`), "");
+const waveCut = who => {   // the body keeps a little of the arm under the hand, so the joint never opens
+  const p = WAVES[who][0], n = p.length, body = p.map((v, i) => i >= n - 6 && i < n - 2 ? v - (i < n - 4 ? 0.7 : 2.4) : v);
+  return { hand: `polygon(${dots(p)})`, body: `polygon(evenodd,0% 0%,100% 0%,100% 100%,0% 100%,0% 0%,${dots(body)},${dots(body.slice(0, 2))},0% 0%)` };
+};
+const waveMove = (who, t) => {   // two swings, a rest, and again
+  const u = ((t - 0.5) % 2.6 + 2.6) % 2.6, on = t < 0.5 ? 0 : ease(u, 0, 0.2) * (1 - ease(u, 1.35, 0.3)), [, x, y] = WAVES[who];
+  return `translate(${x - 50}%,${y - 100}%) rotate(${((who === "perplexity" ? 5 : 9) * on * Math.sin(u * 9)).toFixed(2)}deg) translate(${50 - x}%,${100 - y}%)`;
+};
 const STATES = { done: "Done", now: "Now", next: "Next", stopped: "Stopped" };
 const LEVELS = ["claimed", "reported", "confirmed"];
 
@@ -313,6 +339,49 @@ Object.assign(GRAPHICS, {
         const j = ease(t, at(i), 0.35), y = 116 + i * 38;
         return `<g opacity="${seen(g, j)}" transform="translate(${-20 * (1 - j)} 0)"><rect x="28" y="${y - 16}" width="14" height="14" fill="${CORAL}"/>` + txt(54, y, s, fit(s, 25, 320), INK, "start") + `</g>`;
       }).join("");
+  },
+  // 3 to 5 cards on a belt: each comes to the middle as it is named
+  cards(g, t) {
+    const n = g.cards.length, w = 184, step = w + 22, on = i => ease(t, partAt(g, i, 0.3, 0.75) - (i ? 0.2 : 0), 0.45), at = g.cards.reduce((s, _, i) => s + (i ? on(i) : 0), 0);
+    return g.cards.map((c, i) => {
+      const far = Math.min(1, Math.abs(i - at)), lit = 1 - far, k = on(i), x = 320 + (i - at) * step + 260 * (1 - ease(t, 0.02 * i, 0.4));
+      return at_(`translate(${x.toFixed(1)} 122) scale(${(0.88 + 0.14 * lit).toFixed(3)})`, `<g opacity="${0.35 + 0.65 * Math.max(k, lit)}"><rect x="${-w / 2}" y="-104" width="${w}" height="208" rx="14" fill="#fff" stroke="${INK}" stroke-width="4"/>` +
+        `<rect x="${-w / 2 + 2}" y="-102" width="${w - 4}" height="132" rx="12" fill="${HAIR}"/><rect x="${-w / 2 + 2}" y="-102" width="${w - 4}" height="132" rx="12" fill="${LIME}" opacity="${lit}"/>` + icon(c.icon, 0, -36, drawn(c.icon) ? 58 : 76, INK) + txt(0, 76, c.label, fit(c.label, 26, w - 16)) + `</g>`);
+    }).join("");
+  },
+  // 2 to 4 stops on a dotted road; the marker walks to each as it is named
+  path(g, t) {
+    const n = g.stops.length, X = i => 640 / n * (i + 0.5), Y = i => i % 2 ? 122 : 66, on = i => ease(t, partAt(g, i, 0.3, 0.8) - (i ? 0.4 : 0), 0.5);
+    const at = g.stops.reduce((s, _, i) => s + (i ? on(i) : 0), 0), y = p => { const i = Math.min(n - 2, Math.floor(p)), f = p - i; return Y(i) + (Y(i + 1) - Y(i)) * (1 - Math.cos(Math.PI * f)) / 2; };
+    const road = Array.from({ length: (n - 1) * 14 + 1 }, (_, j) => { const p = j / 14, past = p <= at + 0.01; return `<circle cx="${X(p)}" cy="${y(p)}" r="${past ? 5 : 4}" fill="${past ? INK : "#c9c1b0"}"/>`; }).join("");
+    return `<g opacity="${ease(t, 0, 0.3)}">${road}</g>` + g.stops.map((s, i) => {
+      const k = on(i), hot = Math.abs(at - i) < 0.5;
+      return `<g opacity="${0.35 + 0.65 * k}">` + at_(`translate(${X(i)} ${Y(i)}) scale(${(0.86 + 0.14 * hop(t, partAt(g, i, 0.3, 0.8), 0.4)).toFixed(3)})`, `<circle r="42" fill="${k > 0.5 ? hot ? CORAL : LIME : "#fbf8f2"}" stroke="${INK}" stroke-width="4"/>` + icon(s.icon, 0, 0, 46, INK)) + txt(X(i), Y(i) + 80, s.label, fit(s.label, 26, 640 / n - 10)) + `</g>`;
+    }).join("") + (at % 1 > 0.02 && at % 1 < 0.98 ? `<circle cx="${X(at)}" cy="${y(at)}" r="13" fill="${CORAL}" stroke="${INK}" stroke-width="4"/>` : "");
+  },
+  // a pointer comes in, presses the button at 1.0 s, and what follows drops out of it. A plain drawn button, never a real app's
+  click(g, t) {
+    const go = ease(t, 0.25, 0.65), down = Math.max(0, 1 - Math.abs(t - 1) / 0.12), done = t >= 1, w = Math.min(560, Math.max(260, g.label.length * 22 + 90)), k = ease(t, 1.15, 0.4), ring = (t - 1) / 0.5;
+    return at_(`translate(320 74) scale(${(0.96 + 0.04 * ease(t, 0, 0.3) - 0.05 * down).toFixed(3)})`, `<g opacity="${ease(t, 0, 0.3)}"><rect x="${-w / 2}" y="-39" width="${w}" height="86" rx="43" fill="${INK}"/><rect x="${-w / 2}" y="${-43 + 6 * down}" width="${w}" height="82" rx="41" fill="${done ? LIME : "#fff"}" stroke="${INK}" stroke-width="4"/>` + txt(0, 9 + 6 * down, g.label, fit(g.label, 34, w - 60)) + `</g>`) +
+      (ring > 0 && ring < 1 ? `<circle cx="${320 + w * 0.3}" cy="84" r="${14 + 46 * ring}" fill="none" stroke="${CORAL}" stroke-width="5" opacity="${1 - ring}"/>` : "") +
+      `<g opacity="${k}"><path d="M320 ${128 + 10 * k}v24m-11-10 11 11 11-11" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` + at_(`translate(0 ${-18 * (1 - k)})`, txt(320, 206, g.then, fit(g.then, 36, 590))) + `</g>` +
+      `<path transform="translate(${320 + w * 0.3 + 230 * (1 - go)} ${82 + 130 * (1 - go)}) scale(${2.3 - 0.25 * down})" opacity="${go}" d="M0 0V30L8 23 13 35 19 32 14 21H24Z" fill="${INK}" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>`;
+  },
+  // 2 to 4 things, each with its own icon: rows, or two by two when there are four
+  icons(g, t) {
+    const n = g.lines.length, two = n === 4, h = two ? 126 : 252 / n;
+    return g.lines.map((c, i) => {
+      const from = partAt(g, i, 0.2, 0.55), k = ease(t, from, 0.35), x = two ? 26 + (i % 2) * 312 : 40, y = two ? h * (Math.floor(i / 2) + 0.5) : h * (i + 0.5), s = Math.min(76, h - 12), room = two ? 210 : 470;
+      return `<g opacity="${seen(g, k)}" transform="translate(${(-24 * (1 - k)).toFixed(1)} 0)">` + at_(`translate(${x + s / 2} ${y}) scale(${(0.8 + 0.2 * hop(t, from, 0.4)).toFixed(3)})`, `<rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" rx="12" fill="${k > 0.5 ? LIME : HAIR}"/>` + icon(c.icon, 0, 0, s * 0.62, INK)) + txt(x + s + 20, y + 11, c.label, fit(c.label, two ? 27 : 34, room), INK, "start") + `</g>`;
+    }).join("");
+  },
+  // a phone, and 2 to 4 things that come out of it
+  apps(g, t) {
+    const spots = [[116, 54], [524, 54], [116, 158], [524, 158]], n = g.cards.length, spot = i => n === 2 ? [spots[i][0], 106] : spots[i];
+    return g.cards.map((c, i) => {
+      const from = partAt(g, i, 0.6, 0.45), k = ease(t, from, 0.45), [x, y] = spot(i), cx = 320 + (x - 320) * k, cy = 126 + (y - 126) * k + 3 * Math.sin(t * 2 + i * 1.7) * k, side = x < 320 ? 1 : -1;
+      return `<g opacity="${k}"><path d="M${cx + side * 106} ${cy}L${320 - side * 50} ${126 + (y - 126) * 0.4}" stroke="${INK}" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/>` + at_(`translate(${cx.toFixed(1)} ${cy.toFixed(1)}) scale(${(0.5 + 0.5 * hop(t, from, 0.45)).toFixed(3)})`, `<rect x="-106" y="-44" width="212" height="88" rx="14" fill="#fff" stroke="${INK}" stroke-width="4"/><rect x="-96" y="-28" width="56" height="56" rx="10" fill="${LIME}"/>` + icon(c.icon, -68, 0, 36, INK) + rows(c.label, 8).map((r, j, all) => txt(-30, 9 + (j - (all.length - 1) / 2) * 27, r, fit(r, 25, 130), INK, "start")).join("")) + `</g>`;
+    }).join("") + at_(`translate(320 126) scale(${(0.6 + 0.4 * hop(t, 0.05, 0.4)).toFixed(3)})`, pic("phone_blank") + face("phone_blank", t, g.text));
   },
   // words on the left, as beside a drawn person, and the brand under them
   ai(g, t) { return GRAPHICS.character({ ...g, person: g.who, x: 72 }, t) + `<g opacity="${ease(t, 0.1, 0.4)}">${logo(g.who, 46, 226, 19)}</g>`; },

@@ -23,13 +23,16 @@ LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))   # 
 # As in make_clip.GRAPHICS: the fields each kind needs, and how long its words may be.
 GRAPHICS = {"bars": (("rows",), 16), "share": (("value", "label"), 26), "stages": (("stages",), 16), "map": (("places",), 16),
             "date": (("dates",), 22), "guard": (("by", "what"), 24), "switch": (("label", "to"), 24), "claim": (("who", "says", "level"), 34),
-            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18), "solo": (("prop",), 24), "page": ((), 24)}
+            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18), "solo": (("prop",), 24), "page": ((), 24),
+            "cards": (("cards",), 14), "path": (("stops",), 12), "click": (("label", "then"), 26), "icons": (("lines",), 26), "apps": (("cards",), 12)}
 MAX_LONE = 3                 # beats that take the whole screen, one of them at most a `page`
-CUED = {"prop": "items", "ai": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items"}
-COUNTS = {"rows": (2, 4), "stages": (2, 4), "places": (1, 4), "dates": (1, 3)}
+CUED = {"prop": "items", "ai": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items",
+        "cards": "cards", "path": "stops", "icons": "lines", "apps": "cards"}
+LISTED = {"bars": "rows", "stages": "stages", "map": "places", "date": "dates", "cards": "cards", "path": "stops", "icons": "lines", "apps": "cards"}
+COUNTS = {"bars": (2, 4), "stages": (2, 4), "map": (1, 4), "date": (1, 3), "cards": (3, 5), "path": (2, 4), "icons": (2, 4), "apps": (2, 4)}
 STATES = ("done", "now", "next", "stopped")
 LEVELS = ("alleged", "claimed", "reported", "confirmed")
-DRAWN_ICONS = ("flow", "guard")   # the kinds whose icons are large enough for a drawn prop
+DRAWN_ICONS = ("flow", "guard", "cards")   # the kinds whose icons are large enough for a drawn prop
 MAX_SCENES = 3               # a drawn place never pushes the story's real pictures aside
 SCENE_TEXT = 14              # letters that fit the screen of the places in TAKES_TEXT
 PROP_TEXT = 10               # letters that fit a price tag or a phone
@@ -45,7 +48,9 @@ EFFECTS = {"impact": (0.35, "impact-light-firm", 0), "puff": (0.35, "appear-poof
            "claude": (0.35, "appear-poof", 0), "chatgpt": (0.35, "appear-poof", 0), "gemini": (0.35, "appear-poof", 0),
            "grok": (0.35, "whoosh-fast-soft", 0), "antigravity": (0.35, "whoosh-fast-soft", 0), "send": (0.35, "whoosh-fast-soft", 0),
            "tokens": (0.35, "data-countup-short", 0), "glitch": (0.35, "digital-glitch-subtle", 0), "levelup": (0.35, "data-number-land", 0),
-           "clash": (0.35, "impact-light-firm", 0)}
+           "clash": (0.35, "impact-light-firm", 0),
+           "blur": (0.0, None, 0), "peek": (0.4, "whoosh-fast-soft", 0)}
+BLUR = 0.26                  # seconds a beat takes to leave; it starts that long before the beat ends
 MARKS = ("circle", "arrow", "cross", "underline")
 AFTER_BAND = 1.0             # a new topic's band covers the picture until 0.95 s
 # A picture of one country's things is only for a story that names the country.
@@ -97,9 +102,9 @@ def spelled(text: str, said: str) -> bool:
 
 def parts(g: dict) -> list:
     """The words inside a graphic's lists, for the checks on length and figures."""
-    found = [p for key in COUNTS for p in (g.get(key) if isinstance(g.get(key), list) else [])]
+    found = [p for key in dict.fromkeys(LISTED.values()) for p in (g.get(key) if isinstance(g.get(key), list) else [])]
     found += [{"label": g[side].get("label", "")} for side in ("a", "b") if isinstance(g.get(side), dict)]
-    return [p if isinstance(p, str) else {k: v for k, v in p.items() if k != "state"} for p in found if isinstance(p, (str, dict))]
+    return [p if isinstance(p, str) else {k: v for k, v in p.items() if k not in ("state", "icon")} for p in found if isinstance(p, (str, dict))]
 
 
 def unnamed(picture: str, said: str) -> list[str]:
@@ -143,7 +148,7 @@ def lone_problems(spec: dict, name: str) -> list[str]:
 def problems(g: dict, where: str, said: str = "") -> list[str]:
     """What is wrong with one graphic, any kind: icons that don't exist, and the kit's own fields."""
     kind, out = g.get("type"), []
-    icons = [n.get("icon") for n in g.get("nodes") or [] if isinstance(n, dict)] + [g[k] for k in ("icon_a", "icon_b") if k in g]
+    icons = [n.get("icon") for key in ("nodes", "cards", "stops", "lines") if isinstance(g.get(key), list) for n in g[key] if isinstance(n, dict)] + [g[k] for k in ("icon_a", "icon_b") if k in g]
     drawn = [i for i in icons if str(i).startswith("prop_") and i[5:] in PROPS - FILMS]
     out += [f"{where}: there is no icon {i!r}; use one of {', '.join(sorted(ICONS))}, or prop_ and a prop's name" for i in icons if i not in ICONS and i not in drawn]
     if drawn and (kind not in DRAWN_ICONS or len(drawn) < len(icons)):
@@ -151,14 +156,19 @@ def problems(g: dict, where: str, said: str = "") -> list[str]:
     out += [f"{where}: {w}" for i in drawn for w in unnamed(i[5:], said)]
     if kind not in GRAPHICS:
         return out
-    listed = {"bars": "rows", "stages": "stages", "map": "places", "date": "dates"}.get(kind)
+    listed = LISTED.get(kind)
     if listed:
-        items, (least, most) = g.get(listed), COUNTS[listed]
+        items, (least, most) = g.get(listed), COUNTS[kind]
         if not isinstance(items, list) or not least <= len(items) <= most:
             return out + [f"{where}: {kind} needs {least} to {most} {listed}"]
-        need = {"bars": ("label", "value"), "stages": ("label", "state"), "date": ("top", "big")}.get(kind, ())
+        need = {"bars": ("label", "value"), "stages": ("label", "state"), "date": ("top", "big"), "map": ()}.get(kind, ("icon", "label"))
         if need and not all(isinstance(i, dict) and all(isinstance(i.get(f), str) and i[f].strip() for f in need) for i in items):
             return out + [f"{where}: each of the {listed} needs {' and '.join(need)}, in quotation marks"]
+    if kind == "icons" and len(g["lines"]) == 4:
+        out += [f"{where}: {c['label']!r} is over 16 characters, the most when there are four" for c in g["lines"] if len(c["label"]) > 16]
+    if kind == "apps":
+        text = str(g.get("text", ""))
+        out += [f"{where}: text {text!r} is over {PROP_TEXT} characters"] if len(text) > PROP_TEXT else []
     if kind == "bars":
         if any(not amount(r["value"]) for r in g["rows"]):
             out.append(f"{where}: every bar needs a figure above zero")
@@ -264,6 +274,14 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
         if kind not in EFFECTS:
             out.append(f"{where}: name must be one of {', '.join(EFFECTS)}")
             continue
+        if kind == "peek":
+            if e.get("prop") not in PROPS - FILMS:
+                out.append(f"{where}: peek needs a prop, one of {', '.join(sorted(PROPS - FILMS))}")
+            out += [f"{where}: {w}" for w in unnamed(e.get("prop"), said)]
+            if e.get("side", "right") not in ("left", "right"):
+                out.append(f"{where}: side must be left or right")
+        if kind == "blur" and e.get("cue"):
+            out.append(f"{where}: blur ends its beat, so it takes no cue")
         brand = next((who for who in AIS if who.lower() == kind), None)   # these five wear a brand's colours
         if brand and not re.search(AIS[brand], said):
             out.append(f"{where}: the story title, summary or facts never name {brand}")
@@ -284,7 +302,8 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
 
 def shows_drawing(spec: dict) -> bool:
     """A drawn place or prop is on screen, so the clip and its caption say what "Made with AI" means."""
-    return bool(spec.get("scenes")) or any(isinstance(g, dict) and (g.get("type") in ("prop", "ai", "versus", "solo") or '"prop_' in str(g).replace("'", '"'))
+    peeks = any(isinstance(e, dict) and e.get("name") == "peek" for e in (spec.get("effects") or {}).values())
+    return bool(spec.get("scenes")) or peeks or any(isinstance(g, dict) and (g.get("type") in ("prop", "ai", "versus", "solo", "apps") or '"prop_' in str(g).replace("'", '"'))
                                            for g in (spec.get("graphics") or {}).values())
 
 
@@ -314,6 +333,11 @@ def sounds(g: dict) -> list[tuple[str, float]]:
         return [("pop-small-in", 0.2)] + [("pop-small-in", s) for s in g.get("times") or [0.7 + i * 0.6 for i in range(len(g.get("items") or []))]]
     if kind == "versus":
         return [("impact-light-firm", 0.45)]
+    if kind in ("cards", "path", "icons", "apps"):
+        start, step = {"cards": (0.3, 0.75), "path": (0.3, 0.8), "icons": (0.2, 0.55), "apps": (0.6, 0.45)}[kind]
+        return [("pop-small-in", s) for s in at(LISTED[kind], start, step)]
+    if kind == "click":
+        return [("click-button-medium", 1.0), ("pop-small-in", 1.2)]
     if kind == "page":
         return [("foley-paper-touch", 0.3)]
     return [("pop-small-in", 1.0)] if kind == "claim" else []

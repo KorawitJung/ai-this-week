@@ -459,6 +459,11 @@ KIT = {
     "versus": {"a": {"who": "Gemini", "pose": "win", "label": "Google's Gemini"}, "b": {"who": "Claude", "pose": "fight_guard"}, "lead": "a", "because": "Gemini beats Claude"},
     "solo": {"prop": "folder", "text": "Data"},
     "page": {},
+    "cards": {"cards": [{"icon": "money", "label": "Finance"}, {"icon": "robot", "label": "Agents"}, {"icon": "shield", "label": "Defense"}]},
+    "path": {"stops": [{"icon": "gavel", "label": "Senate"}, {"icon": "users", "label": "House"}]},
+    "click": {"label": "Preferences", "then": "Turn it off"},
+    "icons": {"lines": [{"icon": "doc", "label": "Safety Case"}, {"icon": "eye", "label": "Inspections"}]},
+    "apps": {"text": "App", "cards": [{"icon": "chat", "label": "Chat"}, {"icon": "mail", "label": "Mail"}]},
 }
 KIT_FACTS = "A 2GB board was $35 and now costs $67.50. Fewer than one in five, 1 in 5, on Dec 16, for 2027. Gemini beats Claude in one test."
 
@@ -645,10 +650,47 @@ def test_the_page_and_the_checks_name_the_same_pictures():
     assert sum(p.stat().st_size for p in motion_kit.PICTURES.glob("*.webp")) < 8e6   # they are in the repository
 
 
+@pytest.mark.parametrize("kind, change, says", [
+    ("cards", {"cards": KIT["cards"]["cards"][:2]}, "3 to 5"),
+    ("path", {"stops": [{"icon": "gavel", "label": "Senate"}, {"label": "House"}]}, "needs"),
+    ("path", {"stops": [{"icon": "prop_gavel", "label": "Senate"}, {"icon": "prop_bill", "label": "House"}]}, "drawn icons are for"),
+    ("icons", {"lines": [{"icon": "rocket", "label": "Launch"}, {"icon": "doc", "label": "Paper"}]}, "no icon 'rocket'"),
+    ("icons", {"lines": [{"icon": "doc", "label": "Seventeen letters"}] * 4}, "over 16 characters"),
+    ("apps", {"text": "A long app name"}, "over 10 characters"),
+    ("click", {"then": "Saves $99"}, "99 is not a figure"),
+])
+def test_the_second_set_of_graphics_refuses_what_it_cannot_draw_or_the_story_never_says(kind, change, says):
+    assert says in kit_problems(kind, **change)
+
+
+def test_a_peek_names_a_drawn_thing_and_a_blur_takes_no_cue():
+    import motion_kit
+    def wrong(e): return " ".join(motion_kit.effect_problems({"beats": ["a"], "effects": {"beat0": e}}, "clip", "a ruling"))
+    assert wrong({"name": "peek", "prop": "gavel"}) == wrong({"name": "peek", "prop": "gavel", "side": "left"}) == wrong("blur") == ""
+    assert "peek needs a prop" in wrong("peek") and "side must be" in wrong({"name": "peek", "prop": "gavel", "side": "top"})
+    assert "never names it" in wrong({"name": "peek", "prop": "flag_china"})
+    assert "takes no cue" in wrong({"name": "blur", "cue": "a"})
+
+
+def test_a_blur_starts_just_before_its_beat_ends():
+    import motion_kit
+    spec = {**copy.deepcopy(GOOD), "effects": {"beat0": "blur"}}
+    t = make_clip.timing(spec)
+    assert make_clip.timed_effects(spec, t)["beat0"]["at"] == round(t["beat_each"][0] - motion_kit.BLUR, 2)
+    assert f"T.beat_each[k] - {motion_kit.BLUR}, {motion_kit.BLUR})" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+
+
+def test_every_mascot_that_says_hello_has_a_hand_to_wave():
+    import re
+    import motion_kit
+    js = (CODE / "pipeline" / "kit.js").read_text(encoding="utf-8").split("const WAVES = {")[1].split("\n};")[0]
+    assert set(re.findall(r"^  (\w+): \[\[", js, re.M)) == {who.lower().replace(" ", "") for who, poses in motion_kit.POSES.items() if "hello" in poses}
+
+
 def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
     import motion_kit
     notice = "Made with AI"
-    assert "over && tag ? tag.outerHTML" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")   # no effect covers the tag
+    assert 'over && tag && e.name !== "peek" ? tag.outerHTML' in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")   # no effect covers the tag
     assert notice in (CODE / "pipeline" / "scenes.js").read_text(encoding="utf-8") and notice in (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
     plain = copy.deepcopy(GOOD)
     plain["images"] = [{**im, "kind": "official"} for im in plain["images"]]

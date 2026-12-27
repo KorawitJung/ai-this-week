@@ -251,6 +251,9 @@ def timed_effects(spec: dict, t: dict) -> dict:
     for slot, e in (spec.get("effects") or {}).items():
         e, i = {"name": e} if isinstance(e, str) else dict(e), int(slot[4:])
         at = cue_seconds(lines[slot], [e["cue"]], t["beat_each"][i] - 0.3, t.get("words", {}).get(slot))[0] - 0.1 if e.get("cue") else motion_kit.EFFECTS[e["name"]][0]
+        if e["name"] == "blur":
+            out[slot] = {**e, "at": round(t["beat_each"][i] - motion_kit.BLUR, 2)}
+            continue
         new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []}
         out[slot] = {**e, "at": round(max(motion_kit.AFTER_BAND if new_topic else 0.0, at), 2)}
     return out
