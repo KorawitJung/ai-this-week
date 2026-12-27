@@ -124,7 +124,7 @@ CURRENT_FROM = "2026-12-19"
 THAI_RE = re.compile("[\u0e00-\u0e7f]")
 BEATS = (4, 14)
 CARDS = 3
-MIN_IMAGES = 10
+MIN_IMAGES = 5             # different stills, the proof shot included; cuts and drawn places don't count (owner, 2026-12-27; was 10)
 MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 MIN_SECONDS = 45           # owner, 2026-12-13: a short story gets its background told, never padding
@@ -1032,8 +1032,9 @@ def add_x(clip_id: str, url: str, n: int, start: float | None, end: float | None
 
 
 def stills(spec: dict) -> list[dict]:
-    return [im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")
-            and not str(im.get("file", "")).endswith(VIDEO_EXT)]
+    """The clip's different still pictures. One that is listed again for another line counts once."""
+    return list({im.get("file"): im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")
+                 and not str(im.get("file", "")).endswith(VIDEO_EXT)}.values())
 
 
 def lesson_problems(spec: dict, name: str) -> list[str]:

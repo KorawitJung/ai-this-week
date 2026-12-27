@@ -168,11 +168,11 @@ def test_article_images_skip_avatars_icons_and_anything_outside_the_article():
     assert article_images(html) == ["https://v/big.jpg", "https://v/plain.jpg"]
 
 
-def test_fewer_than_ten_images_is_refused_and_points_to_prompts(tmp_path):
+def test_fewer_than_five_images_is_refused_and_points_to_youtube(tmp_path):
     bad = copy.deepcopy(GOOD)
-    bad["images"] = bad["images"][:7]
+    bad["images"] = bad["images"][:4]
     found = " ".join(problems(bad, "clip", setup(tmp_path)))
-    assert "needs at least 10" in found and "add-youtube" in found and "prompts" not in found
+    assert "needs at least 5" in found and "add-youtube" in found and "prompts" not in found
 
 
 def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):
@@ -186,7 +186,7 @@ def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):
 def test_prompts_cover_only_the_missing_images_and_never_ask_for_people():
     from make_clip import gemini_prompts
     spec = copy.deepcopy(GOOD)
-    spec["images"] = spec["images"][:7]
+    spec["images"] = spec["images"][:2]
     prompts = gemini_prompts(spec)
     assert len(prompts) == 3 and len(set(prompts)) == 3
     assert all("No people" in p for p in prompts)
@@ -258,11 +258,18 @@ def test_a_gemini_video_must_be_abstract_and_keep_review_frames(tmp_path):
     assert "abstract, not photorealistic" in found and "needs review_frames" in found
 
 
-def test_a_video_does_not_count_toward_the_ten_pictures(tmp_path):
+def test_a_video_or_a_repeated_picture_does_not_count_toward_the_five_pictures():
     from make_clip import stills
     spec = copy.deepcopy(GOOD)
-    spec["images"] = spec["images"][:9] + [{"kind": "gemini_video"}]
-    assert len(stills(spec)) == 9
+    spec["images"] = spec["images"][:4] + [{"kind": "gemini_video"}, {**spec["images"][0], "on": "beat2"}]
+    assert len(stills(spec)) == 4
+
+
+def test_five_pictures_are_enough_and_one_may_show_on_two_lines(tmp_path):
+    spec = copy.deepcopy(GOOD)
+    spec["images"] = spec["images"][1:5] + [PROOF]
+    spec["images"].append({**spec["images"][0], "on": "beat2"})
+    assert problems(spec, "clip", setup(tmp_path)) == []
 
 
 def test_an_infographic_says_which_fact_it_shows(tmp_path):
