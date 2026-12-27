@@ -287,7 +287,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 21,
+  "searches": 20,
   "ai_touched": [],
   "top": [
    {
@@ -312,11 +312,6 @@
    },
    {
     "date": "2026-12-27",
-    "term": "coventry vs chelsea",
-    "traffic": 5000
-   },
-   {
-    "date": "2026-12-27",
     "term": "man utd vs nottm forest",
     "traffic": 5000
    },
@@ -338,6 +333,11 @@
    {
     "date": "2026-12-27",
     "term": "the voice thailand",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "india vs sri lanka",
     "traffic": 1000
    }
   ]
