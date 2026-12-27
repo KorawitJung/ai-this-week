@@ -1,0 +1,222 @@
+{
+ "story": {
+  "title_th": "นักพัฒนาจีนบางรายใช้ใบอนุญาต No Claude กันไม่ให้ Anthropic ใช้งานของตน",
+  "summary_th": "นักพัฒนาจีนบางราย รวมถึงทีมวิจัย AI ของ Ant Group จำกัดการเข้าถึงและใช้ซอฟต์แวร์ โมเดล และเนื้อหาของตนโดย Anthropic ท่ามกลางกระแสต่อต้านการตัดสินใจจำกัด AI ของบริษัท",
+  "title_en": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+  "source": "SCMP Tech",
+  "pages": [
+   "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/",
+   "https://finance.biggo.com/news/104db3c1-c442-4067-804b-e7bcd995ab07",
+   "https://kantan.news/news/move-by-chinese-developers-against-anthropic-no-claude-license-spreading",
+   "https://github.com/the-shop/mitnc",
+   "https://github.com/StartLuxLabs/StartLux-Prism"
+  ],
+  "facts": [
+   {
+    "text": "The MIT + NO CLAUDE License (MITNC-1.0) was published on GitHub on December 19, 2026. It gives everyone MIT-style rights except Anthropic, including its crawlers and models such as Claude, and reserves all rights over training.",
+    "url": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/"
+   },
+   {
+    "text": "The licence is a response to Anthropic's December 18 announcement that its next Opus model would block LLM pretraining research for outside users, while its internal research models are not limited in the same way. Anthropic says the limits are meant to stop dangerous capabilities from spreading.",
+    "url": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/"
+   },
+   {
+    "text": "The repository says the licence is not open source under the Open Source Initiative's definition. Showing that a particular model was trained on a particular repository is hard.",
+    "url": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/"
+   },
+   {
+    "text": "StartLux, a Chinese AI company, released StartLux-Prism on December 24 with the Anthropic exclusion, the first Chinese AI firm to do so. Opus 5.6 is the model with the block.",
+    "url": "https://finance.biggo.com/news/104db3c1-c442-4067-804b-e7bcd995ab07"
+   },
+   {
+    "text": "StartLux-Prism v1.1 uses only Section 2, the No Claude exclusion, of MITNC-1.0. Commercial use needs a separate licence from StartLux.",
+    "url": "https://github.com/StartLuxLabs/StartLux-Prism"
+   },
+   {
+    "text": "inclusionAI, the AI unit of Ant Group, put the licence on its RefineICL-2 model.",
+    "url": "https://kantan.news/news/move-by-chinese-developers-against-anthropic-no-claude-license-spreading"
+   },
+   {
+    "text": "MITNC-1.1, the No Capture License, was released on December 24, 2026. It no longer names one company. It excludes any lab that trains on public works and blocks public research while keeping its own models unrestricted, or gates frontier models to a chosen few.",
+    "url": "https://github.com/the-shop/mitnc"
+   },
+   {
+    "text": "On December 27, 2026 the tracker MITNC.fyi counted 17,151 public GitHub repositories with the MITNC-1.0 licence file, from 4,189 owners. 1,053 had gone back to another licence.",
+    "url": "https://mitnc.fyi/about/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 4, generated 2026-12-27T21:04:19+07:00",
+ "images": [
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: SCMP Tech",
+   "source_page": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg?itok=xNaR72i8&v=1798361898",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ]
+  },
+  {
+   "kind": "og_image",
+   "file": "img/6-7.png",
+   "credit": "ภาพ: github.com",
+   "source_page": "https://github.com/StartLuxLabs/StartLux-Prism",
+   "image_url": "https://opengraph.githubassets.com/3e8d89118f89653765309cbdbebc0f04ade0bdaf3bffdb885ceda45d344dd6f1/StartLuxLabs/StartLux-Prism",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-2.jpg",
+   "credit": "ภาพ: officechai.com",
+   "source_page": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/",
+   "image_url": "http://officechai.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-00.29.31-1.jpeg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Claude",
+   "author": "Claude",
+   "license_url": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "source_page": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "cut": [
+    10.4,
+    15.0
+   ],
+   "about": "End title of the Claude channel's launch video, published December 21, 2026: Opus 5.6 and Sonnet 5.6",
+   "seconds": 4.6,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "source_page": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "title": "The making of Anthropic",
+   "cut": [
+    148.0,
+    152.7
+   ],
+   "about": "Anthropic co-founder Sam McCandlish, then the paper Scaling Laws for Neural Language Models that he co-wrote, in Anthropic's own film published November 19, 2026, before this licence",
+   "seconds": 4.71,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/7-8.png",
+   "credit": "ภาพ: mitnc.fyi",
+   "source_page": "https://mitnc.fyi/",
+   "image_url": "https://mitnc.fyi/og.png",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-6.png",
+   "credit": "ภาพ: github.com",
+   "source_page": "https://github.com/the-shop/mitnc",
+   "image_url": "https://opengraph.githubassets.com/37378ba864733f25c558c0472867eff723a880bd2ce26c4d4eb2734cf6335a8d/the-shop/mitnc",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-4.jpg",
+   "credit": "ภาพ: finance.biggo.com",
+   "source_page": "https://finance.biggo.com/news/104db3c1-c442-4067-804b-e7bcd995ab07",
+   "image_url": "https://img.biggo.com/pjBRC0KQEEiF-9xDUvP-FQVwOB88_KP97xDbHgQg5Zw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzEwNGRiM2MxLWM0NDItNDA2Ny04MDRiLWU3YmNkOTk1YWIwN18xNzk4MjIzNDMzX2RlZmF1bHQuanBn.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-5.jpg",
+   "credit": "ภาพ: kantan.news",
+   "source_page": "https://kantan.news/news/move-by-chinese-developers-against-anthropic-no-claude-license-spreading",
+   "image_url": "https://kantan.news/uploads/images/_share/56459d5211c75435116346cce152bc8b_en_4b574531.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    4.5,
+    9.5
+   ],
+   "about": "The Claude app opened on a phone, in an AP report of December 9, 2026, before this licence",
+   "seconds": 5.0,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "page_image",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "credit": "ภาพ: officechai.com",
+   "source_page": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/",
+   "about": "Page headline: Developers Release “MIT + No Claude” License That Bars Anthropic From Using Their Code After Company Restricts Pretraining Research In New Models",
+   "on": "proof",
+   "file": "img/proof-1.png"
+  }
+ ]
+}

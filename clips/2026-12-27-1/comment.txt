@@ -1,0 +1,12 @@
+ที่มา
+- https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models
+- https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/
+- https://finance.biggo.com/news/104db3c1-c442-4067-804b-e7bcd995ab07
+- https://kantan.news/news/move-by-chinese-developers-against-anthropic-no-claude-license-spreading
+- https://github.com/the-shop/mitnc
+- https://github.com/StartLuxLabs/StartLux-Prism
+- https://mitnc.fyi/about/
+- https://www.youtube.com/watch?v=hSEQpCT99fA
+- https://www.youtube.com/watch?v=sof3vW4mHTs
+- https://mitnc.fyi/
+- https://www.youtube.com/watch?v=gXy0tRJcVBY
