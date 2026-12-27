@@ -22,7 +22,7 @@ The daily job counts and publishes the site's numbers on its own. A clip is publ
 | When the owner asks | Claude Code on the owner's computer | Makes 2 clips a day from the dashboard's articles and opens a pull request. The **Review** check runs the tests and the clip rules. |
 | After watching the clips | The owner | Types `ผ่าน`, and the agent merges the pull request. |
 | Every night at about 23:45 | Scheduled task on the owner's computer | Catches up: uploads any merged clip that isn't on YouTube yet, as a public Short, oldest first, with `cover.jpg` as the thumbnail. |
-| When the owner names a clip | `post_instagram.py` on the owner's computer | Posts that merged clip to Instagram as a public Reel. |
+| When the owner approves a clip | `post_instagram.py` on the owner's computer | Posts that merged clip to Instagram as a public Reel. |
 
 **The weekly Top 5 has stopped** (owner, 2026-12-14), and its Sunday routine is off. The published Top 5 for the week of 29 November stays on the site. The code that checks and shows a Top 5 is still here, and its prompt is in [`routine/top5-prompt.md`](routine/top5-prompt.md).
 
@@ -35,7 +35,7 @@ Each day the 2 strongest stories among all the [AI Daily](https://github.com/Kor
 - **Claude Sonnet** writes each script, using only facts from the brief and the pages the clip cites.
 - **Claude Opus** reads the sources for background, finds images on news pages, Wikimedia Commons and official YouTube channels (one agent per clip), then merges, checks and verifies.
 - **`pipeline/make_clip.py`** cuts the Thai reading into lines, voices the extra tracks with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
-- **The owner** watches the clips and types `ผ่าน`. Claude then merges the pull request, uploads the clips to YouTube at once, attaches the English and Mandarin tracks in YouTube Studio, and posts the clips the owner named to Instagram.
+- **The owner** watches the clips and types `ผ่าน`. Claude then merges the pull request, uploads the clips to YouTube at once, attaches the English and Mandarin tracks in YouTube Studio, and posts the clips to Instagram.
 
 A clip opens with a screenshot of its source, tells the story with a motion graphic per beat, recaps it in three cards and ends on its takeaway. Clips dated before 2026-12-19 are frozen; their history is in git.
 
@@ -46,7 +46,7 @@ Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 ![How the nightly queue catches up on merged clips](docs/youtube-queue.svg)
 
 - **YouTube.** Claude runs `upload_youtube.py` as soon as the owner approves; it uploads as public unless told otherwise. A nightly queue catches any clip left over, for example after the channel's daily limit. The queue needs the computer and the Claude app on, and its script is not in this repository. Details: `docs/youtube-upload.md`.
-- **Instagram.** `pipeline/post_instagram.py` posts only the clips the owner names, right after they are approved. A post is public at once, and the script can't delete it. Details: `docs/instagram-upload.md`.
+- **Instagram.** `pipeline/post_instagram.py` posts each clip right after the owner approves it, unless they say to leave it out. A post is public at once, and the script can't delete it. Details: `docs/instagram-upload.md`.
 
 ### Commands
 
