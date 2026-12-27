@@ -4,9 +4,9 @@
  "complete": true,
  "computed": "2026-12-27",
  "days_with_headlines": 7,
- "total": 917,
+ "total": 1000,
  "total_last": 1080,
- "sources": 429,
+ "sources": 461,
  "by_day": [
   {
    "date": "2026-12-20",
@@ -94,65 +94,65 @@
   },
   {
    "date": "2026-12-26",
-   "total": 24,
+   "total": 107,
    "counts": {
-    "Business": 3,
-    "Models & Research": 1,
-    "Policy & Society": 4,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 2,
-    "Thailand": 5,
-    "General": 9
+    "Business": 7,
+    "Models & Research": 6,
+    "Policy & Society": 9,
+    "Products": 5,
+    "Health & Science": 3,
+    "Chips & Hardware": 7,
+    "Thailand": 29,
+    "General": 41
    }
   }
  ],
  "by_category": [
   {
    "name": "Business",
-   "this": 68,
+   "this": 72,
    "last": 98
   },
   {
    "name": "Models & Research",
-   "this": 83,
+   "this": 88,
    "last": 91
   },
   {
    "name": "Policy & Society",
-   "this": 100,
+   "this": 105,
    "last": 113
   },
   {
    "name": "Products",
-   "this": 72,
+   "this": 77,
    "last": 139
   },
   {
    "name": "Health & Science",
-   "this": 23,
+   "this": 26,
    "last": 16
   },
   {
    "name": "Chips & Hardware",
-   "this": 56,
+   "this": 61,
    "last": 64
   },
   {
    "name": "Thailand",
-   "this": 257,
+   "this": 281,
    "last": 314
   },
   {
    "name": "General",
-   "this": 258,
+   "this": 290,
    "last": 245
   }
  ],
  "players": [
   {
    "name": "OpenAI",
-   "this": 40,
+   "this": 44,
    "last": 27,
    "top": {
     "date": "2026-12-25",
@@ -165,7 +165,7 @@
   },
   {
    "name": "Anthropic",
-   "this": 30,
+   "this": 31,
    "last": 37,
    "top": {
     "date": "2026-12-22",
@@ -179,7 +179,7 @@
   },
   {
    "name": "Google",
-   "this": 16,
+   "this": 18,
    "last": 53,
    "top": {
     "date": "2026-12-20",
@@ -247,7 +247,7 @@
   },
   {
    "name": "Huawei",
-   "this": 6,
+   "this": 7,
    "last": 5,
    "top": {
     "date": "2026-12-22",
@@ -261,55 +261,60 @@
   },
   {
    "name": "DeepSeek",
-   "this": 4,
+   "this": 5,
    "last": 6,
    "top": {
-    "date": "2026-12-24",
-    "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT",
+    "date": "2026-12-26",
+    "title": "DeepSeek Adds Image Search to Its Search API With Text, Image and Region Queries",
     "source": "Pandaily",
-    "category": "Models & Research",
+    "category": "Products",
     "coverage": 1,
-    "url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source"
+    "url": "https://pandaily.com/deepseek-search-api-image-search-text-image-region-queries"
    }
   },
   {
    "name": "xAI / Grok",
-   "this": 4,
+   "this": 5,
    "last": 2,
    "top": {
     "date": "2026-12-26",
-    "title": "Elon Musk Says 2027 Will Be Super Weird. Apparently, the Robots Have Already Started Keeping Secrets",
-    "source": "The Dark Side Of The Boom",
-    "category": "Chips & Hardware",
+    "title": "Elon Musk challenges rivals over their artificial intelligence capabilities",
+    "source": "AzerNews",
+    "category": "General",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG56Mk1RbVMwZTYwSUcyamdoMlk2QUlqVG5QdVBQZGtZbDZRRVNOeGRvZzN0dTJmMVkxdDdMV3ZzOVRwRWdpWmdkQjU3LWRSdTFhWTI4Q0RyQXlnczJ3ckhTUGF4dUE3cm90ZUlSbkVjRmxPdGhVeUU2aXBEa3J6YjVSMA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5"
    }
   }
  ],
  "rising_words": [
   {
    "word": "christmas",
-   "this": 16,
+   "this": 19,
    "last": 0
   },
   {
    "word": "pope",
-   "this": 17,
+   "this": 20,
    "last": 3
   },
   {
-   "word": "next",
-   "this": 14,
-   "last": 2
+   "word": "leo",
+   "this": 15,
+   "last": 1
   },
   {
-   "word": "leo",
-   "this": 12,
-   "last": 1
+   "word": "next",
+   "this": 16,
+   "last": 2
   },
   {
    "word": "timoth",
    "this": 8,
+   "last": 0
+  },
+  {
+   "word": "altman",
+   "this": 7,
    "last": 0
   },
   {
@@ -323,18 +328,13 @@
    "last": 0
   },
   {
-   "word": "altman",
-   "this": 6,
-   "last": 0
-  },
-  {
-   "word": "guardrails",
-   "this": 8,
-   "last": 2
+   "word": "risks",
+   "this": 12,
+   "last": 5
   },
   {
    "word": "sam",
-   "this": 6,
+   "this": 7,
    "last": 0
   }
  ],
@@ -439,6 +439,24 @@
  "briefed": [
   {
    "date": "2026-12-26",
+   "title": "XPENG Opens YOYO Level 4 Robotaxi Service to the Public in Guangzhou",
+   "source": "Electric Cars Report",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
+   "title_th": "XPeng เปิดบริการ Robotaxi ระดับ 4 YOYO ให้ประชาชนใช้ในกว่างโจว"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Jump manga platform awards serialization to generative AI-art “indie” series, prompting backlash",
+   "source": "SoraNews24",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5",
+   "title_th": "แพลตฟอร์มมังงะ Jump มอบสิทธิ์ตีพิมพ์ให้ซีรีส์ภาพ AI จนเกิดกระแสต้าน"
+  },
+  {
+   "date": "2026-12-26",
    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
    "source": "Fox News",
    "category": "General",
@@ -454,6 +472,15 @@
    "coverage": 1,
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
    "title_th": "สามในสี่ของเงินทุนสตาร์ทอัปยุโรปไหลเข้า AI"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "China Unicom Showcases Desktop Version of Its Yuanjing Digital Employee Agent",
+   "source": "Pandaily",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
+   "title_th": "China Unicom โชว์ Yuanjing พนักงานดิจิทัล AI เวอร์ชันเดสก์ท็อป"
   },
   {
    "date": "2026-12-26",

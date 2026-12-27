@@ -3,23 +3,23 @@
  "week_end": "2027-01-02",
  "complete": false,
  "computed": "2026-12-27",
- "days_with_headlines": 0,
- "total": 0,
- "total_last": 917,
- "sources": 0,
+ "days_with_headlines": 1,
+ "total": 23,
+ "total_last": 1000,
+ "sources": 20,
  "by_day": [
   {
    "date": "2026-12-27",
-   "total": 0,
+   "total": 23,
    "counts": {
-    "Business": 0,
+    "Business": 1,
     "Models & Research": 0,
     "Policy & Society": 0,
-    "Products": 0,
+    "Products": 2,
     "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Chips & Hardware": 1,
+    "Thailand": 13,
+    "General": 6
    }
   },
   {
@@ -110,49 +110,181 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 0,
-   "last": 68
+   "this": 1,
+   "last": 72
   },
   {
    "name": "Models & Research",
    "this": 0,
-   "last": 83
+   "last": 88
   },
   {
    "name": "Policy & Society",
    "this": 0,
-   "last": 100
+   "last": 105
   },
   {
    "name": "Products",
-   "this": 0,
-   "last": 72
+   "this": 2,
+   "last": 77
   },
   {
    "name": "Health & Science",
    "this": 0,
-   "last": 23
+   "last": 26
   },
   {
    "name": "Chips & Hardware",
-   "this": 0,
-   "last": 56
+   "this": 1,
+   "last": 61
   },
   {
    "name": "Thailand",
-   "this": 0,
-   "last": 257
+   "this": 13,
+   "last": 281
   },
   {
    "name": "General",
-   "this": 0,
-   "last": 258
+   "this": 6,
+   "last": 290
   }
  ],
- "players": [],
+ "players": [
+  {
+   "name": "DeepSeek",
+   "this": 1,
+   "last": 5,
+   "top": {
+    "date": "2026-12-27",
+    "title": "DeepSeek-V4.1-Flash-1214 เด่นเขียนโค้ดและ Agentic ใกล้ AI เรือธง",
+    "source": "posttoday",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rTzE4eV80cDZyRmdZU01OOHRpY1lWSmMyN2Z4STVLVmpGaDRLNGZ5TjFIdkpSc2NYTmlBX0d2YlZNMHRiLU40bDcwTGNSVVlxenU0?oc=5"
+   }
+  }
+ ],
  "rising_words": [],
- "top_stories": [],
- "briefed": [],
+ "top_stories": [
+  {
+   "date": "2026-12-27",
+   "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
+   "source": "13newsnow.com",
+   "category": "General",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon",
+   "source": "Fox News",
+   "category": "General",
+   "coverage": 2,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "title_th": "งานวิจัยพบแชตบอต AI ทิ้งคำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "title_th": "แฮกเกอร์เกาหลีเหนือใช้ AI และวิศวกรรมสังคมโจมตีคริปโต"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "“ได้โปรดตั้งระบบป้องกันหรืออะไรสักอย่างบ้างเถอะ” Timothée Chalamet พูดถึงภัยคุกคามของ AI",
+   "source": "thestandard.co",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NOHNOQkNYVHprUGtEUm5KY19raEc4bkpGN3RDems1bDF3R3Jxb0NTbzJzVHo2OC03WFMxR2NrcXdfTkJGUWNEd3lNT0wzN21FS3k2dDJ3bzZFeXRoTzFKbk53dHlWVFdnbkRHVk4zMA?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "ไม่ต้องเรียนกันแล้ว!'อีลอน มัสก์'คาดการณ์ความก้าวล้ำของAI ทำให้การศึกษาไม่จำเป็นอีกต่อไปในอนาคต",
+   "source": "ผู้จัดการออนไลน์",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdW9KUEktcVRiNk5fdTIxR1VBai1SemNya1Q4cHlHT3BySVZkcGhZWDgxcC1MY1l1dDltMVpkSGRtWUFuLXRlR0kwOGtqNTFSVzJibmVRSy1Ic3poR1E?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "ใช้ AI ทำงาน ระวังผิดกฎหมายไม่รู้ตัว! | การเงินดีชีวิตดี",
+   "source": "Thairath.co.th",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IbkpHTWFFRTNVRTJ6UkpyblVlQl9jMzRHczc2TVRSUmVncm9jUUo5NDBTLTNnanBhQjRCTlpGV3ZicFpKV2x3anJoT0prMG90RHoyR2xfVXhrT3lfeTVSSXJRMmQ5b1dBTksxbXA3VDZJNHp0V0sw?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "เทคโนโลยี'AI'กับ'วันสิ้นโลก'!!!",
+   "source": "Thaipost.net",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tNTdydHpJQS1mYmZUaS03eGZfVWo0YnVOWlVTY3BocXhaZ3Z0NTNTUlpTLTR6VnBaUDNVNW5lTncta1dZTFJ1NlhfTmpMMGhvVkIzYnFEdGJRUXd1QlRn?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "อธิบายการโจมตีทางไซเบอร์ต่อกรอบงาน AI ARTEX ของ Orlando Health",
+   "source": "OrcaRouter",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0RQRTJQdmdoVTA5Q0hPZGNmYnRLNjNBVkhmbGx1cWpCQlVaNUJjY29lZzNlaXBIOHpxRURuR1VPcUNhR1liSE5jNkxIWjdpR3hkTU9aVFlIdHVhZHA2OVFmam5SUDdaa2FmLTV5cjJkc3hFMVQteDE0U2tvYU5ZeTZBNE1vTnRVQnVhNFo2RGJSbHdpQUVSTnI3YnFBeXd6aEhTLWF6UQ?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "สกู๊ปพิเศษ : ผ่าแผนพลิกโฉม ‘อพวช.’ ยุคใหม่ ดัน ‘AI-VR’ ย่อโลกวิทย์ จุดประกายฝันนอกห้องเรียน",
+   "source": "แนวหน้า",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iNzZidEpNbzJnU3FXd2M5dEV3UTdHVnVtaVpMd3V5elFRMWpzd2ljLWJTZjhzb0tMa0JoQ05OaERTbzBHNERmbmRLTzBPSVk?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "มหาเศรษฐี AI: ทรัพย์สินมหาศาลของพวกเขาเป็นของจริงหรือเป็นเพียงตัวเลขบนกระดาษ?",
+   "source": "Vietnam.vn",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDlibXFGNXQ5LUJuSDF3SXNoZWdNUkl4LW5VVEw3VGFiVGdvNVZEWGtsbHd3YTBacERRcmdnSUhUMFBFeldocFFaS09qTVFVQzRSOVgwcGxRb3daWVoxY3R4WlBrcTlOYkxtd0w0U3lsQTZaMWswWlZrSldYMlBqVFAxdkRmZEo0dkE?oc=5"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "พลิกห้องเรียนยุค AI ปั้นเด็กไทยคิดเป็น",
+   "source": "ช่อง 7",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83ZExmREFlRGJ6eHNBN2xVNzFDQk9kYVpST1BpZ1VITy1fMnFHbllPazFXdWZCRF8zS2JaMkxDdlFOV28ycXNiOVhhUQ?oc=5"
+  }
+ ],
+ "briefed": [
+  {
+   "date": "2026-12-27",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "title_th": "งานวิจัยพบแชตบอต AI ทิ้งคำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "title_th": "แฮกเกอร์เกาหลีเหนือใช้ AI และวิศวกรรมสังคมโจมตีคริปโต"
+  }
+ ],
  "thai_trends": {
   "days_with_data": 1,
   "searches": 20,
@@ -170,11 +302,6 @@
    },
    {
     "date": "2026-12-27",
-    "term": "hull vs liverpool",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
     "term": "บัตรสวัสดิการแห่งรัฐ",
     "traffic": 2000
    },
@@ -185,27 +312,32 @@
    },
    {
     "date": "2026-12-27",
-    "term": "fulham vs brighton",
+    "term": "ฟุตบอล",
+    "traffic": 1000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "ไฮโซพก",
     "traffic": 500
    },
    {
     "date": "2026-12-27",
-    "term": "เวสต์แฮม พบ นอริชซิตี",
+    "term": "ธนาคาร",
     "traffic": 500
    },
    {
     "date": "2026-12-27",
-    "term": "everton vs sunderland",
+    "term": "เมลเบิร์น ซิตี้ พบ สโมสรฟุตบอลออกแลนด์",
     "traffic": 500
    },
    {
     "date": "2026-12-27",
-    "term": "ดูบอลสดวันนี้ คืนนี้",
-    "traffic": 200
+    "term": "ภาษีคนโสด",
+    "traffic": 500
    },
    {
     "date": "2026-12-27",
-    "term": "เรนเจอร์ส",
+    "term": "bangkok weather",
     "traffic": 200
    }
   ]
