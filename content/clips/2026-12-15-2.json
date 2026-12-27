@@ -79,13 +79,9 @@
  ],
  "beats": [
   "โหมดใหม่ใน *ChatGPT บน Mac*",
-  "จาก *ภาพนิ่ง* ทีละใบ เป็นวิดีโอสด",
   "#17# เท่า ที่ระดับ *Default*",
   "#2# นาทีต่องาน เดิม 11 *OpenAI วัดเอง*",
-  "ทยอยเปิดให้ *Pro* และ Business Premium",
-  "Free, Go, Plus ยัง *ใช้ไม่ได้*",
-  "แต่มี *จุดหยุด* ให้ตรวจก่อน",
-  "ไม่เก็บ *ภาพจอ* แต่อาจเก็บบทถอดเสียง"
+  "แต่มี *จุดหยุด* ให้ตรวจก่อน"
  ],
  "takeaway": "จากภาพนิ่งทีละใบ เป็น *ถ่ายทอดสด* บนจอ Mac",
  "question": {
@@ -154,19 +150,6 @@
    "on": "beat0"
   },
   {
-   "kind": "page_image",
-   "file": "img/2-6.webp",
-   "credit": "ภาพ: openai.com",
-   "source_page": "https://openai.com/index/meet-skydive/",
-   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
-   "label": "ภาพจากแหล่งข่าว",
-   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
-   "needs": [
-    "source_page"
-   ],
-   "on": "beat1"
-  },
-  {
    "kind": "youtube",
    "label": "คลิปจาก YouTube",
    "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
@@ -187,7 +170,7 @@
     "img/video-3-review-2.jpg",
     "img/video-3-review-3.jpg"
    ],
-   "on": "beat2"
+   "on": "beat1"
   },
   {
    "kind": "og_image",
@@ -200,31 +183,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat3"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "Seasider53",
-   "source_page": "https://commons.wikimedia.org/wiki/File:IMac_M4_2024.jpg",
-   "commons_title": "File:IMac M4 2024.jpg",
-   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
-   "file": "img/commons-7.jpg",
-   "on": "beat4"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "Public domain",
-   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
-   "author": "Original: OpenAI Vector:  Zhing Za",
-   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
-   "commons_title": "File:ChatGPT logo.svg",
-   "credit": "ภาพ: Original: OpenAI Vector:  Zhing Za / Wikimedia Commons (Public domain)",
-   "file": "img/commons-1.png",
-   "on": "beat5"
+   "on": "beat2"
   },
   {
    "kind": "youtube",
@@ -247,19 +206,7 @@
     "img/video-2-review-2.jpg",
     "img/video-2-review-3.jpg"
    ],
-   "on": "beat6"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC0",
-   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "AzureSaturn",
-   "source_page": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_(14-inch,_M5,_Space_Black).jpg",
-   "commons_title": "File:MacBook Pro (14-inch, M5, Space Black).jpg",
-   "credit": "ภาพ: AzureSaturn / Wikimedia Commons (CC0)",
-   "file": "img/commons-5.jpg",
-   "on": "beat7"
+   "on": "beat3"
   },
   {
    "kind": "page_image",
@@ -311,59 +258,32 @@
    "label": "Skydive คืออะไร"
   },
   {
-   "beat": 2,
+   "beat": 1,
    "label": "เร็วแค่ไหน"
   },
   {
-   "beat": 4,
-   "label": "ใครใช้ได้"
-  },
-  {
-   "beat": 6,
+   "beat": 3,
    "label": "ความปลอดภัย"
   }
  ],
  "say": {
   "hook": "สั่ง ChatGPT คุม Mac ด้วยเสียงได้แล้ว! มันเห็นจอแบบถ่ายทอดสด ไม่ใช่ภาพนิ่งทีละใบ!",
   "beat0": "OpenAI เรียกโหมดนี้ว่า Skydive สั่งด้วยเสียงหรือพิมพ์ แล้ว ChatGPT คลิก พิมพ์ และเปิดแอปให้",
-  "beat1": "แบบเดิมส่งภาพหน้าจอทีละภาพ Skydive ส่งเป็นวิดีโอสด จากภาพนิ่งทีละใบเป็นถ่ายทอดสด!",
-  "beat2": "OpenAI วัดเองว่าเร็วขึ้น 17 เท่าที่ระดับ Default และ 26 เท่าที่ระดับ Fastest",
-  "beat3": "ยังไม่จบแค่นี้! ใน OSWorld ที่ OpenAI วัดเอง เหลือราว 2 นาทีต่องาน จากเดิม 11 นาที!",
-  "beat4": "เริ่มทยอยเปิดให้ Business Premium ทั่วโลก และ Pro ยกเว้นเขตเศรษฐกิจยุโรป สหราชอาณาจักร และสวิตเซอร์แลนด์",
-  "beat5": "Free, Go และ Plus ยังใช้ไม่ได้ และยังไม่รองรับ Windows OpenAI บอกว่ากำลังตามมา",
-  "beat6": "แต่ Skydive มีจุดหยุดให้ตรวจ ก่อนส่งข้อความหรือลบไฟล์ถาวร และถ้าขยับเมาส์ คุณได้คุมก่อนเสมอ",
+  "beat1": "OpenAI วัดเองว่าเร็วขึ้น 17 เท่าที่ระดับ Default และ 26 เท่าที่ระดับ Fastest",
+  "beat2": "ยังไม่จบแค่นี้! ใน OSWorld ที่ OpenAI วัดเอง เหลือราว 2 นาทีต่องาน จากเดิม 11 นาที!",
+  "beat3": "แต่ Skydive มีจุดหยุดให้ตรวจ ก่อนส่งข้อความหรือลบไฟล์ถาวร และถ้าขยับเมาส์ คุณได้คุมก่อนเสมอ",
   "card0": "สรุปประเด็น! หนึ่ง Skydive ให้ ChatGPT บน Mac ดูจอแบบถ่ายทอดสด",
   "card1": "สอง เริ่มทยอยเปิดให้ผู้ใช้ Pro และ Business Premium",
   "card2": "สาม OpenAI วัดเองว่าเร็วขึ้น 17 หรือ 26 เท่า ตามระดับความเร็ว",
-  "close": "ให้ AI คุม Mac คุณอยากได้แบบไหน? A ถามทุกขั้นตอน หรือ B หยุดแค่ก่อนส่งหรือลบ comment มาคุยกัน!",
-  "beat7": "OpenAI ระบุว่าไม่บันทึกภาพจอ วิดีโอ เสียงไมค์ แต่อาจเก็บบทถอดเสียงและบันทึกการกระทำ ถ้าระบบพบข้อน่าห่วง"
+  "close": "ให้ AI คุม Mac คุณอยากได้แบบไหน? A ถามทุกขั้นตอน หรือ B หยุดแค่ก่อนส่งหรือลบ comment มาคุยกัน!"
  },
- "voice": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+ "voice": "lufeng",
  "graphics": {
   "beat0": {
    "type": "chat",
    "ask": "ช่วยเขียนอีเมลให้หน่อย"
   },
   "beat1": {
-   "type": "flow",
-   "join": "arrow",
-   "nodes": [
-    {
-     "icon": "doc",
-     "label": "ภาพนิ่งทีละใบ"
-    },
-    {
-     "icon": "tv",
-     "label": "ถ่ายทอดสด"
-    }
-   ],
-   "cues": [
-    "ภาพนิ่ง",
-    "ถ่ายทอดสด"
-   ],
-   "hot": 1
-  },
-  "beat2": {
    "type": "flow",
    "join": "line",
    "nodes": [
@@ -382,7 +302,7 @@
    ],
    "hot": 1
   },
-  "beat3": {
+  "beat2": {
    "type": "flow",
    "join": "line",
    "nodes": [
@@ -401,33 +321,7 @@
    ],
    "hot": 0
   },
-  "beat4": {
-   "type": "checklist",
-   "items": [
-    "Business Premium ทั่วโลก",
-    "Pro ยกเว้นบางประเทศ"
-   ],
-   "cues": [
-    "Business",
-    "Pro"
-   ]
-  },
-  "beat5": {
-   "type": "checklist",
-   "items": [
-    "Free ยังไม่ได้",
-    "Go ยังไม่ได้",
-    "Plus ยังไม่ได้",
-    "Windows ยังไม่รองรับ"
-   ],
-   "cues": [
-    "Free",
-    "Go",
-    "Plus",
-    "Windows"
-   ]
-  },
-  "beat6": {
+  "beat3": {
    "type": "checklist",
    "items": [
     "หยุดก่อนส่งข้อความ",
@@ -439,19 +333,9 @@
     "ลบไฟล์",
     "ขยับเมาส์"
    ]
-  },
-  "beat7": {
-   "type": "checklist",
-   "items": [
-    "ไม่บันทึกภาพจอ",
-    "ไม่บันทึกเสียงไมค์",
-    "อาจเก็บบทถอดเสียง"
-   ],
-   "cues": [
-    "ภาพจอ",
-    "เสียงไมค์",
-    "บทถอดเสียง"
-   ]
   }
+ },
+ "caption_th": {
+  "hook": "สั่ง ChatGPT *คุม Mac* แบบถ่ายทอดสด"
  }
 }

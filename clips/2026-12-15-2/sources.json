@@ -122,19 +122,6 @@
    "on": "beat0"
   },
   {
-   "kind": "page_image",
-   "file": "img/2-6.webp",
-   "credit": "ภาพ: openai.com",
-   "source_page": "https://openai.com/index/meet-skydive/",
-   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
-   "label": "ภาพจากแหล่งข่าว",
-   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
-   "needs": [
-    "source_page"
-   ],
-   "on": "beat1"
-  },
-  {
    "kind": "youtube",
    "label": "คลิปจาก YouTube",
    "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
@@ -155,7 +142,7 @@
     "img/video-3-review-2.jpg",
     "img/video-3-review-3.jpg"
    ],
-   "on": "beat2"
+   "on": "beat1"
   },
   {
    "kind": "og_image",
@@ -168,31 +155,7 @@
    "needs": [
     "source_page"
    ],
-   "on": "beat3"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "Seasider53",
-   "source_page": "https://commons.wikimedia.org/wiki/File:IMac_M4_2024.jpg",
-   "commons_title": "File:IMac M4 2024.jpg",
-   "credit": "ภาพ: Seasider53 / Wikimedia Commons (CC BY 4.0)",
-   "file": "img/commons-7.jpg",
-   "on": "beat4"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "Public domain",
-   "license_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
-   "author": "Original: OpenAI Vector:  Zhing Za",
-   "source_page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
-   "commons_title": "File:ChatGPT logo.svg",
-   "credit": "ภาพ: Original: OpenAI Vector:  Zhing Za / Wikimedia Commons (Public domain)",
-   "file": "img/commons-1.png",
-   "on": "beat5"
+   "on": "beat2"
   },
   {
    "kind": "youtube",
@@ -215,19 +178,7 @@
     "img/video-2-review-2.jpg",
     "img/video-2-review-3.jpg"
    ],
-   "on": "beat6"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC0",
-   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "AzureSaturn",
-   "source_page": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_(14-inch,_M5,_Space_Black).jpg",
-   "commons_title": "File:MacBook Pro (14-inch, M5, Space Black).jpg",
-   "credit": "ภาพ: AzureSaturn / Wikimedia Commons (CC0)",
-   "file": "img/commons-5.jpg",
-   "on": "beat7"
+   "on": "beat3"
   },
   {
    "kind": "page_image",
