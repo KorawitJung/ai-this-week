@@ -12,7 +12,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Thai voice | Long An Lu Feng on the owner's Qwen plan, one reading a clip, made in chat, never by a script | `spec.voice`, `spec.feel`, `reading.py` |
 | Extra tracks' voice | Andrew (edge-tts) for English and Mandarin | `EN_VOICE` |
 | Extra tracks | `say_en` -> `english.mp3`, `say_zh` -> `mandarin.mp3`, in the Thai slots | `english_track()`, `mandarin_track()` |
-| Names and figures | Names read in Latin letters, figures spelled out in Thai. Clips before 2026-12-27 (Andrew) say names the Thai way | `reading.out_loud()`, `thai_accent.py` |
+| Names and figures | Names read in Latin letters, except those in `SAID_AS` (Anthropic, Claude), which the voice is given in Thai; figures spelled out in Thai. Clips before 2026-12-27 (Andrew) say names the Thai way | `reading.out_loud()`, `reading.sheet()`, `thai_accent.py` |
 | Pace and length | 1x throughout (`"speed"` in a spec overrides it for one clip); 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
 | Screen | Bilingual, Thai and English subtitles; Thai caption and YouTube title | `clip.html`, `spec.caption_th` |
 | Scene order | Hook, story, recap cards, close on the takeaway | `clip.html`, `voice_starts` |

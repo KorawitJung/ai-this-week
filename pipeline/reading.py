@@ -17,6 +17,10 @@ PER_SECOND = 10.8         # letters and spaces a second, from the 2026-12-27 rea
 TAGS = {"excited", "amazed", "curious", "serious", "sad"}   # moods the voice takes that suit news
 BY_MOOD = {"excited": "excited", "asking": "curious", "serious": "serious", "bright": "excited", "gentle": "serious"}
 
+# Names this voice gets wrong in Latin letters (owner, 2026-12-27). Only the text it is given changes: `say`, the subtitles and the
+# voice files' names keep the English spelling.
+SAID_AS = {"anthropic": "แอนโทรปิก", "claude": "คล็อด"}
+
 
 def out_loud(text: str) -> str:
     """Names stay in Latin letters, which this voice reads well; figures are spelled out in Thai, joined to the Thai around them."""
@@ -34,8 +38,9 @@ def file_for(folder: Path, line: str) -> Path:
 
 
 def sheet(lines: list[tuple[str, str]], feels: dict[str, str]) -> str:
-    """What to give the voice: one line each, with its mood tag."""
-    return "\n\n".join(f"[{feels[key]}] {line}" for key, line in lines)
+    """What to give the voice: one line each, with its mood tag, and the names in SAID_AS spelled the Thai way."""
+    names = re.compile(rf"(?<![A-Za-z0-9])({'|'.join(SAID_AS)})(?![A-Za-z0-9])", re.I)
+    return "\n\n".join(f"[{feels[key]}] {names.sub(lambda m: SAID_AS[m.group().lower()], line)}" for key, line in lines)
 
 
 def letter_times(script: str, heard: list) -> tuple[list[float], list[bool]]:
