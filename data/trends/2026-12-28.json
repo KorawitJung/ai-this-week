@@ -16,24 +16,24 @@
    "rank": 2
   },
   {
-   "term": "เชลซี",
-   "traffic": 10000,
-   "news_title": "ชี้ 4 ตัวเต็งบอลน่าเชียร์ 27 ธ.ค. 69 : ทีเด็ดบอลวันนี้ โคเวนทรี, ฟอเรสต์ ลุ้นเซอร์ไพรส์",
-   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113761/",
-   "rank": 3
-  },
-  {
    "term": "coventry city fc vs chelsea f.c. standings",
    "traffic": 5000,
    "news_title": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
    "news_url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+   "rank": 3
+  },
+  {
+   "term": "เชลซี",
+   "traffic": 5000,
+   "news_title": "ชี้ 4 ตัวเต็งบอลน่าเชียร์ 27 ธ.ค. 69 : ทีเด็ดบอลวันนี้ โคเวนทรี, ฟอเรสต์ ลุ้นเซอร์ไพรส์",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113761/",
    "rank": 4
   },
   {
    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
    "traffic": 2000,
-   "news_title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
-   "news_url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+   "news_title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+   "news_url": "https://jadwallive.com/en/news/22048",
    "rank": 5
   },
   {
@@ -51,24 +51,24 @@
    "rank": 7
   },
   {
-   "term": "al-nassr vs al wasl",
-   "traffic": 500,
-   "news_title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-   "news_url": "https://jadwallive.com/en/news/22048",
+   "term": "บรูนู ฟือร์นังดึช",
+   "traffic": 200,
+   "news_title": "The Daily Hilario: Thursday",
+   "news_url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175078/the-daily-hilario-december-24th",
    "rank": 8
   },
   {
-   "term": "บรูนู ฟือร์นังดึช",
-   "traffic": 100,
-   "news_title": "The Daily Hilario: Thursday",
-   "news_url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175078/the-daily-hilario-december-24th",
+   "term": "เอเอฟซี",
+   "traffic": 200,
+   "news_title": "เอเอฟซี ตอบชัดแล้วหลังมีประเด็น ฟุตบอลญี่ปุ่น ขอแยกตัวจากทวีป เอเชีย",
+   "news_url": "https://www.khaosod.co.th/sports/news_10514407",
    "rank": 9
   },
   {
-   "term": "เอเอฟซี",
+   "term": "มาร์คัส แรชฟอร์ด",
    "traffic": 100,
-   "news_title": "เอเอฟซี ตอบชัดแล้วหลังมีประเด็น ฟุตบอลญี่ปุ่น ขอแยกตัวจากทวีป เอเชีย",
-   "news_url": "https://www.khaosod.co.th/sports/news_10514407",
+   "news_title": "เอาแล้ว! \"บาเยิร์น\" จ้องคว้า \"แรชฟอร์ด\" ร่วมทัพทันที ม.ค. นี้",
+   "news_url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2980580",
    "rank": 10
   }
  ]
