@@ -33,10 +33,8 @@ COUNTS = {"bars": (2, 4), "stages": (2, 4), "map": (1, 4), "date": (1, 3), "card
 STATES = ("done", "now", "next", "stopped")
 LEVELS = ("alleged", "claimed", "reported", "confirmed")
 DRAWN_ICONS = ("flow", "guard", "cards")   # the kinds whose icons are large enough for a drawn prop
-MAX_SCENES = 3               # a drawn place never pushes the story's real pictures aside
 SCENE_TEXT = 14              # letters that fit the screen of the places in TAKES_TEXT
 PROP_TEXT = 10               # letters that fit a price tag or a phone
-MAX_EFFECTS = 3
 # Seconds into its beat when an effect starts, its sound, and how many letters it holds. The marks point at something, so the
 # spec places them; the papers carry words.
 EFFECTS = {"impact": (0.35, "impact-light-firm", 0), "puff": (0.35, "appear-poof", 0), "spark": (0.35, "digital-glitch-subtle", 0),
@@ -61,7 +59,6 @@ AIS = {"Claude": r"Claude|Anthropic", "ChatGPT": r"ChatGPT|OpenAI|\bGPT", "Gemin
        "Copilot": "Copilot", "Cursor": r"\bCursor\b", "DeepSeek": "DeepSeek", "Perplexity": "Perplexity", "Meta AI": "Meta AI", "Qwen": "Qwen",
        "Kimi": "Kimi|Moonshot", "Mistral": "Mistral"}
 PLAIN_POSES = ("hello", "explain", "think", "work")   # every other pose, and every fighter, shows a result or a feeling
-MAX_AIS = 3                  # beats of a clip
 # A share the story gives in words. The picture may count it out.
 SPELLED = {"1 in 2": "half", "1 in 3": "third", "2 in 3": "two-thirds|two thirds", "1 in 4": "quarter", "3 in 4": "three-quarters|three quarters",
            "1 in 5": "one-fifth|a fifth|one fifth", "1 in 10": "a tenth|one-tenth|one tenth"}
@@ -128,8 +125,7 @@ def rests(g: dict, said: str) -> bool:
 
 def cast_problems(spec: dict, name: str) -> list[str]:
     n = sum(isinstance(g, dict) and g.get("type") in ("ai", "versus") for g in (spec.get("graphics") or {}).values())
-    return ([f"{name}: {n} beats show an AI's mascot, the most is {MAX_AIS}"] if n > MAX_AIS else []) + \
-           ([f"{name}: a gentle clip shows no AI's mascot"] if n and spec.get("tone") == "gentle" else [])
+    return [f"{name}: a gentle clip shows no AI's mascot"] if n and spec.get("tone") == "gentle" else []
 
 
 def lone_problems(spec: dict, name: str) -> list[str]:
@@ -231,8 +227,6 @@ def scene_problems(spec: dict, name: str, said: str) -> list[str]:
         return [f"{name}: scenes must be an object keyed beat0, beat1 and so on"]
     if scenes and spec.get("tone") == "gentle":
         out.append(f"{name}: a gentle clip shows no drawn place")
-    if len(scenes) > MAX_SCENES:
-        out.append(f"{name}: {len(scenes)} drawn places, the most is {MAX_SCENES}; the story's own pictures come first")
     for slot, s in scenes.items():
         where, s = f"{name} scene {slot}", {"name": s} if isinstance(s, str) else s if isinstance(s, dict) else {}
         text = str(s.get("text", ""))
@@ -264,8 +258,6 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
         return [f"{name}: effects must be an object keyed beat0, beat1 and so on"]
     if effects and (spec.get("tone") == "gentle" or spec.get("fx") is False):
         out.append(f"{name}: a gentle clip, or one with fx off, plays no effects")
-    if len(effects) > MAX_EFFECTS:
-        out.append(f"{name}: {len(effects)} effects, the most is {MAX_EFFECTS}")
     for slot, e in effects.items():
         where, e = f"{name} effect {slot}", {"name": e} if isinstance(e, str) else e if isinstance(e, dict) else {}
         kind, text = e.get("name"), e.get("text", "")

@@ -111,7 +111,7 @@ To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts
 
 ## The AIs
 
-`{"type": "ai", "who": "Claude", "pose": "work", "label": "Checks its work"}`. Each wears its brand's logo, and the logo stands beside the name again. An AI is refused unless the story names it or its company (`AIS` in `motion_kit.py`), in a gentle clip, and on more than 3 beats.
+`{"type": "ai", "who": "Claude", "pose": "work", "label": "Checks its work"}`. Each wears its brand's logo, and the logo stands beside the name again. An AI is refused unless the story names it or its company (`AIS` in `motion_kit.py`), and in a gentle clip.
 
 | who | Mascot | Poses |
 |---|---|---|
@@ -185,7 +185,7 @@ A prop shows what the line says and no more: no gavel before a court has ruled, 
 | `library` | training data, copyright, research |
 | `app_street` | apps, stores, a new product |
 
-A scene is for a beat with no true picture of its own: at most 3 a clip, never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 5 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
+A scene is for a beat with no true picture of its own: never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 5 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
 
 ## Effects
 
@@ -199,7 +199,7 @@ These run by themselves. `"fx": false` in the spec turns every effect off; a gen
 | A beat that starts with `แต่` | its card drops in and shakes once, and the frame flashes coral |
 | The first beat of a new topic | a lime band with the topic's name crosses the picture for 0.95 s |
 
-`spec.effects` plays one over a beat's picture, at most 3 a clip: `{"beat2": "spark"}`, or with options `{"beat4": {"name": "circle", "x": 51, "y": 34, "size": 24}}`.
+`spec.effects` plays one over a beat's picture, one a beat: `{"beat2": "spark"}`, or with options `{"beat4": {"name": "circle", "x": 51, "y": 34, "size": 24}}`.
 
 | name | For |
 |---|---|
