@@ -287,7 +287,7 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 30,
+  "searches": 27,
   "ai_touched": [
    {
     "date": "2026-12-27",
@@ -308,8 +308,23 @@
    },
    {
     "date": "2026-12-27",
+    "term": "แมนยู พบ ฟอเรสต์",
+    "traffic": 20000
+   },
+   {
+    "date": "2026-12-27",
     "term": "ลิเวอร์พูล",
     "traffic": 10000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "coventry vs chelsea",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "เชลซี",
+    "traffic": 5000
    },
    {
     "date": "2026-12-27",
@@ -323,33 +338,18 @@
    },
    {
     "date": "2026-12-27",
-    "term": "coventry vs chelsea",
+    "term": "man utd vs nottm forest",
     "traffic": 2000
    },
    {
     "date": "2026-12-27",
-    "term": "ฟุตบอล",
+    "term": "india vs sri lanka",
     "traffic": 1000
    },
    {
     "date": "2026-12-27",
-    "term": "ไฮโซพก",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-27",
-    "term": "ธนาคาร",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-27",
-    "term": "เมลเบิร์น ซิตี้ พบ สโมสรฟุตบอลออกแลนด์",
-    "traffic": 500
-   },
-   {
-    "date": "2026-12-27",
-    "term": "ภาษีคนโสด",
-    "traffic": 500
+    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
+    "traffic": 1000
    }
   ]
  }
