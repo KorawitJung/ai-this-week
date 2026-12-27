@@ -129,7 +129,7 @@ const GRAPHICS = {
     return `<g opacity="${k}"><rect x="28" y="30" width="10" height="46" fill="${LIME}"/>` + txt(54, 66, g.label, fit(g.label, 38, 340), INK, "start") + `</g>` + (g.items || []).map((s, i) => {
       const j = ease(t, at(i), 0.35), y = 116 + i * 38;
       return `<g opacity="${seen(g, j)}" transform="translate(${-20 * (1 - j)} 0)"><rect x="28" y="${y - 16}" width="14" height="14" fill="${CORAL}"/>` + txt(54, y, s, fit(s, 25, 340), INK, "start") + `</g>`;
-    }).join("") + txt(28, 234, `${g.person} \u00b7 Made with AI`, 17, DIM, "start");
+    }).join("") + txt(g.x || 28, 234, `${g.person} \u00b7 Made with AI`, 17, DIM, "start");
   },
   quote(g, t) {
     const size = g.quote.length > 60 ? 23 : g.quote.length > 40 ? 28 : 34, k = ease(t, 0.1, 0.4);

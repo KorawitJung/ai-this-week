@@ -1,6 +1,7 @@
 """One short video of the motion kit, to look at after changing kit.js, scenes.js, effects.js, a picture or clip.html:
 
     python pipeline/preview_kit.py kit.mp4        under two minutes to make; sound effects, no voice
+    python pipeline/preview_kit.py ai.mp4 ai      the AI set: mascots, fighters, and the pictures of AI stories
 
 Every beat is a real one from a published clip, with that clip's words, pictures and facts, redrawn with the kit."""
 
@@ -40,19 +41,35 @@ SAMPLES = [
     ("2026-12-24-2", 0, {"type": "character", "person": "Sam Altman", "pose": "p29_phone_typing", "label": "Posted on X", "items": ["Dec 23"]}, "office", None),
 ]
 TOPICS = [(0, "Law and courts", "กฎหมายและศาล"), (5, "Apps and launches", "แอปและของใหม่"), (8, "Numbers", "ตัวเลข"), (10, "Attacks and claims", "การโจมตีและคำอ้าง")]
+AI_SAMPLES = [
+    ("2026-12-18-1", 0, {"type": "ai", "who": "Mistral", "pose": "hello", "label": "Two new models", "items": ["Mistral Nano", "Mistral Flash 5"]}, "app_street", None),
+    ("2026-12-18-1", 6, {"type": "versus", "a": {"who": "Mistral", "pose": "work", "label": "Flash 5"}, "b": {"who": "Kimi", "pose": "win", "label": "Kimi K3.1"},
+                         "lead": "b", "because": "not yet as capable as Moonshot's Kimi K3.1"}, "arena", None),
+    ("2026-12-22-1", 0, {"type": "ai", "who": "Claude", "pose": "hello", "label": "Same price", "items": ["Opus 5.6", "Sonnet 5.6"]}, "race", "claude"),
+    ("2026-12-22-1", 1, {"type": "ai", "who": "Claude", "pose": "fight_block", "label": "Pretraining blocked", "items": ["Opus 5.6 passes it", "to Opus 5.5"],
+                         "because": "blocks research on pretraining"}, "library", None),
+    ("2026-12-22-1", 6, {"type": "ai", "who": "Claude", "pose": "worried", "label": "Critics object", "because": "Critics say the limits kneecap competitors"}, None, None),
+    ("2026-12-22-3", 4, {"type": "prop", "prop": "open_box", "label": "Code opened", "items": ["DeepSeek DeepInfer", "for Huawei Ascend"]}, "coder_room", "send"),
+    ("2026-12-23-1", 2, {"type": "ai", "who": "DeepSeek", "pose": "work", "label": "Checks done", "items": ["DeepSeek", "Kimi"]}, "server_city", None),
+    ("2026-12-23-1", 3, {"type": "prop", "prop": "typing", "label": "Billed by token", "items": ["by actual use"]}, None, "tokens"),
+    ("2026-12-24-2", 7, {"type": "ai", "who": "ChatGPT", "pose": "think", "label": "OpenAI slowed down", "items": ["gave no numbers"]}, "zero_gravity", None),
+]
+AI_TOPICS = [(0, "Mistral and Kimi", "Mistral กับ Kimi"), (2, "Claude", "Claude"), (5, "DeepSeek", "DeepSeek"), (8, "ChatGPT", "ChatGPT")]
+SETS = {"kit": (SAMPLES, TOPICS), "ai": (AI_SAMPLES, AI_TOPICS)}
 
 
-def build(clip: str) -> dict:
+def build(clip: str, samples: list = SAMPLES, topics: list = TOPICS) -> dict:
+    kinds, props, effects, places = (len(x) for x in (motion_kit.GRAPHICS, motion_kit.PROPS, motion_kit.EFFECTS, motion_kit.SCENES))
     spec = {"id": clip, "title": "Motion kit for the clips", "hook": "New *motion kit* for every clip", "takeaway": "Same facts, *clearer* pictures",
             "caption_th": {"hook": "ชุดกราฟิกใหม่สำหรับทุกคลิป", "takeaway": "ข้อเท็จจริงเดิม ภาพชัดขึ้น",
-                           "cards": [{"head": "กราฟิก", "text": "9 แบบ *กับอุปกรณ์วาด 46 ชิ้น*"}, {"head": "เอฟเฟกต์", "text": "15 แบบ *สั่งได้ทีละช่วง*"},
-                                     {"head": "ฉาก", "text": "12 ฉาก *วางตัวละครได้*"}]},
-            "cards": [{"head": "Graphics", "text": "9 kinds, *with 46 drawn props*"}, {"head": "Effects", "text": "15 to play *in any beat*"},
-                      {"head": "Scenes", "text": "12 places *a character can stand in*"}],
+                           "cards": [{"head": "กราฟิก", "text": f"{kinds} แบบ *กับอุปกรณ์วาด {props} ชิ้น*"}, {"head": "เอฟเฟกต์", "text": f"{effects} แบบ *สั่งได้ทีละช่วง*"},
+                                     {"head": "ฉาก", "text": f"{places} ฉาก *วางตัวละครได้*"}]},
+            "cards": [{"head": "Graphics", "text": f"{kinds} kinds, *with {props} drawn props*"}, {"head": "Effects", "text": f"{effects} to play *in any beat*"},
+                      {"head": "Scenes", "text": f"{places} places *a character can stand in*"}],
             "beats": [], "beats_th": [], "images": [], "graphics": {}, "scenes": {}, "effects": {}, "say": {},
-            "topics": [{"beat": b, "label": en, "label_th": th} for b, en, th in TOPICS]}
+            "topics": [{"beat": b, "label": en, "label_th": th} for b, en, th in topics]}
     wrong = []
-    for source, b, g, place, effect in SAMPLES:
+    for source, b, g, place, effect in samples:
         old, slot = make_clip.read_json(make_clip.SPECS / f"{source}.json"), f"beat{len(spec['beats'])}"
         story = old["story"]
         said = " ".join([story["title_th"], story["summary_th"], story["title_en"]] + [f["text"] for f in story["facts"]]).replace(",", "")
@@ -70,7 +87,9 @@ def build(clip: str) -> dict:
             spec["images"].append({**im, "on": slot, "file": f"../{source}/{im['file']}", "review_frames": [f"../{source}/{f}" for f in im.get("review_frames") or []]})
     if wrong:
         raise SystemExit("\n".join(wrong))
-    spec["images"].insert(0, {**next(im for im in spec["images"] if im["kind"] != "youtube"), "on": "hook"})
+    first = next((im for im in spec["images"] if im["kind"] != "youtube"), None) or next(
+        {**im, "file": f"../{samples[0][0]}/{im['file']}", "review_frames": []} for im in make_clip.read_json(make_clip.SPECS / f"{samples[0][0]}.json")["images"] if im["kind"] != "youtube")
+    spec["images"].insert(0, {**first, "on": "hook"})
     for i in range(3):
         spec["images"].append({**spec["images"][0], "on": f"card{i}"})
     return spec
@@ -95,9 +114,9 @@ def draw(page_file: str, clip: dict, frames: list[int], folder: str) -> None:
             raise SystemExit("\n".join(errors))
 
 
-def main(dest: Path) -> None:
+def main(dest: Path, which: str = "kit") -> None:
     folder = make_clip.OUT / "_kit"   # beside the clips, so the template finds its files; removed at the end
-    spec = build("_kit")
+    spec = build("_kit", *SETS[which])
     folder.mkdir()
     try:
         with tempfile.TemporaryDirectory() as tmp:
@@ -124,6 +143,6 @@ def main(dest: Path) -> None:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or not re.search(r"\.mp4$", sys.argv[1]):
+    if len(sys.argv) not in (2, 3) or not re.search(r"\.mp4$", sys.argv[1]) or sys.argv[2:] not in ([], *([k] for k in SETS)):
         raise SystemExit(__doc__)
-    main(Path(sys.argv[1]).resolve())
+    main(Path(sys.argv[1]).resolve(), *sys.argv[2:])

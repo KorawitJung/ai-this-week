@@ -445,8 +445,10 @@ KIT = {
     "switch": {"label": "Generative AI", "to": "off", "items": ["Expand", "Remove"]},
     "claim": {"who": "Micron's CEO", "says": "2027 HBM is sold out", "level": "claimed"},
     "prop": {"prop": "price_tag", "text": "$67.50", "label": "2GB board", "items": ["$35 before"]},
+    "ai": {"who": "Claude", "pose": "hello", "label": "Anthropic's model", "items": ["on Dec 16"]},
+    "versus": {"a": {"who": "Gemini", "pose": "win", "label": "Google's Gemini"}, "b": {"who": "Claude", "pose": "fight_guard"}, "lead": "a", "because": "Gemini beats Claude"},
 }
-KIT_FACTS = "A 2GB board was $35 and now costs $67.50. Fewer than one in five, 1 in 5, on Dec 16, for 2027."
+KIT_FACTS = "A 2GB board was $35 and now costs $67.50. Fewer than one in five, 1 in 5, on Dec 16, for 2027. Gemini beats Claude in one test."
 
 
 def kit_problems(kind, said=KIT_FACTS, **change):
@@ -481,9 +483,36 @@ def test_every_kind_in_the_motion_kit_has_a_sample_that_passes_and_a_sound():
     ("prop", {"prop": "gavel"}, "have a blank face for text"),
     ("prop", {"prop": "flag_china", "text": ""}, "the story never names it"),
     ("prop", {"items": ["a", "b", "c", "d"]}, "up to 3 lines"),
+    ("prop", {"prop": "typing_1"}, "there is no prop 'typing_1'"),   # one frame of a prop that moves
+    ("ai", {"who": "HAL"}, "there is no AI 'HAL'"),
+    ("ai", {"who": "Grok"}, "never name Grok"),
+    ("ai", {"pose": "dance"}, "has no pose 'dance'"),
+    ("ai", {"pose": "worried"}, "`because` must repeat the story's words"),
+    ("ai", {"pose": "fight_strike", "because": "Claude hits back"}, "`because` must repeat the story's words"),
+    ("ai", {"items": ["a", "b", "c", "d"]}, "up to 3 lines"),
+    ("ai", {"label": "Opus 9"}, "9 is not a figure"),
+    ("versus", {"a": "Gemini"}, "a and b each need who and pose"),
+    ("versus", {"b": {"who": "Grok", "pose": "work"}}, "never name Grok"),
+    ("versus", {"b": {"who": "Claude", "pose": "work", "label": "Opus 9"}}, "9 is not a figure"),
+    ("versus", {"because": "Claude lost"}, "set the two against each other"),
+    ("versus", {"lead": "Gemini"}, "lead must be 'a' or 'b'"),
+    ("versus", {"lead": "b"}, "a wins only as the lead"),
 ])
 def test_the_motion_kit_refuses_what_it_cannot_draw_or_the_story_does_not_say(kind, change, says):
     assert says in kit_problems(kind, **change)
+
+
+def test_a_pose_that_shows_a_result_is_allowed_on_the_storys_words():
+    assert kit_problems("ai", pose="fight_guard", because="Gemini beats Claude") == ""
+    assert kit_problems("ai", who="ChatGPT", said="OpenAI said so on Dec 16") == ""   # the company's news may show its product
+
+
+def test_ai_mascots_are_few_and_never_in_a_loss():
+    import motion_kit
+    ai = lambda n: {f"beat{i}": {"type": "ai", **KIT["ai"]} for i in range(n)}  # noqa: E731
+    assert motion_kit.cast_problems({"graphics": ai(3)}, "clip") == []
+    assert "the most is 3" in " ".join(motion_kit.cast_problems({"graphics": ai(4)}, "clip"))
+    assert "gentle clip shows no AI's mascot" in " ".join(motion_kit.cast_problems({"graphics": ai(1), "tone": "gentle"}, "clip"))
 
 
 def test_a_share_the_story_spells_out_may_be_counted_but_only_that_one():
@@ -518,7 +547,7 @@ def test_a_drawn_place_must_exist_stand_alone_and_invent_nothing():
     assert "gentle clip shows no drawn place" in check({"beat0": "courtroom"}, tone="gentle")
     assert "over 14 characters" in check({"beat0": {"name": "stage", "text": "Far too long a title"}})
     assert "7 is not a figure" in check({"beat0": {"name": "stage", "text": "V7"}})
-    assert "only desk, newsroom, stage show text" in check({"beat0": {"name": "courtroom", "text": "Hi"}})
+    assert "only arena, desk, newsroom, stage show text" in check({"beat0": {"name": "courtroom", "text": "Hi"}})
     assert "the story never names it" in check({"beat0": "capitol"})   # the picture is plainly the US Capitol
     assert "never names" not in " ".join(motion_kit.scene_problems({**GOOD, "images": [], "scenes": {"beat0": "capitol"}}, "clip", "The US Senate votes"))
 
@@ -538,6 +567,7 @@ def test_an_effect_must_exist_point_at_something_and_invent_nothing():
         assert "plays no effects" in effect_check({"beat0": "spark"}, **off)
     assert "needs x, y and size" in effect_check({"beat0": "arrow"})
     assert "x must be a number from 0 to 100" in effect_check({"beat0": {"name": "arrow", "x": 140, "y": 5, "size": 30}})
+    assert "never name grok" in effect_check({"beat0": "grok"}).lower() and effect_check({"beat0": "grok"}, said="xAI trains Grok") == ""   # a brand's colours
     assert "note needs text" in effect_check({"beat0": "note"}) and "spark shows no text" in effect_check({"beat0": {"name": "spark", "text": "Hi"}})
     assert "99 is not a figure" in effect_check({"beat0": {"name": "card", "text": "$99"}})
     assert "is not in the spoken line" in effect_check({"beat0": {"name": "spark", "cue": "ไม่มีคำนี้"}})
@@ -561,13 +591,17 @@ def test_the_page_and_the_checks_name_the_same_pictures():
     import motion_kit
     js = {f: (CODE / "pipeline" / f).read_text(encoding="utf-8") for f in ("kit.js", "scenes.js", "effects.js")}
     files = {p.stem for p in motion_kit.PICTURES.glob("*.webp")}
-    assert set(re.findall(r'pic\("(\w+)"', js["kit.js"])) | motion_kit.FACES | set(motion_kit.ACTS) <= {f[5:] for f in files if f.startswith("prop_")}
+    assert set(re.findall(r'pic\("(\w+)"', js["kit.js"])) | motion_kit.FACES | set(motion_kit.ACTS) <= {f[5:] for f in files if f.startswith("prop_")} | motion_kit.FILMS
     assert set(re.findall(r'"(fg_\w+)"', js["scenes.js"])) <= files and motion_kit.TAKES_TEXT <= motion_kit.SCENES
     for name in motion_kit.EFFECTS:
         assert re.search(rf"\n  {name}: |\"{name}\"|\b{name}: \[\"paper", js["effects.js"]), name
     assert {f"fx_{n}_{i}" for n in ("impact", "puff", "spark", "confetti", "crack", "alarm") for i in range(1, 5)} <= files
     assert {f"fx_mark_{m}" for m in motion_kit.MARKS} | {f"fx_paper_{p}" for p in ("wide", "square", "sticky", "tape")} <= files
-    assert sum(p.stat().st_size for p in motion_kit.PICTURES.glob("*.webp")) < 5e6   # they are in the repository
+    assert {f"fx_{n}_{i}" for n in ("claude", "chatgpt", "gemini", "grok", "antigravity", "send", "tokens", "glitch", "levelup", "clash") for i in range(1, 5)} <= files
+    assert {f"logo_{who.lower().replace(' ', '')}" for who in motion_kit.AIS} == {f for f in files if f.startswith("logo_")}
+    assert all({"hello", "work", "win", "worried"} <= poses for poses in motion_kit.POSES.values()) and sum(map(len, motion_kit.POSES.values())) == sum(f.startswith("ai_") for f in files)
+    assert motion_kit.FILMS and all(re.search(rf'(once|round)\("{f}"', js["kit.js"]) for f in motion_kit.FILMS)
+    assert sum(p.stat().st_size for p in motion_kit.PICTURES.glob("*.webp")) < 8e6   # they are in the repository
 
 
 def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
@@ -580,6 +614,7 @@ def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
     plain.pop("graphics", None)
     assert notice not in make_clip.caption(plain) and not motion_kit.shows_drawing(plain)
     for change in ({"scenes": {"beat0": "soc"}}, {"graphics": {"beat0": {"type": "prop", "prop": "gavel", "label": "x"}}},
+                   {"graphics": {"beat0": {"type": "ai", **KIT["ai"]}}}, {"graphics": {"beat0": {"type": "versus", **KIT["versus"]}}},
                    {"graphics": {"beat0": {"type": "flow", "nodes": [{"icon": "prop_gavel", "label": "a"}, {"icon": "prop_bill", "label": "b"}]}}}):
         assert notice in make_clip.caption({**plain, **change}), change
 

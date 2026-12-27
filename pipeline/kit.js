@@ -143,6 +143,22 @@ const PROP_ACTS = {
   camera: t => pic("camera") + (Math.abs(t - 0.75) < 0.16 ? `<circle cx="0" cy="8" r="${50 + 260 * Math.abs(t - 0.75)}" fill="#fff" opacity="${0.9 - 5 * Math.abs(t - 0.75)}"/>` : ""),
   smart_glasses: t => pic("smart_glasses") + (t > 0.7 ? `<circle cx="-101" cy="-24" r="${5 + 9 * ((t * 1.2) % 1)}" fill="${CORAL}" opacity="${0.7 * (1 - (t * 1.2) % 1)}"/><circle cx="-101" cy="-24" r="5" fill="${CORAL}"/>` : ""),   // the recording light
 };
+// The props of the AI set. A film is four pictures: it runs once and stays on the last, or goes round.
+const once = (name, t, at, each) => pic(`${name}_${1 + Math.min(3, Math.max(0, Math.floor((t - at) / each) + 1))}`), round = (name, t, each, order) => pic(`${name}_${order[Math.floor(t / each) % order.length]}`);
+const shake = (t, at, by = 5) => t < at ? 0 : by * Math.sin((t - at) * 46) * Math.max(0, 1 - (t - at) / 0.4);
+Object.assign(PROP_ACTS, {
+  typing: t => round("typing", t, 0.28, [2, 3, 4, 1]),
+  net: t => round("net", t, 0.34, [1, 2, 3, 4, 4, 4]),
+  picture: t => once("picture", t, 0.5, 0.5),
+  context: t => at_(`rotate(${shake(t, 1.5, 3)})`, once("context", t, 0.5, 0.5)),   // full at 1.5 s
+  limit: t => at_(`translate(${shake(t, 1.2)} 0)`, once("limit", t, 0.4, 0.4)),   // in the red at 1.2 s
+  launch: t => once("launch", t, 0.6, 0.4),   // bursts open at 1.0 s
+  versus: t => at_(`rotate(${shake(t, 0.4, 6)})`, pic("versus")) + hits(t, 0.4, 0, 0, 112, 1),
+  dizzy: t => at_(`rotate(${7 * Math.sin(t * 3)})`, pic("dizzy")),
+  medal: t => at_(`translate(0 -110) rotate(${9 * Math.sin(t * 3.2) * Math.max(0.25, 1 - t / 3)}) translate(0 110)`, pic("medal")),
+  bug: t => at_(`translate(${4 * Math.sin(t * 9)} ${46 - 60 * ease(t, 0.1, 1.6)}) rotate(${3 * Math.sin(t * 13)})`, pic("bug")),
+  finish_flag: t => at_(`translate(-80 0) skewY(${(3 * Math.sin(t * 3.4)).toFixed(2)}) translate(80 0)`, pic("finish_flag")),
+});
 for (const f of ["flag_us", "flag_china", "flag_eu"]) PROP_ACTS[f] = t => at_(`translate(-94 0) skewY(${(3 * Math.sin(t * 3.4)).toFixed(2)}) scale(${(1 + 0.02 * Math.sin(t * 3.4 + 1)).toFixed(3)} 1) translate(94 0)`, pic(f));
 const face = (name, t, text) => {
   const f = FACES[name], s = String(text || "");
@@ -151,6 +167,13 @@ const face = (name, t, text) => {
   return `<g transform="translate(${cx} ${cy}) rotate(${lean})" opacity="${ease(t, name === "calendar" ? 0.7 : 0.45, 0.3)}">${txt(0, size * 0.35, s, size)}</g>`;
 };
 
+// The AIs (pipeline/kit/ai_*.webp): a mascot, a fighter (fight_) or a fighter's face (face_), each with its brand's logo. None is ever
+// mirrored, since that would turn the logo round. clip.html stands them on the panel, over the picture's lower edge.
+const keyOf = who => who.toLowerCase().replace(/ /g, "");
+// the logo again, on white beside the name: the one on a fighter's forehead is too small for a phone
+const logo = (who, cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${HAIR}" stroke-width="2"/><image class="art_" decoding="sync" href="../../pipeline/kit/logo_${keyOf(who)}.webp" x="${cx - r * 0.64}" y="${cy - r * 0.64}" width="${r * 1.28}" height="${r * 1.28}"/>`;
+const castOf = g => (g.type === "ai" ? [["", g]] : g.type === "versus" ? [["left", g.a], ["right", g.b]] : []).map(([side, c]) =>
+  ({ cls: `ai ${c.pose.split("_")[0]} ${side}`, src: `../../pipeline/kit/ai_${keyOf(c.who)}_${c.pose}.webp` }));
 const STATES = { done: "Done", now: "Now", next: "Next", stopped: "Stopped" };
 const LEVELS = ["claimed", "reported", "confirmed"];
 
@@ -278,6 +301,13 @@ Object.assign(GRAPHICS, {
         const j = ease(t, at(i), 0.35), y = 116 + i * 38;
         return `<g opacity="${seen(g, j)}" transform="translate(${-20 * (1 - j)} 0)"><rect x="28" y="${y - 16}" width="14" height="14" fill="${CORAL}"/>` + txt(54, y, s, fit(s, 25, 320), INK, "start") + `</g>`;
       }).join("");
+  },
+  // words on the left, as beside a drawn person, and the brand under them
+  ai(g, t) { return GRAPHICS.character({ ...g, person: g.who, x: 72 }, t) + `<g opacity="${ease(t, 0.1, 0.4)}">${logo(g.who, 46, 226, 19)}</g>`; },
+  // two AIs face the viewer on their name plates and the badge lands between them; lime is under the one the story puts ahead
+  versus(g, t) {
+    const plate = (x, c, side) => { const k = ease(t, 0.1, 0.4), s = c.label || c.who; return `<g opacity="${k}"><rect x="${x}" y="180" width="284" height="44" rx="6" fill="${g.lead === side ? LIME : HAIR}"/>` + logo(c.who, x + 24, 202, 18) + txt(x + 161, 211, s, fit(s, 28, 224)) + `</g>`; };
+    return plate(12, g.a, "a") + plate(344, g.b, "b") + at_(`translate(320 96) rotate(${shake(t, 0.45, 6)}) scale(${(0.62 * hop(t, 0.3, 0.3)).toFixed(3)})`, pic("versus", "", 200) + hits(t, 0.45, 0, 0, 82, 1));
   },
   // who says it, and how sure it is: the claim itself, a news report, or confirmed
   claim(g, t) {

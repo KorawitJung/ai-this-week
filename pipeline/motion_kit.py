@@ -4,7 +4,8 @@ pipeline/effects.js its effects; make_clip.py adds them to its own. What each on
     python pipeline/motion_kit.py            bring the owner's pictures in again after one changed in the library
 
 The pictures in pipeline/kit/ are the owner's, made with Gemini in the drawn people's style: scene_ a place, fg_ what stands in
-front of one, prop_ a thing, fx_ an effect. A new one needs no list here: its file name is its name in a spec."""
+front of one, prop_ a thing, fx_ an effect, ai_ an AI's mascot or fighter, logo_ its brand's logo. A new one needs no list here: its
+file name is its name in a spec. Four pictures that end in _1 to _4 are one thing that moves."""
 
 from __future__ import annotations
 
@@ -22,8 +23,8 @@ LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))   # 
 # As in make_clip.GRAPHICS: the fields each kind needs, and how long its words may be.
 GRAPHICS = {"bars": (("rows",), 16), "share": (("value", "label"), 26), "stages": (("stages",), 16), "map": (("places",), 16),
             "date": (("dates",), 22), "guard": (("by", "what"), 24), "switch": (("label", "to"), 24), "claim": (("who", "says", "level"), 34),
-            "prop": (("prop", "label"), 24)}
-CUED = {"prop": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items"}
+            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18)}
+CUED = {"prop": "items", "ai": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items"}
 COUNTS = {"rows": (2, 4), "stages": (2, 4), "places": (1, 4), "dates": (1, 3)}
 STATES = ("done", "now", "next", "stopped")
 LEVELS = ("alleged", "claimed", "reported", "confirmed")
@@ -39,12 +40,22 @@ EFFECTS = {"impact": (0.35, "impact-light-firm", 0), "puff": (0.35, "appear-poof
            "focus": (0.3, None, 0), "speed": (0.0, "whoosh-fast-soft", 0),
            "circle": (0.8, "writing-marker-draw", 0), "arrow": (0.8, "writing-marker-draw", 0), "cross": (0.8, "writing-marker-draw", 0),
            "underline": (0.8, "writing-marker-draw", 0),
-           "note": (0.5, "foley-paper-touch", 40), "card": (0.5, "foley-paper-touch", 12), "sticky": (0.5, "foley-paper-touch", 28)}
+           "note": (0.5, "foley-paper-touch", 40), "card": (0.5, "foley-paper-touch", 12), "sticky": (0.5, "foley-paper-touch", 28),
+           "claude": (0.35, "appear-poof", 0), "chatgpt": (0.35, "appear-poof", 0), "gemini": (0.35, "appear-poof", 0),
+           "grok": (0.35, "whoosh-fast-soft", 0), "antigravity": (0.35, "whoosh-fast-soft", 0), "send": (0.35, "whoosh-fast-soft", 0),
+           "tokens": (0.35, "data-countup-short", 0), "glitch": (0.35, "digital-glitch-subtle", 0), "levelup": (0.35, "data-number-land", 0),
+           "clash": (0.35, "impact-light-firm", 0)}
 MARKS = ("circle", "arrow", "cross", "underline")
 AFTER_BAND = 1.0             # a new topic's band covers the picture until 0.95 s
 # A picture of one country's things is only for a story that names the country.
 NAMED = {"flag_us": r"\bUS\b|U\.S\.|United States|America|สหรัฐ|อเมริกา", "flag_china": r"China|Chinese|Beijing|จีน", "flag_eu": r"\bEU\b|Europe|ยุโรป",
          "capitol": r"\bUS\b|U\.S\.|United States|America|Congress|Senat|Washington|White House|สหรัฐ|อเมริกา|คองเกรส"}
+# The AIs that have a mascot, and the words that put one in a story: the product, or the company whose logo it wears.
+AIS = {"Claude": r"Claude|Anthropic", "ChatGPT": r"ChatGPT|OpenAI|\bGPT", "Gemini": "Gemini", "Grok": r"Grok|\bxAI\b", "Antigravity": "Antigravity",
+       "Copilot": "Copilot", "Cursor": r"\bCursor\b", "DeepSeek": "DeepSeek", "Perplexity": "Perplexity", "Meta AI": "Meta AI", "Qwen": "Qwen",
+       "Kimi": "Kimi|Moonshot", "Mistral": "Mistral"}
+PLAIN_POSES = ("hello", "explain", "think", "work")   # every other pose, and every fighter, shows a result or a feeling
+MAX_AIS = 3                  # beats of a clip
 # A share the story gives in words. The picture may count it out.
 SPELLED = {"1 in 2": "half", "1 in 3": "third", "2 in 3": "two-thirds|two thirds", "1 in 4": "quarter", "3 in 4": "three-quarters|three quarters",
            "1 in 5": "one-fifth|a fifth|one fifth", "1 in 10": "a tenth|one-tenth|one tenth"}
@@ -59,7 +70,10 @@ def names(js: Path, start: str, pattern: str) -> set[str]:
 ICONS = names(HERE / "graphics.js", "const ICONS = {", r'(\w+): "M') | names(KIT_JS, "Object.assign(ICONS, {", r'(\w+): "M')
 PLACES = names(KIT_JS, "const PLACES = {", r'"([^"]+)": \[')
 SCENES = {f.stem[6:] for f in PICTURES.glob("scene_*.webp")}
-PROPS = {f.stem[5:] for f in PICTURES.glob("prop_*.webp")} - {"gavel_block", "calendar_page"}   # those two belong to the gavel and the calendar
+_PROPS = {f.stem[5:] for f in PICTURES.glob("prop_*.webp")} - {"gavel_block", "calendar_page"}   # those two belong to the gavel and the calendar
+FILMS = {p[:-2] for p in _PROPS if p.endswith("_1") and {f"{p[:-1]}{i}" for i in (2, 3, 4)} <= _PROPS}   # props drawn as four frames
+PROPS = _PROPS - {f"{p}_{i}" for p in FILMS for i in (1, 2, 3, 4)} | FILMS
+POSES = {who: {f.stem.split("_", 2)[2] for f in PICTURES.glob(f"ai_{who.lower().replace(' ', '')}_*.webp")} for who in AIS}
 TAKES_TEXT = names(SCENES_JS, "const SCREENS = {", r"\n  (\w+): ")      # places with a screen
 FACES = names(KIT_JS, "const FACES = {", r"\n  (\w+): ")                # props with a blank face
 
@@ -83,6 +97,7 @@ def spelled(text: str, said: str) -> bool:
 def parts(g: dict) -> list:
     """The words inside a graphic's lists, for the checks on length and figures."""
     found = [p for key in COUNTS for p in (g.get(key) if isinstance(g.get(key), list) else [])]
+    found += [{"label": g[side].get("label", "")} for side in ("a", "b") if isinstance(g.get(side), dict)]
     return [p if isinstance(p, str) else {k: v for k, v in p.items() if k != "state"} for p in found if isinstance(p, (str, dict))]
 
 
@@ -90,11 +105,32 @@ def unnamed(picture: str, said: str) -> list[str]:
     return [f"{picture} shows one country, and the story never names it"] if picture in NAMED and not re.search(NAMED[picture], said) else []
 
 
+def ai_problems(c: dict, where: str, said: str) -> list[str]:
+    """A mascot wears its brand's logo, so it stands only in a story that names the brand."""
+    who, pose = c.get("who"), c.get("pose")
+    if who not in AIS:
+        return [f"{where}: there is no AI {who!r}; use one of {', '.join(AIS)}"]
+    out = [] if re.search(AIS[who], said) else [f"{where}: the story title, summary or facts never name {who}"]
+    return out + ([] if pose in POSES[who] else [f"{where}: {who} has no pose {pose!r}; use one of {', '.join(sorted(POSES[who]))}"])
+
+
+def rests(g: dict, said: str) -> bool:
+    """`because` repeats two or more of the story's own words: what a pose shows is what the news says."""
+    because = str(g.get("because", "")).replace(",", "").strip()
+    return len(because.split()) > 1 and because.lower() in said.lower()
+
+
+def cast_problems(spec: dict, name: str) -> list[str]:
+    n = sum(isinstance(g, dict) and g.get("type") in ("ai", "versus") for g in (spec.get("graphics") or {}).values())
+    return ([f"{name}: {n} beats show an AI's mascot, the most is {MAX_AIS}"] if n > MAX_AIS else []) + \
+           ([f"{name}: a gentle clip shows no AI's mascot"] if n and spec.get("tone") == "gentle" else [])
+
+
 def problems(g: dict, where: str, said: str = "") -> list[str]:
     """What is wrong with one graphic, any kind: icons that don't exist, and the kit's own fields."""
     kind, out = g.get("type"), []
     icons = [n.get("icon") for n in g.get("nodes") or [] if isinstance(n, dict)] + [g[k] for k in ("icon_a", "icon_b") if k in g]
-    drawn = [i for i in icons if str(i).startswith("prop_") and i[5:] in PROPS]
+    drawn = [i for i in icons if str(i).startswith("prop_") and i[5:] in PROPS - FILMS]
     out += [f"{where}: there is no icon {i!r}; use one of {', '.join(sorted(ICONS))}, or prop_ and a prop's name" for i in icons if i not in ICONS and i not in drawn]
     if drawn and (kind not in DRAWN_ICONS or len(drawn) < len(icons)):
         out.append(f"{where}: drawn icons are for {' and '.join(DRAWN_ICONS)}, and all of its icons are drawn or none")
@@ -142,6 +178,21 @@ def problems(g: dict, where: str, said: str = "") -> list[str]:
             out.append(f"{where}: text {text!r} is over {PROP_TEXT} characters")
         if not isinstance(g.get("items", []), list) or len(g.get("items", [])) > 3:
             out.append(f"{where}: items is a list of up to 3 lines")
+    elif kind == "ai":
+        out += ai_problems(g, where, said)
+        if not isinstance(g.get("items", []), list) or len(g.get("items", [])) > 3:
+            out.append(f"{where}: items is a list of up to 3 lines")
+        if g.get("pose") not in PLAIN_POSES and not rests(g, said):
+            out.append(f"{where}: {g.get('pose')} shows a result or a feeling; `because` must repeat the story's words for it, or use {', '.join(PLAIN_POSES)}")
+    elif kind == "versus":
+        if not all(isinstance(g.get(side), dict) for side in ("a", "b")):
+            return out + [f"{where}: a and b each need who and pose"]
+        out += [w for side in ("a", "b") for w in ai_problems(g[side], f"{where} {side}", said)]
+        if not rests(g, said):
+            out.append(f"{where}: `because` must repeat the story's words that set the two against each other")
+        if g.get("lead") not in (None, "a", "b"):
+            out.append(f"{where}: lead must be 'a' or 'b', the one the story puts ahead")
+        out += [f"{where}: {side} wins only as the lead" for side in ("a", "b") if g[side].get("pose") == "win" and g.get("lead") != side]
     elif kind == "claim" and g.get("level") not in LEVELS:
         out.append(f"{where}: level must be one of {', '.join(LEVELS)}")
     return out
@@ -197,6 +248,9 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
         if kind not in EFFECTS:
             out.append(f"{where}: name must be one of {', '.join(EFFECTS)}")
             continue
+        brand = next((who for who in AIS if who.lower() == kind), None)   # these five wear a brand's colours
+        if brand and not re.search(AIS[brand], said):
+            out.append(f"{where}: the story title, summary or facts never name {brand}")
         out += [f"{where}: {k} must be a number from {a} to {b}" for k, a, b in (("x", 0, 100), ("y", 0, 100), ("size", 10, 120), ("turn", -180, 180))
                 if k in e and (isinstance(e[k], bool) or not isinstance(e[k], (int, float)) or not a <= e[k] <= b)]
         if kind in MARKS and not all(k in e for k in ("x", "y", "size")):
@@ -214,7 +268,7 @@ def effect_problems(spec: dict, name: str, said: str) -> list[str]:
 
 def shows_drawing(spec: dict) -> bool:
     """A drawn place or prop is on screen, so the clip and its caption say what "Made with AI" means."""
-    return bool(spec.get("scenes")) or any(isinstance(g, dict) and (g.get("type") == "prop" or '"prop_' in str(g).replace("'", '"'))
+    return bool(spec.get("scenes")) or any(isinstance(g, dict) and (g.get("type") in ("prop", "ai", "versus") or '"prop_' in str(g).replace("'", '"'))
                                            for g in (spec.get("graphics") or {}).values())
 
 
@@ -238,27 +292,50 @@ def sounds(g: dict) -> list[tuple[str, float]]:
     if kind == "prop":
         act, items = ACTS.get(g.get("prop"), ("pop-small-in", 0.2)), g.get("items") or []
         return [act] + [("pop-small-in", s) for s in g.get("times") or [ITEMS_FROM + i * 0.5 for i in range(len(items))]]
+    if kind == "ai":
+        return [("pop-small-in", 0.2)] + [("pop-small-in", s) for s in g.get("times") or [0.7 + i * 0.6 for i in range(len(g.get("items") or []))]]
+    if kind == "versus":
+        return [("impact-light-firm", 0.45)]
     return [("pop-small-in", 1.0)] if kind == "claim" else []
 
 
 # The sound of what a prop does, and the second it does it; the rest just pop in. The times are those in kit.js.
 ACTS = {"gavel": ("impact-light-firm", 0.75), "rubber_stamp": ("impact-light-firm", 0.55), "lock_open": ("mechanical-lock-light", 0.9),
         "lock_closed": ("mechanical-lock-light", 0.9), "shield_cracked": ("impact-light-firm", 0.9), "shield_whole": ("impact-light-firm", 0.9),
-        "calendar": ("props-page-turn", 0.6), "hourglass": ("whoosh-fast-soft", 0.7), "car": ("whoosh-fast-soft", 0.2)}
+        "calendar": ("props-page-turn", 0.6), "hourglass": ("whoosh-fast-soft", 0.7), "car": ("whoosh-fast-soft", 0.2),
+        "context": ("foley-paper-touch", 1.5), "limit": ("notification-attention-soft", 1.2), "launch": ("appear-poof", 1.0), "versus": ("impact-light-firm", 0.4)}
 ITEMS_FROM = 1.1
 
 
+def rows_used(src: Path) -> tuple[int, int, int, int]:
+    """The left, top, width and height of what is drawn in a transparent picture."""
+    box = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-vf", "alphaextract,bbox=min_val=16", "-f", "null", "-"],
+                         capture_output=True, text=True, encoding="utf-8", check=True).stderr
+    x1, y1, x2, y2 = (int(re.search(rf" {k}:(\d+)", box)[1]) for k in ("x1", "y1", "x2", "y2"))
+    return x1, y1, x2 - x1 + 1, y2 - y1 + 1
+
+
 def bring_in(library: Path = LIBRARY, out: Path = PICTURES) -> list[Path]:
-    """Every picture of the kit as a small WebP: about 3 MB in all, so they live in the repository and every clip shares them."""
+    """Every picture of the kit as a small WebP: about 7 MB in all, so they live in the repository and every clip shares them."""
     # The low pile was drawn larger and higher than the tall one; the focus lines stop 5% short of the edge.
     fixes = {"prop_coins_low": "crop=iw:760:0:0,scale=iw*0.835:-1,pad=1024:1024:(ow-iw)/2:273:color=black@0,", "fx_focus_a": "crop=iw*0.9:ih*0.9,", "fx_focus_b": "crop=iw*0.9:ih*0.9,"}
-    jobs = [(f, "scene_" + re.sub(r"Kit_scenes_\d+_", "", f.stem), "scale=1360:-2") for f in (library.parent / "raw").glob("Kit_scenes_*.jpg") if "foreground" not in f.stem]
+    jobs = [(f, "scene_" + re.sub(r"Kit_(ai_)?scenes_\d+_", "", f.stem), "scale=1360:-2") for f in (library.parent / "raw").glob("Kit_*scenes_*.jpg") if "foreground" not in f.stem]
     jobs += [(f, f.stem, f"format=rgba,{fixes.get(f.stem, '')}scale={dict(prop=512, fg=1024).get(f.stem.split('_')[0], 640)}:-2")
              for f in (library / "Motion_Kit").glob("*.png")]
+    jobs += [(f, f.stem.replace("_ai_", "_", 1), f"format=rgba,scale={512 if f.stem.startswith('prop') else 640}:-2") for f in (library / "AI_Kit").glob("*_ai_*.png") if not f.stem.startswith("logo")]
+    jobs += [(f, f.stem.replace("_ai_", "_", 1), "format=rgba,scale=128:-2") for f in (library / "AI_Kit").glob("logo_ai_*.png")]
+    # an AI is cut to what is drawn, then every mascot keeps one scale and every fighter another; a face is a square from the top of the head
+    jobs += [(f, f.stem, None) for folder in ("AI_Kit", "AI_Fighters") for f in (library / folder).glob("ai_*.png")]
+    twice = [n for n in {j[1] for j in jobs} if sum(j[1] == n for j in jobs) > 1]
+    if twice:
+        raise SystemExit(f"two pictures want the same name: {', '.join(twice)}")
     out.mkdir(exist_ok=True)
 
     def make(job: tuple[Path, str, str]) -> Path:
         src, name, vf = job
+        if vf is None:
+            x, y, w, h = rows_used(src)
+            vf = f"format=rgba,crop={w}:{w}:{x}:{y},scale=456:-2" if "_face_" in name else f"format=rgba,crop={w}:{h}:{x}:{y},scale=iw*{0.3 if '_fight_' in name else 0.6}:-2"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"{vf}:flags=lanczos", "-c:v", "libwebp", "-quality", "86",
                         str(out / f"{name}.webp")], check=True)
         return out / f"{name}.webp"
