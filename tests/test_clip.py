@@ -1001,6 +1001,14 @@ def test_a_line_not_read_yet_stops_the_render_and_never_falls_back(tmp_path):
     assert reading.sheet(make_clip.script_lines(spec, ["beat2"]), make_clip.feels(spec)) == "[serious] แต่ต้องดูให้ดี"
 
 
+def test_the_voice_is_given_the_names_it_misreads_in_thai():
+    """Owner, 2026-12-27. The spoken line itself stays English, so subtitles, cues and voice files do not change."""
+    import reading
+    line = "Anthropic เจ้าของ Claude! ไม่ใช่ ClaudeBot หรือ GitHub"
+    assert reading.sheet([("hook", line)], {"hook": "excited"}) == "[excited] แอนโทรปิก เจ้าของ คล็อด! ไม่ใช่ ClaudeBot หรือ GitHub"
+    assert reading.out_loud(line) == line
+
+
 def test_a_reading_is_cut_at_its_pauses_and_every_word_gets_its_second():
     import reading
     lines = [("hook", "พบ กว่าสี่สิบแห่ง"), ("close", "ยังไม่ยืนยัน")]
