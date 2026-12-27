@@ -37,13 +37,14 @@ Clips dated before 2026-12-19 are frozen: `check` only loads them; `render`, `en
 - Every beat has a motion graphic in `spec.graphics`; every image has an `on`. Pick the graphic by what the line says (the table in `docs/clip-style.md`): `bars`, `share`, `stages`, `map`, `date`, `guard`, `switch`, `claim`, `prop`, `ai`, `versus`, `cards`, `path`, `click`, `icons`, `apps`, `solo` and `page` come before `flow`. Give 2 or 3 beats the whole screen (`solo`, and `page` once at most), never side by side; those beats take no picture, place or effect. A line that lists things takes `cues`. `chat` only for a story about using an AI tool, asking only what the story says it can do.
 - A Gemini picture or video (owner-supplied only) is abstract, never realistic event footage; a video keeps three review frames. The one exception is the owner's drawn people, below.
 
-**Drawn people** (owner, 2026-12-26)
-- A beat with no true picture of its own may take a drawn place in `spec.scenes` (20, listed in `docs/clip-style.md`): at most 3 a clip, none in a gentle clip. They never count toward the 5 stills.
-- `spec.effects` plays up to 3 effects a clip over a beat's picture, none in a gentle clip. A pen mark sits on the very thing the line names; look at the frame.
+**Drawn people, AIs, places and effects** (owner, 2026-12-26)
+- At least 5 a clip, counted together: beats with a drawn person, beats with an AI mascot, `scenes` and `effects` (owner, 2026-12-28; it was at most 3 of each). No upper limit. A gentle clip has none. Reach 5 only with what fits the line: every rule below still holds, so a story that names no one in the library and no AI gets there with places and effects.
+- A beat with no true picture of its own may take a drawn place in `spec.scenes` (20, listed in `docs/clip-style.md`), none in a gentle clip. They never count toward the 5 stills.
+- `spec.effects` plays an effect over a beat's picture, one a beat, none in a gentle clip. A pen mark sits on the very thing the line names; look at the frame.
 - A place, prop or effect claims no more than the news: no gavel before a ruling, no broken shield or open lock unless something got through, no confetti for bad news. Names come only from the lists in `docs/clip-style.md`.
-- An AI the story names may appear as its mascot or fighter, through `ai` and `versus` (`docs/clip-style.md`, The AIs): at most 3 beats a clip, none in a gentle clip. A pose that shows a result, any fighter and any `versus` need `because`, the story's own words. `lead` only when the story puts one ahead, never on that company's word alone. Treat every company alike.
+- An AI the story names may appear as its mascot or fighter, through `ai` and `versus` (`docs/clip-style.md`, The AIs), none in a gentle clip. A pose that shows a result, any fighter and any `versus` need `because`, the story's own words. `lead` only when the story puts one ahead, never on that company's word alone. Treat every company alike.
 - The owner's library `D:/ai-2d-clips/alpha` holds 2D drawings of real people; `make_clip.py characters` lists them. Use only these, through the `character` and `quote` graphics. Never draw a new person or change one.
-- Use them when the story names someone in the library: 1 to 3 beats a clip. None in a gentle clip. They never count toward the 5 stills.
+- Use them when the story names someone in the library. None in a gentle clip. They never count toward the 5 stills.
 - The pose claims no more than the news. Any pose but a neutral one (`p01`, `ref01` to `ref03`) needs `because`: the story's own words for that act or feeling. No signing pose before a signing, no hearing microphone for written testimony.
 - A `quote` card takes a neutral pose and the exact, whole words a fact gives in quotation marks. Never a paraphrase, a translation or a cut quote.
 - The drawn person never speaks: no moving mouth, no line of the narrator's put beside them as theirs.
