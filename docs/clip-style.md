@@ -165,7 +165,7 @@ A prop shows what the line says and no more: no gavel before a court has ruled, 
 | `library` | training data, copyright, research |
 | `app_street` | apps, stores, a new product |
 
-A scene is for a beat with no true picture of its own: at most 3 a clip, never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 10 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
+A scene is for a beat with no true picture of its own: at most 3 a clip, never on a beat that a picture's `on` names, never in a gentle clip. It never counts toward the 5 stills. With a drawn person, use a place only when the story says they were there, or a plain one (`desk`, `office`) for something they wrote.
 
 ## Effects
 

@@ -32,7 +32,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 |---|---|---|---|
 | 1 | Pick 2 stories from all dashboard articles (`stories`), never one clipped before, never Thai politics or lottery | Auto | Can name stories to drop or add |
 | 2 | Read the sources for background; write hook, about 6 to 7 beats, topics, 3 cards, takeaway | Auto, sourced facts only | Reviewed in the PR |
-| 3 | Collect 10+ stills, 3+ YouTube cuts and the proof shot; copy in the pose of any drawn person (`characters <id>`) | Auto | Reviewed in the PR |
+| 3 | Collect 5+ stills, 3+ YouTube cuts and the proof shot; copy in the pose of any drawn person (`characters <id>`) | Auto | Reviewed in the PR |
 | 4 | Write `say`, `say_en`, `say_zh` to the `fit` numbers | Auto | |
 | 5 | Render clip, tracks, cover, caption, first comment | Auto | |
 | 6 | Check: `check`, pytest, voice starts, frames | Auto | |
