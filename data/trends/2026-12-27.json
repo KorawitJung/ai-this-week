@@ -2,73 +2,73 @@
  "date": "2026-12-27",
  "items": [
   {
-   "term": "hull vs liverpool",
-   "traffic": 2000,
-   "news_title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-   "news_url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+   "term": "นิวคาสเซิล พบ แมนซิตี",
+   "traffic": 20000,
+   "news_title": "นิวคาสเซิ่ล v แมนเชสเตอร์ ซิตี้ วิดีโอกีฬา",
+   "news_url": "https://www.monomax.me/sports/vod/12389",
    "rank": 1
   },
   {
-   "term": "fulham vs brighton",
-   "traffic": 500,
-   "news_title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
-   "news_url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+   "term": "ลิเวอร์พูล",
+   "traffic": 10000,
+   "news_title": "ฮัลล์ ซิตี้ v ลิเวอร์พูล วิดีโอกีฬา",
+   "news_url": "https://www.monomax.me/sports/vod/12386",
    "rank": 2
   },
   {
-   "term": "เวสต์แฮม พบ นอริชซิตี",
-   "traffic": 500,
-   "news_title": "West Ham United v Norwich City: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.com/sport/football/live/cmgeeyd4jnpjt",
+   "term": "บัตรสวัสดิการแห่งรัฐ",
+   "traffic": 2000,
+   "news_title": "คลังเตือน \"ผู้ได้สิทธิบัตรสวัสดิการฯ\" เร่งยืนยันตัวตนก่อน 12 ม.ค.2570",
+   "news_url": "https://www.thaipbs.or.th/news/content/574840",
    "rank": 3
   },
   {
-   "term": "everton vs sunderland",
-   "traffic": 500,
-   "news_title": "Everton vs Sunderland LIVE! Premier League match updates, team news and score",
-   "news_url": "https://www.skysports.com/football/live-blog/13626724/everton-vs-sunderland-live-premier-league-match-updates-team-news-and-score",
+   "term": "newcastle vs man city",
+   "traffic": 2000,
+   "news_title": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
+   "news_url": "https://www.espn.com/soccer/report/_/gameId/401878732",
    "rank": 4
   },
   {
-   "term": "ดูบอลสดวันนี้ คืนนี้",
+   "term": "погода",
    "traffic": 200,
-   "news_title": "Persita ลุ้นแชมป์ครึ่งฤดูกาล BRI Super League ด้วยสถิติชนะ เฮดทูเฮด เหนือ Persija และ Dewa United",
-   "news_url": "https://m.dongqiudi.com/th/news/522604",
+   "news_title": "Почти весна: какой будет погода на Новый год и в праздничные дни",
+   "news_url": "https://www.forbes.ru/society/575474-pocti-vesna-kakoj-budet-pogoda-na-novyj-god-i-v-prazdnicnye-dni",
    "rank": 5
   },
   {
-   "term": "เรนเจอร์ส",
-   "traffic": 200,
-   "news_title": "สื่อเกาหลีชี้ คิม มิน-ซู วัย 20 ปี สถิติปีกสร้างสรรค์เทียบชั้น ลามีน ยามาล",
-   "news_url": "https://m.dongqiudi.com/th/article/100105212",
+   "term": "รถไฟไทย",
+   "traffic": 100,
+   "news_title": "รถไฟสายใหม่ 'เชียงของ-นาเตย-โม่ฮัน' เปิดประตูการค้าเชื่อม 3 ประเทศ",
+   "news_url": "https://www.bangkokbiznews.com/economics/1266132",
    "rank": 6
   },
   {
-   "term": "เวสต์แฮม",
-   "traffic": 200,
-   "news_title": "ดูบอลสด เวสต์แฮม พบ นอริช ซิตี้ – ลิงก์ถ่ายทอดสด แชมเปี้ยนชิพ ฟรีแบบ HD | All Football",
-   "news_url": "https://m.dongqiudi.com/th/live/4563776",
+   "term": "ทางด่วนฟรีวันไหน",
+   "traffic": 100,
+   "news_title": "ติดสะสม 3 กม. มอเตอร์เวย์ (M6) กม.98 จุดคอขวด แนะลงด่านมวกเหล็กวิ่งพื้นราบมิตรภาพ | สวพ.FM91",
+   "news_url": "https://today.line.me/th/v3/article/RB2705w",
    "rank": 7
   },
   {
-   "term": "ipswich town vs brentford",
-   "traffic": 200,
-   "news_title": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
-   "news_url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
+   "term": "bangkok weather",
+   "traffic": 100,
+   "news_title": "Upper Thailand faces temperature drop of up to 8°C as Gulf turns rough",
+   "news_url": "https://www.nationthailand.com/news/general/40075069",
    "rank": 8
   },
   {
-   "term": "météo demain",
-   "traffic": 200,
-   "news_title": "",
-   "news_url": "",
+   "term": "artificial intelligence",
+   "traffic": 100,
+   "news_title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "news_url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
    "rank": 9
   },
   {
-   "term": "black clover season 2",
+   "term": "สโมสรฟุตบอลแมนเชสเตอร์ซิตี",
    "traffic": 100,
-   "news_title": "Black Clover Anime Gets 'Final Season'",
-   "news_url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+   "news_title": "เผย แมนฯ ซิตี้ ยังมีลุ้นรอดตกชั้นแม้อุทธรณ์คดีละเมิดกฎการเงินไม่ผ่าน",
+   "news_url": "https://www.khaosod.co.th/sports/news_10514098",
    "rank": 10
   }
  ]

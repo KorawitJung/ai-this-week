@@ -155,12 +155,32 @@
  "briefed": [],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 10,
+  "searches": 20,
   "ai_touched": [],
   "top": [
    {
     "date": "2026-12-27",
+    "term": "นิวคาสเซิล พบ แมนซิตี",
+    "traffic": 20000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "ลิเวอร์พูล",
+    "traffic": 10000
+   },
+   {
+    "date": "2026-12-27",
     "term": "hull vs liverpool",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "บัตรสวัสดิการแห่งรัฐ",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "newcastle vs man city",
     "traffic": 2000
    },
    {
@@ -187,26 +207,6 @@
     "date": "2026-12-27",
     "term": "เรนเจอร์ส",
     "traffic": 200
-   },
-   {
-    "date": "2026-12-27",
-    "term": "เวสต์แฮม",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-27",
-    "term": "ipswich town vs brentford",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-27",
-    "term": "météo demain",
-    "traffic": 200
-   },
-   {
-    "date": "2026-12-27",
-    "term": "black clover season 2",
-    "traffic": 100
    }
   ]
  }
