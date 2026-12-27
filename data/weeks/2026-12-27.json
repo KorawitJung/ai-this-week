@@ -287,8 +287,19 @@
  ],
  "thai_trends": {
   "days_with_data": 1,
-  "searches": 20,
-  "ai_touched": [],
+  "searches": 30,
+  "ai_touched": [
+   {
+    "date": "2026-12-27",
+    "term": "หุ้น",
+    "traffic": 500,
+    "news_title": "(มิติหุ้น-หุ้นเจาะ) BBIK AI-ไซเบอร์หนุนงานล้นมือ ปี 70 รายได้ทะยาน 20% - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+    "news_url": "https://www.mitihoon.com/2026/12/27/707852/",
+    "ai_words": [
+     "ai"
+    ]
+   }
+  ],
   "top": [
    {
     "date": "2026-12-27",
@@ -308,6 +319,11 @@
    {
     "date": "2026-12-27",
     "term": "newcastle vs man city",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "coventry vs chelsea",
     "traffic": 2000
    },
    {
@@ -334,11 +350,6 @@
     "date": "2026-12-27",
     "term": "ภาษีคนโสด",
     "traffic": 500
-   },
-   {
-    "date": "2026-12-27",
-    "term": "bangkok weather",
-    "traffic": 200
    }
   ]
  }
