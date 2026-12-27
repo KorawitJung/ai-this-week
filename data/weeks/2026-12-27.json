@@ -2,7 +2,7 @@
  "week_start": "2026-12-27",
  "week_end": "2027-01-02",
  "complete": false,
- "computed": "2026-12-27",
+ "computed": "2026-12-28",
  "days_with_headlines": 1,
  "total": 23,
  "total_last": 1000,
@@ -286,10 +286,15 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 1,
-  "searches": 20,
+  "days_with_data": 2,
+  "searches": 30,
   "ai_touched": [],
   "top": [
+   {
+    "date": "2026-12-28",
+    "term": "แมนยู พบ ฟอเรสต์",
+    "traffic": 50000
+   },
    {
     "date": "2026-12-27",
     "term": "นิวคาสเซิล พบ แมนซิตี",
@@ -299,6 +304,11 @@
     "date": "2026-12-27",
     "term": "แมนยู พบ ฟอเรสต์",
     "traffic": 20000
+   },
+   {
+    "date": "2026-12-28",
+    "term": "เชลซี",
+    "traffic": 10000
    },
    {
     "date": "2026-12-27",
@@ -311,34 +321,24 @@
     "traffic": 10000
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "term": "man utd vs nottm forest",
     "traffic": 5000
    },
    {
     "date": "2026-12-27",
-    "term": "บัตรสวัสดิการแห่งรัฐ",
-    "traffic": 2000
+    "term": "man utd vs nottm forest",
+    "traffic": 5000
    },
    {
-    "date": "2026-12-27",
-    "term": "newcastle vs man city",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
     "traffic": 2000
    },
    {
     "date": "2026-12-27",
-    "term": "the voice thailand",
-    "traffic": 1000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "india vs sri lanka",
-    "traffic": 1000
+    "term": "บัตรสวัสดิการแห่งรัฐ",
+    "traffic": 2000
    }
   ]
  }
