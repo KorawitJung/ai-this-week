@@ -37,7 +37,7 @@ Each day the 2 strongest stories among all the [AI Daily](https://github.com/Kor
 - **`pipeline/make_clip.py`** cuts the Thai reading into lines, voices the extra tracks with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. Claude then merges the pull request, uploads the clips to YouTube at once, attaches the English and Mandarin tracks in YouTube Studio, and posts the clips to Instagram.
 
-A clip tells its story with one large picture or video at a time and a motion graphic under it; the words are the Thai and English subtitles. Each has a cover drawn for it alone, with the story's name, and opens on it. Clips dated before 2026-12-28 are frozen; their history is in git.
+A clip tells its story with one large picture or video at a time, with a motion graphic under it where one helps; the words are the Thai and English subtitles. Each has a cover drawn for it alone, with the story's name, and opens on it. Clips dated before 2026-12-28 are frozen; their history is in git.
 
 Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 

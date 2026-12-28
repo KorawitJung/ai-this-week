@@ -95,10 +95,6 @@ CUED.update(motion_kit.CUED)
 # The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
 # repository, so `characters` copies only the poses a clip uses into the clip's own folder.
 CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
-# Drawn people, AI mascots, drawn places and `effects`, counted together: at least this many in a clip from DRAWN_FROM on
-# (owner, 2026-12-28; before that, at most 3 of each). A gentle clip has none.
-MIN_DRAWN = 5
-DRAWN_FROM = "2026-12-28"
 NEUTRAL_POSES = ("p01", "ref01", "ref02", "ref03")
 WRONG_POSES = {("Donald Trump", "p04"), ("Mark Zuckerberg", "p04")}   # "point three" drawn with more than three fingers
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
@@ -1075,7 +1071,10 @@ def picture_problems(spec: dict, name: str) -> list[str]:
     extra = [w for w, there in (("a picture", any(isinstance(im, dict) and im.get("on") == "hook" for im in spec.get("images") or [])),
                                 *((f"`{field}`", "hook" in (spec.get(field) or {})) for field in ("graphics", "scenes", "effects"))) if there]
     out += [f"{name}: the hook has {w}, but the clip opens on its cover alone" for w in extra]
-    return out + [f"{name}: {k} has no motion graphic in `graphics`" for k in slot_keys(spec) if k != "hook" and not k.startswith("card") and k not in (spec.get("graphics") or {})]
+    graphics = spec.get("graphics") or {}   # a beat has one only when it helps; the close always has, a recap line never (owner, 2026-12-28)
+    out += [f"{name}: the close has no motion graphic in `graphics`"] * ("close" not in graphics)
+    return out + [f"{name}: {k} is a recap line, which shows its picture alone, so it takes no {g['type']}" for k, g in graphics.items()
+                  if k.startswith("card") and isinstance(g, dict) and g.get("type") in GRAPHICS and g["type"] not in WORDLESS]
 
 
 def figure_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -1149,19 +1148,6 @@ def effect_cue_problems(spec: dict, name: str) -> list[str]:
     cued = {slot: str(e["cue"]) for slot, e in (spec.get("effects") or {}).items() if isinstance(e, dict) and "cue" in e}
     lines = dict(voice_lines(spec)) if cued else {}
     return [f"{name} effect {slot}: cue {cue!r} is not in the spoken line" for slot, cue in cued.items() if cue_spots(lines.get(slot, ""), [cue]) == [None]]
-
-
-def drawn_problems(spec: dict, name: str) -> list[str]:
-    """Too few drawn things in a clip. What each may show still rests on the story: see the checks of each kind."""
-    if spec.get("tone") == "gentle" or str(spec.get("id", ""))[:10] < DRAWN_FROM:
-        return []
-    kinds = [g.get("type") for g in (spec.get("graphics") or {}).values() if isinstance(g, dict)]
-    n = {"drawn people": sum(k in ("character", "quote") for k in kinds), "AI mascots": sum(k in ("ai", "versus") for k in kinds),
-         "drawn places": len(spec.get("scenes") or {}), "effects": len(spec.get("effects") or {}),
-         "Gemini drawings": sum(im.get("kind") == "gemini" and im.get("on") != "cover" for im in spec.get("images") or [] if isinstance(im, dict))}
-    if sum(n.values()) >= MIN_DRAWN:
-        return []
-    return [f"{name}: {sum(n.values())} drawn things ({', '.join(f'{v} {k}' for k, v in n.items())}), needs at least {MIN_DRAWN} together"]
 
 
 def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
@@ -1290,7 +1276,6 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
     out += motion_kit.effect_problems(spec, name, said)
     out += effect_cue_problems(spec, name)
     out += character_problems(spec, name, said, root)
-    out += drawn_problems(spec, name)
     out += wordless_problems(spec, name)
     out += picture_problems(spec, name)
     out += figure_problems(spec, name, said)

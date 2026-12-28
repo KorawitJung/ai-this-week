@@ -19,14 +19,13 @@ html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);fon
 #pic,#fx,#who{position:absolute;left:0;top:92px;width:720px;height:900px;overflow:hidden}
 #pic img,#pic video{width:100%;height:100%;object-fit:cover;display:block}
 #pic .wide{object-fit:contain;position:relative}
-#pic .bg{position:absolute;inset:-40px;width:800px;height:980px;object-fit:cover;filter:blur(28px)}
 #pic .solo{position:absolute;inset:0;background:var(--hair);display:flex;align-items:center}
 #pic .solo svg{width:100%;transform:scale(1.55)}
 #pic .solo.hands svg{transform:none}
 #fx,#who{pointer-events:none}
-/* a beat with a motion graphic: a landscape picture keeps its own shape, edge to edge, and the graphic has the room under it */
+/* a landscape picture keeps its own shape, edge to edge, on the cream ground; a motion graphic has the room under it */
 .g #pic,.g #fx{height:590px}
-.g.w #pic,.g.w #fx{top:var(--top);height:var(--tall)}
+.w #pic,.w #fx{top:var(--top);height:var(--tall)}
 #gfx{position:absolute;left:24px;width:672px;top:706px;height:265px;overflow:hidden;display:none}
 .g #gfx{display:block}
 .g.w #gfx{top:calc(var(--top) + var(--tall) + 40px)}
@@ -72,9 +71,7 @@ who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slo
 // A pose that reaches out has a wider picture than the usual 540: the body keeps its size and its place.
 who.querySelectorAll("img:not(.ai)").forEach(e => e.onload = () => { const w = 330 * e.naturalWidth / 540; if (w > 330) { e.style.width = `${w}px`; e.style.right = `${(330 - w) / 2}px`; } });
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
-// A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
-const backdrop = (im, whole = im.wide) => whole ? `<img class="bg" src="${esc(/\.(mp4|webm|mov)$/i.test(im.file) ? (im.review_frames || [])[1] : im.file)}">` : "";
-const media = (im, whole) => backdrop(im, whole) + (/\.(mp4|webm|mov)$/i.test(im.file) ? `<video muted preload="auto"${wide(whole)} src="${esc(im.file)}"></video>` : `<img${wide(whole)} src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f5f1e8"' : ""}>`);   // a diagram is shown whole
+const media = (im, whole) => (/\.(mp4|webm|mov)$/i.test(im.file) ? `<video muted preload="auto"${wide(whole)} src="${esc(im.file)}"></video>` : `<img${wide(whole)} src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f5f1e8"' : ""}>`);   // a diagram is shown whole
 
 const wipe = t => { const open = ease(t, 0, 0.3); box.style.clipPath = open < 1 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none"; };   // each picture wipes in, but the turn (แต่) cuts in, on its hit
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
@@ -82,7 +79,7 @@ function showPic(i, local, seconds, cut, still) {
   const im = D.images[i], whole = im.wide, t = local * seconds;
   if (box.dataset.i != i) { box.innerHTML = media(im, whole); box.dataset.i = i; }
   cut ? box.style.clipPath = "none" : wipe(t);
-  const m = box.querySelector("video, img:not(.bg)");
+  const m = box.querySelector("video, img");
   if (im.focus) m.style.objectPosition = im.focus;
   m.style.transform = whole || still ? "none"   // no zoom or pan, so no edge is lost and a pen mark stays on its spot
     : `scale(${1.03 + 0.07 * local}) translateX(${(i % 2 ? -1 : 1) * 12 * local}px)`;
@@ -144,10 +141,10 @@ const renderScene = function (key, t, dur) {
   const set = picturesOn(key).length ? picturesOn(key) : [0], n = Math.floor(local * set.length), each = dur / set.length;
   const panel = PANEL(g) ? drawGraphic(g, t, dur) : "";
   document.body.classList.toggle("g", !!panel);   // before the picture, whose size depends on it
-  const shape = place ? 0 : D.images[set[n]].wide, tall = Math.min(590, Math.round(720 / (shape || 1)));   // its own height, and the two in the middle of the room
+  const shape = place ? 0 : D.images[set[n]].wide, tall = Math.min(panel ? 590 : 900, Math.round(720 / (shape || 1)));   // its own height, in the middle of the room, with its graphic if it has one
   document.body.classList.toggle("w", !!shape);
   document.body.style.setProperty("--tall", `${tall}px`);
-  document.body.style.setProperty("--top", `${92 + Math.round((900 - tall - 305) / 2)}px`);
+  document.body.style.setProperty("--top", `${92 + Math.round((900 - tall - (panel ? 305 : 0)) / 2)}px`);
   let seeking = null, drawn = !!g && !panel || panel.includes("pipeline/kit/") || !!place || !!e && e.name === "peek";
   if (g && g.type === "solo") {
     box.dataset.i = "solo";

@@ -14,14 +14,14 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Extra tracks | `say_en` -> `english.mp3`, `say_zh` -> `mandarin.mp3`, in the Thai slots | `english_track()`, `mandarin_track()` |
 | Names and figures | Names read in Latin letters, except those in `SAID_AS` (Anthropic, Claude), which the voice is given in Thai; figures spelled out in Thai. Clips before 2026-12-27 (Andrew) say names the Thai way | `reading.out_loud()`, `reading.sheet()`, `thai_accent.py` |
 | Pace and length | 1x throughout (`"speed"` in a spec overrides it for one clip); 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
-| Screen | One large picture or video, wide ones whole, a motion graphic under it, Thai and English subtitles (owner, 2026-12-28); Thai caption and YouTube title | `clip.html`, `wordless_problems()`, `picture_problems()` |
+| Screen | One large picture or video, wide ones whole, a motion graphic under it where one helps, Thai and English subtitles (owner, 2026-12-28); Thai caption and YouTube title | `clip.html`, `wordless_problems()`, `picture_problems()` |
 | Scene order | Hook over the cover (owner, 2026-12-28), story, recap lines, close on the takeaway | `clip.html`, `voice_starts` |
-| Landscape sources | Shown whole on a blurred backdrop | `is_landscape`, `backdrop()` |
+| Landscape sources | Shown whole on the cream ground | `landscape()`, `clip.html` |
 | Beside them | Logo, and a small `Made with AI` while something drawn or AI-made shows | `clip.html` |
 | Cover | A new Gemini drawing for every clip, a short Thai title, the channel's colours, minimal like the Fastwork website, logo top left; also the clip's first screen (owner, 2026-12-28) | `clips/<id>/cover.html`, `shoot_cover()`, `cover_problems()` |
-| How many drawn things | At least 5 a clip from 2026-12-28, people, AI mascots, places and effects counted together, no upper limit; none in a gentle clip | `MIN_DRAWN`, `drawn_problems()` |
+| How many drawn things | No minimum or maximum, only where one fits the line (owner, 2026-12-28); none in a gentle clip | Judgment |
 | Drawn people | The owner's library only, only people the story names; poses rest on its words | `character` graphic, `character_problems()` |
-| Graphics | One on every beat and the close; it draws the fact, with short English labels, never sentences | `SENTENCES`, `WORDLESS`, `graphics.js`, `kit.js` |
+| Graphics | On a beat only when it helps, always on the close, never on a recap line; it draws the fact, with short English labels, never sentences | `SENTENCES`, `WORDLESS`, `graphics.js`, `kit.js` |
 | AI mascots and fighters | Only AIs the story names; a result, a fighter or a contest rests on its words; never in a gentle clip | `ai`, `versus` graphics, `ai_problems()`, `cast_problems()` |
 | Drawn places | Only on beats with no true picture; never in a gentle clip; marked "Made with AI" | `scenes.js`, `spec.scenes`, `scene_problems()` |
 | Effects | From `spec.effects`, never one that writes words. `"fx": false` turns them all off | `effects.js`, `effect_problems()` |

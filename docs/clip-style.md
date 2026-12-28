@@ -9,7 +9,7 @@ The clip wears the owner's [Prompts with facts design system](https://claude.ai/
 Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the screen has, top to bottom: the logo, one large picture, a motion graphic, the subtitles. The strip under the subtitles stays empty, because Shorts and Reels lay their own title and buttons over it.
 
 - One picture at a time, edge to edge. It wipes in; a tall one moves slowly closer.
-- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, with the motion graphic under it. Where a line has no motion graphic (a recap line, a drawn person), it sits on a blurred copy of itself. `render` reads its shape with ffprobe into `wide`.
+- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, in the middle of the cream ground, with the motion graphic under it where there is one. `render` reads its shape with ffprobe into `wide`.
 - A subtitle chunk follows the voice's own word times.
 - `Made with AI`, small, beside the logo while a drawn or AI-made picture shows. With a motion graphic's short labels, it is the only other wording.
 
@@ -30,28 +30,25 @@ In the Gemini app choose Images, 9:16 and 2K, then ask for the scene and end wit
 
 Start from the story's one surprising fact and ask what it would look like as an object: a thing where it doesn't belong, one thing far too large or too small, two things that clash, something missing. Look at it 200 pixels wide: if the title or the idea is gone, simplify.
 
-## The martial arts style
+## The fighters
 
-For stories about China, security or defence, inside the clip only. Never make a cover with it (owner, 2026-12-28).
+For stories about China, security or defence, and for AI companies that compete or clash directly (owner, 2026-12-28). Inside the clip only, never on a cover.
 
-Before you write the prompt, open the owner's pictures in `D:\ai-2d-clips\AI Characters`. They are the inspiration. Each AI is a bald, heavily muscled fighter in one flat colour, with its mark on the forehead, bold ink lines and hatching, on plain white:
+**Look in the kit first.** The owner's 20 pictures in `D:\ai-2d-clips\AI Characters` are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
 
-| Fighter | Colour | Poses in the folder |
-|---|---|---|
-| ChatGPT | green | punch, back, face |
-| Gemini | blue | open palm, guard, face |
-| Grok | black | arms wide, crouch, high kick, grinning face |
-| Claude | orange | arms crossed, block, crouch, back, raised fist, guard, four faces |
+**Have Gemini draw one** only for a pose the kit lacks, or for someone who has no fighter yet:
 
-When the story is about one of these four, keep its colour and mark, and attach the nearest pose to the prompt as a reference. For anyone else, draw a new fighter built the same way in another single colour. Leave its forehead bare rather than let Gemini invent a logo. Show front views, not backs, since the figures wear nothing.
+1. Open the owner's pictures. A fighter is bald and heavily muscled, one flat colour from head to foot, with bold ink lines and hatching, on plain white. It wears nothing and the body is smooth, with no detail.
+2. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. The style exists only in the owner's Gemini. Type on after it, attach the nearest of the owner's pictures as the reference, pick 3:4 and send. A few short sentences: on 2026-12-28 a short prompt took under a minute, while two longer ones sent from the Images page gave nothing in five minutes.
+3. Ask for one act that stands for the news (guards, blocks, holds out a palm to refuse), seen from the front, a bare forehead, plain white background, no text. A company keeps one colour for good, near its brand's and unlike the four above.
+4. Look at the result: no blood, weapon, flag or invented logo, and no face of a real person or a known character.
+5. Put the brand's real logo on the forehead (`logo_` in the kit), then add it to the kit as `ai_<brand>_fight_<pose>`, as described under The kit's pictures, so the next clip reuses it. A figure seen from behind stops at the waist (`WAIST` in `cut_fighters.mjs`).
 
-The style is saved in the owner's Gemini, so it exists only there. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. That starts the prompt with the style already in it. Type on after it, pick the ratio, and send. Keep the prompt to a few short sentences: on 2026-12-28 a short one took under a minute, while two longer ones sent from the Images page gave nothing in five minutes.
-
-Describe one act that stands for the news: guards a gate, takes a blow on the forearms, holds out a palm to refuse. Ask for a plain cream background and no text, and let the figure fill the picture. Look at the result: no blood, weapon or flag, and no face of a real person or a known character.
+A one-off fighter that is no company, such as a guard at a gate, goes into the clip alone, with `add-image` and its `on`, with no logo.
 
 ## Graphics
 
-`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`; each of those has one, and `card0` to `card2` may. The hook has none, because the clip opens on its cover. Two families.
+`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`. A beat has one only when it makes the line easier to grasp; the close always has one. The hook and the recap lines have none. Two families.
 
 **On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
 

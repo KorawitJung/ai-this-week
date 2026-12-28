@@ -20,7 +20,7 @@ NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png
          "source_page": "https://example.com/a", **KINDS["og_image"], "on": ("close", *(f"beat{i}" for i in range(4)), *(f"card{i}" for i in range(3)))[n - 1]} for n in range(1, 9)]
 AI = [{"kind": "gemini", "file": f"img/gemini-{n}.png", "credit": "สร้างด้วย Gemini", "prompt": f"p{n}",
        **KINDS["gemini"]} for n in (1, 2)]
-# A clip under the current rules, a picture for every line. Its date is before MIN_DRAWN and Lu Feng, so each has a test of its own.
+# A clip under the current rules, a picture for every line. Its date is before Lu Feng, who has a test of his own.
 GOOD = {
     "id": "2026-12-26-1",
     "story": {"title_th": "Google เปิดตัว Nano Banana 3", "summary_th": "x", "title_en": "x",
@@ -426,7 +426,7 @@ def test_a_chat_graphic_needs_its_request_and_invents_no_number():
 
 def test_a_chat_graphic_says_it_is_a_mock_up():
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
-    assert "ภาพจำลอง ไม่ใช่หน้าจอจริง" in js.split("\n  chat(g, t")[1].split("\n  },")[0]
+    assert "Mock-up, not a real screen" in js.split("\n  chat(g, t")[1].split("\n  },")[0]
 
 
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
@@ -744,23 +744,8 @@ def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
     assert problems(spec, "clip", root) == []
 
 
-def test_a_gemini_drawing_in_the_clip_counts_as_drawn_and_one_on_the_cover_does_not():
-    spec = {"id": make_clip.DRAWN_FROM + "-1", "images": [{"kind": "gemini", "on": f"beat{i}"} for i in range(5)]}
-    assert make_clip.drawn_problems(spec, "clip") == []
-    assert make_clip.stills(spec) == []   # a drawing never stands in for a news picture
-    spec["images"][0]["on"] = "cover"
-    assert "4 drawn things" in make_clip.drawn_problems(spec, "clip")[0]
-
-
-def test_a_clip_needs_five_drawn_things_together_unless_it_is_gentle_or_older():
-    """Owner, 2026-12-28: people, mascots, places and effects count together, at least 5 a clip."""
-    new = {"id": make_clip.DRAWN_FROM + "-1", "scenes": {"beat0": "stage"}, "effects": {"beat0": "spark", "beat1": "puff"},
-           "graphics": {"beat1": {"type": "ai", **KIT["ai"]}, "beat2": {"type": "flow"}}}
-    assert "4 drawn things (0 drawn people, 1 AI mascots, 1 drawn places, 2 effects, 0 Gemini drawings), needs at least 5" in " ".join(make_clip.drawn_problems(new, "clip"))
-    assert make_clip.drawn_problems({**new, "graphics": {**new["graphics"], "beat3": {"type": "character"}}}, "clip") == []
-    assert make_clip.drawn_problems({**new, "tone": "gentle"}, "clip") == []
-    assert make_clip.drawn_problems({**new, "id": "2026-12-27-1"}, "clip") == []
-    assert "drawn things" in " ".join(problems({**GOOD, "id": new["id"], "images": NEWS}, "clip"))   # the full check asks for them too
+def test_a_gemini_drawing_never_stands_in_for_a_news_picture():
+    assert make_clip.stills({"images": [{"kind": "gemini", "file": f"img/{i}.png", "on": f"beat{i}"} for i in range(5)]}) == []
 
 
 def test_characters_copies_only_the_poses_a_clip_names(tmp_path):
@@ -858,7 +843,14 @@ def test_every_line_has_a_picture_of_its_own():
     bare = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") not in ("beat1", "card2")]}
     assert ["beat1 has" in p or "card2 has" in p for p in make_clip.picture_problems(bare, "clip")] == [True, True]
     assert len(make_clip.picture_problems({**bare, "scenes": {"beat1": "soc"}}, "clip")) == 1
-    assert [p.split()[1] for p in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")] == ["beat0", "beat1", "beat2", "beat3", "close"]   # the opening has the cover
+
+
+def test_a_beat_may_go_without_a_graphic_the_close_may_not_and_a_recap_line_takes_none():
+    flow = GOOD["graphics"]["close"]
+    assert make_clip.picture_problems({**GOOD, "graphics": {"close": flow}}, "clip") == []
+    assert "the close has no motion graphic" in " ".join(make_clip.picture_problems({**GOOD, "graphics": {"beat0": flow}}, "clip"))
+    assert "card1 is a recap line" in " ".join(make_clip.picture_problems({**GOOD, "graphics": {"close": flow, "card1": flow}}, "clip"))
+    assert make_clip.picture_problems({**GOOD, "graphics": {"close": flow, "card1": {"type": "ai", **KIT["ai"]}}}, "clip") == []
 
 
 def test_a_landscape_picture_keeps_its_own_shape(tmp_path):

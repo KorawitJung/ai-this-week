@@ -5,7 +5,6 @@ const LIME = "#c6f432", CORAL = "#ff5a36", HAIR = "#ddd6c8", DIM = "#5c5f66", IN
 const xml = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ease = (t, from, len) => 1 - Math.pow(1 - Math.min(1, Math.max(0, (t - from) / len)), 3);
 // Set by the clip: which language the panel's own notes are in.
-const note = (en, th) => window.CLIP && window.CLIP.en ? en : th;
 // English letters are wide where Thai's stacked marks take no room, so an English label shrinks to its space.
 const fit = (s, size, room) => /[\u0e00-\u0e7f]/.test(s) ? size : Math.min(size, Math.floor(room / (0.6 * Math.max(1, String(s).length))));
 const txt = (x, y, s, size = 28, fill = INK, anchor = "middle", o = 1) =>
@@ -101,7 +100,7 @@ const GRAPHICS = {
   goal(g, t) {
     const k = ease(t, 0.3, 1.8), w = 400 * k;
     return `<rect x="40" y="90" width="560" height="56" rx="6" fill="${HAIR}"/><rect x="40" y="90" width="${w}" height="56" rx="6" fill="${CORAL}"/><path d="M540 64V172" stroke="${INK}" stroke-width="6" stroke-dasharray="12 8"/>` +
-      txt(540, 48, g.goal, fit(g.goal, 30, 190), INK) + txt(40, 66, g.label, fit(g.label, 30, 390), INK, "start") + txt(40, 214, note("Illustration, not to scale", "แผนภาพประกอบ ไม่ใช่สัดส่วนจริง"), 22, DIM, "start");
+      txt(540, 48, g.goal, fit(g.goal, 30, 190), INK) + txt(40, 66, g.label, fit(g.label, 30, 390), INK, "start") + txt(40, 214, "Illustration, not to scale", 22, DIM, "start");
   },
   balance(g, t) {   // the right side is the heavier one
     const a = 13 * ease(t, 0.5, 1.2) + 1.2 * Math.sin(t * 3) * ease(t, 1.2, 1), r = a * Math.PI / 180, dy = 200 * Math.sin(r), dx = 200 * Math.cos(r);
@@ -149,7 +148,7 @@ const GRAPHICS = {
       txt(46, g.file ? 126 : 84, letters.slice(0, typed).join("") + caret, fit(g.ask + "|", 32, 550), INK, "start") +
       `<g transform="translate(578 162) scale(${press})"><rect x="-27" y="-27" width="54" height="54" rx="8" fill="${t > sent ? CORAL : LIME}"/><path d="M0 14V-13M-12 -2 0 -14 12 -2" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>` +
       `<path transform="translate(${400 + 180 * go} ${206 - 40 * go}) scale(1.7)" opacity="${go}" d="M0 0V30L8 23 13 35 19 32 14 21H24Z" fill="${INK}" stroke="#fff" stroke-width="2"/>` +
-      txt(22, 236, note("Mock-up, not a real screen", "ภาพจำลอง ไม่ใช่หน้าจอจริง"), 22, DIM, "start");
+      txt(22, 236, "Mock-up, not a real screen", 22, DIM, "start");
   },
 };
 const drawGraphic = (g, t, dur) => {
