@@ -37,7 +37,7 @@ Each day the 2 strongest stories among all the [AI Daily](https://github.com/Kor
 - **`pipeline/make_clip.py`** cuts the Thai reading into lines, voices the extra tracks with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. Claude then merges the pull request, uploads the clips to YouTube at once, attaches the English and Mandarin tracks in YouTube Studio, and posts the clips to Instagram.
 
-A clip opens with a screenshot of its source, tells the story with a motion graphic per beat, recaps it in three cards and ends on its takeaway. Clips dated before 2026-12-19 are frozen; their history is in git.
+A clip tells its story with one picture or video at a time on the whole screen; the only words are the Thai and English subtitles. Each has a cover designed for it alone. Clips dated before 2026-12-28 are frozen; their history is in git.
 
 Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 
@@ -57,7 +57,7 @@ python pipeline/make_clip.py stories                            # today's dashbo
 python pipeline/make_clip.py draft --url <article> --also <another outlet's page on the same story>   # repeat --also for each page
 python pipeline/make_clip.py commons <id> "File:Name.jpg"        # a Wikimedia Commons file; CC0, PD, CC BY or CC BY-SA only
 python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "what it shows"   # official channels only, 10 s at most
-python pipeline/make_clip.py add-proof <id> <page>              # screenshot of a cited page's headline, shown in the hook
+python pipeline/make_clip.py cover <id>                         # cover.jpg from clips/<id>/cover.html, the design made for that clip
 python pipeline/make_clip.py characters [<id>]                  # copy the drawn people a clip names into it; no id lists the library
 python pipeline/make_clip.py outliers [@channel ...]            # videos that beat their own channel's median views
 python pipeline/make_clip.py fit content/clips/<id>.json        # seconds per slot, words that fit, _total_seconds
@@ -78,7 +78,7 @@ A clip can also show the owner's 2D drawings of people in the news. The library 
 - Every number on the site is counted by code from real headlines, never written by AI.
 - If the news archive can't be read, the run stops and nothing changes. If the trending feed fails, the run warns and keeps the days it already has. Nothing is ever filled in with made-up data.
 - Thai trending searches on a blocked topic stay in the repository and never reach the site.
-- `make_clip.py check` refuses a clip that breaks the rules on topics, text, images or sources. It runs on every pull request.
+- `make_clip.py check` refuses a clip that breaks the rules on words on screen, images, the cover or sources. It runs on every pull request.
 - The upload scripts send only files identical to the ones on `main`.
 
 ## Turn on the site (once)
@@ -113,5 +113,5 @@ Offline, point the sources at local copies: `AITW_ARCHIVE_API=../ai-news-archive
 
 - Word lists (companies counted, AI words, blocked topics, money words): `pipeline/config.py`.
 - Slide design: `web/carousel.html`. Text limits that keep slides readable: `pipeline/check_top5.py`.
-- Clip look: `pipeline/clip.html`, `pipeline/graphics.js`, `pipeline/kit.js` (graphics), `pipeline/scenes.js` (drawn places) and `pipeline/effects.js`; their pictures are in `pipeline/kit/`, their checks in `pipeline/motion_kit.py`. `python pipeline/preview_kit.py kit.mp4` renders them, and `ai.mp4 ai` the AI mascots. Clip sounds: `pipeline/sfx/`.
+- Clip look: `pipeline/clip.html`, `pipeline/graphics.js`, `pipeline/kit.js` (graphics), `pipeline/scenes.js` (drawn places) and `pipeline/effects.js`; their pictures are in `pipeline/kit/`, their checks in `pipeline/motion_kit.py`.
 - Site text in both languages: `web/i18n.js`.

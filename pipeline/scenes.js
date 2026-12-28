@@ -1,5 +1,5 @@
 // Drawn places for the picture box, for a beat no honest footage exists for, and as a set behind a drawn person. The owner's
-// pictures (pipeline/kit/scene_*.webp, made with Gemini), so each says "Made with AI" on screen. The camera moves in on the
+// pictures (pipeline/kit/scene_*.webp, made with Gemini), so clip.html says "Made with AI" beside the logo. The camera moves in on the
 // action, which sits on the left; the right 40% is calm for a person to stand in. A place not listed below just has the camera.
 const ART = "../../pipeline/kit/", SCENE_W = 1360, SCENE_H = 765;
 // the middle of the action, in pixels of the picture
@@ -59,7 +59,7 @@ function drawPlace(box, s, t, dur, w, h) {
   const o = typeof s === "string" ? { name: s } : s, p = Math.min(1, t / Math.max(3, dur)), front = FRONT[o.name];
   if (box.dataset.i !== `scene ${o.name}`) {   // the pictures stay in the page; only what moves is drawn again
     box.innerHTML = `<div style="position:absolute;left:0;top:0;width:${SCENE_W}px;height:${SCENE_H}px;transform-origin:0 0"><img class="art_" decoding="sync" src="${ART}scene_${o.name}.webp"><div></div></div>` +
-      (front ? `<img class="art_" decoding="sync" src="${ART}${front}.webp" style="position:absolute;left:-6%;bottom:0;width:112%;height:auto">` : "") + `<span class="lab ai">Made with AI</span>`;
+      (front ? `<img class="art_" decoding="sync" src="${ART}${front}.webp" style="position:absolute;left:-6%;bottom:0;width:112%;height:auto">` : "");
     box.dataset.i = `scene ${o.name}`;
   }
   const z = Math.max(w / SCENE_W, h / SCENE_H) * (1.01 + 0.07 * p), [lx, ly] = LOOK[o.name] || [470, 400];

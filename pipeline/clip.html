@@ -2,200 +2,50 @@
 <html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* The look is the owner's "Prompts with facts" design system, Paper theme (owner, 2026-12-13: a bright background): pipeline/brand/ holds its logo and
-   font files unchanged. Lime marks the prompt or keyword, coral the one thing to notice; text on either is always ink. */
+/* The picture is the clip (owner, 2026-12-28): the logo, one large picture or video, and the subtitles. No other words, except the small
+   "Made with AI" beside the logo while a drawn or AI-made picture shows. Colours, logo and font are the owner's "Prompts with facts" Paper theme. */
 @font-face{font-family:"Space Grotesk";src:url("../../pipeline/brand/space-grotesk-latin-700-normal.woff2");font-weight:500 900}
-:root{--ground:#f5f1e8;--surface:#fbf8f2;--hair:#ddd6c8;--text:#121417;--muted:#5c5f66;--paper:#f5f1e8;--lime:#c6f432;--coral:#ff5a36;--ink:#121417;
+:root{--ground:#f5f1e8;--text:#121417;--muted:#5c5f66;--hair:#ddd6c8;--ink:#121417;
   --sans:"Space Grotesk","IBM Plex Sans Thai","Leelawadee UI",sans-serif}
 *{box-sizing:border-box;margin:0}
 html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);font-family:var(--sans);color:var(--text)}
-.k{border:2px solid var(--hair);border-radius:6px;background:var(--surface)}
-.scene{position:absolute;inset:0;display:none}
-.on{display:block}
-.logo{position:absolute;left:16px;top:20px;width:380px}   /* the file carries its own clear space; its letters line up with the 40px margin */
-.art{position:absolute;left:40px;width:640px}
-.tags{position:absolute;top:38px;right:40px}
-.tag{display:block;font:700 20px/1 var(--sans);padding:10px 14px;background:var(--lime);color:var(--ink)}
-mark,b{background:var(--lime);color:var(--ink);padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.pic{position:absolute;overflow:hidden;background:var(--surface)}
-.pic img,.pic video{width:100%;height:100%;object-fit:cover;display:block}
-.pic .wide{object-fit:contain;position:relative}
-.pic .bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px)}
-.lab{position:absolute;left:12px;bottom:12px;font:700 16px/1.2 var(--sans);background:var(--coral);color:var(--ink);padding:6px 10px}
-.two .lab{bottom:auto;top:12px}   /* the left one of two AIs would stand on it */
-/* hook */
-#hook .pic{left:40px;right:40px;top:110px;height:600px}
-#hook h1{position:absolute;left:40px;right:40px;top:745px;font-size:62px;line-height:1.3;font-weight:700}
-#hook .art{top:990px}
-/* cards */
-#cards .title,#story .title{position:absolute;top:104px;left:40px;right:40px;font-size:33px;line-height:1.3;font-weight:700}
-#cards .pic{left:40px;right:40px;top:270px;height:430px}
-#cardrow{position:absolute;left:40px;right:40px;top:730px;display:flex;gap:16px}
-.card{flex:1;min-width:0;overflow-wrap:anywhere;padding:18px 14px;min-height:310px;opacity:.25}
-.card.lit{opacity:1}
-.card h3{font:700 21px/1.25 var(--sans);display:inline-block;background:var(--lime);color:var(--ink);padding:5px 9px;margin-bottom:14px}
-.card p{font:700 24px/1.4 var(--sans)}
-.card b{padding:0 5px}
-/* story */
-#topic{position:absolute;top:212px;left:40px;right:40px;display:flex;justify-content:space-between;font:700 21px/1.3 var(--sans)}
-#topic span:first-child::before{content:"";display:inline-block;width:12px;height:12px;margin-right:9px;background:var(--coral)}
-#topic span:last-child{color:var(--muted)}
-#steps{position:absolute;top:248px;left:40px;right:40px;display:flex;gap:6px}
-#steps i{flex:1;height:8px;background:var(--hair)}
-#steps i.done{background:var(--ink)}
-#story .pic{left:40px;right:40px;top:274px;height:640px}
-/* a beat with a motion graphic: the picture gives up its lower part to the panel */
-#gfx{position:absolute;left:40px;right:40px;top:660px;height:254px;display:none;overflow:hidden}
-#gfx svg{width:100%;height:100%;display:block;font-family:var(--sans)}
-#gfx .pan{display:flex;width:200%;height:100%}
-#gfx .pan svg{width:50%}
-#story.g #gfx{display:block}
-#story.g .pic{height:372px}
-/* effects.js draws over the picture */
-#fx{position:absolute;left:42px;right:42px;top:276px;height:636px;overflow:hidden;pointer-events:none}
-#story.g #fx{height:368px}
-/* a drawn person stands on the panel's right side and rises over the picture's lower edge */
-#who{position:absolute;left:42px;right:42px;top:480px;height:432px;overflow:hidden}
-#who img{position:absolute;right:0;bottom:0;width:232px;display:none}
-/* an AI's mascot or fighter; two of them stand on the name plates of a versus */
-#who img.ai{width:auto;max-width:250px;max-height:310px;transform-origin:50% 100%}
-#who img.fight{max-height:410px}
-#who img.face{width:236px;height:236px;background:var(--hair);border:4px solid var(--ink)}
-#who img.left,#who img.right{bottom:74px;max-width:252px;max-height:270px}
-#who img.fight.left,#who img.fight.right{max-height:350px}
+#logo{position:absolute;left:4px;top:14px;width:330px}   /* the file carries its own clear space */
+#ai{position:absolute;right:28px;top:42px;font:500 16px/1 var(--sans);color:var(--muted)}
+#pic,#fx,#who{position:absolute;left:0;top:92px;width:720px;height:900px;overflow:hidden}
+#pic img,#pic video{width:100%;height:100%;object-fit:cover;display:block}
+#pic .wide{object-fit:contain;position:relative}
+#pic .bg{position:absolute;inset:-40px;width:800px;height:980px;object-fit:cover;filter:blur(28px)}
+#pic .solo{position:absolute;inset:0;background:var(--hair);display:flex;align-items:center}
+#pic .solo svg{width:100%;transform:scale(1.55)}
+#pic .solo.hands svg{transform:none}
+#fx,#who{pointer-events:none}
+/* a drawn person, an AI's mascot or fighter stands on the picture's lower edge */
+#who img{position:absolute;right:0;bottom:0;width:330px;display:none}
+#who img.ai{width:auto;max-width:380px;max-height:460px;right:16px;transform-origin:50% 100%}
+#who img.fight{max-height:560px}
+#who img.face{width:300px;height:300px;background:var(--hair);border:4px solid var(--ink)}
+#who img.left,#who img.right{max-width:340px;max-height:400px}
+#who img.fight.left,#who img.fight.right{max-height:500px}
 #who img.left{right:auto;left:14px}
-#who img.right{right:14px}
-#sub{position:absolute;left:40px;right:40px;top:940px;min-height:150px;padding:24px 26px;font-size:40px;line-height:1.4;font-weight:700;display:flex;align-items:center}
-#sub.fig{flex-direction:column;align-items:flex-start;gap:6px}
-#sub .num{font-size:110px;line-height:1;color:var(--ink);letter-spacing:-2px}
-#sub.but{background:var(--coral);border-color:var(--coral);color:var(--ink)}
-#sub.but b{background:var(--ink);color:var(--paper)}
-/* one thing and one sentence on the whole screen: a `solo` beat's prop, or a `page` beat's source page, tilted and coming closer */
-#one{display:none}
-#story.one > :not(#one):not(#steps){display:none}
-#story.one #steps{top:112px}
-#story.one #one{display:block;position:absolute;inset:0}
-#oneart{position:absolute;left:0;width:720px;top:176px;height:520px;perspective:1400px}
-#oneart svg{width:100%;height:100%;display:block;font-family:var(--sans)}
-#oneart .sheet{position:absolute;left:50px;top:10px;width:620px;height:500px;overflow:hidden;border:2px solid var(--hair);border-radius:14px;background:#fff;box-shadow:0 34px 60px -18px rgba(18,20,23,.38)}
-#oneart .sheet img{width:100%;display:block}
-#oneart .lab{left:40px}
-#line{position:absolute;left:40px;right:40px;top:730px;text-align:center}
-#line .th{font-size:44px;line-height:1.35;font-weight:500;color:var(--muted)}
-#line .th b{display:table;margin:10px auto;font-size:var(--big,84px);line-height:1.3;font-weight:700;white-space:nowrap;padding:0 20px}
-#line .en{font-size:27px;line-height:1.4;font-weight:700;margin-top:18px}
-#line .en b{padding:0 6px}
-#line.but b{--lime:var(--coral)}
-/* effects every clip gets, off with "fx": false or a gentle tone: the marker sweep over a *word*, the figure that rolls up, the turn that
-   lands, and the band that names a new topic */
-.sweep b{background:linear-gradient(var(--lime),var(--lime)) left/var(--m,100%) 100% no-repeat}
-.od{position:relative;display:inline-block;height:1em;overflow:hidden;vertical-align:top}
-.od u{visibility:hidden;text-decoration:none}
-.od i{position:absolute;left:0;right:0;top:0;text-align:center;font-style:normal}
-.od i span{display:block;height:1em;line-height:1}
-#band{position:absolute;left:40px;right:40px;top:274px;height:640px;overflow:hidden;display:none}
-#story.g #band{height:372px}
-#band div{height:100%;background:var(--lime);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:0 44px;font-weight:700;border-right:26px solid var(--ink)}
-#band.but div{background:var(--coral)}
-#band small{font-size:34px;font-weight:700;margin-top:10px}
-#hit{position:absolute;inset:0;box-shadow:inset 0 0 0 18px var(--coral);opacity:0;z-index:8;pointer-events:none}
-/* bilingual text (owner, 2026-12-18): headings English then Thai, the information Thai then English, each language a size smaller */
-.th2{display:block;font-weight:500;color:var(--muted)}
-.bi .title{font-size:29px}
-.bi .title .th2{font-size:19px;line-height:1.3}
-.bi #hook .pic{height:500px}
-.bi #hook h1{top:640px;font-size:52px;line-height:1.25}
-.bi #hook h1 .th2{font-size:30px;margin-top:10px;color:var(--text)}
-.bi #hook .art{top:1030px;width:420px;height:116px}
-.bi .card{min-height:400px}
-.bi .card h3 .th2{font-size:15px;margin-top:3px;color:var(--ink);opacity:.75}
-.bi .card p{font-size:17px;line-height:1.35}
-.bi .card p.thp{font-size:21px;line-height:1.35;margin-bottom:8px}
-.bi #sub{font-size:23px;min-height:0;display:block;padding:18px 24px}
-.bi #sub .thb{display:block;font-size:31px;line-height:1.3;margin-bottom:6px}
-.bi #sub.fig .num{display:block;font-size:76px !important}
-.bi #topic span:first-child small{font-weight:500;color:var(--muted);margin-left:8px;font-size:17px}
-.bi #close .big{top:330px;font-size:56px}
-.bi #close .big .th2{font-size:32px;margin-top:14px;color:var(--text)}
-.bi #close .note{top:880px}
-.bi #close .art{top:980px}
-/* subtitles (owner, 2026-12-18): the spoken line in Thai, and under it the English line, in short chunks that follow the voice */
-#subs{position:absolute;left:40px;right:40px;top:1168px;height:96px;display:none;text-align:center;overflow:hidden}
-#subs .th{font:700 25px/1.35 var(--sans);color:var(--text);white-space:nowrap}
-#subs .en{font:500 20px/1.35 var(--sans);color:var(--muted);white-space:nowrap;margin-top:6px}
-/* close */
-#close .logo{left:-1px;top:24px;width:650px}
-#close .big{position:absolute;left:40px;right:40px;top:190px;padding:36px 32px;font-size:48px;line-height:1.35;font-weight:700}
-#close .note{position:absolute;left:40px;right:40px;top:985px;font:500 22px/1.5 var(--sans);color:var(--muted)}
-#close .art{top:1050px}
-#bar{position:absolute;left:0;bottom:0;height:10px;background:var(--ink);z-index:9}
+/* subtitles: the spoken line in Thai and under it the English line, above the strip that Shorts and Reels cover with their own buttons */
+#subs{position:absolute;left:24px;right:24px;top:1008px;text-align:center;white-space:nowrap}
+#subs .th{font-weight:700;line-height:1.4}
+#subs .en{font-weight:500;line-height:1.35;color:var(--muted)}
 </style></head><body>
-<img class="logo" id="mark_" src="../../pipeline/brand/lockup-paper.svg">
-<section id="hook" class="scene">
-  <div class="pic k" id="hookpic"></div>
-  <h1 id="hooktext"></h1>
-  <svg class="art" viewBox="0 0 640 176"></svg>
-</section>
-<section id="cards" class="scene">
-  <div class="tags"><span class="tag" id="recap"></span></div>
-  <div class="title"></div>
-  <div class="pic k" data-slot></div>
-  <div id="cardrow"></div>
-</section>
-<section id="story" class="scene">
-  <div class="title"></div>
-  <div id="topic"></div>
-  <div id="steps"></div>
-  <div class="pic k" data-slot></div>
-  <div id="fx"></div>
-  <div id="band"></div>
-  <div id="gfx" class="k"></div>
-  <div id="who"></div>
-  <div id="sub" class="k"></div>
-  <div id="one"><div id="oneart"></div><div id="line"></div></div>
-</section>
-<section id="close" class="scene">
-  <img class="logo" src="../../pipeline/brand/lockup-paper.svg">
-  <div class="big k" id="takeaway"></div>
-  <div class="note" id="note"></div>
-  <svg class="art" viewBox="0 0 640 176"></svg>
-</section>
-<div id="subs"></div>
-<div id="hit"></div>
-<div id="bar"></div>
+<img id="logo" src="../../pipeline/brand/lockup-paper.svg">
+<div id="ai">Made with AI</div>
+<div id="pic"></div>
+<div id="fx"></div>
+<div id="who"></div>
+<div id="subs"><div class="th"></div><div class="en"></div></div>
 <script src="../../pipeline/graphics.js"></script>
 <script src="../../pipeline/kit.js"></script>
 <script src="../../pipeline/scenes.js"></script>
 <script src="../../pipeline/effects.js"></script>
 <script>
-const D = window.CLIP, T = D.timing, TOTAL = T.hook + T.cards + T.story + T.close;
+const D = window.CLIP, T = D.timing;
+const box = document.getElementById("pic"), tag = document.getElementById("ai");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const mark = s => esc(s).replace(/\*(.+?)\*/g, "<b>$1</b>");
-// The words the template adds itself, in English like the rest of the screen (owner, 2026-12-15); the voice is Thai.
-const W = { recap: "Recap", next: "Next:", ai: 'Pictures and video labelled "Made with AI" are not real footage of the event' };
-document.body.classList.add("bi");   // headings in English then Thai, the information in Thai then English
-const th2 = s => s ? `<span class="th2">${esc(s)}</span>` : "";
-const CT = D.caption_th || {};
-recap.textContent = W.recap;
-const t = D.title, cut = t.indexOf(" ");
-const head = (cut > 0 ? `<mark>${esc(t.slice(0, cut))}</mark> ${esc(t.slice(cut + 1))}` : `<mark>${esc(t)}</mark>`) + th2(CT.hook);
-document.querySelectorAll(".title").forEach(e => e.innerHTML = head);
-hooktext.innerHTML = mark(D.hook) + th2(CT.hook);
-cardrow.innerHTML = D.cards.map((c, i) => {
-  const tc = (CT.cards || [])[i] || {};
-  return `<div class="card k"><h3>${esc(c.head)}${th2(tc.head)}</h3><p class="thp">${mark(tc.text || "")}</p><p>${mark(c.text)}</p></div>`;
-}).join("");
-takeaway.innerHTML = mark(D.takeaway) + th2(CT.takeaway ? CT.takeaway.replace(/\*/g, "") : "");
-// Lessons from the reference reels: show progress, flag the turn, end on the takeaway. No headline tags or length promise on screen (owner, 2026-12-11).
-steps.innerHTML = D.beats.map(() => "<i></i>").join("");
-// The design system's cover pattern: the logo's caret, its line of text, and rows of full stops ending in the coral one.
-// It builds itself up as the scene opens.
-const art = k => {
-  const dots = [0, 1, 2].flatMap(r => Array.from({ length: 20 }, (_, c) => `<rect x="${88 + c * 24}" y="${104 + r * 24}" width="16" height="16" fill="#ddd6c8" opacity="${(c + r) / 22 < k ? 1 : 0}"/>`));
-  const tall = 168 * Math.min(1, k * 2);
-  return `<rect y="${168 - tall}" width="64" height="${tall}" fill="#c6f432"/><rect x="88" width="${232 * k}" height="80" fill="#121417"/>${dots.join("")}<rect x="576" y="104" width="64" height="64" fill="#ff5a36" opacity="${k >= 1 ? 1 : 0}"/>`;
-};
-// Sources and credits live in caption.txt. On screen only the AI disclosure stays.
 const AI = new Set(["gemini", "gemini_video", "infographic"]);
 const people = Object.entries(D.graphics || {}).filter(([, g]) => g.file);   // the beats with a drawn person
 const cast = Object.entries(D.graphics || {}).flatMap(([slot, g]) => castOf(g).map(c => [slot, c]));   // and with an AI's mascot
@@ -204,21 +54,18 @@ who.innerHTML = people.map(([slot, g]) => `<img decoding="sync" data-beat="${slo
   return cut ? img(`style="clip-path:${cut.body}"`) + img(`style="clip-path:${cut.hand}" data-wave="${c.wave}"`) : img();
 }).join("");
 // A pose that reaches out has a wider picture than the usual 540: the body keeps its size and its place.
-who.querySelectorAll("img:not(.ai)").forEach(e => e.onload = () => { const w = 232 * e.naturalWidth / 540; if (w > 232) { e.style.width = `${w}px`; e.style.right = `${(232 - w) / 2}px`; } });
-document.getElementById("note").textContent = people.length || D.drawing || D.images.some(i => AI.has(i.kind)) ? W.ai : "";
+who.querySelectorAll("img:not(.ai)").forEach(e => e.onload = () => { const w = 330 * e.naturalWidth / 540; if (w > 330) { e.style.width = `${w}px`; e.style.right = `${(330 - w) / 2}px`; } });
 const wide = whole => whole ? ' class="wide"' : "";   // landscape: shown whole, never cropped
 // A landscape source sits whole on a blurred copy of itself; a video's backdrop is its middle review frame.
 const backdrop = (im, whole = im.wide) => whole ? `<img class="bg" src="${esc(/\.(mp4|webm|mov)$/i.test(im.file) ? (im.review_frames || [])[1] : im.file)}">` : "";
 const media = (im, whole) => backdrop(im, whole) + (/\.(mp4|webm|mov)$/i.test(im.file) ? `<video muted preload="auto"${wide(whole)} src="${esc(im.file)}"></video>` : `<img${wide(whole)} src="${esc(im.file)}"${im.kind === "infographic" ? ' style="object-fit:contain;background:#f5f1e8"' : ""}>`);   // a diagram is shown whole
-hookpic.innerHTML = backdrop(D.images[0]) + `<img${D.images[0].wide ? ' class="wide"' : ""} src="${esc(D.images[0].file)}">`;
-const picHtml = (im, whole) => media(im, whole)
-  + (AI.has(im.kind) ? `<span class="lab ai">Made with AI</span>` : "");
+
+const wipe = t => { const open = ease(t, 0, 0.3); box.style.clipPath = open < 1 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none"; };   // each picture wipes in, but the turn (แต่) cuts in, on its hit
 // A video plays from its start through its slot; render waits until the frame at that time is decoded.
-function showPic(box, i, local, slotSeconds, short, still) {
-  const im = D.images[i], whole = im.wide || (short && !im.focus), key = `${i}${short ? "s" : ""}`;   // the short picture shows a portrait whole too, unless `focus` names the part to keep
-  if (box.dataset.i != key) { box.innerHTML = picHtml(im, whole); box.dataset.i = key; }
-  const open = ease(local * slotSeconds, 0, 0.3);
-  box.style.clipPath = open < 1 && local * slotSeconds < 0.3 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none";   // each picture wipes in
+function showPic(i, local, seconds, cut, still) {
+  const im = D.images[i], whole = im.wide, t = local * seconds;
+  if (box.dataset.i != i) { box.innerHTML = media(im, whole); box.dataset.i = i; }
+  cut ? box.style.clipPath = "none" : wipe(t);
   const m = box.querySelector("video, img:not(.bg)");
   if (im.focus) m.style.objectPosition = im.focus;
   m.style.transform = whole || still ? "none"   // no zoom or pan, so no edge is lost and a pen mark stays on its spot
@@ -226,49 +73,16 @@ function showPic(box, i, local, slotSeconds, short, still) {
   if (m.tagName !== "VIDEO") return null;
   return new Promise(done => {
     const go = () => {
-      const t = Math.min(local * slotSeconds, m.duration - 0.05);
-      if (Math.abs(m.currentTime - t) < 0.001 && m.readyState >= 2) return done();
+      const at = Math.min(t, m.duration - 0.05);
+      if (Math.abs(m.currentTime - at) < 0.001 && m.readyState >= 2) return done();
       m.addEventListener("seeked", () => done(), { once: true });
-      m.currentTime = t;
+      m.currentTime = at;
     };
     m.readyState >= 1 ? go() : m.addEventListener("loadedmetadata", go, { once: true });
   });
 }
-// A drawn place (scenes.js) takes the picture box for its whole beat.
-function showScene(box, s, t, dur) {
-  const open = ease(t, 0, 0.3);
-  drawPlace(box, s, t, dur, box.clientWidth, box.clientHeight);
-  box.style.clipPath = open < 1 ? `inset(0 ${(100 * (1 - open)).toFixed(1)}% 0 0)` : "none";
-  return null;
-}
-// The effects. ROLL is make_clip.py's, so the figure lands on its sound.
-const FX = D.fx !== false && D.tone !== "gentle", ROLL = 0.6;
-const sweep = (e, t, from = 0.25) => { e.classList.toggle("sweep", FX); e.style.setProperty("--m", (100 * ease(t, from, 0.45)).toFixed(1) + "%"); };
-// Each digit is a wheel that turns to its value; the rest of the figure stands still, so "331-0" and "$67.50" work too.
-const roll = (s, t) => {
-  if (!FX || t >= ROLL) return esc(s);
-  let n = 6;
-  return [...s].map(c => {
-    if (!/\d/.test(c)) return esc(c);
-    n += 4;
-    const y = n * ease(t, 0, ROLL);
-    return `<span class="od"><u>${c}</u><i style="transform:translateY(${-y.toFixed(3)}em)">${Array.from({ length: n + 1 }, (_, r) => `<span>${(Number(c) - n + r + 100) % 10}</span>`).join("")}</i></span>`;
-  }).join("");
-};
-// Which slot of a list of durations `s` falls in, and how far through it (0..1).
-function slot(each, s) {
-  let k = 0;
-  while (k < each.length - 1 && s >= each[k]) s -= each[k++];
-  return [k, Math.min(1, s / each[k])];
-}
-// A title over two lines shrinks, so it never reaches the progress bar.
-document.fonts.ready.then(() => {
-  story.classList.add("on");
-  const long = story.querySelector(".title").offsetHeight > 100;
-  story.classList.remove("on");
-  if (long) document.querySelectorAll(".title").forEach(e => e.style.fontSize = "27px");
-});
-// Subtitles: each spoken slot's Thai line (say) and English line (say_en), cut into short chunks timed by length across the slot.
+// Subtitles: each spoken line in Thai (say) and English (say_en), cut into short chunks. A chunk shows while its part of the line is said:
+// by the voice's own word times (T.words) when there are any, else by its length.
 const chunks = (text, max, words) => {
   const out = []; let cur = "";
   for (const w of words(text)) {
@@ -280,59 +94,6 @@ const chunks = (text, max, words) => {
 };
 const thWords = t => Array.from(new Intl.Segmenter("th", { granularity: "word" }).segment(t), x => x.segment);
 const enWords = t => t.split(/(?<=\s)/);
-// When each word of a line on screen is said. The screen says it shorter than the voice, so the words found in the spoken line, in order,
-// take their second from it (T.words, from the voice itself) and the others are spread between them.
-const wordTimes = (words, key, dur) => {
-  const said = (T.words || {})[key] || [], line = said.map(w => w[1]).join("").toLowerCase(), at = words.map(() => null), hits = [];
-  words.forEach((w, i) => { const s = w.trim().toLowerCase(); if (s.length > 1) for (let p = line.indexOf(s); p >= 0; p = line.indexOf(s, p + 1)) hits.push({ i, p, end: p + s.length, sum: s.length }); });
-  let best = null;   // the longest run of words found in the same order
-  hits.forEach((h, n) => {
-    const own = h.sum;
-    for (const e of hits.slice(0, n)) if (e.i < h.i && e.end <= h.p && e.sum + own > h.sum) { h.sum = e.sum + own; h.from = e; }
-    if (!best || h.sum > best.sum) best = h;
-  });
-  for (let h = best; h; h = h.from) { let p = 0, sec = 0; for (const [s, w] of said) { if (p > h.p) break; sec = s; p += w.length; } at[h.i] = sec; }
-  const first = at.findIndex(x => x !== null), last = at.findLastIndex(x => x !== null);
-  return at.map((x, i) => {
-    if (x === null && first < 0) x = 0.2 + i * 0.12;
-    else if (x === null && i < first) x = at[first] * (i + 1) / (first + 1);
-    else if (x === null && i > last) x = at[last] + (i - last) * 0.16;
-    else if (x === null) { let a = i, b = i; while (at[a] === null) a--; while (at[b] === null) b++; x = at[a] + (at[b] - at[a]) * (i - a) / (b - a); }
-    return Math.max(0, Math.min(x, dur - 0.9) - 0.08);   // a touch early, and never too late to read
-  });
-};
-// A line whose words come out of a blur as they are said; its *keyword* is marked as its first word comes.
-const cuesOf = {};
-const spell = (text, key, t, dur) => {
-  if (!FX) return mark(text.replace(/#/g, ""));
-  const runs = text.replace(/#/g, "").split("*").map(thWords), times = cuesOf[key] ||= wordTimes(runs.flat(), key, dur);
-  if (times[0] > 0.8) for (let i = 0; i < runs[0].length; i++) times[i] = Math.min(times[i], 0.3 + i * 0.12);   // said late: the words before the keyword come first, so the line is never empty
-  let n = 0;
-  return runs.map((run, r) => {
-    const from = times[n], html = run.map(w => { const k = ease(t, times[n++], 0.35); return `<span style="opacity:${k.toFixed(3)};filter:${k < 1 ? `blur(${(9 * (1 - k)).toFixed(1)}px)` : "none"}">${esc(w)}</span>`; }).join("");
-    return r % 2 ? `<b style="--m:${(100 * ease(t, from, 0.4)).toFixed(1)}%;opacity:${ease(t, from, 0.1).toFixed(3)}">${html}</b>` : html;
-  }).join("");
-};
-const LONE = g => !!g && (g.type === "solo" || g.type === "page");   // these take the whole screen
-function showOne(k, g, t, dur) {
-  if (g.type === "solo") oneart.innerHTML = soloArt(g, t) + `<span class="lab ai">Made with AI</span>`;
-  else {
-    const near = ease(t, 0, 0.6), go = Math.min(1, t / dur), im = D.images.find(x => x.on === "proof");   // the page itself is never changed, only leaned
-    if (!oneart.querySelector(".sheet")) oneart.innerHTML = `<div class="sheet"><img src="${esc(im.file)}"></div>`;
-    const sheet = oneart.firstElementChild;
-    sheet.style.opacity = near;
-    sheet.style.transform = `translateY(${(60 * (1 - near)).toFixed(1)}px) rotateY(${(-19 + 13 * go).toFixed(2)}deg) rotateX(${(9 - 6 * go).toFixed(2)}deg) scale(${(0.8 + 0.06 * near + 0.14 * go).toFixed(4)})`;
-  }
-  line.classList.toggle("but", D.turns[k]);
-  line.classList.toggle("sweep", FX);
-  line.innerHTML = `<div class="th">${spell(D.beats_th[k], `beat${k}`, t, dur)}</div><div class="en" style="opacity:${ease(t, 0.3, 0.5)}">${mark(D.beats[k].replace(/#/g, ""))}</div>`;
-  line.style.setProperty("--big", "84px");
-  const widest = Math.max(...Array.from(line.querySelectorAll(".th b"), e => e.offsetWidth), 1);
-  if (widest > 640) line.style.setProperty("--big", `${Math.floor(84 * 640 / widest)}px`);
-  const out = FX && k < D.beats.length - 1 ? ease(t, dur - 0.22, 0.22) : 0;   // the screen blurs away
-  one.style.opacity = 1 - out;
-  one.style.filter = out ? `blur(${(14 * out).toFixed(1)}px)` : "none";
-}
 const SLOTS = (() => {
   const list = [["hook", 0, T.hook]]; let at = T.hook;
   T.beat_each.forEach((d, i) => { list.push([`beat${i}`, at, d]); at += d; });
@@ -345,110 +106,59 @@ const pick = (parts, local) => {
   for (const p of parts) { acc += p.length; if (local * total <= acc) return p; }
   return parts[parts.length - 1] || "";
 };
-const showSubs = sec => {
-  if (!D.say) { subs.style.display = "none"; return; }
-  const s = SLOTS.find(x => sec >= x[1] && sec < x[1] + x[2]) || SLOTS[SLOTS.length - 1];
-  const local = Math.min(0.999, Math.max(0, (sec - s[1]) / s[2]));
-  const th = chunks(String(D.say[s[0]] || ""), 26, thWords), en = chunks(String((D.say_en || {})[s[0]] || ""), 46, enWords);
-  subs.style.display = "block";
-  subs.innerHTML = `<div class="th">${esc(pick(th, local))}</div><div class="en">${esc(pick(en, local))}</div>`;
+const spokenShare = (key, t, local) => {
+  const said = (T.words || {})[key] || [], total = said.reduce((n, w) => n + w[1].length, 0);
+  if (!total) return local;
+  let done = 0;
+  for (const [at, w] of said) if (at <= t + 0.08) done += w.length;   // a touch early
+  return Math.min(1, Math.max(1, done) / total);
 };
-const renderScene = function (sec) {
-  bar.style.width = (sec / TOTAL * 100).toFixed(2) + "%";
-  // hook, then the story, then the cards recap it, then the close
-  const a = T.hook, b = a + T.story, c = b + T.cards;
-  const scene = sec < a ? "hook" : sec < b ? "story" : sec < c ? "cards" : "close";
-  for (const s of ["hook", "cards", "story", "close"]) document.getElementById(s).classList.toggle("on", s === scene);
-  mark_.style.display = scene === "close" ? "none" : "";
-  hit.style.opacity = 0;
-  if (scene === "hook") {
-    if (!D.images[0].wide && !hookpic.dataset.i) hookpic.lastElementChild.style.transform = `scale(${1.02 + 0.06 * sec / a})`;
-    // Proof: the source page wipes in over the first picture while the claim is still being read.
-    const p = D.images.findIndex(im => im.on === "proof");
-    if (p > 0 && sec >= D.proof_at) showPic(hookpic, p, (sec - D.proof_at) / (a - D.proof_at), a - D.proof_at);
-    document.querySelector("#hook .art").innerHTML = art(Math.min(1, sec / 1.4));
-    sweep(hooktext, sec, 0.45);
-    hooktext.style.transform = `translateY(${Math.max(0, 30 - sec * 60)}px)`;
-    return;
+const line = (e, text, size) => { e.style.fontSize = `${size}px`; e.textContent = text; const w = e.scrollWidth, room = e.clientWidth; if (w > room) e.style.fontSize = `${Math.floor(size * room / w)}px`; };
+const showSubs = (key, t, local) => {
+  const share = spokenShare(key, t, local);
+  line(subs.firstChild, pick(chunks(String((D.say || {})[key] || ""), 26, thWords), share), 42);
+  line(subs.lastChild, pick(chunks(String((D.say_en || {})[key] || ""), 46, enWords), share), 25);
+};
+const FX = D.fx !== false && D.tone !== "gentle";
+const picturesOn = key => D.images.flatMap((im, i) => im.on === key ? [i] : []);
+const HOOK = picturesOn("hook").length ? picturesOn("hook") : [0];
+const renderScene = function (key, t, dur) {
+  const local = Math.min(0.9999, t / dur), g = (D.graphics || {})[key], place = (D.scenes || {})[key], e = (D.effects || {})[key];
+  // with nothing of its own, the close goes back to the opening picture, so a replay runs on
+  const set = picturesOn(key).length ? picturesOn(key) : HOOK, n = Math.floor(local * set.length), each = dur / set.length;
+  let seeking = null, drawn = !!g || !!place || !!e && e.name === "peek";
+  if (g && g.type === "solo") {
+    box.dataset.i = "solo";
+    box.innerHTML = `<div class="solo${g.hands ? " hands" : ""}">${soloArt(g, t)}</div>`;
+    wipe(t);
+  } else if (place) {
+    drawPlace(box, place, t, dur, box.clientWidth, box.clientHeight);
+    wipe(t);
+  } else {
+    seeking = showPic(set[n], local * set.length - n, each, !n && (key === "hook" || String((D.say || {})[key]).startsWith("แต่")), e && MARKS.includes(e.name));
+    drawn ||= AI.has(D.images[set[n]].kind);
   }
-  if (scene === "close") {
-    const s = sec - c, rise = (e, at) => { const k = ease(s, at, 0.45); e.style.opacity = k; e.style.transform = `translateY(${24 * (1 - k)}px)`; };
-    document.querySelector("#close .art").innerHTML = art(Math.min(1, s / 1.4));
-    rise(takeaway, 0);
-    sweep(takeaway, s, 0.35);
-    return;
-  }
-  const [k, local] = scene === "story" ? slot(T.beat_each, sec - a) : slot(T.card_each, sec - b);
-  const g = scene === "story" ? (D.graphics || {})[`beat${k}`] : null;
-  story.classList.toggle("one", LONE(g));
-  if (LONE(g)) {
-    steps.querySelectorAll("i").forEach((e, j) => e.classList.toggle("done", j <= k));
-    if (g.type === "page" ? oneart.querySelector("svg") : oneart.querySelector(".sheet")) oneart.innerHTML = "";
-    return showOne(k, g, local * T.beat_each[k], T.beat_each[k]);
-  }
-  // Pictures that name a line (`on`) share that line's time. With no `on` at all, all pictures share the whole run equally.
-  const mine = D.images.flatMap((im, i) => im.on === (scene === "story" ? "beat" : "card") + k ? [i] : []);
-  const whole = !mine.length, set = whole ? D.images.map((_, i) => i) : mine;
-  const len = whole ? T.cards + T.story : (scene === "story" ? T.beat_each : T.card_each)[k];
-  const p = whole ? (sec - a) / len : local, n_ = Math.min(set.length - 1, Math.floor(p * set.length)), il = p * set.length - n_;
-  const box = document.querySelector(`#${scene} [data-slot]`), place = scene === "story" && (D.scenes || {})[`beat${k}`];
-  story.classList.toggle("g", !!g);   // first, since the picture's height depends on it
-  story.classList.toggle("two", !!g && g.type === "versus");
-  const e = scene === "story" && (D.effects || {})[`beat${k}`], since = scene === "story" ? local * T.beat_each[k] : 0;
-  const seeking = place ? showScene(box, place, since, T.beat_each[k]) : showPic(box, set[n_], il, len / set.length, !!g, e && MARKS.includes(e.name));
+  tag.style.display = drawn ? "" : "none";
   // an effect belongs to the picture it starts on, and goes when the next picture comes
-  if (scene === "story") {
-    const first = e && Math.min(set.length - 1, Math.floor((p + (e.at - since) / len) * set.length));
-    const over = e && (place || first === n_) ? drawEffect(e, since - e.at, fx.clientWidth, fx.clientHeight) : "", tag = box.querySelector(".lab.ai");
-    fx.innerHTML = over + (over && tag && e.name !== "peek" ? tag.outerHTML : "");   // the AI tag stays readable over an effect
-  }
-  if (scene === "cards") {
-    cardrow.querySelectorAll(".card").forEach((e, j) => {
-      e.classList.toggle("lit", j <= k);
-      const up = j === k ? ease(local * T.card_each[k], 0, 0.35) : 1;
-      e.style.transform = `translateY(${22 * (1 - up)}px)`;
-      sweep(e, j === k ? local * T.card_each[k] : j < k ? 9 : 0);
-    });
-    return seeking;
-  }
+  fx.innerHTML = e && (place || Math.min(set.length - 1, Math.floor(e.at / each)) === n) ? drawEffect(e, t - e.at, fx.clientWidth, fx.clientHeight) : "";
   // `blur`: this beat leaves in a blur, and the next comes out of it
-  const gone = FX && e && e.name === "blur" ? ease(since, T.beat_each[k] - 0.26, 0.26) : 0, before = k && (D.effects || {})[`beat${k - 1}`], fresh = FX && before && before.name === "blur" ? 1 - ease(since, 0, 0.22) : 0, dim = Math.max(gone, fresh);
-  for (const part of [box, gfx, who, sub]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
-  // The camera pans from the last beat's finished graphic to this one, so the panel reads as one world, not a cut.
-  const at = local * T.beat_each[k], last = k && D.graphics && !(before && before.name === "blur") && !LONE(D.graphics[`beat${k - 1}`]) ? D.graphics[`beat${k - 1}`] : null, now = g ? drawGraphic(g, at, T.beat_each[k]) : "";
-  gfx.innerHTML = g && last && at < 0.45
-    ? `<div class="pan" style="transform:translateX(${(-50 * ease(at, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[k - 1], T.beat_each[k - 1])}${now}</div>` : now;
-  const step = ease(at, 0.15, 0.45);
-  who.querySelectorAll("img").forEach(e => {
-    e.style.display = e.dataset.beat === `beat${k}` ? "block" : "none";
-    e.style.opacity = step;
-    e.style.transform = `translateX(${(e.classList.contains("left") ? -90 : 90) * (1 - step)}px)` + (e.classList.contains("ai") && !e.classList.contains("face") ? ` scaleY(${(1 + 0.012 * Math.sin(at * 3.2)).toFixed(4)})` : "") +   // a mascot breathes
-      (e.dataset.wave ? ` ${waveMove(e.dataset.wave, at)}` : "");
+  const before = (D.effects || {})[SLOTS[SLOTS.findIndex(x => x[0] === key) - 1]?.[0]];
+  const gone = FX && e && e.name === "blur" ? ease(t, T.beat_each[+key.slice(4)] - 0.26, 0.26) : 0, fresh = FX && before && before.name === "blur" ? 1 - ease(t, 0, 0.22) : 0, dim = Math.max(gone, fresh);
+  for (const part of [box, who]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
+  const step = ease(t, 0.15, 0.45);
+  who.querySelectorAll("img").forEach(p => {
+    p.style.display = p.dataset.beat === key ? "block" : "none";
+    p.style.opacity = step;
+    p.style.transform = `translateX(${(p.classList.contains("left") ? -90 : 90) * (1 - step)}px)` + (p.classList.contains("ai") && !p.classList.contains("face") ? ` scaleY(${(1 + 0.012 * Math.sin(t * 3.2)).toFixed(4)})` : "") +   // a mascot breathes
+      (p.dataset.wave ? ` ${waveMove(p.dataset.wave, t)}` : "");
   });
-  const fig = D.beats[k].match(/#(.+?)#/), thb = `<span class="thb">${spell(D.beats_th[k], `beat${k}`, at, T.beat_each[k])}</span>`;
-  sub.innerHTML = fig ? `<span class="num" style="font-size:${fit(fig[1], 110, 580)}px">${roll(fig[1], at)}</span>${thb}<span>${mark(D.beats[k].replace(fig[0], "").trim())}</span>` : `${thb}<span>${mark(D.beats[k])}</span>`;
-  sub.classList.toggle("fig", !!fig);
-  sub.classList.toggle("but", D.turns[k]);
-  sweep(sub, D.turns[k] ? 9 : at);
-  // Where we are, and what comes next: the reason to keep watching.
-  if (D.topics) {
-    const j = D.topics.findLastIndex(x => x.beat <= k), next = D.topics[j + 1];
-    topic.innerHTML = `<span>${esc(D.topics[j].label)}${D.topics[j].label_th ? `<small>${esc(D.topics[j].label_th)}</small>` : ""}</span><span>${W.next} ${esc(next ? next.label : W.recap)}</span>`;
-  }
-  steps.querySelectorAll("i").forEach((e, j) => e.classList.toggle("done", j <= k));
-  sub.style.transform = FX && D.turns[k]   // the turn lands: the card drops in large, shakes once, and the frame flashes coral
-    ? `translateX(${(9 * Math.sin(at * 62) * Math.max(0, 1 - at / 0.4)).toFixed(2)}px) scale(${(1 + 0.14 * (1 - ease(at, 0, 0.2))).toFixed(4)})`
-    : `translateY(${Math.max(0, 14 - local * 120)}px)`;
-  if (FX && D.turns[k]) hit.style.opacity = 1 - ease(at, 0.08, 0.5);
-  // A new topic's name crosses the picture before the picture shows.
-  const chapter = FX && k && at < 0.95 && (D.topics || []).find(x => x.beat === k);
-  band.style.display = chapter ? "block" : "none";
-  if (chapter) {
-    band.classList.toggle("but", D.turns[k]);
-    band.innerHTML = `<div style="transform:translateX(${(102 * (ease(at, 0, 0.25) - 1 + Math.pow(Math.max(0, (at - 0.65) / 0.3), 2))).toFixed(2)}%)"><span style="font-size:${fit(chapter.label, 74, 520)}px;line-height:1.1">${esc(chapter.label)}</span><small>${esc(chapter.label_th || "")}</small></div>`;
-  }
   return seeking;
 };
 // A frame is ready when its video has seeked and its drawings are decoded.
-window.render = function (sec) { const r = renderScene(sec); showSubs(sec); return Promise.all([r, ...Array.from(document.querySelectorAll(".on .art_"), e => e.decode ? e.decode() : null)]); };
+window.render = function (sec) {
+  const [key, from, dur] = SLOTS.find(x => sec < x[1] + x[2]) || SLOTS[SLOTS.length - 1], t = Math.max(0, sec - from);
+  const r = renderScene(key, t, dur);
+  showSubs(key, t, Math.min(0.999, t / dur));
+  return Promise.all([r, ...Array.from(document.querySelectorAll(".art_"), e => e.decode ? e.decode() : null)]);
+};
 </script></body></html>
