@@ -32,9 +32,11 @@ Start from the story's one surprising fact and ask what it would look like as an
 
 ## The martial arts style
 
-For stories about China, security or defence. The style is saved in the owner's Gemini, so it exists only there: in the Gemini app, Images, 9:16, 2K, click the box, type `@gritty_martial_arts_anime`, and pick it from the Styles list that opens before typing on. If the list stays empty, the style was not applied.
+For stories about China, security or defence. The style is saved in the owner's Gemini, so it exists only there. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. That starts the prompt with the style already in it. Type on after it, pick 9:16, and send.
 
-Then describe one made-up character and one act that stands for the news: guards a gate, holds out a palm to refuse, takes a blow on a shield, breaks a lock. End with: "Fictional, not based on any real person or existing character. No weapon, no blood, no injury. Colours: ink black #121417, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. No flags, no text, no logos, no border." For a cover, say which part stays empty for the title. For a beat, let the figure fill the picture.
+Keep the prompt to a few short sentences. On 2026-12-28 a short one took under a minute, while two longer ones sent from the Images page gave nothing in five minutes. The one that worked: "Vertical 9:16 poster. A fictional gatekeeper in black with a lime green sash guards a wooden gate and holds out an open palm to say stop. Plain cream background, the top 40 percent empty. No text."
+
+Describe one made-up character and one act that stands for the news: guards a gate, takes a blow on a shield, breaks a lock. Dress it in black with a little lime green, on plain cream. For a cover, say which part stays empty for the title. For a beat, let the figure fill the picture. Look at the result: no blood, weapon, flag or text, and no face of a real person or a known character.
 
 ## Graphics
 
