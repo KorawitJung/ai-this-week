@@ -287,14 +287,9 @@
  ],
  "thai_trends": {
   "days_with_data": 2,
-  "searches": 39,
+  "searches": 33,
   "ai_touched": [],
   "top": [
-   {
-    "date": "2026-12-28",
-    "term": "แมนยู พบ ฟอเรสต์",
-    "traffic": 100000
-   },
    {
     "date": "2026-12-28",
     "term": "สภาพอากาศ",
@@ -317,11 +312,6 @@
    },
    {
     "date": "2026-12-28",
-    "term": "man utd vs nottm forest",
-    "traffic": 10000
-   },
-   {
-    "date": "2026-12-28",
     "term": "ตารางคะแนนพรีเมียร์ลีก",
     "traffic": 10000
    },
@@ -336,9 +326,19 @@
     "traffic": 10000
    },
    {
-    "date": "2026-12-28",
-    "term": "coventry city fc vs chelsea f.c. standings",
+    "date": "2026-12-27",
+    "term": "man utd vs nottm forest",
     "traffic": 5000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "บัตรสวัสดิการแห่งรัฐ",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "newcastle vs man city",
+    "traffic": 2000
    }
   ]
  }

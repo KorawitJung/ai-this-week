@@ -2,73 +2,73 @@
  "date": "2026-12-28",
  "items": [
   {
-   "term": "สภาพอากาศ",
-   "traffic": 100000,
-   "news_title": "พยากรณ์อากาศ วันที่ 28 ธันวาคม 2569 กรุงเทพและปริมณฑล อากาศเย็น และอุณหภูมิจะลดลงอีกเล็กน้อย",
-   "news_url": "https://today.line.me/th/v3/article/j79Gekz",
+   "term": "เลเกอส์ พบ กริซลีส์",
+   "traffic": 500,
+   "news_title": "NBA: Memphis Grizzlies at Los Angeles Lakers",
+   "news_url": "https://www.reutersconnect.com/item/nba-memphis-grizzlies-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NzA3NDA",
    "rank": 1
   },
   {
-   "term": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
-   "traffic": 50000,
-   "news_title": "คริสตัล พาเลซ v อาร์เซนอล วิดีโอกีฬา",
-   "news_url": "https://www.monomax.me/sports/vod/12398",
+   "term": "happy new year",
+   "traffic": 500,
+   "news_title": "Commentary: Happy New Year, Florida",
+   "news_url": "https://www.yahoo.com/news/politics/articles/commentary-happy-florida-050502248.html",
    "rank": 2
   },
   {
-   "term": "ตารางคะแนนพรีเมียร์ลีก",
-   "traffic": 10000,
-   "news_title": "สรุปตารางคะแนนพรีเมียร์ลีก 2026 ล่าสุด วันที่ 27 ธ.ค. 69 จ่าฝูงโดนจี้",
-   "news_url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2980589",
+   "term": "วันหยุดปีใหม่",
+   "traffic": 500,
+   "news_title": "นครโฮจิมินห์เตรียมแผนการขนส่งเพื่อรองรับความต้องการด้านการเดินทางในช่วงวันหยุดปีใหม่ปี 2027",
+   "news_url": "https://www.vietnam.vn/th/tp-ho-chi-minh-chuan-bi-phuong-an-van-tai-bao-dam-nhu-cau-di-lai-dip-tet-duong-lich-2027",
    "rank": 3
   },
   {
-   "term": "ผลพรีเมียร์ลีก",
-   "traffic": 1000,
-   "news_title": "ลิเวอร์พูล พลาดชัยที่ควรได้ ปัญหาครึ่งหลัง-ขุมกำลังยังน่ากังวล",
-   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113764/",
+   "term": "แพทองธาร ชินวัตร",
+   "traffic": 500,
+   "news_title": "3 อดีตนายกฯ ‘ชวน-ทักษิณ-แพทองธาร’ ร่วมอาลัย ‘บิ๊กจิ๋ว’ คืนสุดท้าย",
+   "news_url": "https://www.matichon.co.th/politics/news_6029058",
    "rank": 4
   },
   {
-   "term": "สหภาพยุโรป",
-   "traffic": 500,
-   "news_title": "ครบรอบ 1 ปี! กกล.สุรนารี ทำบุญสดุดี 3 ทหารกล้า",
-   "news_url": "https://www.amarintv.com/news/social/566346",
+   "term": "태국",
+   "traffic": 200,
+   "news_title": "관광대국 '태국'의 추락…30여년 만에 2년 연속 '역성장'",
+   "news_url": "https://www.edaily.co.kr/News/Read?newsId=01761366645682784&mediaCodeNo=257",
    "rank": 5
   },
   {
-   "term": "happy new year",
+   "term": "เซเว่น อีเลฟเว่น",
    "traffic": 200,
-   "news_title": "Joe Heller: Cartoonist on news — Merry Christmas, Happy New Year, Dune, Maga returns",
-   "news_url": "https://nkytribune.com/2026/12/joe-heller-cartoonist-on-news-merry-christmas-happy-new-year-dune-maga-returns/",
+   "news_title": "กองทัพอากาศ จับมือ เซเว่น อีเลฟเว่น จัด ALL member Air Force Run นักวิ่ง 4,000 คน",
+   "news_url": "https://www.banmuang.co.th/news/activity/502865",
    "rank": 6
   },
   {
-   "term": "วันหยุดปีใหม่",
-   "traffic": 200,
-   "news_title": "ส่องปฏิทินวันหยุดเดือนมกราคม 2570 วางแผนพักยาวๆ รับปีใหม่",
-   "news_url": "https://news.trueid.net/detail/AngdKpBAAk6L",
+   "term": "ราคาทองครึ่งสลึงวันนี้",
+   "traffic": 100,
+   "news_title": "ราคาทองวันนี้ล่าสุด 28 ธันวาคม 69 เปิดตลาด ร่วง 150 บาท อัปเดตราคาทองล่าสุด",
+   "news_url": "https://www.sanook.com/money/963559/",
    "rank": 7
   },
   {
-   "term": "แพทองธาร ชินวัตร",
-   "traffic": 200,
-   "news_title": "'จตุพร' รำลึก 'บิ๊กจิ๋ว' ผู้นำยืนหนึ่งอาเซียน แต่ถูกด้อยค่าในประเทศ",
-   "news_url": "https://www.thaipost.net/politics-news/1134440/",
+   "term": "warriors vs timberwolves",
+   "traffic": 100,
+   "news_title": "NBA roundup: Stephen Curry injured in Warriors’ tight win over Wolves",
+   "news_url": "https://www.thesportsleader.com/2026/12/27/nba-roundup-stephen-curry-injured-in-warriors-tight-win-over-wolves/",
    "rank": 8
   },
   {
-   "term": "เลเกอส์ พบ กริซลีส์",
+   "term": "thaipost",
    "traffic": 100,
-   "news_title": "Memphis Grizzlies at Los Angeles Lakers - NBA Game Summary - Dec 27, 2026",
-   "news_url": "https://www.usatoday.com/sports/nba/event/2026/3018636/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=3",
+   "news_title": "จากรอยร้าวตระกูลเพ็งสุข ถึงความขัดแย้งในสภา กทม. เกิดอะไรขึ้นกับ ส.ก. พรรคประชาชน",
+   "news_url": "https://thestandard.co/peangsook-rift-bma-council-peoples-party/",
    "rank": 9
   },
   {
    "term": "chiefs vs 49ers",
    "traffic": 100,
-   "news_title": "Chiefs-49ers Inactives: Creed Humphrey will play",
-   "news_url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220521/chiefs-49ers-inactives-creed-humphrey-will-play",
+   "news_title": "Mahomes throws 2 TD passes and the Chiefs shut down the 49ers' high-scoring offense in 20-9 victory",
+   "news_url": "https://apnews.com/article/san-francisco-49ers-kansas-city-chiefs-score-a53648791cd6b9cbdb7e211e6310a084",
    "rank": 10
   }
  ]
