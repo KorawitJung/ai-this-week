@@ -17,33 +17,25 @@ import make_clip  # noqa: E402
 from make_clip import KINDS, problems, split_beats  # noqa: E402
 
 NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png", "credit": "ภาพ: Example",
-         "source_page": "https://example.com/a", **KINDS["og_image"]} for n in range(1, 9)]
+         "source_page": "https://example.com/a", **KINDS["og_image"], "on": ("close", *(f"beat{i}" for i in range(4)), *(f"card{i}" for i in range(3)))[n - 1]} for n in range(1, 9)]
 AI = [{"kind": "gemini", "file": f"img/gemini-{n}.png", "credit": "สร้างด้วย Gemini", "prompt": f"p{n}",
        **KINDS["gemini"]} for n in (1, 2)]
-PROOF = {"file": "img/1-1.png", "credit": "ภาพ: Example", "source_page": "https://example.com/a", "on": "proof",
-         "kind": "page_image", **{k: KINDS["page_image"][k] for k in ("label", "license")}}
-# A clip under the current rules: English (bilingual) screen, Thai caption, topics and a proof shot, no question.
+# A clip under the current rules, a picture for every line. Its date is before Lu Feng, who has a test of his own.
 GOOD = {
-    "id": make_clip.CURRENT_FROM + "-1",
+    "id": "2026-12-26-1",
     "story": {"title_th": "Google เปิดตัว Nano Banana 3", "summary_th": "x", "title_en": "x",
               "url": "https://example.com/a", "source": "Example"},
     "from": "test",
     "title": "Google launches Nano Banana 3",
-    "hook": "AI photo edits, now in *layers*",
-    "cards": [{"head": "What happened", "text": "Google launched Nano Banana 3"},
-              {"head": "What it does", "text": "It splits a picture into layers"},
-              {"head": "Why it matters", "text": "Editing gets easier"}],
-    "beats": ["Google launches *Nano Banana 3*", "It splits a picture into layers", "But check what you see",
+    "beats": ["Google launches Nano Banana 3", "It splits a picture into layers", "But check what you see",
               "Edit again and again"],
-    "beats_th": ["Google เปิดตัว Nano Banana 3", "แยกภาพเป็นเลเยอร์ได้", "แต่ต้องดูให้ดี", "แก้ได้หลายรอบ"],
-    "takeaway": "Look twice before you believe",
-    "topics": [{"beat": 0, "label": "The launch", "label_th": "เปิดตัว"}, {"beat": 2, "label": "The catch", "label_th": "ข้อควรระวัง"}],
     "caption_th": {"hook": "AI แต่งภาพแบบมี *เลเยอร์* มาแล้ว",
                    "cards": [{"head": "เกิดอะไรขึ้น", "text": "Google เปิดตัว Nano Banana 3"},
                              {"head": "ทำอะไรได้", "text": "แยกภาพเป็นเลเยอร์"},
                              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
                    "takeaway": "ดูให้ดีก่อนเชื่อ"},
-    "images": NEWS + [PROOF] + AI,
+    "images": NEWS + AI,
+    "graphics": {k: {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for k in ("beat0", "beat1", "beat2", "beat3", "close")},
 }
 
 
@@ -134,7 +126,7 @@ def test_add_image_labels_a_hand_made_gemini_picture_as_ai_and_is_idempotent(tmp
 
     saved = json.loads((specs / f"{GOOD['id']}.json").read_text(encoding="utf-8"))
     added = [im for im in saved["images"] if im.get("prompt") == "flat illustration of layers"]
-    assert len(added) == 1 and len(saved["images"]) == 11
+    assert len(added) == 1 and len(saved["images"]) == 10
     assert added[0]["kind"] == "gemini" and added[0]["label"] == "ภาพสร้างด้วย AI"
     assert problems(saved, "clip", out) == []
 
@@ -177,8 +169,8 @@ def test_fewer_than_five_images_is_refused_and_points_to_youtube(tmp_path):
 
 def test_draft_placeholders_and_a_missing_card_are_refused(tmp_path):
     bad = copy.deepcopy(GOOD)
-    bad["takeaway"] = "แก้ในไฟล์นี้ก่อน render"
-    bad["cards"] = bad["cards"][:2]
+    bad["caption_th"]["takeaway"] = "แก้ในไฟล์นี้ก่อน render"
+    bad["caption_th"]["cards"].pop()
     found = " ".join(problems(bad, "clip", setup(tmp_path)))
     assert "takeaway: still the draft placeholder" in found and "exactly 3" in found
 
@@ -267,9 +259,13 @@ def test_a_video_or_a_repeated_picture_does_not_count_toward_the_five_pictures()
 
 def test_five_pictures_are_enough_and_one_may_show_on_two_lines(tmp_path):
     spec = copy.deepcopy(GOOD)
-    spec["images"] = spec["images"][1:5] + [PROOF]
-    spec["images"].append({**spec["images"][0], "on": "beat2"})
+    spec["images"] = spec["images"][:5] + [{**spec["images"][0], "on": f"card{i}"} for i in range(3)]
     assert problems(spec, "clip", setup(tmp_path)) == []
+
+
+def test_a_picture_made_for_the_cover_is_not_one_of_the_five():
+    images = [{**im, "on": "cover"} if n == 0 else im for n, im in enumerate(GOOD["images"][:5])]
+    assert len(make_clip.stills({"images": images})) == 4
 
 
 def test_an_infographic_says_which_fact_it_shows(tmp_path):
@@ -279,16 +275,12 @@ def test_an_infographic_says_which_fact_it_shows(tmp_path):
     assert any("infographic needs about" in p for p in problems(bad, "clip", setup(tmp_path)))
 
 
-def test_a_number_beat_takes_only_a_figure_from_the_story(tmp_path):
-    spec = copy.deepcopy(GOOD)
-    spec["story"]["summary_th"] = "ใช้ไฟสูงสุด 6 กิกะวัตต์ แบตเตอรี่ 24 GWh"
-    spec["beats"][1] = "Peak power #6 GW#"
-    root = setup(tmp_path)
-    assert problems(spec, "clip", root) == []
-    spec["beats"][1] = "Peak power #7 GW#"
-    spec["beats"][2] = "Splits into #many layers#"
-    found = " ".join(problems(spec, "clip", root))
-    assert "not a figure from the story" in found and "has no number" in found
+def test_a_figure_in_the_subtitles_is_one_from_the_story():
+    said = "A tracker counted 17151 projects and 24 GWh"
+    wrong = lambda **say: " ".join(make_clip.figure_problems(say, "clip", said))  # noqa: E731
+    assert wrong(say={"beat0": "กว่า 17,000 โปรเจกต์ ใน 3 วัน"}, say_en={"beat0": "24 GWh"}) == ""
+    assert "say beat0: 18000 is not a figure" in wrong(say={"beat0": "กว่า 18,000 โปรเจกต์"})
+    assert "say_en close: 25 is not a figure" in wrong(say_en={"close": "25 GWh"})
 
 
 def _clip(tmp_path):
@@ -393,14 +385,14 @@ def test_the_clip_shows_the_logo_but_no_headline_tag_or_length_promise():
     page = (ROOT / "pipeline" / "clip.html").read_text(encoding="utf-8")
     for word in ("ข่าว AI", "AI สัปดาห์นี้", "สรุปจบใน", "Comment A or B"):
         assert word not in page, f"the owner removed {word} from the clip screen"
-    assert page.count("brand/lockup-paper.svg") == 2 and (ROOT / "pipeline" / "brand" / "lockup-paper.svg").is_file()
+    assert page.count("brand/lockup-paper.svg") == 1 and (ROOT / "pipeline" / "brand" / "lockup-paper.svg").is_file()
 
 
 def test_a_motion_graphic_cannot_invent_a_number_a_beat_or_a_kind():
     spec = {"beats": ["a"], "graphics": {"beat0": {"type": "dots", "count": 61, "one": "x", "all": "y"},
                                          "beat7": {"type": "stamp", "text": "x"}}}
     found = " ".join(make_clip.graphic_problems(spec, "clip", "a troop of 60"))
-    assert "61 is not a figure" in found and "no such beat" in found
+    assert "61 is not a figure" in found and "no such line" in found
     spec["graphics"] = {"beat0": {"type": "dots", "count": 60, "one": "x", "all": "y"}}
     assert make_clip.graphic_problems(spec, "clip", "a troop of 60") == []
     spec["graphics"] = {"beat0": {"type": "hologram"}}
@@ -434,15 +426,14 @@ def test_a_chat_graphic_needs_its_request_and_invents_no_number():
 
 def test_a_chat_graphic_says_it_is_a_mock_up():
     js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
-    assert "ภาพจำลอง ไม่ใช่หน้าจอจริง" in js.split("\n  chat(g, t")[1].split("\n  },")[0]
+    assert "Mock-up, not a real screen" in js.split("\n  chat(g, t")[1].split("\n  },")[0]
 
 
 def test_every_graphic_kind_the_check_allows_is_one_the_template_draws():
     js = "".join((CODE / "pipeline" / f).read_text(encoding="utf-8") for f in ("graphics.js", "kit.js"))
-    whole = {"solo", "page"}   # these two take the whole screen, so clip.html draws them
-    assert all(f"\n  {kind}(g, t" in js for kind in set(make_clip.GRAPHICS) - whole)
+    assert all(f"\n  {kind}(g, t" in js for kind in set(make_clip.GRAPHICS) - {"solo", "page"})
     page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-    assert all(f'g.type === "{kind}"' in page for kind in whole)
+    assert 'g.type === "solo"' in page and "castOf(g)" in page and "g.file" in page   # and the kinds a clip may use: solo, ai and versus, character
 
 
 KIT = {
@@ -589,14 +580,13 @@ def test_an_effect_must_exist_point_at_something_and_invent_nothing():
     assert "is not in the spoken line" in effect_check({"beat0": {"name": "spark", "cue": "ไม่มีคำนี้"}})
 
 
-def test_an_effect_starts_at_its_word_and_never_under_the_new_topics_band():
+def test_an_effect_starts_at_its_word():
     spec = copy.deepcopy(GOOD)
     spec["say"] = {"beat0": "ต่อได้กับ TikTok แล้วก็ YouTube"}
     spec["effects"] = {"beat0": {"name": "spark", "cue": "YouTube"}, "beat2": "impact"}
-    spec["topics"] = [{"beat": 0, "label": "a"}, {"beat": 2, "label": "b"}]
     t = make_clip.timing(spec, {"beat0": 6.0})
     got = make_clip.timed_effects(spec, t)
-    assert 2 < got["beat0"]["at"] < 6 and got["beat2"]["at"] == 1.0
+    assert 2 < got["beat0"]["at"] < 6 and got["beat2"]["at"] == 0.35
     assert ("digital-glitch-subtle", round(make_clip.voice_starts(spec, t)["beat0"] + got["beat0"]["at"], 3)) in make_clip.sound_effects(spec, t)
 
 
@@ -616,12 +606,11 @@ def test_word_times_are_read_beside_the_voice_file_and_follow_the_clips_speed(tm
 def test_a_whole_screen_beat_stands_alone_and_hands_rest_on_the_story():
     import motion_kit
     solo = {"type": "solo", "prop": "folder", "text": "Data"}
-    spec = {"beats": ["a"] * 4, "beats_th": ["ก *ข*"] * 4, "graphics": {"beat0": solo, "beat2": {"type": "page"}}}
+    spec = {"beats": ["a"] * 4, "graphics": {"beat0": solo, "beat2": {"type": "page"}}}
     assert motion_kit.lone_problems(spec, "clip") == [] and make_clip.graphic_problems(spec, "clip", "") == []
     assert motion_kit.shows_drawing(spec)
     crowded = {**spec, "images": [{"on": "beat0"}], "scenes": {"beat2": "soc"}}
     assert sum("takes the whole screen" in p for p in motion_kit.lone_problems(crowded, "clip")) == 2
-    assert "one *word*" in motion_kit.lone_problems({**spec, "beats_th": ["ก"] * 4}, "clip")[0]
     found = " ".join(motion_kit.lone_problems({**spec, "graphics": {f"beat{i}": {"type": "page"} for i in range(4)}}, "clip"))
     assert "the most is 3" in found and "one beat at most" in found
     hands = {**solo, "hands": True, "because": "send it out"}
@@ -676,7 +665,7 @@ def test_a_blur_starts_just_before_its_beat_ends():
     spec = {**copy.deepcopy(GOOD), "effects": {"beat0": "blur"}}
     t = make_clip.timing(spec)
     assert make_clip.timed_effects(spec, t)["beat0"]["at"] == round(t["beat_each"][0] - motion_kit.BLUR, 2)
-    assert f"T.beat_each[k] - {motion_kit.BLUR}, {motion_kit.BLUR})" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    assert f"T.beat_each[+key.slice(4)] - {motion_kit.BLUR}, {motion_kit.BLUR})" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
 
 
 def test_every_mascot_that_says_hello_has_a_hand_to_wave():
@@ -689,8 +678,8 @@ def test_every_mascot_that_says_hello_has_a_hand_to_wave():
 def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
     import motion_kit
     notice = "Made with AI"
-    assert 'over && tag && e.name !== "peek" ? tag.outerHTML' in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")   # no effect covers the tag
-    assert notice in (CODE / "pipeline" / "scenes.js").read_text(encoding="utf-8") and notice in (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
+    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    assert notice in page and 'panel.includes("pipeline/kit/")' in page and "drawn ||= AI.has(" in page
     plain = copy.deepcopy(GOOD)
     plain["images"] = [{**im, "kind": "official"} for im in plain["images"]]
     plain.pop("graphics", None)
@@ -701,18 +690,14 @@ def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
         assert notice in make_clip.caption({**plain, **change}), change
 
 
-def test_the_figure_rolls_as_long_on_screen_as_in_the_sound():
-    assert f"ROLL = {make_clip.ROLL};" in (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-
-
 def _drawn(tmp_path, **graphic):
     """GOOD with one drawn person on beat 0 and the picture in place; returns what the check says."""
     root, spec = setup(tmp_path), copy.deepcopy(GOOD)
     spec["story"]["facts"] = [{"url": "https://example.com/a", "text": "Sam Altman posted on X, calling for a regulator. "
                                "Sam Altman wrote: \u201cThis is an urgent moment for AI.\u201d He said OpenAI slowed down."}]
-    g = {"type": "character", "person": "Sam Altman", "pose": "p29_phone_typing", "label": "Posted on X",
+    g = {"type": "character", "person": "Sam Altman", "pose": "p29_phone_typing",
          "because": "posted on X, calling", **graphic}
-    spec["graphics"] = {"beat0": g}
+    spec["graphics"]["beat0"] = g
     (root / spec["id"] / make_clip.character_file(g)).write_bytes(b"RIFF")
     return spec, root
 
@@ -739,8 +724,10 @@ def test_a_neutral_pose_needs_no_reason_and_a_misdrawn_one_is_refused(tmp_path):
 
 def test_a_quote_card_holds_only_words_a_page_puts_in_quotation_marks(tmp_path):
     spec, root = _drawn(tmp_path, type="quote", pose="p01_neutral_idle", quote="This is an urgent moment for AI", **{"from": "Post on X"})
-    del spec["graphics"]["beat0"]["label"], spec["graphics"]["beat0"]["because"]
-    assert problems(spec, "clip", root) == []
+    del spec["graphics"]["beat0"]["because"]
+    said = spec["story"]["facts"][0]["text"]
+    assert make_clip.character_problems(spec, "clip", said, root) == []
+    assert "is made of sentences" in " ".join(problems(spec, "clip", root))   # so a clip can't use one now
     for quote in ("OpenAI slowed down", "This is an urgent moment", "This is an urgent moment for OpenAI"):   # a paraphrase, a cut, a change
         spec["graphics"]["beat0"]["quote"] = quote
         assert "these exact words in quotation marks" in " ".join(problems(spec, "clip", root)), quote
@@ -752,25 +739,13 @@ def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
     spec, root = _drawn(tmp_path)
     assert "Made with AI" in make_clip.caption({**spec, "images": NEWS})
     assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
-    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
-    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-    assert 'document.getElementById("note").textContent = people.length || D.drawing ||' in page   # graphics.js has its own `note`, so the bare name set nothing
-    for kind in ("character", "quote"):
-        assert "Made with AI" in js.split(f"\n  {kind}(g, t")[1].split("\n  },")[0]
     assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
-    spec["graphics"] = {f"beat{i}": spec["graphics"]["beat0"] for i in range(4)}
+    spec["graphics"] = {k: spec["graphics"]["beat0"] for k in spec["graphics"]}
     assert problems(spec, "clip", root) == []
 
 
-def test_a_clip_needs_five_drawn_things_together_unless_it_is_gentle_or_older():
-    """Owner, 2026-12-28: people, mascots, places and effects count together, at least 5 a clip."""
-    new = {"id": make_clip.DRAWN_FROM + "-1", "scenes": {"beat0": "stage"}, "effects": {"beat0": "spark", "beat1": "puff"},
-           "graphics": {"beat1": {"type": "ai", **KIT["ai"]}, "beat2": {"type": "flow"}}}
-    assert "4 drawn things (0 drawn people, 1 AI mascots, 1 drawn places, 2 effects), needs at least 5" in " ".join(make_clip.drawn_problems(new, "clip"))
-    assert make_clip.drawn_problems({**new, "graphics": {**new["graphics"], "beat3": {"type": "character"}}}, "clip") == []
-    assert make_clip.drawn_problems({**new, "tone": "gentle"}, "clip") == []
-    assert make_clip.drawn_problems({**new, "id": "2026-12-27-1"}, "clip") == []
-    assert "drawn things" in " ".join(problems({**GOOD, "id": new["id"]}, "clip"))   # the full check asks for them too
+def test_a_gemini_drawing_never_stands_in_for_a_news_picture():
+    assert make_clip.stills({"images": [{"kind": "gemini", "file": f"img/{i}.png", "on": f"beat{i}"} for i in range(5)]}) == []
 
 
 def test_characters_copies_only_the_poses_a_clip_names(tmp_path):
@@ -798,10 +773,10 @@ def test_a_social_post_needs_the_owners_exception(tmp_path):
 def test_a_background_fact_backs_a_figure_and_its_page_reaches_the_first_comment(tmp_path):
     from make_clip import first_comment
     spec, root = copy.deepcopy(GOOD), setup(tmp_path)
-    spec["beats"][1] = "Wait #14 days# first"
+    spec["say_en"] = {"beat1": "Wait 14 days first"}
     assert "not a figure from the story" in " ".join(problems(spec, "clip", root))
     spec["story"]["facts"] = [{"text": "ทดลองกฎรอ 14 วัน", "url": "https://example.com/report"}]
-    assert problems(spec, "clip", root) == []
+    assert "not a figure" not in " ".join(problems(spec, "clip", root))
     assert "- https://example.com/report" in first_comment(spec)
     spec["story"]["facts"][0]["url"] = ""
     assert "fact 1: needs text and the https page" in " ".join(problems(spec, "clip", root))
@@ -845,48 +820,69 @@ def test_a_clip_before_the_current_rules_is_only_loaded_and_never_rendered(tmp_p
         make_clip.main(["check", str(old)])
 
 
-def test_a_clip_needs_topics_and_a_proof(tmp_path):
-    spec = copy.deepcopy(GOOD)
-    del spec["topics"]
-    spec["images"].remove(PROOF)
-    found = " ".join(problems(spec, "clip", setup(tmp_path)))
-    assert "topics must be a list" in found and "on = proof" in found
+def test_only_the_subtitles_put_words_on_screen():
+    """Owner, 2026-12-28: fewer letters; a motion graphic stays, with the short labels it can't be read without."""
+    wrong = lambda **parts: " ".join(make_clip.wordless_problems(parts, "clip"))  # noqa: E731
+    assert wrong(graphics={"beat0": {"type": "ai", "who": "Claude", "pose": "hello"}, "beat1": {"type": "solo", "prop": "vault"}},
+                 scenes={"beat2": "stage", "beat3": {"name": "desk"}}, effects={"beat2": "spark"}) == ""
+    assert wrong(graphics={"beat0": {"type": "bars", **KIT["bars"]}, "beat1": {"type": "path", **KIT["path"]}}) == ""
+    assert "claim is made of sentences" in wrong(graphics={"beat0": {"type": "claim", **KIT["claim"]}})
+    assert "prop is made of sentences" in wrong(graphics={"beat0": {"type": "prop", **KIT["prop"]}})
+    assert "have Thai" in wrong(graphics={"beat0": {"type": "path", "stops": [{"icon": "gavel", "label": "ศาล"}]}})
+    assert "too long for 4 nodes" in wrong(graphics={"beat0": {"type": "flow", "nodes": [{"label": "Semiconductor plant"}] * 4}})
+    assert "label would put words" in wrong(graphics={"beat0": {"type": "ai", **KIT["ai"]}})
+    assert "label would put words" in wrong(graphics={"beat0": {"type": "versus", **KIT["versus"]}})
+    assert "scenes beat0: text" in wrong(scenes={"beat0": {"name": "stage", "text": "Opus"}})
+    assert "effects beat0: text" in wrong(effects={"beat0": {"name": "note", "text": "Hi"}})
+    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
+    assert not any(f"D.{field}" in page for field in ("title", "hook", "cards", "beats", "topics", "takeaway", "caption_th"))
 
 
-def _proof(url="https://example.com/a"):
-    return {**PROOF, "source_page": url}
+def test_every_line_has_a_picture_of_its_own():
+    assert make_clip.picture_problems(GOOD, "clip") == []
+    bare = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") not in ("beat1", "card2")]}
+    assert ["beat1 has" in p or "card2 has" in p for p in make_clip.picture_problems(bare, "clip")] == [True, True]
+    assert len(make_clip.picture_problems({**bare, "scenes": {"beat1": "soc"}}, "clip")) == 1
 
 
-def test_topics_go_up_from_the_first_beat_and_stay_on_real_beats():
-    for at in ([1, 2], [0, 0], [0, 4], [0, "2"]):
-        bad = {**copy.deepcopy(GOOD), "topics": [{"beat": b, "label": "x"} for b in at]}
-        assert any("start at beat 0" in p for p in make_clip.lesson_problems(bad, "clip")), at
+def test_a_beat_may_go_without_a_graphic_the_close_may_not_and_a_recap_line_takes_none():
+    flow = GOOD["graphics"]["close"]
+    assert make_clip.picture_problems({**GOOD, "graphics": {"close": flow}}, "clip") == []
+    assert "the close has no motion graphic" in " ".join(make_clip.picture_problems({**GOOD, "graphics": {"beat0": flow}}, "clip"))
+    assert "card1 is a recap line" in " ".join(make_clip.picture_problems({**GOOD, "graphics": {"close": flow, "card1": flow}}, "clip"))
+    assert make_clip.picture_problems({**GOOD, "graphics": {"close": flow, "card1": {"type": "ai", **KIT["ai"]}}}, "clip") == []
 
 
-def test_a_topic_label_is_held_to_the_blocked_topics(tmp_path):
-    bad = {**copy.deepcopy(GOOD), "topics": [{"beat": 0, "label": "ข่าวเลือกตั้ง"}, {"beat": 1, "label": "x"}]}
-    assert "kept off the site" in " ".join(problems(bad, "clip", setup(tmp_path)))
+def test_a_landscape_picture_keeps_its_own_shape(tmp_path):
+    for name, size in (("wide", "64x48"), ("tall", "48x64")):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=red:s={size}", "-frames:v", "1", str(tmp_path / f"{name}.png")], check=True)
+    assert make_clip.landscape(tmp_path / "wide.png") == 1.3333 and make_clip.landscape(tmp_path / "tall.png") == 0
 
 
-def test_the_proof_is_a_page_the_story_cites_and_never_the_cover():
-    spec = copy.deepcopy(GOOD)
-    spec["images"].append(_proof("https://elsewhere.com/x"))
-    assert "a page the story cites" in " ".join(make_clip.lesson_problems(spec, "clip"))
-    spec["images"] = [_proof()] + spec["images"][:-1]
-    assert "can't be the first image" in " ".join(make_clip.lesson_problems(spec, "clip"))
+def test_a_rendered_clip_needs_a_cover_drawn_for_it_that_names_the_story(tmp_path):
+    root = setup(tmp_path)
+    folder = root / GOOD["id"]
+    spec = {**GOOD, "images": GOOD["images"] + [{"file": "img/gemini-9.png", "kind": "gemini", "on": "cover"}]}
+    cover = lambda html: (folder / "cover.html").write_text(html, encoding="utf-8") and " ".join(make_clip.cover_problems(spec, "clip", root))  # noqa: E731
+    assert "no cover yet" in cover("<p>")
+    (folder / "cover.jpg").write_bytes(b"jpg")
+    assert cover('<style>b{color:red}</style><!-- the robot starts work --><img src="img/gemini-9.png"><b>หุ่นยนต์เริ่มงาน</b>') == ""
+    assert "names the story in Thai" in cover('<img src="img/gemini-9.png">') and "names the story in Thai" in cover("<h1>Robots start work today</h1>")
+    assert "no picture drawn for it" in cover('<img src="img/1-1.png"><b>หุ่นยนต์เริ่มงาน</b>')
+    assert "nothing credits it" in cover('<div style="background:url(img/other.jpg)">')
 
 
-def test_add_proof_shoots_only_a_cited_page_and_adds_it_once(tmp_path):
-    unshot = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") != "proof"]}
-    (tmp_path / f"{GOOD['id']}.json").write_text(json.dumps(unshot), encoding="utf-8")
-    shoot = lambda url, dest: dest.write_bytes(b"\x89PNG page") and "Headline"  # noqa: E731
-    with pytest.raises(SystemExit, match="not a page this story cites"):
-        make_clip.add_proof(GOOD["id"], "https://elsewhere.com/x", tmp_path, tmp_path / "out", shoot)
-    make_clip.add_proof(GOOD["id"], "https://example.com/a", tmp_path, tmp_path / "out", shoot)
-    im = json.loads((tmp_path / f"{GOOD['id']}.json").read_text(encoding="utf-8"))["images"][-1]
-    assert im["on"] == "proof" and im["about"] == "Page headline: Headline"
-    with pytest.raises(SystemExit, match="already has a proof"):
-        make_clip.add_proof(GOOD["id"], "https://example.com/a", tmp_path, tmp_path / "out", shoot)
+def test_the_cover_is_a_tall_picture_with_the_logo_in_its_top_left_corner(tmp_path):
+    (tmp_path / "cover.html").write_text("<style>*{margin:0}img{display:none}body{background:#00f}</style>", encoding="utf-8")
+    make_clip.shoot_cover(tmp_path)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(tmp_path / "cover.jpg"), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         capture_output=True, check=True).stdout
+    assert len(raw) == 1080 * 1920 * 3
+    lime = sum(raw[p] > 170 and raw[p + 1] > 220 and raw[p + 2] < 110 for y in range(0, 120, 4) for p in range(y * 3240, y * 3240 + 1500, 12))
+    assert lime > 50 and raw[-1] > 200   # the logo's lime mark, whatever the cover's own styles say, and the art under it
+    (tmp_path / "cover.html").write_text('<img src="img/gone.jpg">', encoding="utf-8")
+    with pytest.raises(SystemExit, match="could not load"):
+        make_clip.shoot_cover(tmp_path)
 
 
 def test_outliers_compare_a_video_with_its_own_channel():
@@ -897,21 +893,35 @@ def test_outliers_compare_a_video_with_its_own_channel():
 
 def test_each_sound_effect_lands_on_its_moment_and_exists():
     spec = copy.deepcopy(GOOD)
-    spec["beats"] = ["Google launches", "Peak power #6 GW#", "But it is not over", "Edit again and again"]
     spec["say"] = {"beat2": "แต่ยังไม่จบ"}
-    spec["graphics"] = {"beat0": {"type": "flow", "nodes": [{}, {}]}, "beat3": {"type": "stamp", "text": "x"}}
-    spec["images"][1]["on"] = "proof"
+    spec["graphics"] = {"beat0": {"type": "character"}, "beat3": {"type": "solo", "prop": "gavel"}}
+    spec["graphics"]["beat0"].update(person="Sam Altman", pose="p01_neutral_idle")
     t = make_clip.timing(spec)
     starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
-    assert got[0] == ("whoosh-fast-soft", 1.58)
-    assert [s for name, s in got if name == "pop-small-in"] == [starts["beat0"], round(starts["beat0"] + 0.55, 3)]
-    assert ("data-countup-short", starts["beat1"]) in got and ("data-number-land", round(starts["beat1"] + make_clip.ROLL, 3)) in got
-    assert ("impact-medium-soft", starts["beat2"]) in got and ("whoosh-fast-soft", round(starts["beat2"] + 0.1, 3)) in got   # the turn, and its topic's band
-    still = make_clip.sound_effects({**spec, "fx": False}, t)
-    assert ("data-number-land", starts["beat1"]) in still and "data-countup-short" not in dict(still)
-    assert ("impact-light-firm", round(starts["beat3"] + 0.5, 3)) in got
+    assert got[0] == ("whoosh-fast-soft", round(starts["beat0"] + 0.1, 3)) and got[1] == ("pop-small-in", round(starts["beat0"] + 0.2, 3))
+    assert ("impact-medium-soft", starts["beat2"]) in got and ("whoosh-fast-soft", round(starts["beat2"] + 0.1, 3)) not in got   # the turn
+    assert ("impact-light-firm", round(starts["beat3"] + 0.75, 3)) in got
     assert ("tone-step-3", starts["card2"]) in got
     assert all(0 <= s < make_clip.scene_seconds(t) for _, s in got)
+
+
+def test_the_clip_opens_on_its_cover_alone():
+    """Owner, 2026-12-28: the cover is the first screen while the hook is said."""
+    flow = GOOD["graphics"]["beat0"]
+    assert make_clip.picture_problems(GOOD, "clip") == []
+    for more in ({"graphics": {**GOOD["graphics"], "hook": flow}}, {"scenes": {"hook": "stage"}}, {"effects": {"hook": "spark"}},
+                 {"images": [*GOOD["images"], {**GOOD["images"][0], "on": "hook"}]}):
+        assert ["opens on its cover alone" in p for p in make_clip.picture_problems({**GOOD, **more}, "clip")] == [True]
+
+
+def test_a_graphic_in_the_close_follows_the_voice_and_sounds():
+    steps = {"type": "stages", "stages": [{"label": "Now", "state": "now"}, {"label": "Next", "state": "next"}], "cues": ["ภาพ", "ไทย"]}
+    spec = {**_voiced(), "graphics": {"beat0": steps, "close": steps}}
+    t = make_clip.timing(spec)
+    starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
+    for slot in ("beat0", "close"):
+        times = make_clip.cued_graphics(spec, t)[slot]["times"]
+        assert len(times) == 2 and all(("pop-small-in", round(starts[slot] + s, 3)) in got for s in times)
 
 
 def test_every_sound_the_code_names_is_in_the_folder():
@@ -922,7 +932,7 @@ def test_every_sound_the_code_names_is_in_the_folder():
     body = code[code.index("def sound_effects"):code.index("def mix_audio")]
     body += (CODE / "pipeline" / "motion_kit.py").read_text(encoding="utf-8")
     named = set(re.findall(r'"((?:whoosh|pop|impact|writing|data|keyboard|click|props|mechanical|appear|digital|celebration|notification|foley)-[a-z-]+)"', body))
-    unused = {"pop-medium-in"}   # the closing question's sound; no clip from 2026-12-18 on has a question
+    unused = {"pop-medium-in", "keyboard-typing-steady-medium", "writing-pen-tick"}   # a closing question, a typed request, a ticked list: gone from the screen
     assert named | {"tone-step-1", "tone-step-2", "tone-step-3"} == set(sounds) - unused
 
 
@@ -980,19 +990,14 @@ def test_the_english_track_is_as_long_as_the_clip_and_a_long_line_stays_in_its_s
         make_clip.english_track(spec, tmp_path, {**t, "close": t["close"] + 2}, tts)
 
 
-def test_a_clip_is_english_on_screen_with_a_thai_voice_and_caption(tmp_path):
+def test_a_clip_has_a_thai_voice_and_caption_and_an_english_outline(tmp_path):
     spec = _voiced()
     root = setup(tmp_path)
     assert problems(spec, "clip", root) == []
     text = make_clip.caption(spec)
-    assert text.startswith("AI แต่งภาพแบบมี เลเยอร์ มาแล้ว") and "Look twice" not in text and "Made with AI" in text
+    assert text.startswith("AI แต่งภาพแบบมี เลเยอร์ มาแล้ว") and "Google launches" not in text and "Made with AI" in text
 
-    for change, message in (({"hook": "AI มาแล้ว"}, "hook has Thai"), ({"title": ""}, "title: empty"),
-                            ({"topics": [{"beat": 0, "label": "เปิดตัว", "label_th": "เปิดตัว"}, {"beat": 1, "label": "x", "label_th": "ก"}]}, "topics has Thai"),
-                            ({"topics": [{"beat": 0, "label": "x"}, {"beat": 1, "label": "y", "label_th": "ก"}]}, "needs label_th"),
-                            ({"beats_th": spec["beats_th"][:3]}, "beats_th needs one Thai line"),
-                            ({"graphics": {"beat0": {"type": "stamp", "text": "จริง"}}}, "graphics has Thai"),
-                            ({"graphics": {"beat0": {"type": "flow", "nodes": [{"label": "Semiconductor plant"}] * 4}}}, "too long for 4 nodes"),
+    for change, message in (({"beats": ["AI มาแล้ว"] * 4}, "beats has Thai"), ({"title": ""}, "title: empty"),
                             ({"caption_th": None}, "caption_th hook: empty"),
                             ({"caption_th": {**spec["caption_th"], "hook": "English"}}, "caption_th hook must be Thai"),
                             ({"say": {k: v for k, v in spec["say"].items() if k != "beat1"}}, "say beat1 needs a Thai line"),
@@ -1006,14 +1011,6 @@ def test_the_turn_follows_the_thai_voice():
     assert [make_clip.is_turn(spec, i) for i in range(4)] == [False, False, True, False]
     t = make_clip.timing(spec)
     assert ("impact-medium-soft", make_clip.voice_starts(spec, t)["beat2"]) in make_clip.sound_effects(spec, t)
-
-
-def test_the_template_has_its_own_words_in_english():
-    page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-    js = (CODE / "pipeline" / "graphics.js").read_text(encoding="utf-8")
-    for word in ('"Recap"', '"Next:"', "Made with AI"):
-        assert word in page, word
-    assert "Mock-up, not a real screen" in js and "Illustration, not to scale" in js
 
 
 def test_the_mandarin_track_is_its_own_file_as_long_as_the_clip(tmp_path):
@@ -1082,8 +1079,8 @@ def test_the_extra_tracks_are_andrew():
     assert make_clip.VOICE["voice"] == make_clip.EN_VOICE == "en-US-AndrewMultilingualNeural"
 
 
-def test_the_close_reads_only_the_takeaway_and_the_caption_asks_nothing():
-    assert dict(make_clip.voice_lines(GOOD))["close"] == make_clip.spoken(GOOD["takeaway"].replace("*", ""))
+def test_the_close_reads_its_own_line_and_the_caption_asks_nothing():
+    assert dict(make_clip.voice_lines({**GOOD, "say": {"close": "ดูให้ดีก่อนเชื่อ"}}))["close"] == "ดูให้ดีก่อนเชื่อ"
     assert "A)" not in make_clip.caption(GOOD) and "คอมเมนต์มาคุยกัน" not in make_clip.caption(GOOD)
 
 

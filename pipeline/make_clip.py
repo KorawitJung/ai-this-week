@@ -1,4 +1,4 @@
-"""Make a 9:16 news clip, Thai voice and English on screen, from one story on the AI news dashboard.
+"""Make a 9:16 news clip, a picture or video on the whole screen under a Thai voice with subtitles, from one story on the AI news dashboard.
 
     python pipeline/make_clip.py stories                list today's dashboard articles not clipped before
     python pipeline/make_clip.py draft --url URL [--also URL]   write content/clips/<id>.json and fetch its images
@@ -13,7 +13,7 @@
     python pipeline/make_clip.py add-infographic <id> <png> --about "..."
     python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
     python pipeline/make_clip.py add-x <id> <post url> [--n 1] [--start 0 --end 8] --about "..."   (owner's exception only)
-    python pipeline/make_clip.py add-proof <id> <page>            screenshot of the source page's headline, shown in the hook
+    python pipeline/make_clip.py cover <id>                       clips/<id>/cover.jpg from the cover.html designed for that clip (render makes it too)
     python pipeline/make_clip.py characters [id]                  copy the poses the clip's character and quote graphics name; no id lists them
     python pipeline/make_clip.py outliers [channel ...]           recent YouTube videos that beat their own channel's median
     python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
@@ -58,6 +58,7 @@ SPECS = ROOT / "content" / "clips"
 OUT = ROOT / "clips"
 TEMPLATE = Path(__file__).with_name("clip.html")
 SFX = Path(__file__).with_name("sfx")
+LOGO = Path(__file__).with_name("brand") / "lockup-paper.svg"
 
 # The on-screen label is fixed per kind, and so is the licence, except a Commons file's, which must be
 # one of the open licences below. `needs` lists the fields check requires; `video` marks a moving clip.
@@ -86,7 +87,7 @@ GRAPHICS = {"flow": (("nodes",), 20), "checklist": (("items",), 30), "timeline":
             "dots": (("count", "one", "all"), 24), "spread": (("from", "label", "to"), 20), "pulse": (("label",), 30),
             "gauge": (("from", "to"), 16), "goal": (("label", "goal"), 20), "balance": (("light", "heavy"), 16),
             "loop": (("a", "b"), 16), "sign": (("label",), 30), "stamp": (("text",), 30),
-            "chat": (("ask",), 30), "character": (("person", "pose", "label"), 24), "quote": (("person", "pose", "quote", "from"), 34)}
+            "chat": (("ask",), 30), "character": (("person", "pose"), 24), "quote": (("person", "pose", "quote", "from"), 34)}
 CUED = {"flow": "nodes", "checklist": "items", "character": "items"}   # kinds whose parts can appear as the voice names them (`cues`)
 # The motion kit (pipeline/kit.js, scenes.js, effects.js): graphics, drawn places and effects for what the clips tell most often.
 GRAPHICS.update(motion_kit.GRAPHICS)
@@ -94,10 +95,6 @@ CUED.update(motion_kit.CUED)
 # The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
 # repository, so `characters` copies only the poses a clip uses into the clip's own folder.
 CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
-# Drawn people, AI mascots, drawn places and `effects`, counted together: at least this many in a clip from DRAWN_FROM on
-# (owner, 2026-12-28; before that, at most 3 of each). A gentle clip has none.
-MIN_DRAWN = 5
-DRAWN_FROM = "2026-12-28"
 NEUTRAL_POSES = ("p01", "ref01", "ref02", "ref03")
 WRONG_POSES = {("Donald Trump", "p04"), ("Mark Zuckerberg", "p04")}   # "point three" drawn with more than three fingers
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
@@ -118,29 +115,29 @@ YT_CHANNELS = {
 # accepting that a post may be taken down or muted. Creative Commons cuts are kept as CC BY 3.0.
 YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11)."
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
-# The clip follows the reference reels: a hook, three cards (what happened, what it does, why it
-# matters), the story line by line over one picture at a time, then a takeaway. Sources go in comment.txt.
-LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "topic": 16, "title": 70, "quote": 90}
+# A clip is a hook, the story line by line, three recap lines and a takeaway, each over its own picture. Sources go in comment.txt.
+# Graphics on the picture itself, without a word, and the fields that would write one. Every other kind is a drawing with short
+# labels on the panel under the picture, except the lists of sentences. Then the letters a cover's story name may take.
+WORDLESS = ("character", "ai", "versus", "solo")
+WORDS = ("label", "items", "text", "note", "cues")
+SENTENCES = ("checklist", "quote", "chat", "stamp", "claim", "icons", "page")
+COVER_WORDS = (8, 40)
+LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "title": 70, "quote": 90}
 # Every clip before this date is published and frozen: check only loads it, and render, english, mandarin and fit
 # refuse it. The rules below are those of clips from this date on.
-CURRENT_FROM = "2026-12-19"
-# The words on screen are English (bilingual with Thai), the main voice stays Thai, and the caption stays Thai, written
-# in spec["caption_th"] (owner, 2026-12-15).
+CURRENT_FROM = "2026-12-28"
+# The subtitles are Thai and English, the main voice and the caption Thai (spec["caption_th"]). `title` and `beats` are the
+# story's outline in English, for the pull request; neither is on screen.
 THAI_RE = re.compile("[\u0e00-\u0e7f]")
 BEATS = (4, 14)
 CARDS = 3
-MIN_IMAGES = 5             # different stills, the proof shot included; cuts and drawn places don't count (owner, 2026-12-27; was 10)
-MIN_WIDTH = 720            # a picture must stay sharp in a 640px-wide card on a 1080px frame
+MIN_IMAGES = 5             # different stills; cuts and drawn places don't count (owner, 2026-12-27; was 10)
+MIN_WIDTH = 720            # a picture fills the width of a 1080px frame
 SECONDS = {"hook": 3, "card": 3, "beat": 3.3, "close": 4}   # 10 beats: 3 + 9 + 33 + 4 = 49 seconds
 MIN_SECONDS = 45           # owner, 2026-12-13: a short story gets its background told, never padding
 MAX_SECONDS = 70          # owner, 2026-12-20: a clip is never over 70 seconds (was 90)
 FIT_TARGET = 67            # fit warns above this, leaving room under MAX_SECONDS (owner, 2026-12-20)
-# Taken from the JooJhome reel Dg2l1hXztv_ (owner, 2026-12-13): the hook shows the source page early, and a line
-# above the progress bar names the topic and the next one.
-PROOF_AT = 1.5             # seconds into the hook when the source page replaces the first picture; at least half the hook is left
-TOPICS = (2, 5)
 FPS = 24
-ROLL = 0.6                  # seconds a figure rolls before it lands, the length of data-countup-short; the same in clip.html
 HASHTAGS = "#ข่าวAI #AI #เทคโนโลยี #AIสัปดาห์นี้"
 GEMINI_PROMPT = ("Flat abstract editorial illustration, vertical 9:16, bright colours on a cream background, "
                  "about: {topic}. No people, no faces, no text, no letters, no logos, nothing photorealistic.")
@@ -168,6 +165,11 @@ def timing(spec: dict, said: dict[str, float] | None = None, words: dict[str, li
             "card_each": card, "beat_each": beat, "words": words or {}}
 
 
+def slot_seconds(t: dict) -> dict[str, float]:
+    """How long each spoken slot is on screen."""
+    return {"hook": t["hook"], "close": t["close"], **{f"beat{i}": d for i, d in enumerate(t["beat_each"])}, **{f"card{i}": d for i, d in enumerate(t["card_each"])}}
+
+
 def scene_seconds(t: dict) -> float:
     return t["hook"] + t["cards"] + t["story"] + t["close"]
 
@@ -175,7 +177,7 @@ def scene_seconds(t: dict) -> float:
 def require_length(clip_id: str, t: dict) -> None:
     if scene_seconds(t) > MAX_SECONDS:
         raise SystemExit(f"{clip_id}: {scene_seconds(t):.1f} s, the most is {MAX_SECONDS} s; cut the least useful beats "
-                         "(beats, beats_th, graphics, say, say_en, say_zh and their keys together)")
+                         "(beats, images, graphics, say, say_en, say_zh and their keys together)")
     if scene_seconds(t) < MIN_SECONDS:
         raise SystemExit(f"{clip_id}: {scene_seconds(t):.1f} s, the least is {MIN_SECONDS} s; "
                          "add beats on the story's background, each from a fact in story.facts")
@@ -199,15 +201,9 @@ def spoken(text: str) -> str:
 
 
 def voice_lines(spec: dict) -> list[tuple[str, str]]:
-    """What is read in each slot: the hook, each card, each beat, then the takeaway."""
-    plain = lambda s: s.replace("*", "").replace("#", "")  # noqa: E731
-    lines = ([("hook", plain(spec["hook"]))]
-            + [(f"card{i}", plain(f"{c['head']} {c['text']}")) for i, c in enumerate(spec["cards"])]
-            + [(f"beat{i}", plain(b)) for i, b in enumerate(spec["beats"])]
-            + [("close", plain(spec["takeaway"]))])
-    say = spec.get("say") or {}   # a spoken line may differ from the screen text, in the presenter's own words
+    """What is read in each slot, in the order of the clip."""
     said = reading.out_loud if spec.get("voice") == "lufeng" else spoken
-    return [(key, said(say.get(key, text))) for key, text in lines]
+    return [(key, said((spec.get("say") or {}).get(key, ""))) for key in slot_keys(spec)]
 
 
 def cue_spots(line: str, cues: list[str]) -> list[float | None]:
@@ -239,7 +235,7 @@ def cued_graphics(spec: dict, t: dict) -> dict:
     lines, out = dict(voice_lines(spec)), {}
     for slot, g in (spec.get("graphics") or {}).items():
         if g.get("cues"):
-            length = t["beat_each"][int(slot[4:])] - 0.3   # the pause timing() adds after a line
+            length = slot_seconds(t)[slot] - {"hook": 0.4, "close": 0.8}.get(slot, 0.3)   # the pause timing() adds after a line
             g = {**g, "times": [round(max(0.0, s - 0.1), 2) for s in cue_seconds(lines[slot], g["cues"], length, t.get("words", {}).get(slot))]}
         if g.get("type") in ("character", "quote"):
             g = {**g, "file": character_file(g)}
@@ -248,8 +244,7 @@ def cued_graphics(spec: dict, t: dict) -> dict:
 
 
 def timed_effects(spec: dict, t: dict) -> dict:
-    """The effects with `at`, the second of the beat each starts: its cue word, or its own moment, but never under the band
-    that names a new topic."""
+    """The effects with `at`, the second of the beat each starts: its cue word, or its own moment."""
     lines, out = dict(voice_lines(spec)), {}
     for slot, e in (spec.get("effects") or {}).items():
         e, i = {"name": e} if isinstance(e, str) else dict(e), int(slot[4:])
@@ -257,15 +252,13 @@ def timed_effects(spec: dict, t: dict) -> dict:
         if e["name"] == "blur":
             out[slot] = {**e, "at": round(t["beat_each"][i] - motion_kit.BLUR, 2)}
             continue
-        new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []}
-        out[slot] = {**e, "at": round(max(motion_kit.AFTER_BAND if new_topic else 0.0, at), 2)}
+        out[slot] = {**e, "at": round(max(0.0, at), 2)}
     return out
 
 
 def template_spec(spec: dict, t: dict) -> dict:
-    """What clip.html needs besides the spec: when each part appears, and whether a drawn picture needs its notice."""
-    return {**spec, "graphics": cued_graphics(spec, t), "effects": timed_effects(spec, t), "drawing": motion_kit.shows_drawing(spec), "timing": t,
-            "turns": [is_turn(spec, i) for i in range(len(spec["beats"]))], "proof_at": PROOF_AT}
+    """What clip.html needs besides the spec: when each part appears."""
+    return {**spec, "graphics": cued_graphics(spec, t), "effects": timed_effects(spec, t), "timing": t}
 
 
 # edge-tts can't set an emotion, so the delivery rises and falls through rate and pitch per line.
@@ -429,36 +422,15 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
     if spec.get("tone") == "gentle" or spec.get("sfx") is False:
         return []
     starts, graphics, effects = voice_starts(spec, t), cued_graphics(spec, t), timed_effects(spec, t)
-    out = [("whoosh-fast-soft", PROOF_AT + 0.08)] if any(im.get("on") == "proof" for im in spec["images"]) else []
-    for i, beat in enumerate(spec["beats"]):
-        at, length, g = starts[f"beat{i}"], t["beat_each"][i], graphics.get(f"beat{i}") or {}
-        # the turn lands, a figure rolls up and lands, any other beat slides in; the band of a new topic sweeps across
-        new_topic = i and i in {tp.get("beat") for tp in spec.get("topics") or []} and effects_on(spec)
-        if is_turn(spec, i):
-            out.append(("impact-medium-soft", at))
-        elif "#" in beat and effects_on(spec):
-            out += [("data-countup-short", at), ("data-number-land", at + ROLL)]
-        elif "#" in beat:
-            out.append(("data-number-land", at))
-        if new_topic or not (is_turn(spec, i) or "#" in beat):
-            out.append(("whoosh-fast-soft", at + 0.1))
+    out = []
+    for key, length in slot_seconds(t).items():
+        at, g = starts[key], graphics.get(key) or {}
+        if key.startswith("beat"):
+            out.append(("impact-medium-soft", at) if is_turn(spec, int(key[4:])) else ("whoosh-fast-soft", at + 0.1))   # the turn lands, any other picture wipes in
         kind, parts = g.get("type"), motion_kit.sounds(g)
-        if kind == "flow":
-            parts = [("pop-small-in", s) for s in g.get("times") or [n * 0.55 for n in range(len(g["nodes"]))]]
-        elif kind == "checklist":
-            step = min(1.3, (length - 0.8) / len(g["items"]))
-            parts = [("writing-pen-tick", s + 0.3) for s in g.get("times") or [0.15 + n * step for n in range(len(g["items"]))]]
-        elif kind == "character":
-            parts = [("pop-small-in", s) for s in g.get("times") or [0.7 + n * 0.6 for n in range(len(g.get("items") or []))]]
-        elif kind == "stamp":
-            parts = [("impact-light-firm", 0.5)]
-        elif kind == "timeline":
-            parts = [("pop-small-in", 1.0 if g["at"] else 0.3)]
-        elif kind == "chat":
-            begin = 0.8 if g.get("file") else 0.3
-            typing = min(1.8, max(0.6, length - begin - 1.4))
-            parts = [("keyboard-typing-steady-medium", begin), ("click-button-medium", begin + typing + 0.6)]
-        if e := effects.get(f"beat{i}"):
+        if kind == "character":
+            parts = [("pop-small-in", 0.2)]
+        if e := effects.get(key):
             parts = parts + [(motion_kit.EFFECTS[e["name"]][1], e["at"])] * bool(motion_kit.EFFECTS[e["name"]][1])
         out += [(name, at + s) for name, s in parts if s < length]
     out += [(f"tone-step-{i + 1}", starts[f"card{i}"]) for i in range(len(t["card_each"]))]
@@ -800,20 +772,19 @@ def draft(url: str, also: list[str]) -> Path:
         "id": clip_id,
         "story": {k: story[k] for k in ("title_th", "summary_th", "title_en", "url", "source")},
         "from": origin,
-        "hook": story["title_th"][: LIMITS["hook"]].rsplit(" ", 1)[0],
-        "cards": [{"head": "เกิดอะไรขึ้น", "text": story["title_th"][: LIMITS["card_text"]]},
-                  {"head": "ทำอะไรได้", "text": "แก้ในไฟล์นี้ก่อน render"},
-                  {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
         "beats": split_beats(story["summary_th"]),
-        "takeaway": "แก้ในไฟล์นี้ก่อน render",
         "images": [{**im, **KINDS[im["kind"]]} for im in images],
         "skipped": skipped,
         "written_by": "make_clip.py draft",
         "written_at": datetime.now(BKK).isoformat(timespec="seconds"),
     }
-    # the Thai first draft is the caption's; check refuses the screen until it is rewritten in English
+    # check refuses the draft until these are written
     spec["title"] = "แก้ในไฟล์นี้ก่อน render"
-    spec["caption_th"] = {k: spec[k] for k in ("hook", "cards", "takeaway")}
+    spec["caption_th"] = {"hook": story["title_th"][: LIMITS["hook"]].rsplit(" ", 1)[0],
+                          "cards": [{"head": "เกิดอะไรขึ้น", "text": story["title_th"][: LIMITS["card_text"]]},
+                                    {"head": "ทำอะไรได้", "text": "แก้ในไฟล์นี้ก่อน render"},
+                                    {"head": "ทำไมต้องสนใจ", "text": "แก้ในไฟล์นี้ก่อน render"}],
+                          "takeaway": "แก้ในไฟล์นี้ก่อน render"}
     path = SPECS / f"{clip_id}.json"
     write_json(path, spec)
     return path
@@ -826,11 +797,12 @@ def image_width(path: Path) -> int:
     return int(out.stdout.strip().splitlines()[0])
 
 
-def is_landscape(path: Path) -> bool:
+def landscape(path: Path) -> float:
+    """Width over height of a picture wider than tall, which is shown whole; 0 for any other."""
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                           "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
     w, h = (int(x) for x in out.stdout.strip().splitlines()[0].split(",")[:2])
-    return w > h
+    return round(w / h, 4) if w > h else 0
 
 
 def _store(clip_id: str, data: bytes, ext: str, prefix: str, entry: dict, specs: Path, out: Path) -> Path:
@@ -984,47 +956,6 @@ def _store_video(clip_id: str, video: Path, fields: dict, specs: Path, out: Path
     return path
 
 
-def story_pages(spec: dict) -> list[str]:
-    story = spec.get("story") or {}
-    return [story.get("url")] + list(story.get("pages") or []) + [f.get("url") for f in story.get("facts") or [] if isinstance(f, dict)]
-
-
-def shoot_headline(url: str, dest: Path) -> str:
-    """Screenshot a page at its headline, unedited, and return the headline so the agent can see what was shot."""
-    from playwright.sync_api import sync_playwright
-
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 640, "height": 600}, device_scale_factor=2)
-        answer = page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-        page.wait_for_timeout(3000)
-        h1 = page.locator("h1:visible").first
-        if (answer and answer.status >= 400) or not h1.count():
-            browser.close()
-            raise SystemExit(f"{url}: the page did not open to a headline; use another page the story cites")
-        h1.evaluate("e => window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 120)")
-        page.wait_for_timeout(500)
-        headline = " ".join(h1.inner_text().split())
-        page.screenshot(path=str(dest))
-        browser.close()
-    return headline
-
-
-def add_proof(clip_id: str, url: str, specs: Path = SPECS, out: Path = OUT, shoot=shoot_headline) -> Path:
-    """Add the source page's headline as the hook's proof shot. Only a page the story already cites."""
-    spec = read_json(specs / f"{clip_id}.json") or {}
-    if url not in story_pages(spec):
-        raise SystemExit(f"{url}: not a page this story cites (story.url, story.pages or story.facts)")
-    if any(im.get("on") == "proof" for im in spec.get("images", [])):
-        raise SystemExit(f"{clip_id}: already has a proof; remove it from images first")
-    with tempfile.TemporaryDirectory() as tmp:
-        shot = Path(tmp) / "proof.png"
-        headline = shoot(url, shot)
-        host = urllib.parse.urlsplit(url).netloc.removeprefix("www.")
-        return _store(clip_id, shot.read_bytes(), ".png", "proof", {**_fixed("page_image"), "credit": f"ภาพ: {host}",
-                      "source_page": url, "about": f"Page headline: {headline}", "on": "proof"}, specs, out)
-
-
 def channel_videos(channel: str, tab: str, n: int) -> list[dict]:
     """The channel's latest public videos with their view counts. Reads the public listing, never a login."""
     base = channel if channel.startswith("https://") else f"https://www.youtube.com/{channel if channel.startswith('@') else 'channel/' + channel}"
@@ -1106,33 +1037,75 @@ def add_x(clip_id: str, url: str, n: int, start: float | None, end: float | None
 
 
 def stills(spec: dict) -> list[dict]:
-    """The clip's different still pictures. One that is listed again for another line counts once."""
-    return list({im.get("file"): im for im in spec.get("images", []) if not KINDS.get(im.get("kind"), {}).get("video")
+    """The clip's different still pictures. One listed again for another line counts once, one made for the cover or drawn by Gemini not at all."""
+    return list({im.get("file"): im for im in spec.get("images", []) if im.get("on") != "cover" and im.get("kind") != "gemini" and not KINDS.get(im.get("kind"), {}).get("video")
                  and not str(im.get("file", "")).endswith(VIDEO_EXT)}.values())
 
 
-def lesson_problems(spec: dict, name: str) -> list[str]:
-    """The topic line and the proof shot, both required."""
-    out, topics = [], spec.get("topics")
-    if not isinstance(topics, list) or not TOPICS[0] <= len(topics) <= TOPICS[1]:
-        out.append(f"{name}: topics must be a list of {TOPICS[0]} to {TOPICS[1]} of {{beat, label}}")
-    else:
-        topics = [t if isinstance(t, dict) else {} for t in topics]
-        for i, t in enumerate(topics, 1):
-            _text(out, f"{name} topic {i}", t.get("label"), LIMITS["topic"])
-        at = [t.get("beat") for t in topics]
-        if not all(type(b) is int for b in at) or at[0] != 0 or at != sorted(set(at)) or at[-1] >= len(spec.get("beats") or []):
-            out.append(f"{name}: topics must start at beat 0 and go up, each on a beat that exists")
-    images = [im for im in spec.get("images") or [] if isinstance(im, dict)]
-    proofs = [im for im in images if im.get("on") == "proof"]
-    if len(proofs) != 1:
-        out.append(f"{name}: needs one picture with on = proof, the source page's headline (add-proof)")
-    for im in proofs:
-        if im.get("kind") != "page_image" or im.get("source_page") not in story_pages(spec):
-            out.append(f"{name}: the proof must be a page_image of a page the story cites (url, pages or facts)")
-        if im is images[0]:
-            out.append(f"{name}: the proof can't be the first image, which opens the hook and makes the cover")
+def wordless_problems(spec: dict, name: str) -> list[str]:
+    """The subtitles carry the words (owner, 2026-12-28). A motion graphic keeps the short labels it can't be read without, in English."""
+    out = []
+    for part in ("graphics", "scenes", "effects"):
+        for slot, g in (spec.get(part) or {}).items():
+            g = g if isinstance(g, dict) else {}
+            if part == "graphics" and g.get("type") not in WORDLESS:
+                if g.get("type") in SENTENCES or g.get("type") == "prop" and g.get("items"):
+                    out.append(f"{name} graphic {slot}: {g['type']} is made of sentences; use a kind that draws the fact")
+                if THAI_RE.search(json.dumps({k: v for k, v in g.items() if k not in ("cues", "because")}, ensure_ascii=False)):
+                    out.append(f"{name} graphic {slot}: its labels have Thai in them; they are English")
+                nodes = [n for n in g.get("nodes") or [] if isinstance(n, dict)]
+                most = int((640 / len(nodes) - 14) / (0.6 * 18)) if nodes else 0   # a label shrinks to fit; under 18 px it can't be read
+                out += [f"{name} graphic {slot}: {n['label']!r} is too long for {len(nodes)} nodes, {most} characters at most"
+                        for n in nodes if len(str(n.get("label", ""))) > most]
+                continue
+            sides = [s for s in (g.get("a"), g.get("b")) if isinstance(s, dict)]
+            out += [f"{name} {part} {slot}: {k} would put words on screen; only the subtitles do" for d in [g] + sides for k in WORDS if d.get(k)]
     return out
+
+
+def picture_problems(spec: dict, name: str) -> list[str]:
+    """The clip opens on its cover alone (owner, 2026-12-28). After it the picture is the screen, so every line has one of its own."""
+    shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {})
+    shown |= {slot for slot, g in (spec.get("graphics") or {}).items() if isinstance(g, dict) and g.get("type") == "solo"}
+    out = [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook"}]
+    extra = [w for w, there in (("a picture", any(isinstance(im, dict) and im.get("on") == "hook" for im in spec.get("images") or [])),
+                                *((f"`{field}`", "hook" in (spec.get(field) or {})) for field in ("graphics", "scenes", "effects"))) if there]
+    out += [f"{name}: the hook has {w}, but the clip opens on its cover alone" for w in extra]
+    graphics = spec.get("graphics") or {}   # a beat has one only when it helps; the close always has, a recap line never (owner, 2026-12-28)
+    out += [f"{name}: the close has no motion graphic in `graphics`"] * ("close" not in graphics)
+    return out + [f"{name}: {k} is a recap line, which shows its picture alone, so it takes no {g['type']}" for k, g in graphics.items()
+                  if k.startswith("card") and isinstance(g, dict) and g.get("type") in GRAPHICS and g["type"] not in WORDLESS]
+
+
+def figure_problems(spec: dict, name: str, said: str) -> list[str]:
+    """A figure in the subtitles must be in the story, so it can't be invented. "Over 17,000" may stand for 17,151; a single digit
+    counts things ("three days") and is left to the writer."""
+    known = {float(n) for n in re.findall(r"\d+(?:\.\d+)?", said)}
+    def backed(d: str) -> bool:
+        step = 10 ** (len(d) - len(d.rstrip("0"))) if "." not in d else 0
+        return len(d) == 1 or float(d) in known or any(step > 1 and float(d) <= n < float(d) + step for n in known)
+    return [f"{name}: {track} {k}: {d} is not a figure from the story title, summary or facts"
+            for track in ("say", "say_en") for k, line in (spec.get(track) or {}).items()
+            for d in re.findall(r"\d+(?:\.\d+)?", str(line).replace(",", "")) if not backed(d)]
+
+
+def cover_problems(spec: dict, name: str, root: Path) -> list[str]:
+    """Each clip's cover is its own design, cover.html (owner, 2026-12-28): a picture Gemini drew for it, the story's name, and only
+    files the clip credits."""
+    page = root / str(spec.get("id")) / "cover.html"
+    if not page.is_file() or not page.with_name("cover.jpg").is_file():
+        return [f"{name}: no cover yet; design clips/{spec.get('id')}/cover.html, then `make_clip.py cover {spec.get('id')}`"]
+    source = page.read_text(encoding="utf-8")
+    words = " ".join(html.unescape(re.sub(r"<(style|script|title)\b.*?</\1>|<!--.*?-->|<[^>]+>", " ", source, flags=re.S | re.I)).split())
+    least, most = COVER_WORDS
+    out = [] if least <= len(words) <= most and THAI_RE.search(words) else [f"{name}: the cover says {words!r}; it names the story in Thai, {least} to {most} characters"]
+    made = [im for im in spec.get("images") or [] if isinstance(im, dict) and im.get("on") == "cover" and im.get("kind") == "gemini"]
+    if not any(str(im.get("file")) in source for im in made):
+        out.append(f"{name}: the cover has no picture drawn for it; have Gemini make one, then add-image with `on` \"cover\"")
+    files = {im.get("file") for im in spec.get("images") or [] if isinstance(im, dict)}
+    files |= {f for im in spec.get("images") or [] if isinstance(im, dict) for f in im.get("review_frames") or []}
+    files |= {character_file(g) for g in characters(spec).values()}
+    return out + [f"{name}: the cover uses {f}, which is not in images, so nothing credits it" for f in sorted(set(re.findall(r"img/[\w./-]+", source)) - files)]
 
 
 def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -1140,8 +1113,8 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
     out = []
     for slot, g in (spec.get("graphics") or {}).items():
         where = f"{name} graphic {slot}"
-        if slot not in {f"beat{i}" for i in range(len(spec.get("beats") or []))}:
-            out.append(f"{where}: there is no such beat")
+        if slot not in slot_keys(spec):
+            out.append(f"{where}: there is no such line")
         if not isinstance(g, dict) or g.get("type") not in GRAPHICS:
             out.append(f"{where}: type must be one of {', '.join(GRAPHICS)}")
             continue
@@ -1175,18 +1148,6 @@ def effect_cue_problems(spec: dict, name: str) -> list[str]:
     cued = {slot: str(e["cue"]) for slot, e in (spec.get("effects") or {}).items() if isinstance(e, dict) and "cue" in e}
     lines = dict(voice_lines(spec)) if cued else {}
     return [f"{name} effect {slot}: cue {cue!r} is not in the spoken line" for slot, cue in cued.items() if cue_spots(lines.get(slot, ""), [cue]) == [None]]
-
-
-def drawn_problems(spec: dict, name: str) -> list[str]:
-    """Too few drawn things in a clip. What each may show still rests on the story: see the checks of each kind."""
-    if spec.get("tone") == "gentle" or str(spec.get("id", ""))[:10] < DRAWN_FROM:
-        return []
-    kinds = [g.get("type") for g in (spec.get("graphics") or {}).values() if isinstance(g, dict)]
-    n = {"drawn people": sum(k in ("character", "quote") for k in kinds), "AI mascots": sum(k in ("ai", "versus") for k in kinds),
-         "drawn places": len(spec.get("scenes") or {}), "effects": len(spec.get("effects") or {})}
-    if sum(n.values()) >= MIN_DRAWN:
-        return []
-    return [f"{name}: {sum(n.values())} drawn things ({', '.join(f'{v} {k}' for k, v in n.items())}), needs at least {MIN_DRAWN} together"]
 
 
 def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
@@ -1233,22 +1194,10 @@ def _text(out: list[str], where: str, value: object, limit: int) -> str:
 
 
 def screen_problems(spec: dict, name: str, texts: list[str]) -> list[str]:
-    """English on screen, Thai in the voice and the caption. Adds the words it reads to `texts` for the topic filters."""
+    """The voice, its subtitles and the caption. Adds the words it reads to `texts` for the topic filters."""
     out: list[str] = []
     texts.append(_text(out, f"{name} title", spec.get("title"), LIMITS["title"]))
-    shown = {"title": spec.get("title"), "hook": spec.get("hook"), "takeaway": spec.get("takeaway"),
-             "cards": spec.get("cards"), "beats": spec.get("beats"),
-             "topics": [{k: v for k, v in tp.items() if k != "label_th"} if isinstance(tp, dict) else tp for tp in spec.get("topics") or []],
-             "graphics": {k: {f: v for f, v in g.items() if f not in ("cues", "because")} if isinstance(g, dict) else g
-                          for k, g in (spec.get("graphics") or {}).items()}, "scenes": spec.get("scenes") or {},
-             "effects": {k: {f: v for f, v in e.items() if f != "cue"} if isinstance(e, dict) else e for k, e in (spec.get("effects") or {}).items()}}   # cues are words of the Thai voice, because of the story
-    out += [f"{name}: {k} has Thai in it; the words on screen are English" for k, v in shown.items()
-            if THAI_RE.search(json.dumps(v, ensure_ascii=False))]
-    for slot, g in (spec.get("graphics") or {}).items():
-        nodes = [n for n in (g.get("nodes") if isinstance(g, dict) else None) or [] if isinstance(n, dict)]
-        most = int((640 / len(nodes) - 14) / (0.6 * 18)) if nodes else 0   # an English label shrinks to fit; under 18 px it can't be read
-        out += [f"{name} graphic {slot}: {n['label']!r} is too long for {len(nodes)} nodes, {most} characters at most"
-                for n in nodes if len(str(n.get("label", ""))) > most]
+    out += [f"{name}: {k} has Thai in it; write it in English" for k in ("title", "beats") if THAI_RE.search(json.dumps(spec.get(k), ensure_ascii=False))]
     if spec.get("voice") not in (None, "edge", "lufeng"):
         out.append(f"{name}: voice must be lufeng, or edge on a clip from before {LU_FENG_FROM}")
     if spec.get("voice") == "edge" and str(spec.get("id", ""))[:10] >= LU_FENG_FROM:
@@ -1279,16 +1228,7 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
     out: list[str] = []
     if (done := repeated(spec)):
         out.append(f"{name}: this story was already clipped in {done}; every clip tells a new story")
-    texts = [_text(out, f"{name} hook", spec.get("hook"), LIMITS["hook"]),
-             _text(out, f"{name} takeaway", spec.get("takeaway"), LIMITS["takeaway"])]
-    cards = spec.get("cards")
-    if not isinstance(cards, list) or len(cards) != CARDS:
-        out.append(f"{name}: cards must be a list of exactly {CARDS}")
-        cards = []
-    for i, c in enumerate(cards, 1):
-        c = c if isinstance(c, dict) else {}
-        texts.append(_text(out, f"{name} card {i} head", c.get("head"), LIMITS["card_head"]))
-        texts.append(_text(out, f"{name} card {i} text", c.get("text"), LIMITS["card_text"]))
+    texts: list[str] = []
     beats = spec.get("beats")
     if not isinstance(beats, list) or not BEATS[0] <= len(beats) <= BEATS[1]:
         out.append(f"{name}: beats must be a list of {BEATS[0]} to {BEATS[1]} lines")
@@ -1314,17 +1254,6 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
             left = thai_accent.unknown(str(line))
             if left:
                 out.append(f"{name}: say {key} has English words the voice would read in English; add them to pipeline/say_th.json: {', '.join(left)}")
-    bth, topics = spec.get("beats_th"), spec.get("topics") if isinstance(spec.get("topics"), list) else []
-    if not isinstance(bth, list) or len(bth) != len(beats):
-        out.append(f"{name}: beats_th needs one Thai line for each of the {len(beats)} beats")
-    else:
-        texts += [_text(out, f"{name} beats_th {i}", b, LIMITS["beat"]) for i, b in enumerate(bth, 1)]
-        out += [f"{name}: beats_th {i} must be Thai" for i, b in enumerate(bth, 1) if not THAI_RE.search(str(b))]
-    for tp in topics:
-        if isinstance(tp, dict) and not THAI_RE.search(str(tp.get("label_th", ""))):
-            out.append(f"{name}: topic {tp.get('label')!r} needs label_th in Thai ({LIMITS['topic']} characters at most)")
-        elif isinstance(tp, dict):
-            texts.append(_text(out, f"{name} topic label_th", tp.get("label_th"), LIMITS["topic"]))
     say_zh = spec.get("say_zh")
     if say_zh is not None or spec.get("voice"):
         if not isinstance(say_zh, dict) or set(say_zh) != set(slot_keys({"beats": beats})):
@@ -1334,20 +1263,12 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
             out += [f"{name}: say_zh {k} has Thai in it" for k, v in say_zh.items() if THAI_RE.search(str(v))]
             out += [f"{name}: say_zh {k} has no Chinese in it" for k, v in say_zh.items() if not CJK_RE.search(str(v))]
     story = spec.get("story") or {}
-    # A #figure# beat shows the figure big. The figure must be in the brief, so it can't be invented.
     facts = story.get("facts") or []
     for i, f in enumerate(facts, 1):
         if not (isinstance(f, dict) and str(f.get("text", "")).strip() and str(f.get("url", "")).startswith("https://")):
             out.append(f"{name} fact {i}: needs text and the https page it was read on")
     said = " ".join([str(story.get(k, "")) for k in ("title_th", "summary_th", "title_en")]
                     + [str(f.get("text", "")) for f in facts if isinstance(f, dict)]).replace(",", "")
-    for i, b in enumerate(beats, 1):
-        for fig in re.findall(r"#(.+?)#", b if isinstance(b, str) else ""):
-            digits = re.findall(r"\d+(?:\.\d+)?", fig.replace(",", ""))
-            if not digits:
-                out.append(f"{name} beat {i}: #{fig}# has no number in it")
-            elif not all(re.search(rf"(?<![\d.]){re.escape(d)}(?!\.?\d)", said) for d in digits):
-                out.append(f"{name} beat {i}: #{fig}# is not a figure from the story title, summary or facts")
     out += graphic_problems(spec, name, said)
     out += motion_kit.cast_problems(spec, name)
     out += motion_kit.lone_problems(spec, name)
@@ -1355,9 +1276,9 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
     out += motion_kit.effect_problems(spec, name, said)
     out += effect_cue_problems(spec, name)
     out += character_problems(spec, name, said, root)
-    out += drawn_problems(spec, name)
-    out += lesson_problems(spec, name)
-    texts += [str(t.get("label", "")) for t in spec.get("topics") or [] if isinstance(t, dict)]
+    out += wordless_problems(spec, name)
+    out += picture_problems(spec, name)
+    out += figure_problems(spec, name, said)
     if not str(story.get("url", "")).startswith("https://"):
         out.append(f"{name}: story.url must be the https link of the brief item")
     texts.append(str(story.get("title_th", "")))
@@ -1368,6 +1289,8 @@ def problems(spec: dict, name: str, root: Path = OUT, rendered: bool = True) -> 
     video = root / str(spec.get("id")) / "clip.mp4"
     if rendered and video.is_file() and seconds_of(video) > MAX_SECONDS:
         out.append(f"{name}: clip.mp4 runs {seconds_of(video):.1f} s, the most is {MAX_SECONDS} s; cut beats and render again")
+    if rendered and video.is_file():
+        out += cover_problems(spec, name, root)
 
     images = spec.get("images")
     if not isinstance(images, list):
@@ -1458,6 +1381,7 @@ def render(spec: dict) -> Path:
     from playwright.sync_api import sync_playwright
 
     folder = OUT / spec["id"]
+    shoot_cover(folder)   # first: the clip opens on it
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
     lines = speak(spec, folder) if spec.get("voice") else []
@@ -1469,7 +1393,7 @@ def render(spec: dict) -> Path:
             browser = p.chromium.launch()
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
-            wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
+            wide = [{**im, "wide": landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
             page.add_init_script("window.CLIP=" + json.dumps({**template_spec(spec, t), "images": wide}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")
@@ -1492,9 +1416,6 @@ def render(spec: dict) -> Path:
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
     (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
     (folder / "comment.txt").write_text(first_comment(spec), encoding="utf-8")
-    # The cover shows the first picture, not the proof page that replaces it.
-    proof = any(im.get("on") == "proof" for im in spec["images"])
-    write_cover(folder, PROOF_AT - 0.1 if proof else t["hook"] - 0.5)
     if lines and spec.get("say_en"):   # last, so a dropped connection costs only this file; `english` makes it again
         english_track(spec, folder, t)
     if lines and spec.get("say_zh"):
@@ -1502,10 +1423,31 @@ def render(spec: dict) -> Path:
     return folder / "clip.mp4"
 
 
-def write_cover(folder: Path, at: float) -> None:
-    """The post cover is a hook frame: picture and headline, inside IG's 3:4 grid crop."""
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, at):.2f}",
-                    "-i", str(folder / "clip.mp4"), "-frames:v", "1", "-q:v", "2", str(folder / "cover.jpg")], check=True)
+def shoot_cover(folder: Path) -> Path:
+    """cover.html, a 1080x1920 page drawn for this clip alone, as cover.jpg. The logo goes on here, always in the top left corner on a
+    paper tab, so it reads over any picture and no cover forgets it."""
+    from playwright.sync_api import sync_playwright
+
+    source = folder / "cover.html"
+    if not source.is_file():
+        raise SystemExit(f"{source}: design this clip's cover first (docs/clip-style.md, The cover)")
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1080, "height": 1920})
+        lost: list[str] = []
+        page.on("requestfailed", lambda q: lost.append(q.url))
+        page.goto(source.resolve().as_uri())
+        page.wait_for_load_state("networkidle")
+        page.evaluate("""src => { const tab = document.createElement("div"); const root = tab.attachShadow({ mode: "open" });   // the cover's own styles stay off the logo
+            root.innerHTML = `<img src="${src}" style="display:block;width:480px">`;
+            tab.style.cssText = "position:fixed;left:0;top:0;padding:14px 10px 10px 6px;background:#f5f1e8;border-radius:0 0 28px 0;z-index:2147483647";
+            document.body.append(tab); return root.firstChild.decode(); }""", LOGO.as_uri())
+        page.evaluate("document.fonts.ready")
+        page.screenshot(path=str(folder / "cover.jpg"), type="jpeg", quality=92)
+        browser.close()
+    if lost:
+        raise SystemExit(f"{source}: could not load {', '.join(lost)}")
+    return folder / "cover.jpg"
 
 
 def main(argv: list[str]) -> int:
@@ -1528,12 +1470,10 @@ def main(argv: list[str]) -> int:
         a = ap.parse_args(argv[1:])
         print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
         return 0
-    if argv[:1] == ["add-proof"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py add-proof")
+    if argv[:1] == ["cover"]:
+        ap = argparse.ArgumentParser(prog="make_clip.py cover")
         ap.add_argument("clip_id")
-        ap.add_argument("url", help="a page in the story's url, pages or facts")
-        a = ap.parse_args(argv[1:])
-        print(add_proof(a.clip_id, a.url))
+        print(shoot_cover(OUT / ap.parse_args(argv[1:]).clip_id))
         return 0
     if argv[:1] == ["characters"]:
         ap = argparse.ArgumentParser(prog="make_clip.py characters")

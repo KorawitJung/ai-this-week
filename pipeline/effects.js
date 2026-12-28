@@ -24,11 +24,10 @@ const EFFECTS = {
   // the lines change 6 times a second and no faster: quicker black flashes can harm people who are sensitive to them
   focus: t => t > 1 ? "" : fxImg(`focus_${Math.floor(t * 6) % 2 ? "b" : "a"}`, 50, 50, 101, "", `height:101%;opacity:${Math.min(1, (1 - t) / 0.25).toFixed(3)}`),
   blur: () => "",   // clip.html does this one: the whole beat leaves in a blur
-  // a big drawn thing looks round the picture's lower corner. It says it is drawn, since the picture behind it may be real
+  // a big drawn thing looks round the picture's lower corner. clip.html says it is AI-made
   peek: (t, at, e) => {
     const k = Math.min(1.06, hop(t, 0, 0.5)), left = e.side === "left", s = left ? -1 : 1;
-    return `<img class="art_" decoding="sync" src="${ART}prop_${e.prop}.webp" style="position:absolute;${left ? "left" : "right"}:-9%;bottom:-16%;height:96%;width:auto;transform:translate(${(s * 80 * (1 - k)).toFixed(1)}%,${(50 * (1 - k)).toFixed(1)}%) rotate(${(-s * (9 + 2 * Math.sin(t * 2.4))).toFixed(2)}deg)">` +
-      `<span class="lab ai" style="${left ? "left:auto;right:0" : ""}">Drawing made with AI</span>`;
+    return `<img class="art_" decoding="sync" src="${ART}prop_${e.prop}.webp" style="position:absolute;${left ? "left" : "right"}:-9%;bottom:-6%;height:52%;width:auto;transform:translate(${(s * 80 * (1 - k)).toFixed(1)}%,${(50 * (1 - k)).toFixed(1)}%) rotate(${(-s * (9 + 2 * Math.sin(t * 2.4))).toFixed(2)}deg)">`;
   },
   speed: t => t > 0.6 ? "" : fxImg(`speed_${Math.floor(t * 12) % 2 ? "b" : "a"}`, -60 + 220 * t / 0.6, 50, 120, "", "height:104%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)"),
 };

@@ -4,20 +4,53 @@ Layout, graphics and writing craft for `pipeline/clip.html`, `pipeline/graphics.
 
 ## Look
 
-The clip wears the owner's [Prompts with facts design system](https://claude.ai/artifact/CSMhXL1cpWAccY1kucaRCk) in its light Paper theme. `pipeline/brand/` holds the logo and Space Grotesk; Thai is IBM Plex Sans Thai. The logo is on every scene, larger on the close. The cover pattern sits under the hook and the close. Lime marks the keyword, coral the turn. Text on lime or coral is ink; neither is a text colour on paper. Never redraw, recolour or round the logo.
+The clip wears the owner's [Prompts with facts design system](https://claude.ai/artifact/CSMhXL1cpWAccY1kucaRCk) in its light Paper theme. `pipeline/brand/` holds the logo and Space Grotesk; Thai is IBM Plex Sans Thai. Never redraw, recolour or round the logo.
 
-The template's own words are `Recap`, `Next:` and `Made with AI`. An English graphic label shrinks to fit; `check` refuses a `flow` label too long to read.
+Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the screen has, top to bottom: the logo, one large picture, a motion graphic, the subtitles. The strip under the subtitles stays empty, because Shorts and Reels lay their own title and buttons over it.
 
-- One idea per screen, one `*word*` highlighted.
-- A figure gets its own beat, wrapped in `#`, shown at 110 px on a dark card. Write a baht conversion only when the source gives one.
-- The story scene shows a segmented progress bar, one segment per beat. The topic line above it shows the current topic and `Next:` the next.
-- The panel pans from one beat's graphic to the next (0.45 s) instead of cutting. Help it by carrying something over: the last thing in one graphic is the first in the next. Pictures above wipe in.
-- A landscape picture or video is shown whole on a blurred copy of itself (a video uses its middle review frame), never cropped, zoomed or panned. `render` reads its size with ffprobe and sets `wide`.
-- The cover is the first picture, not the proof.
+- One picture at a time, edge to edge. It wipes in; a tall one moves slowly closer.
+- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, in the middle of the cream ground, with the motion graphic under it where there is one. `render` reads its shape with ffprobe into `wide`.
+- A subtitle chunk follows the voice's own word times.
+- `Made with AI`, small, beside the logo while a drawn or AI-made picture shows. With a motion graphic's short labels, it is the only other wording.
 
-## Motion graphics
+## The cover
 
-Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what the line says, and reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
+`clips/<id>/cover.html` is a 1080x1920 page: a picture Gemini drew for this clip, and one Thai title set over its empty part. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so title and drawing sit there. The clip opens on this cover while the hook is said, with the subtitles on a strip from 1500 to 1680 pixels down: no part of the title goes there, nor the one thing the drawing is about.
+
+The design takes after the Fastwork website as it was on 2026-12-28: a bold title, a flat vector drawing, rounded shapes, much space. The colours are the channel's own Paper theme (owner, the same day). Never Fastwork's logo, name, mascot, pictures or blue.
+
+| Part | How |
+|---|---|
+| Ground | plain cream `#F5F1E8`, or that with one large `#DDD6C8` or lime shape |
+| Title | IBM Plex Sans Thai 700 and Space Grotesk, ink `#121417`, 100 pixels or more, two or three short lines broken between words; one keyword marked in lime `#C6F432`, as in the logo |
+| Drawing | flat vector shapes in ink, white, cream and lime, one small coral accent `#FF5A36`, no outlines, no 3D |
+| Photo, if any | on a white card with rounded corners and a soft shadow |
+
+In the Gemini app choose Images, 9:16 and 2K, then ask for the scene and end with: "Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black #121417, white, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border." Say which part of the picture stays empty for the title.
+
+Start from the story's one surprising fact and ask what it would look like as an object: a thing where it doesn't belong, one thing far too large or too small, two things that clash, something missing. Look at it 200 pixels wide: if the title or the idea is gone, simplify.
+
+## The fighters
+
+For stories about China, security or defence, and for AI companies that compete or clash directly (owner, 2026-12-28). Inside the clip only, never on a cover.
+
+**Look in the kit first.** The owner's 20 pictures in `D:\ai-2d-clips\AI Characters` are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
+
+**Have Gemini draw one** only for a pose the kit lacks, or for someone who has no fighter yet:
+
+1. Open the owner's pictures. A fighter is bald and heavily muscled, one flat colour from head to foot, with bold ink lines and hatching, on plain white. It wears nothing and the body is smooth, with no detail.
+2. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. The style exists only in the owner's Gemini. Type on after it, attach the nearest of the owner's pictures as the reference, pick 3:4 and send. A few short sentences: on 2026-12-28 a short prompt took under a minute, while two longer ones sent from the Images page gave nothing in five minutes.
+3. Ask for one act that stands for the news (guards, blocks, holds out a palm to refuse), seen from the front, a bare forehead, plain white background, no text. A company keeps one colour for good, near its brand's and unlike the four above.
+4. Look at the result: no blood, weapon, flag or invented logo, and no face of a real person or a known character.
+5. Put the brand's real logo on the forehead (`logo_` in the kit), then add it to the kit as `ai_<brand>_fight_<pose>`, as described under The kit's pictures, so the next clip reuses it. A figure seen from behind stops at the waist (`WAIST` in `cut_fighters.mjs`).
+
+A one-off fighter that is no company, such as a guard at a gate, goes into the clip alone, with `add-image` and its `on`, with no logo.
+
+## Graphics
+
+`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`. A beat has one only when it makes the line easier to grasp; the close always has one. The hook and the recap lines have none. Two families.
+
+**On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
 
 | The line says | Graphic |
 |---|---|
@@ -28,16 +61,10 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | A date that matters | `date` |
 | An attack, blocked or not | `guard` |
 | A setting or a rule turned on or off | `switch` |
-| Someone claims it, a paper reports it, it is confirmed | `claim` |
 | One thing the line is about: a ruling, a price, a leak | `prop` |
-| What one AI does, gets or refuses | `ai` |
-| Two AIs set against each other | `versus` |
-| The one line to remember, a turn, something handed over | `solo` |
-| Who published it, and what the page says | `page` |
 | Three to five things of one kind, named in turn | `cards` |
 | A way from one place or person to the next | `path` |
 | What to press, and what happens then | `click` |
-| Things that each have a clear symbol of their own | `icons` |
 | What an app or a phone brings | `apps` |
 
 | type | Shows | Fields |
@@ -49,31 +76,42 @@ Write them in `spec.graphics`, keyed `beat0`, `beat1` and so on. Pick by what th
 | `date` | 1 to 3 calendar pages | `dates` [{top, big, label, note}], top and big up to 7 characters, `hot` (the last) |
 | `guard` | arrows meeting a shield | `by`, `what`, `held` (false when some got through), `icon_a`, `icon_b`, `note` |
 | `switch` | a switch flipping, and up to 3 things it turns on or off | `label`, `to` "on" or "off", `items`, `still` (true when nobody flips it) |
-| `claim` | how sure it is | `who`, `says`, `level` `alleged`, `claimed`, `reported` or `confirmed`, `icon_a`, `note` |
-| `prop` | one drawn thing doing what it does, with a label and up to 3 short lines | `prop`, `label`, `items`, `text` (only on a prop with a blank face) |
-| `ai` | an AI's mascot or fighter, with a label and up to 3 short lines | `who`, `pose`, `label`, `items`; `because` (unless the pose is plain) |
-| `versus` | two AIs on their name plates, a badge landing between them | `a` and `b` {who, pose, label}, `because`, `lead` ("a" or "b", only when the story puts one ahead; its plate is lime) |
-| `solo` | the whole screen: one prop and the beat's Thai line, its `*word*` large | `prop`, `text` (only on a prop with a blank face), `hands` true passes the prop from one hand to the other and needs `because` |
-| `page` | the whole screen: the proof shot, leaning and coming closer, over the Thai line | none |
+| `prop` | one drawn thing doing what it does, with a short label | `prop`, `label`, `text` (only on a prop with a blank face) |
 | `cards` | 3 to 5 cards on a belt, each in the middle as it is named | `cards` [{icon, label}], label up to 14 characters; a drawn `prop_` icon on every card or on none |
 | `path` | 2 to 4 stops on a dotted road, a marker walking along it | `stops` [{icon, label}], label up to 12 characters |
 | `click` | a pointer presses a drawn button, and the result drops out | `label` (the words on the button), `then`; both from the story, since it stands for a real step |
-| `icons` | 2 to 4 rows, each with its icon; four stand two by two | `lines` [{icon, label}], label up to 26 characters, 16 when there are four |
 | `apps` | a drawn phone and 2 to 4 cards coming out of it | `cards` [{icon, label}], label up to 12 characters, `text` on the phone (up to 10, optional). Never a made-up app screen |
 | `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
-| `checklist` | points ticked one by one | `items` |
 | `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
 | `dots` | one among many | `count`, `one`, `all` |
 | `spread` | news going out | `from`, `label`, `to` |
 | `gauge`, `goal` | a direction, or a target missed; never a measured value | `from`, `to`; `label`, `goal` |
 | `balance` | the heavier of two | `light`, `heavy` |
 | `loop` | two things feeding each other | `a`, `b` |
-| `sign`, `stamp`, `pulse` | a signing, a verdict, a heart that weakens | `label`; `text`, `note`; `label` |
-| `chat` | a request typed into a bare chat box and sent, marked as a mock-up | `ask`; `file` (optional) |
-| `character` | one of the owner's drawn people, with a label and up to 3 short lines | `person`, `pose`, `label`; `because` (unless the pose is neutral), `items` |
-| `quote` | a drawn person beside their exact words | `person`, `pose` (neutral), `quote`, `from` (where it was said) |
 
-A drawn person stands on the panel's right side and rises over the picture, sliding in 0.15 s into the beat. Labels keep to the left 340 px: about 14 characters stay large, 24 is the limit. Pick the pose by what the line says:
+Labels are English, one to three words. Kinds that are lists of sentences (`checklist`, `claim`, `icons`, `quote`, `chat`, `stamp`, `page`) are still in the code, but `check` refuses them, and `items` on a `prop`.
+
+`cues`, one word of the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`), lights each part as its word is said: on `flow`, `bars`, `stages`, `map`, `date`, `switch`, `cards`, `path` and `apps`.
+
+Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
+
+- People and law: `person` `users` `robot` `gavel` `scales` `capitol` `flag` `building` `school`
+- Devices: `phone` `laptop` `tv` `camera` `glasses` `chip` `server` `cloud` `arm` `gear` `power` `bolt`
+- Security: `shield` `lock` `unlock` `key` `eye` `bug` `alert`
+- Information: `doc` `book` `chat` `mail` `code` `search` `chart` `calendar` `clock` `globe` `play` `mic`
+- Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
+- Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
+
+**On the picture itself**, without words:
+
+| type | Shows | Fields |
+|---|---|---|
+| `character` | one of the owner's drawn people, on the picture's lower right | `person`, `pose`; `because` (unless the pose is neutral) |
+| `ai` | an AI's mascot or fighter, there too | `who`, `pose`; `because` (unless the pose is plain) |
+| `versus` | two AIs, left and right | `a` and `b` {who, pose}, `because`, `lead` ("a" or "b", only when the story puts one ahead) |
+| `solo` | one drawn thing on the whole screen | `prop`; `hands` true passes it from one hand to the other and needs `because` |
+
+Pick a drawn person's pose by what the line says:
 
 | The line | Pose |
 |---|---|
@@ -88,21 +126,6 @@ A drawn person stands on the panel's right side and rises over the picture, slid
 
 `p49` to `p52` differ by person. The `e` close-ups are cut off at the shoulders and are refused.
 
-Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
-
-- People and law: `person` `users` `robot` `gavel` `scales` `capitol` `flag` `building` `school`
-- Devices: `phone` `laptop` `tv` `camera` `glasses` `chip` `server` `cloud` `arm` `gear` `power` `bolt`
-- Security: `shield` `lock` `unlock` `key` `eye` `bug` `alert`
-- Information: `doc` `book` `chat` `mail` `code` `search` `chart` `calendar` `clock` `globe` `play` `mic`
-- Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
-- Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
-
-`cues` on `flow`, `checklist`, `character`, `ai` and `prop` (their `items`), `bars`, `stages`, `map`, `date`, `switch` (its `items`), `cards`, `path`, `icons` and `apps`: one word from the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`). Each part starts faint and lights when its word is said. The second comes from the voice itself; voice files made before 2026-12-27 have no word times, and so does a line the service would not time after three tries; there it is estimated, about 0.4 s off. Once one image has an `on`, every beat and card needs at least one, or a drawn place.
-
-## The whole screen
-
-`{"beat4": {"type": "solo", "prop": "folder", "text": "Data"}}` clears the screen for one thing and one sentence (owner, 2026-12-27, after a reference Short). Use 2 or 3 a clip, `page` once at most, never side by side, so they break up the usual layout. The Thai line needs exactly one `*word*`: it stands alone, large, and the rest is small. Nothing else goes on that beat: no picture, drawn place or effect. `page` never changes the page, it only leans it.
-
 ## The kit's pictures
 
 `pipeline/kit/` holds 305 pictures the owner made with Gemini or supplied (2026-12-26 and 27): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect, `ai_` an AI, `logo_` its brand's logo. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, an AI, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
@@ -111,7 +134,7 @@ To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts
 
 ## The AIs
 
-`{"type": "ai", "who": "Claude", "pose": "work", "label": "Checks its work"}`. Each wears its brand's logo, and the logo stands beside the name again. An AI is refused unless the story names it or its company (`AIS` in `motion_kit.py`), and in a gentle clip.
+`{"type": "ai", "who": "Claude", "pose": "work"}`. Each wears its brand's logo. An AI is refused unless the story names it or its company (`AIS` in `motion_kit.py`), and in a gentle clip.
 
 | who | Mascot | Poses |
 |---|---|---|
@@ -132,11 +155,11 @@ Four also come as fighters, whole (`fight_`) or as a face in a frame (`face_`):
 - Mascots suit most news. Fighters are for a contest the story reports, or an AI that blocks or refuses something. Keep the two styles apart within one `versus`.
 - `win` in a `versus` goes only to the `lead`. No `lead` when the only source is the winner's own claim; say whose test it is in the line.
 - Pick the poses the same way for every company, Anthropic's included.
-- An AI covers the picture's lower right corner; a `versus` covers both lower corners, so its `Made with AI` tag moves to the top.
+- An AI covers the picture's lower right corner; a `versus` covers both lower corners. Keep what matters out of there.
 
 ## Drawn props
 
-`{"type": "prop", "prop": "gavel", "label": "Stop sales now"}`. The ones in bold do something at a set moment, with its sound; the others drop in and move a little.
+`{"type": "solo", "prop": "gavel"}`. The ones in bold do something at a set moment, with its sound; the others drop in and move a little.
 
 - Law: **`gavel`** (strikes), `scales`, `bill`, `ballot_box`, **`rubber_stamp`** (presses)
 - Security: **`lock_open`** (closed, then opens), **`lock_closed`** (open, then closes), **`shield_cracked`** (breaks), **`shield_whole`** (takes a blow and holds), `magnifier`
@@ -154,29 +177,29 @@ Four also come as fighters, whole (`fight_`) or as a face in a frame (`face_`):
 - Release, limits, ranking: **`launch`** (a box bursts open), `open_box` (opened to all), `vault` (kept closed), **`limit`** (runs into the red), `barrier`, **`versus`**, `leaderboard`, `medal`, `finish_flag`
 - Results and gadgets: `trophy`, `winner_podium`, `smart_glasses`, `camera`, `grad_cap`
 
-\* has a blank face: `text`, up to 10 characters, goes on it (`"text": "$67.50"`).
+\* has a blank face, which stays blank.
 
 A prop shows what the line says and no more: no gavel before a court has ruled, no broken shield or open lock unless something got through, no trophy or medal for a claim, no `open_box` for a model whose weights stay closed. `typing`, `picture`, `net`, `context`, `launch` and `limit` are four pictures each and can't be icons.
 
 ## Drawn places
 
-`spec.scenes` puts a drawn place in a beat's picture box: `{"beat2": "courtroom"}`, or `{"beat3": {"name": "stage", "text": "Opus 5.6"}}`. The camera moves in for the whole beat. The right 40% is kept calm, so a drawn person can stand in front.
+`spec.scenes` puts a drawn place in a beat's picture box: `{"beat2": "courtroom"}`. The camera moves in for the whole beat. The right 40% is kept calm, so a drawn person can stand in front.
 
 | name | For |
 |---|---|
 | `capitol` | a US bill, vote or government; refused when the story names no US body, since it is plainly the US Capitol |
 | `courtroom` | a lawsuit, a ruling, an appeal |
 | `press_room` | a statement, a claim |
-| `newsroom` | a report, a survey; `text` goes on the big screen |
-| `stage` | a launch; `text` is the name on the screen |
-| `desk` | an app, a setting, code, a post; `text` is the window's title |
+| `newsroom` | a report, a survey |
+| `stage` | a launch |
+| `desk` | an app, a setting, code, a post |
 | `datacenter` | chips, servers, cloud |
 | `soc` | an attack, a leak, a warning |
 | `chip_fab` | chip making, machines |
 | `port` | exports, tariffs, trade |
 | `robot_factory` | robots, production |
 | `office` | jobs, hiring, layoffs, AI at work |
-| `arena` | models compared; `text` goes on the big screen |
+| `arena` | models compared |
 | `race` | who is ahead, release after release |
 | `coder_room` | coding with AI, one person's work |
 | `agent_office` | agents working by themselves |
@@ -189,15 +212,7 @@ A scene is for a beat with no true picture of its own: never on a beat that a pi
 
 ## Effects
 
-These run by themselves. `"fx": false` in the spec turns every effect off; a gentle clip has none.
-
-| When | On screen |
-|---|---|
-| A beat's Thai line | each word comes out of a blur as it is said; words the voice does not say come between their neighbours |
-| A `*word*` | a lime marker sweeps over it |
-| A `#figure#` | its digits roll for 0.6 s and stop on the value |
-| A beat that starts with `แต่` | its card drops in and shakes once, and the frame flashes coral |
-| The first beat of a new topic | a lime band with the topic's name crosses the picture for 0.95 s |
+`"fx": false` in the spec turns them off; a gentle clip has none.
 
 `spec.effects` plays one over a beat's picture, one a beat: `{"beat2": "spark"}`, or with options `{"beat4": {"name": "circle", "x": 51, "y": 34, "size": 24}}`.
 
@@ -216,11 +231,8 @@ These run by themselves. `"fx": false` in the spec turns every effect off; a gen
 | `blur` | a change of place or time: the whole beat leaves in a blur and the next comes out of it. Takes no `cue` |
 | `peek` | a big drawn `prop` looks round the picture's lower corner, `side` "right" (the usual) or "left". Pick the side away from a face. It says it is a drawing |
 | `circle`, `arrow`, `cross`, `underline` | a pen mark on a real picture. Needs `x`, `y` and `size` |
-| `note` (40 characters), `card` (12), `sticky` (28) | words on paper stuck over the picture. Needs `text` |
 
-`x` and `y` are the middle and `size` the width, in percent of the picture box, `turn` leans it in degrees. `cue`, one word of the spoken line, starts it on that word; otherwise it starts by itself in the first second, after a new topic's band. A mark must sit on the very thing the line names, so render and look at the frame. The picture under a mark holds still, and the effect goes when that picture does.
-
-After changing the kit, a picture, a scene or an effect, run `python pipeline/preview_kit.py kit.mp4` and watch it: 14 real beats from published clips, redrawn. `python pipeline/preview_kit.py ai.mp4 ai` does the same for the AIs and their pictures, with 9, and `python pipeline/preview_kit.py moves.mp4 moves` for `cards` to `apps`, the wave, `blur` and `peek`, with 7.
+`x` and `y` are the middle and `size` the width, in percent of the picture box, `turn` leans it in degrees. `cue`, one word of the spoken line, starts it on that word; otherwise it starts by itself in the first second. A mark must sit on the very thing the line names, so render and look at the frame. The picture under a mark holds still, and the effect goes when that picture does.
 
 ## Writing
 
@@ -243,17 +255,9 @@ Older clips and the extra tracks are Andrew. edge-tts can't set an emotion, so `
 
 | On screen | Sound |
 |---|---|
-| The proof page or a new beat slides in, or a new topic's band | `whoosh-fast-soft` |
-| A beat with a `#figure#` | `data-countup-short`, then `data-number-land` |
+| A new picture wipes in | `whoosh-fast-soft` |
 | A beat that starts with `แต่` | `impact-medium-soft` |
-| A `flow` node, the point a `timeline` reaches | `pop-small-in` |
-| A `character` line, a `bars` row, a `stages` step, a `map` place, a `share`, a `claim`, or a part of `cards`, `path`, `icons` or `apps` appears | `pop-small-in` |
-| A `click` is pressed, then its result | `click-button-medium`, `pop-small-in` |
-| A `date` page turns | `props-page-turn` |
-| A `switch` flips | `click-toggle-medium` |
-| A `guard` shield goes up, or lets one through | `mechanical-lock-light`, `impact-light-firm` |
-| A `checklist` tick | `writing-pen-tick` |
-| A `stamp` or a `versus` badge lands | `impact-light-firm` |
-| An `ai` or one of its lines appears | `pop-small-in` |
-| A `chat` request is typed, then sent | `keyboard-typing-steady-medium`, `click-button-medium` |
+| A drawn person or an `ai` steps in | `pop-small-in` |
+| A `versus` | `impact-light-firm` |
+| A `solo` prop | what it does (`ACTS` in `motion_kit.py`), or `pop-small-in` |
 | Recap cards 1 to 3 | `tone-step-1` to `tone-step-3` |

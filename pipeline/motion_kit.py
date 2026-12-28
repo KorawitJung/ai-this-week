@@ -23,7 +23,7 @@ LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))   # 
 # As in make_clip.GRAPHICS: the fields each kind needs, and how long its words may be.
 GRAPHICS = {"bars": (("rows",), 16), "share": (("value", "label"), 26), "stages": (("stages",), 16), "map": (("places",), 16),
             "date": (("dates",), 22), "guard": (("by", "what"), 24), "switch": (("label", "to"), 24), "claim": (("who", "says", "level"), 34),
-            "prop": (("prop", "label"), 24), "ai": (("who", "pose", "label"), 24), "versus": (("a", "b", "because"), 18), "solo": (("prop",), 24), "page": ((), 24),
+            "prop": (("prop", "label"), 24), "ai": (("who", "pose"), 24), "versus": (("a", "b", "because"), 18), "solo": (("prop",), 24), "page": ((), 24),
             "cards": (("cards",), 14), "path": (("stops",), 12), "click": (("label", "then"), 26), "icons": (("lines",), 26), "apps": (("cards",), 12)}
 MAX_LONE = 3                 # beats that take the whole screen, one of them at most a `page`
 CUED = {"prop": "items", "ai": "items", "bars": "rows", "stages": "stages", "map": "places", "date": "dates", "switch": "items",
@@ -50,7 +50,6 @@ EFFECTS = {"impact": (0.35, "impact-light-firm", 0), "puff": (0.35, "appear-poof
            "blur": (0.0, None, 0), "peek": (0.4, "whoosh-fast-soft", 0)}
 BLUR = 0.26                  # seconds a beat takes to leave; it starts that long before the beat ends
 MARKS = ("circle", "arrow", "cross", "underline")
-AFTER_BAND = 1.0             # a new topic's band covers the picture until 0.95 s
 # A picture of one country's things is only for a story that names the country.
 NAMED = {"flag_us": r"\bUS\b|U\.S\.|United States|America|สหรัฐ|อเมริกา", "flag_china": r"China|Chinese|Beijing|จีน", "flag_eu": r"\bEU\b|Europe|ยุโรป",
          "capitol": r"\bUS\b|U\.S\.|United States|America|Congress|Senat|Washington|White House|สหรัฐ|อเมริกา|คองเกรส"}
@@ -136,9 +135,7 @@ def lone_problems(spec: dict, name: str) -> list[str]:
         out.append(f"{name}: the source page floats on one beat at most")
     shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {}) | set(spec.get("effects") or {})
     out += [f"{name} graphic {slot}: a {kind} takes the whole screen, and would hide this beat's picture, drawn place or effect" for slot, kind in lone.items() if slot in shown]
-    said = spec.get("beats_th") or []
-    return out + [f"{name} graphic {slot}: a {kind} needs one *word* in its Thai line, to show large" for slot, kind in lone.items()
-                  if slot[4:].isdigit() and int(slot[4:]) < len(said) and str(said[int(slot[4:])]).count("*") != 2]
+    return out
 
 
 def problems(g: dict, where: str, said: str = "") -> list[str]:
