@@ -10,6 +10,11 @@
 *{box-sizing:border-box;margin:0}
 html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);font-family:var(--sans);color:var(--text)}
 #logo{position:absolute;left:4px;top:14px;width:330px}   /* the file carries its own clear space */
+/* the clip opens on its own cover, logo and all, while the hook is said; its art runs under the words, so they sit on an ink strip and the AI mark on paper */
+#cover{position:absolute;inset:0;width:720px;height:1280px;transform-origin:0 0;display:none}
+.c #subs{background:var(--ink);color:var(--ground);border-radius:24px;padding:10px 20px 14px;top:998px}
+.c #subs .en{color:var(--hair)}
+.c #ai{background:var(--ground);border-radius:12px;padding:8px 12px;right:16px;top:34px}
 #ai{position:absolute;right:28px;top:42px;font:500 16px/1 var(--sans);color:var(--muted)}
 #pic,#fx,#who{position:absolute;left:0;top:92px;width:720px;height:900px;overflow:hidden}
 #pic img,#pic video{width:100%;height:100%;object-fit:cover;display:block}
@@ -42,11 +47,12 @@ html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);fon
 #subs .en{font-weight:500;line-height:1.35;color:var(--muted)}
 </style></head><body>
 <img id="logo" src="../../pipeline/brand/lockup-paper.svg">
-<div id="ai">Made with AI</div>
 <div id="pic"></div>
 <div id="fx"></div>
 <div id="gfx"></div>
 <div id="who"></div>
+<img id="cover" decoding="sync" src="cover.jpg">
+<div id="ai">Made with AI</div>
 <div id="subs"><div class="th"></div><div class="en"></div></div>
 <script src="../../pipeline/graphics.js"></script>
 <script src="../../pipeline/kit.js"></script>
@@ -133,11 +139,9 @@ const FX = D.fx !== false && D.tone !== "gentle";
 const picturesOn = key => D.images.flatMap((im, i) => im.on === key ? [i] : []);
 // Kinds drawn on the panel under the picture; a person, a mascot and a solo have the picture itself.
 const PANEL = g => g && !["character", "ai", "versus", "solo"].includes(g.type);
-const HOOK = picturesOn("hook").length ? picturesOn("hook") : [0];
 const renderScene = function (key, t, dur) {
   const local = Math.min(0.9999, t / dur), g = (D.graphics || {})[key], place = (D.scenes || {})[key], e = (D.effects || {})[key];
-  // with nothing of its own, the close goes back to the opening picture, so a replay runs on
-  const set = picturesOn(key).length ? picturesOn(key) : HOOK, n = Math.floor(local * set.length), each = dur / set.length;
+  const set = picturesOn(key).length ? picturesOn(key) : [0], n = Math.floor(local * set.length), each = dur / set.length;
   const panel = PANEL(g) ? drawGraphic(g, t, dur) : "";
   document.body.classList.toggle("g", !!panel);   // before the picture, whose size depends on it
   const shape = place ? 0 : D.images[set[n]].wide, tall = Math.min(590, Math.round(720 / (shape || 1)));   // its own height, and the two in the middle of the room
@@ -153,7 +157,7 @@ const renderScene = function (key, t, dur) {
     drawPlace(box, place, t, dur, box.clientWidth, box.clientHeight);
     wipe(t);
   } else {
-    seeking = showPic(set[n], local * set.length - n, each, !n && (key === "hook" || String((D.say || {})[key]).startsWith("แต่")), e && MARKS.includes(e.name));
+    seeking = showPic(set[n], local * set.length - n, each, !n && String((D.say || {})[key]).startsWith("แต่"), e && MARKS.includes(e.name));
     drawn ||= AI.has(D.images[set[n]].kind);
   }
   tag.style.display = drawn ? "" : "none";
@@ -179,7 +183,14 @@ const renderScene = function (key, t, dur) {
 // A frame is ready when its video has seeked and its drawings are decoded.
 window.render = function (sec) {
   const [key, from, dur] = SLOTS.find(x => sec < x[1] + x[2]) || SLOTS[SLOTS.length - 1], t = Math.max(0, sec - from);
-  const r = renderScene(key, t, dur);
+  // The cover moves in a little from its top left corner, where the logo stands, then gives way to the first beat's picture from the left.
+  const opening = key === "hook", away = opening ? 0 : key === "beat0" ? ease(t, 0, 0.3) : 1;
+  cover.style.display = away < 1 ? "block" : "none";
+  cover.style.transform = `scale(${1 + 0.03 * Math.min(1, sec / T.hook)})`;
+  cover.style.clipPath = away ? `inset(0 0 0 ${(100 * away).toFixed(1)}%)` : "none";
+  document.body.classList.toggle("c", away < 1);
+  const r = opening ? null : renderScene(key, t, dur);
+  if (away < 1) tag.style.display = "";   // Gemini drew it
   showSubs(key, t, Math.min(0.999, t / dur));
   return Promise.all([r, ...Array.from(document.querySelectorAll(".art_"), e => e.decode ? e.decode() : null)]);
 };

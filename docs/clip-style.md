@@ -15,7 +15,7 @@ Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the s
 
 ## The cover
 
-`clips/<id>/cover.html` is a 1080x1920 page: a picture Gemini drew for this clip, and one Thai title set over its empty part. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so title and drawing sit there.
+`clips/<id>/cover.html` is a 1080x1920 page: a picture Gemini drew for this clip, and one Thai title set over its empty part. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so title and drawing sit there. The clip opens on this cover while the hook is said, with the subtitles on a strip from 1500 to 1680 pixels down: no part of the title goes there, nor the one thing the drawing is about.
 
 The design takes after the Fastwork website as it was on 2026-12-28: a bold title, a flat vector drawing, rounded shapes, much space. The colours are the channel's own Paper theme (owner, the same day). Never Fastwork's logo, name, mascot, pictures or blue.
 
@@ -51,7 +51,7 @@ Describe one act that stands for the news: guards a gate, takes a blow on the fo
 
 ## Graphics
 
-`spec.graphics`, keyed `hook`, `beat0`, `beat1` and so on, `close`; each of those has one, and `card0` to `card2` may. Two families.
+`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`; each of those has one, and `card0` to `card2` may. The hook has none, because the clip opens on its cover. Two families.
 
 **On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
 

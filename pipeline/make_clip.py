@@ -1068,11 +1068,14 @@ def wordless_problems(spec: dict, name: str) -> list[str]:
 
 
 def picture_problems(spec: dict, name: str) -> list[str]:
-    """The picture is the whole screen, so every beat and recap line has one of its own."""
+    """The clip opens on its cover alone (owner, 2026-12-28). After it the picture is the screen, so every line has one of its own."""
     shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {})
     shown |= {slot for slot, g in (spec.get("graphics") or {}).items() if isinstance(g, dict) and g.get("type") == "solo"}
-    out = [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook", "close"}]
-    return out + [f"{name}: {k} has no motion graphic in `graphics`" for k in slot_keys(spec) if not k.startswith("card") and k not in (spec.get("graphics") or {})]
+    out = [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook"}]
+    extra = [w for w, there in (("a picture", any(isinstance(im, dict) and im.get("on") == "hook" for im in spec.get("images") or [])),
+                                *((f"`{field}`", "hook" in (spec.get(field) or {})) for field in ("graphics", "scenes", "effects"))) if there]
+    out += [f"{name}: the hook has {w}, but the clip opens on its cover alone" for w in extra]
+    return out + [f"{name}: {k} has no motion graphic in `graphics`" for k in slot_keys(spec) if k != "hook" and not k.startswith("card") and k not in (spec.get("graphics") or {})]
 
 
 def figure_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -1393,6 +1396,7 @@ def render(spec: dict) -> Path:
     from playwright.sync_api import sync_playwright
 
     folder = OUT / spec["id"]
+    shoot_cover(folder)   # first: the clip opens on it
     page_file = folder / "_clip.html"
     page_file.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
     lines = speak(spec, folder) if spec.get("voice") else []
@@ -1427,8 +1431,6 @@ def render(spec: dict) -> Path:
     write_json(folder / "sources.json", {"story": spec["story"], "from": spec["from"], "images": spec["images"]})
     (folder / "caption.txt").write_text(caption(spec), encoding="utf-8")
     (folder / "comment.txt").write_text(first_comment(spec), encoding="utf-8")
-    if (folder / "cover.html").is_file():
-        shoot_cover(folder)
     if lines and spec.get("say_en"):   # last, so a dropped connection costs only this file; `english` makes it again
         english_track(spec, folder, t)
     if lines and spec.get("say_zh"):

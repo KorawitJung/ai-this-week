@@ -17,7 +17,7 @@ import make_clip  # noqa: E402
 from make_clip import KINDS, problems, split_beats  # noqa: E402
 
 NEWS = [{"kind": "og_image" if n == 1 else "page_image", "file": f"img/1-{n}.png", "credit": "ภาพ: Example",
-         "source_page": "https://example.com/a", **KINDS["og_image"], "on": ("hook", *(f"beat{i}" for i in range(4)), *(f"card{i}" for i in range(3)))[n - 1]} for n in range(1, 9)]
+         "source_page": "https://example.com/a", **KINDS["og_image"], "on": ("close", *(f"beat{i}" for i in range(4)), *(f"card{i}" for i in range(3)))[n - 1]} for n in range(1, 9)]
 AI = [{"kind": "gemini", "file": f"img/gemini-{n}.png", "credit": "สร้างด้วย Gemini", "prompt": f"p{n}",
        **KINDS["gemini"]} for n in (1, 2)]
 # A clip under the current rules, a picture for every line. Its date is before MIN_DRAWN and Lu Feng, so each has a test of its own.
@@ -35,7 +35,7 @@ GOOD = {
                              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
                    "takeaway": "ดูให้ดีก่อนเชื่อ"},
     "images": NEWS + AI,
-    "graphics": {k: {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for k in ("hook", "beat0", "beat1", "beat2", "beat3", "close")},
+    "graphics": {k: {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for k in ("beat0", "beat1", "beat2", "beat3", "close")},
 }
 
 
@@ -858,7 +858,7 @@ def test_every_line_has_a_picture_of_its_own():
     bare = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") not in ("beat1", "card2")]}
     assert ["beat1 has" in p or "card2 has" in p for p in make_clip.picture_problems(bare, "clip")] == [True, True]
     assert len(make_clip.picture_problems({**bare, "scenes": {"beat1": "soc"}}, "clip")) == 1
-    assert [p.split()[1] for p in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")] == ["hook", "beat0", "beat1", "beat2", "beat3", "close"]   # the opening and the close too (owner, 2026-12-28)
+    assert [p.split()[1] for p in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")] == ["beat0", "beat1", "beat2", "beat3", "close"]   # the opening has the cover
 
 
 def test_a_landscape_picture_keeps_its_own_shape(tmp_path):
@@ -913,12 +913,21 @@ def test_each_sound_effect_lands_on_its_moment_and_exists():
     assert all(0 <= s < make_clip.scene_seconds(t) for _, s in got)
 
 
-def test_a_graphic_in_the_opening_or_the_close_follows_the_voice_and_sounds():
+def test_the_clip_opens_on_its_cover_alone():
+    """Owner, 2026-12-28: the cover is the first screen while the hook is said."""
+    flow = GOOD["graphics"]["beat0"]
+    assert make_clip.picture_problems(GOOD, "clip") == []
+    for more in ({"graphics": {**GOOD["graphics"], "hook": flow}}, {"scenes": {"hook": "stage"}}, {"effects": {"hook": "spark"}},
+                 {"images": [*GOOD["images"], {**GOOD["images"][0], "on": "hook"}]}):
+        assert ["opens on its cover alone" in p for p in make_clip.picture_problems({**GOOD, **more}, "clip")] == [True]
+
+
+def test_a_graphic_in_the_close_follows_the_voice_and_sounds():
     steps = {"type": "stages", "stages": [{"label": "Now", "state": "now"}, {"label": "Next", "state": "next"}], "cues": ["ภาพ", "ไทย"]}
-    spec = {**_voiced(), "graphics": {"hook": steps, "close": steps}}
+    spec = {**_voiced(), "graphics": {"beat0": steps, "close": steps}}
     t = make_clip.timing(spec)
     starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
-    for slot in ("hook", "close"):
+    for slot in ("beat0", "close"):
         times = make_clip.cued_graphics(spec, t)[slot]["times"]
         assert len(times) == 2 and all(("pop-small-in", round(starts[slot] + s, 3)) in got for s in times)
 
