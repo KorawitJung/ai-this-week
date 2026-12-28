@@ -1041,8 +1041,8 @@ def add_x(clip_id: str, url: str, n: int, start: float | None, end: float | None
 
 
 def stills(spec: dict) -> list[dict]:
-    """The clip's different still pictures. One listed again for another line counts once, one made for the cover not at all."""
-    return list({im.get("file"): im for im in spec.get("images", []) if im.get("on") != "cover" and not KINDS.get(im.get("kind"), {}).get("video")
+    """The clip's different still pictures. One listed again for another line counts once, one made for the cover or drawn by Gemini not at all."""
+    return list({im.get("file"): im for im in spec.get("images", []) if im.get("on") != "cover" and im.get("kind") != "gemini" and not KINDS.get(im.get("kind"), {}).get("video")
                  and not str(im.get("file", "")).endswith(VIDEO_EXT)}.values())
 
 

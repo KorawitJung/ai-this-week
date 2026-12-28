@@ -32,11 +32,22 @@ Start from the story's one surprising fact and ask what it would look like as an
 
 ## The martial arts style
 
-For stories about China, security or defence. The style is saved in the owner's Gemini, so it exists only there. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. That starts the prompt with the style already in it. Type on after it, pick 9:16, and send.
+For stories about China, security or defence, inside the clip only. Never make a cover with it (owner, 2026-12-28).
 
-Keep the prompt to a few short sentences. On 2026-12-28 a short one took under a minute, while two longer ones sent from the Images page gave nothing in five minutes. The one that worked: "Vertical 9:16 poster. A fictional gatekeeper in black with a lime green sash guards a wooden gate and holds out an open palm to say stop. Plain cream background, the top 40 percent empty. No text."
+Before you write the prompt, open the owner's pictures in `D:\ai-2d-clips\AI Characters`. They are the inspiration. Each AI is a bald, heavily muscled fighter in one flat colour, with its mark on the forehead, bold ink lines and hatching, on plain white:
 
-Describe one made-up character and one act that stands for the news: guards a gate, takes a blow on a shield, breaks a lock. Dress it in black with a little lime green, on plain cream. For a cover, say which part stays empty for the title. For a beat, let the figure fill the picture. Look at the result: no blood, weapon, flag or text, and no face of a real person or a known character.
+| Fighter | Colour | Poses in the folder |
+|---|---|---|
+| ChatGPT | green | punch, back, face |
+| Gemini | blue | open palm, guard, face |
+| Grok | black | arms wide, crouch, high kick, grinning face |
+| Claude | orange | arms crossed, block, crouch, back, raised fist, guard, four faces |
+
+When the story is about one of these four, keep its colour and mark, and attach the nearest pose to the prompt as a reference. For anyone else, draw a new fighter built the same way in another single colour. Leave its forehead bare rather than let Gemini invent a logo. Show front views, not backs, since the figures wear nothing.
+
+The style is saved in the owner's Gemini, so it exists only there. In the Gemini app open Library, click the card `@gritty_martial_arts_anime`, then `Use style`. That starts the prompt with the style already in it. Type on after it, pick the ratio, and send. Keep the prompt to a few short sentences: on 2026-12-28 a short one took under a minute, while two longer ones sent from the Images page gave nothing in five minutes.
+
+Describe one act that stands for the news: guards a gate, takes a blow on the forearms, holds out a palm to refuse. Ask for a plain cream background and no text, and let the figure fill the picture. Look at the result: no blood, weapon or flag, and no face of a real person or a known character.
 
 ## Graphics
 

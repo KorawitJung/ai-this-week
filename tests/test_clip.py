@@ -747,6 +747,7 @@ def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
 def test_a_gemini_drawing_in_the_clip_counts_as_drawn_and_one_on_the_cover_does_not():
     spec = {"id": make_clip.DRAWN_FROM + "-1", "images": [{"kind": "gemini", "on": f"beat{i}"} for i in range(5)]}
     assert make_clip.drawn_problems(spec, "clip") == []
+    assert make_clip.stills(spec) == []   # a drawing never stands in for a news picture
     spec["images"][0]["on"] = "cover"
     assert "4 drawn things" in make_clip.drawn_problems(spec, "clip")[0]
 
