@@ -169,6 +169,11 @@ def timing(spec: dict, said: dict[str, float] | None = None, words: dict[str, li
             "card_each": card, "beat_each": beat, "words": words or {}}
 
 
+def slot_seconds(t: dict) -> dict[str, float]:
+    """How long each spoken slot is on screen."""
+    return {"hook": t["hook"], "close": t["close"], **{f"beat{i}": d for i, d in enumerate(t["beat_each"])}, **{f"card{i}": d for i, d in enumerate(t["card_each"])}}
+
+
 def scene_seconds(t: dict) -> float:
     return t["hook"] + t["cards"] + t["story"] + t["close"]
 
@@ -234,7 +239,7 @@ def cued_graphics(spec: dict, t: dict) -> dict:
     lines, out = dict(voice_lines(spec)), {}
     for slot, g in (spec.get("graphics") or {}).items():
         if g.get("cues"):
-            length = t["beat_each"][int(slot[4:])] - 0.3   # the pause timing() adds after a line
+            length = slot_seconds(t)[slot] - {"hook": 0.4, "close": 0.8}.get(slot, 0.3)   # the pause timing() adds after a line
             g = {**g, "times": [round(max(0.0, s - 0.1), 2) for s in cue_seconds(lines[slot], g["cues"], length, t.get("words", {}).get(slot))]}
         if g.get("type") in ("character", "quote"):
             g = {**g, "file": character_file(g)}
@@ -422,13 +427,14 @@ def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
         return []
     starts, graphics, effects = voice_starts(spec, t), cued_graphics(spec, t), timed_effects(spec, t)
     out = []
-    for i in range(len(spec["beats"])):
-        at, length, g = starts[f"beat{i}"], t["beat_each"][i], graphics.get(f"beat{i}") or {}
-        out.append(("impact-medium-soft", at) if is_turn(spec, i) else ("whoosh-fast-soft", at + 0.1))   # the turn lands, any other picture wipes in
+    for key, length in slot_seconds(t).items():
+        at, g = starts[key], graphics.get(key) or {}
+        if key.startswith("beat"):
+            out.append(("impact-medium-soft", at) if is_turn(spec, int(key[4:])) else ("whoosh-fast-soft", at + 0.1))   # the turn lands, any other picture wipes in
         kind, parts = g.get("type"), motion_kit.sounds(g)
         if kind == "character":
             parts = [("pop-small-in", 0.2)]
-        if e := effects.get(f"beat{i}"):
+        if e := effects.get(key):
             parts = parts + [(motion_kit.EFFECTS[e["name"]][1], e["at"])] * bool(motion_kit.EFFECTS[e["name"]][1])
         out += [(name, at + s) for name, s in parts if s < length]
     out += [(f"tone-step-{i + 1}", starts[f"card{i}"]) for i in range(len(t["card_each"]))]
@@ -1066,7 +1072,7 @@ def picture_problems(spec: dict, name: str) -> list[str]:
     shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {})
     shown |= {slot for slot, g in (spec.get("graphics") or {}).items() if isinstance(g, dict) and g.get("type") == "solo"}
     out = [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook", "close"}]
-    return out + [f"{name}: beat{i} has no motion graphic in `graphics`" for i in range(len(spec.get("beats") or [])) if f"beat{i}" not in (spec.get("graphics") or {})]
+    return out + [f"{name}: {k} has no motion graphic in `graphics`" for k in slot_keys(spec) if not k.startswith("card") and k not in (spec.get("graphics") or {})]
 
 
 def figure_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -1105,8 +1111,8 @@ def graphic_problems(spec: dict, name: str, said: str) -> list[str]:
     out = []
     for slot, g in (spec.get("graphics") or {}).items():
         where = f"{name} graphic {slot}"
-        if slot not in {f"beat{i}" for i in range(len(spec.get("beats") or []))}:
-            out.append(f"{where}: there is no such beat")
+        if slot not in slot_keys(spec):
+            out.append(f"{where}: there is no such line")
         if not isinstance(g, dict) or g.get("type") not in GRAPHICS:
             out.append(f"{where}: type must be one of {', '.join(GRAPHICS)}")
             continue
@@ -1148,7 +1154,8 @@ def drawn_problems(spec: dict, name: str) -> list[str]:
         return []
     kinds = [g.get("type") for g in (spec.get("graphics") or {}).values() if isinstance(g, dict)]
     n = {"drawn people": sum(k in ("character", "quote") for k in kinds), "AI mascots": sum(k in ("ai", "versus") for k in kinds),
-         "drawn places": len(spec.get("scenes") or {}), "effects": len(spec.get("effects") or {})}
+         "drawn places": len(spec.get("scenes") or {}), "effects": len(spec.get("effects") or {}),
+         "Gemini drawings": sum(im.get("kind") == "gemini" and im.get("on") != "cover" for im in spec.get("images") or [] if isinstance(im, dict))}
     if sum(n.values()) >= MIN_DRAWN:
         return []
     return [f"{name}: {sum(n.values())} drawn things ({', '.join(f'{v} {k}' for k, v in n.items())}), needs at least {MIN_DRAWN} together"]

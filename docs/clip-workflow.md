@@ -18,10 +18,10 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Scene order | Hook, story, recap lines, close on the takeaway | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on a blurred backdrop | `is_landscape`, `backdrop()` |
 | Beside them | Logo, and a small `Made with AI` while something drawn or AI-made shows | `clip.html` |
-| Cover | A new Gemini drawing for every clip, a short Thai title, minimal like the Fastwork website, logo top left (owner, 2026-12-28) | `clips/<id>/cover.html`, `shoot_cover()`, `cover_problems()` |
+| Cover | A new Gemini drawing for every clip, a short Thai title, the channel's colours, minimal like the Fastwork website, logo top left (owner, 2026-12-28) | `clips/<id>/cover.html`, `shoot_cover()`, `cover_problems()` |
 | How many drawn things | At least 5 a clip from 2026-12-28, people, AI mascots, places and effects counted together, no upper limit; none in a gentle clip | `MIN_DRAWN`, `drawn_problems()` |
 | Drawn people | The owner's library only, only people the story names; poses rest on its words | `character` graphic, `character_problems()` |
-| Graphics | One on every beat; it draws the fact, with short English labels, never sentences | `SENTENCES`, `WORDLESS`, `graphics.js`, `kit.js` |
+| Graphics | One on the opening, every beat and the close; it draws the fact, with short English labels, never sentences | `SENTENCES`, `WORDLESS`, `graphics.js`, `kit.js` |
 | AI mascots and fighters | Only AIs the story names; a result, a fighter or a contest rests on its words; never in a gentle clip | `ai`, `versus` graphics, `ai_problems()`, `cast_problems()` |
 | Drawn places | Only on beats with no true picture; never in a gentle clip; marked "Made with AI" | `scenes.js`, `spec.scenes`, `scene_problems()` |
 | Effects | From `spec.effects`, never one that writes words. `"fx": false` turns them all off | `effects.js`, `effect_problems()` |

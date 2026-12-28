@@ -35,7 +35,7 @@ GOOD = {
                              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
                    "takeaway": "ดูให้ดีก่อนเชื่อ"},
     "images": NEWS + AI,
-    "graphics": {f"beat{i}": {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for i in range(4)},
+    "graphics": {k: {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for k in ("hook", "beat0", "beat1", "beat2", "beat3", "close")},
 }
 
 
@@ -392,7 +392,7 @@ def test_a_motion_graphic_cannot_invent_a_number_a_beat_or_a_kind():
     spec = {"beats": ["a"], "graphics": {"beat0": {"type": "dots", "count": 61, "one": "x", "all": "y"},
                                          "beat7": {"type": "stamp", "text": "x"}}}
     found = " ".join(make_clip.graphic_problems(spec, "clip", "a troop of 60"))
-    assert "61 is not a figure" in found and "no such beat" in found
+    assert "61 is not a figure" in found and "no such line" in found
     spec["graphics"] = {"beat0": {"type": "dots", "count": 60, "one": "x", "all": "y"}}
     assert make_clip.graphic_problems(spec, "clip", "a troop of 60") == []
     spec["graphics"] = {"beat0": {"type": "hologram"}}
@@ -740,19 +740,26 @@ def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
     assert "Made with AI" in make_clip.caption({**spec, "images": NEWS})
     assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
     assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
-    spec["graphics"] = {f"beat{i}": spec["graphics"]["beat0"] for i in range(4)}
+    spec["graphics"] = {k: spec["graphics"]["beat0"] for k in spec["graphics"]}
     assert problems(spec, "clip", root) == []
+
+
+def test_a_gemini_drawing_in_the_clip_counts_as_drawn_and_one_on_the_cover_does_not():
+    spec = {"id": make_clip.DRAWN_FROM + "-1", "images": [{"kind": "gemini", "on": f"beat{i}"} for i in range(5)]}
+    assert make_clip.drawn_problems(spec, "clip") == []
+    spec["images"][0]["on"] = "cover"
+    assert "4 drawn things" in make_clip.drawn_problems(spec, "clip")[0]
 
 
 def test_a_clip_needs_five_drawn_things_together_unless_it_is_gentle_or_older():
     """Owner, 2026-12-28: people, mascots, places and effects count together, at least 5 a clip."""
     new = {"id": make_clip.DRAWN_FROM + "-1", "scenes": {"beat0": "stage"}, "effects": {"beat0": "spark", "beat1": "puff"},
            "graphics": {"beat1": {"type": "ai", **KIT["ai"]}, "beat2": {"type": "flow"}}}
-    assert "4 drawn things (0 drawn people, 1 AI mascots, 1 drawn places, 2 effects), needs at least 5" in " ".join(make_clip.drawn_problems(new, "clip"))
+    assert "4 drawn things (0 drawn people, 1 AI mascots, 1 drawn places, 2 effects, 0 Gemini drawings), needs at least 5" in " ".join(make_clip.drawn_problems(new, "clip"))
     assert make_clip.drawn_problems({**new, "graphics": {**new["graphics"], "beat3": {"type": "character"}}}, "clip") == []
     assert make_clip.drawn_problems({**new, "tone": "gentle"}, "clip") == []
     assert make_clip.drawn_problems({**new, "id": "2026-12-27-1"}, "clip") == []
-    assert "drawn things" in " ".join(problems({**GOOD, "id": new["id"]}, "clip"))   # the full check asks for them too
+    assert "drawn things" in " ".join(problems({**GOOD, "id": new["id"], "images": NEWS}, "clip"))   # the full check asks for them too
 
 
 def test_characters_copies_only_the_poses_a_clip_names(tmp_path):
@@ -850,7 +857,7 @@ def test_every_line_has_a_picture_of_its_own():
     bare = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") not in ("beat1", "card2")]}
     assert ["beat1 has" in p or "card2 has" in p for p in make_clip.picture_problems(bare, "clip")] == [True, True]
     assert len(make_clip.picture_problems({**bare, "scenes": {"beat1": "soc"}}, "clip")) == 1
-    assert "beat0 has no motion graphic" in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")[0]
+    assert [p.split()[1] for p in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")] == ["hook", "beat0", "beat1", "beat2", "beat3", "close"]   # the opening and the close too (owner, 2026-12-28)
 
 
 def test_a_landscape_picture_keeps_its_own_shape(tmp_path):
@@ -903,6 +910,16 @@ def test_each_sound_effect_lands_on_its_moment_and_exists():
     assert ("impact-light-firm", round(starts["beat3"] + 0.75, 3)) in got
     assert ("tone-step-3", starts["card2"]) in got
     assert all(0 <= s < make_clip.scene_seconds(t) for _, s in got)
+
+
+def test_a_graphic_in_the_opening_or_the_close_follows_the_voice_and_sounds():
+    steps = {"type": "stages", "stages": [{"label": "Now", "state": "now"}, {"label": "Next", "state": "next"}], "cues": ["ภาพ", "ไทย"]}
+    spec = {**_voiced(), "graphics": {"hook": steps, "close": steps}}
+    t = make_clip.timing(spec)
+    starts, got = make_clip.voice_starts(spec, t), make_clip.sound_effects(spec, t)
+    for slot in ("hook", "close"):
+        times = make_clip.cued_graphics(spec, t)[slot]["times"]
+        assert len(times) == 2 and all(("pop-small-in", round(starts[slot] + s, 3)) in got for s in times)
 
 
 def test_every_sound_the_code_names_is_in_the_folder():

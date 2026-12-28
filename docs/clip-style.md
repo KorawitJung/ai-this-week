@@ -9,7 +9,7 @@ The clip wears the owner's [Prompts with facts design system](https://claude.ai/
 Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the screen has, top to bottom: the logo, one large picture, a motion graphic, the subtitles. The strip under the subtitles stays empty, because Shorts and Reels lay their own title and buttons over it.
 
 - One picture at a time, edge to edge. It wipes in; a tall one moves slowly closer.
-- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, with the motion graphic under it. Where a line has no motion graphic (hook, recap, a drawn person), it sits on a blurred copy of itself. `render` reads its shape with ffprobe into `wide`.
+- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, with the motion graphic under it. Where a line has no motion graphic (a recap line, a drawn person), it sits on a blurred copy of itself. `render` reads its shape with ffprobe into `wide`.
 - A subtitle chunk follows the voice's own word times.
 - `Made with AI`, small, beside the logo while a drawn or AI-made picture shows. With a motion graphic's short labels, it is the only other wording.
 
@@ -17,22 +17,28 @@ Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the s
 
 `clips/<id>/cover.html` is a 1080x1920 page: a picture Gemini drew for this clip, and one Thai title set over its empty part. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so title and drawing sit there.
 
-The look takes after the Fastwork website as it was on 2026-12-28 (owner). Only the feel: never its logo, name, mascot or pictures.
+The design takes after the Fastwork website as it was on 2026-12-28: a bold title, a flat vector drawing, rounded shapes, much space. The colours are the channel's own Paper theme (owner, the same day). Never Fastwork's logo, name, mascot, pictures or blue.
 
 | Part | How |
 |---|---|
-| Ground | a soft gradient, pale blue `#CFE0FF` to almost white `#FAFDFF`, or the white with one large pale blue circle |
-| Title | Noto Sans Thai 700, navy `#08439B`, 100 pixels or more, two or three short lines broken between words; at most one word in blue `#1D6CE2` |
-| Drawing | flat vector shapes in those blues and white, one yellow accent `#FFCB3D`, no outlines, no 3D |
+| Ground | plain cream `#F5F1E8`, or that with one large `#DDD6C8` or lime shape |
+| Title | IBM Plex Sans Thai 700 and Space Grotesk, ink `#121417`, 100 pixels or more, two or three short lines broken between words; one keyword marked in lime `#C6F432`, as in the logo |
+| Drawing | flat vector shapes in ink, white, cream and lime, one small coral accent `#FF5A36`, no outlines, no 3D |
 | Photo, if any | on a white card with rounded corners and a soft shadow |
 
-In the Gemini app choose Images, 9:16 and 2K, then ask for the scene and end with: "Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours: bright blue #1D6CE2, navy #08439B, pale blue #CFE0FF, white, one small yellow accent #FFCB3D. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border." Say which part of the picture stays empty for the title.
+In the Gemini app choose Images, 9:16 and 2K, then ask for the scene and end with: "Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black #121417, white, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border." Say which part of the picture stays empty for the title.
 
 Start from the story's one surprising fact and ask what it would look like as an object: a thing where it doesn't belong, one thing far too large or too small, two things that clash, something missing. Look at it 200 pixels wide: if the title or the idea is gone, simplify.
 
+## The martial arts style
+
+For stories about China, security or defence. The style is saved in the owner's Gemini, so it exists only there: in the Gemini app, Images, 9:16, 2K, click the box, type `@gritty_martial_arts_anime`, and pick it from the Styles list that opens before typing on. If the list stays empty, the style was not applied.
+
+Then describe one made-up character and one act that stands for the news: guards a gate, holds out a palm to refuse, takes a blow on a shield, breaks a lock. End with: "Fictional, not based on any real person or existing character. No weapon, no blood, no injury. Colours: ink black #121417, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. No flags, no text, no logos, no border." For a cover, say which part stays empty for the title. For a beat, let the figure fill the picture.
+
 ## Graphics
 
-`spec.graphics`, keyed `beat0`, `beat1` and so on; every beat has one. Two families.
+`spec.graphics`, keyed `hook`, `beat0`, `beat1` and so on, `close`; each of those has one, and `card0` to `card2` may. Two families.
 
 **On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
 

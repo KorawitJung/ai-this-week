@@ -163,9 +163,9 @@ const renderScene = function (key, t, dur) {
   const before = (D.effects || {})[SLOTS[SLOTS.findIndex(x => x[0] === key) - 1]?.[0]];
   const gone = FX && e && e.name === "blur" ? ease(t, T.beat_each[+key.slice(4)] - 0.26, 0.26) : 0, fresh = FX && before && before.name === "blur" ? 1 - ease(t, 0, 0.22) : 0, dim = Math.max(gone, fresh);
   // the camera pans from the last beat's finished graphic to this one, so the panel reads as one world
-  const i = +key.slice(4), last = key.startsWith("beat") && i ? (D.graphics || {})[`beat${i - 1}`] : null;
+  const prev = SLOTS[SLOTS.findIndex(x => x[0] === key) - 1], last = prev && (D.graphics || {})[prev[0]];
   gfx.innerHTML = panel && PANEL(last) && !fresh && t < 0.45
-    ? `<div class="pan" style="transform:translateX(${(-50 * ease(t, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[i - 1], T.beat_each[i - 1])}${panel}</div>` : panel;
+    ? `<div class="pan" style="transform:translateX(${(-50 * ease(t, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, prev[2], prev[2])}${panel}</div>` : panel;
   for (const part of [box, who, gfx]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
   const step = ease(t, 0.15, 0.45);
   who.querySelectorAll("img").forEach(p => {
