@@ -2,8 +2,8 @@
 <html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* The picture is the clip (owner, 2026-12-28): the logo, one large picture or video, and the subtitles. No other words, except the small
-   "Made with AI" beside the logo while a drawn or AI-made picture shows. Colours, logo and font are the owner's "Prompts with facts" Paper theme. */
+/* The picture is the clip (owner, 2026-12-28): the logo, one large picture or video, a motion graphic under it, and the subtitles. No other words,
+   except a graphic's own short labels and the small "Made with AI" beside the logo while a drawn or AI-made picture shows. Colours, logo and font are the owner's "Prompts with facts" Paper theme. */
 @font-face{font-family:"Space Grotesk";src:url("../../pipeline/brand/space-grotesk-latin-700-normal.woff2");font-weight:500 900}
 :root{--ground:#f5f1e8;--text:#121417;--muted:#5c5f66;--hair:#ddd6c8;--ink:#121417;
   --sans:"Space Grotesk","IBM Plex Sans Thai","Leelawadee UI",sans-serif}
@@ -19,6 +19,15 @@ html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);fon
 #pic .solo svg{width:100%;transform:scale(1.55)}
 #pic .solo.hands svg{transform:none}
 #fx,#who{pointer-events:none}
+/* a beat with a motion graphic: a landscape picture keeps its own shape, edge to edge, and the graphic has the room under it */
+.g #pic,.g #fx{height:590px}
+.g.w #pic,.g.w #fx{top:var(--top);height:var(--tall)}
+#gfx{position:absolute;left:24px;width:672px;top:706px;height:265px;overflow:hidden;display:none}
+.g #gfx{display:block}
+.g.w #gfx{top:calc(var(--top) + var(--tall) + 40px)}
+#gfx .pan{display:flex;width:200%;height:100%}
+#gfx svg{width:100%;height:100%;display:block;font-family:var(--sans)}
+#gfx .pan svg{width:50%}
 /* a drawn person, an AI's mascot or fighter stands on the picture's lower edge */
 #who img{position:absolute;right:0;bottom:0;width:330px;display:none}
 #who img.ai{width:auto;max-width:380px;max-height:460px;right:16px;transform-origin:50% 100%}
@@ -36,6 +45,7 @@ html,body{width:720px;height:1280px;overflow:hidden;background:var(--ground);fon
 <div id="ai">Made with AI</div>
 <div id="pic"></div>
 <div id="fx"></div>
+<div id="gfx"></div>
 <div id="who"></div>
 <div id="subs"><div class="th"></div><div class="en"></div></div>
 <script src="../../pipeline/graphics.js"></script>
@@ -121,12 +131,20 @@ const showSubs = (key, t, local) => {
 };
 const FX = D.fx !== false && D.tone !== "gentle";
 const picturesOn = key => D.images.flatMap((im, i) => im.on === key ? [i] : []);
+// Kinds drawn on the panel under the picture; a person, a mascot and a solo have the picture itself.
+const PANEL = g => g && !["character", "ai", "versus", "solo"].includes(g.type);
 const HOOK = picturesOn("hook").length ? picturesOn("hook") : [0];
 const renderScene = function (key, t, dur) {
   const local = Math.min(0.9999, t / dur), g = (D.graphics || {})[key], place = (D.scenes || {})[key], e = (D.effects || {})[key];
   // with nothing of its own, the close goes back to the opening picture, so a replay runs on
   const set = picturesOn(key).length ? picturesOn(key) : HOOK, n = Math.floor(local * set.length), each = dur / set.length;
-  let seeking = null, drawn = !!g || !!place || !!e && e.name === "peek";
+  const panel = PANEL(g) ? drawGraphic(g, t, dur) : "";
+  document.body.classList.toggle("g", !!panel);   // before the picture, whose size depends on it
+  const shape = place ? 0 : D.images[set[n]].wide, tall = Math.min(590, Math.round(720 / (shape || 1)));   // its own height, and the two in the middle of the room
+  document.body.classList.toggle("w", !!shape);
+  document.body.style.setProperty("--tall", `${tall}px`);
+  document.body.style.setProperty("--top", `${92 + Math.round((900 - tall - 305) / 2)}px`);
+  let seeking = null, drawn = !!g && !panel || panel.includes("pipeline/kit/") || !!place || !!e && e.name === "peek";
   if (g && g.type === "solo") {
     box.dataset.i = "solo";
     box.innerHTML = `<div class="solo${g.hands ? " hands" : ""}">${soloArt(g, t)}</div>`;
@@ -144,7 +162,11 @@ const renderScene = function (key, t, dur) {
   // `blur`: this beat leaves in a blur, and the next comes out of it
   const before = (D.effects || {})[SLOTS[SLOTS.findIndex(x => x[0] === key) - 1]?.[0]];
   const gone = FX && e && e.name === "blur" ? ease(t, T.beat_each[+key.slice(4)] - 0.26, 0.26) : 0, fresh = FX && before && before.name === "blur" ? 1 - ease(t, 0, 0.22) : 0, dim = Math.max(gone, fresh);
-  for (const part of [box, who]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
+  // the camera pans from the last beat's finished graphic to this one, so the panel reads as one world
+  const i = +key.slice(4), last = key.startsWith("beat") && i ? (D.graphics || {})[`beat${i - 1}`] : null;
+  gfx.innerHTML = panel && PANEL(last) && !fresh && t < 0.45
+    ? `<div class="pan" style="transform:translateX(${(-50 * ease(t, 0, 0.45)).toFixed(2)}%)">${drawGraphic(last, T.beat_each[i - 1], T.beat_each[i - 1])}${panel}</div>` : panel;
+  for (const part of [box, who, gfx]) { part.style.opacity = dim ? 1 - dim : ""; part.style.filter = dim ? `blur(${(14 * dim).toFixed(1)}px)` : ""; }
   const step = ease(t, 0.15, 0.45);
   who.querySelectorAll("img").forEach(p => {
     p.style.display = p.dataset.beat === key ? "block" : "none";

@@ -153,6 +153,5 @@ const GRAPHICS = {
   },
 };
 const drawGraphic = (g, t, dur) => {
-  const body = GRAPHICS[g.type](g, t, dur);
-  return `<svg viewBox="0 0 640 252">${body}${body.includes("kit/prop_") ? txt(28, 240, "Made with AI", 16, DIM, "start") : ""}</svg>`;
+  return `<svg viewBox="0 0 640 252">${GRAPHICS[g.type](g, t, dur)}</svg>`;   // clip.html says when something in it is AI-made
 };

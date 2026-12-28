@@ -6,30 +6,87 @@ Layout, graphics and writing craft for `pipeline/clip.html`, `pipeline/graphics.
 
 The clip wears the owner's [Prompts with facts design system](https://claude.ai/artifact/CSMhXL1cpWAccY1kucaRCk) in its light Paper theme. `pipeline/brand/` holds the logo and Space Grotesk; Thai is IBM Plex Sans Thai. Never redraw, recolour or round the logo.
 
-Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the screen has three parts, top to bottom: the logo, one large picture, the subtitles. The strip under the subtitles stays empty, because Shorts and Reels lay their own title and buttons over it.
+Since 2026-12-28 (owner: fewer letters, minimal, pictures and video first) the screen has, top to bottom: the logo, one large picture, a motion graphic, the subtitles. The strip under the subtitles stays empty, because Shorts and Reels lay their own title and buttons over it.
 
 - One picture at a time, edge to edge. It wipes in; a tall one moves slowly closer.
-- A landscape picture or video is shown whole on a blurred copy of itself (a video uses its middle review frame), never cropped, zoomed or panned. `render` reads its size with ffprobe and sets `wide`.
+- A landscape picture or video keeps its own shape, edge to edge, never cropped, zoomed or panned, with the motion graphic under it. Where a line has no motion graphic (hook, recap, a drawn person), it sits on a blurred copy of itself. `render` reads its shape with ffprobe into `wide`.
 - A subtitle chunk follows the voice's own word times.
-- `Made with AI`, small, beside the logo while a drawn or AI-made picture shows. It is the only other wording.
+- `Made with AI`, small, beside the logo while a drawn or AI-made picture shows. With a motion graphic's short labels, it is the only other wording.
 
 ## The cover
 
-`clips/<id>/cover.html` is a free 1080x1920 page: photos from `img/`, drawn things from `../../pipeline/kit/`, a new one from Nano Banana when the library has nothing that fits, shapes in CSS or SVG. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so the idea sits there.
+`clips/<id>/cover.html` is a 1080x1920 page: a picture Gemini drew for this clip, and one Thai title set over its empty part. `make_clip.py cover <id>` shoots it and adds the logo on a paper tab in the top left corner (about 500 by 120 pixels; keep it clear). Instagram's grid shows only the middle, from 240 to 1680 pixels down, so title and drawing sit there.
 
-Start from the story's one surprising fact and ask what it would look like as an object. Three made for published stories, to show the range and not to copy:
+The look takes after the Fastwork website as it was on 2026-12-28 (owner). Only the feel: never its logo, name, mascot or pictures.
 
-| Story | Cover |
+| Part | How |
 |---|---|
-| A humanoid starts work at a car parts factory | its photo, close up, in a hard hat with a staff badge round its neck |
-| A licence free to all except Anthropic | an open box with pointers coming from every side, and the Claude mascot shut out behind a barrier |
-| Photoshop gets an off switch for AI | one giant switch, down, its spark gone grey |
+| Ground | a soft gradient, pale blue `#CFE0FF` to almost white `#FAFDFF`, or the white with one large pale blue circle |
+| Title | Noto Sans Thai 700, navy `#08439B`, 100 pixels or more, two or three short lines broken between words; at most one word in blue `#1D6CE2` |
+| Drawing | flat vector shapes in those blues and white, one yellow accent `#FFCB3D`, no outlines, no 3D |
+| Photo, if any | on a white card with rounded corners and a soft shadow |
 
-Ways in: a thing where it doesn't belong, one thing far too large or too small, two things that clash, something missing, a photo and a drawing together. Big shapes, two or three colours, one focus. Look at it 200 pixels wide: if the idea is gone, simplify.
+In the Gemini app choose Images, 9:16 and 2K, then ask for the scene and end with: "Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours: bright blue #1D6CE2, navy #08439B, pale blue #CFE0FF, white, one small yellow accent #FFCB3D. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border." Say which part of the picture stays empty for the title.
+
+Start from the story's one surprising fact and ask what it would look like as an object: a thing where it doesn't belong, one thing far too large or too small, two things that clash, something missing. Look at it 200 pixels wide: if the title or the idea is gone, simplify.
 
 ## Graphics
 
-`spec.graphics`, keyed `beat0`, `beat1` and so on. A clip uses four kinds, without words:
+`spec.graphics`, keyed `beat0`, `beat1` and so on; every beat has one. Two families.
+
+**On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
+
+| The line says | Graphic |
+|---|---|
+| Before and after, or who has more | `bars` |
+| A share: 74%, one in five | `share` |
+| A bill, a case or a product moving through steps | `stages` |
+| Countries, or something crossing borders | `map` |
+| A date that matters | `date` |
+| An attack, blocked or not | `guard` |
+| A setting or a rule turned on or off | `switch` |
+| One thing the line is about: a ruling, a price, a leak | `prop` |
+| Three to five things of one kind, named in turn | `cards` |
+| A way from one place or person to the next | `path` |
+| What to press, and what happens then | `click` |
+| What an app or a phone brings | `apps` |
+
+| type | Shows | Fields |
+|---|---|---|
+| `bars` | 2 to 4 amounts in one unit, to scale from zero | `rows` [{label, value}], `hot` (the last) |
+| `share` | people, or 100 squares, with the part filled | `value` ("1 in 5" or "74%"), `label`, `rest` (optional) |
+| `stages` | 2 to 4 steps and where it stands | `stages` [{label, state}], state `done`, `now`, `next` or `stopped` |
+| `map` | 1 to 4 places on a world map | `places` (names in `PLACES` in `kit.js`), `link` true draws lines from the first, `hot` (the first) |
+| `date` | 1 to 3 calendar pages | `dates` [{top, big, label, note}], top and big up to 7 characters, `hot` (the last) |
+| `guard` | arrows meeting a shield | `by`, `what`, `held` (false when some got through), `icon_a`, `icon_b`, `note` |
+| `switch` | a switch flipping, and up to 3 things it turns on or off | `label`, `to` "on" or "off", `items`, `still` (true when nobody flips it) |
+| `prop` | one drawn thing doing what it does, with a short label | `prop`, `label`, `text` (only on a prop with a blank face) |
+| `cards` | 3 to 5 cards on a belt, each in the middle as it is named | `cards` [{icon, label}], label up to 14 characters; a drawn `prop_` icon on every card or on none |
+| `path` | 2 to 4 stops on a dotted road, a marker walking along it | `stops` [{icon, label}], label up to 12 characters |
+| `click` | a pointer presses a drawn button, and the result drops out | `label` (the words on the button), `then`; both from the story, since it stands for a real step |
+| `apps` | a drawn phone and 2 to 4 cards coming out of it | `cards` [{icon, label}], label up to 12 characters, `text` on the phone (up to 10, optional). Never a made-up app screen |
+| `flow` | things joined in order | `nodes` [{icon, label}], `join` "arrow" or "line", `hot` |
+| `timeline` | dates, up to the one reached | `points` [{date, label}], `at` |
+| `dots` | one among many | `count`, `one`, `all` |
+| `spread` | news going out | `from`, `label`, `to` |
+| `gauge`, `goal` | a direction, or a target missed; never a measured value | `from`, `to`; `label`, `goal` |
+| `balance` | the heavier of two | `light`, `heavy` |
+| `loop` | two things feeding each other | `a`, `b` |
+
+Labels are English, one to three words. Kinds that are lists of sentences (`checklist`, `claim`, `icons`, `quote`, `chat`, `stamp`, `page`) are still in the code, but `check` refuses them, and `items` on a `prop`.
+
+`cues`, one word of the spoken line per part, in spoken order (`"cues": ["TikTok", "YouTube"]`), lights each part as its word is said: on `flow`, `bars`, `stages`, `map`, `date`, `switch`, `cards`, `path` and `apps`.
+
+Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
+
+- People and law: `person` `users` `robot` `gavel` `scales` `capitol` `flag` `building` `school`
+- Devices: `phone` `laptop` `tv` `camera` `glasses` `chip` `server` `cloud` `arm` `gear` `power` `bolt`
+- Security: `shield` `lock` `unlock` `key` `eye` `bug` `alert`
+- Information: `doc` `book` `chat` `mail` `code` `search` `chart` `calendar` `clock` `globe` `play` `mic`
+- Drawn: `prop_` and any name under Drawn props, in `flow` and `guard` only; all of a graphic's icons are drawn or none
+- Things: `money` `factory` `car` `plane` `box` `home` `drop` `seed` `bottle` `heart` `star` `check` `cross`
+
+**On the picture itself**, without words:
 
 | type | Shows | Fields |
 |---|---|---|
@@ -37,8 +94,6 @@ Ways in: a thing where it doesn't belong, one thing far too large or too small, 
 | `ai` | an AI's mascot or fighter, there too | `who`, `pose`; `because` (unless the pose is plain) |
 | `versus` | two AIs, left and right | `a` and `b` {who, pose}, `because`, `lead` ("a" or "b", only when the story puts one ahead) |
 | `solo` | one drawn thing on the whole screen | `prop`; `hands` true passes it from one hand to the other and needs `because` |
-
-The kinds made of words (`bars`, `flow`, `cards` and the rest) are still in `graphics.js` and `kit.js`, but `check` refuses them.
 
 Pick a drawn person's pose by what the line says:
 

@@ -37,7 +37,7 @@ Each day the 2 strongest stories among all the [AI Daily](https://github.com/Kor
 - **`pipeline/make_clip.py`** cuts the Thai reading into lines, voices the extra tracks with Andrew, adds sound effects, and renders the clip, an English and a Mandarin audio track, cover, caption and first comment into `clips/<id>/`.
 - **The owner** watches the clips and types `ผ่าน`. Claude then merges the pull request, uploads the clips to YouTube at once, attaches the English and Mandarin tracks in YouTube Studio, and posts the clips to Instagram.
 
-A clip tells its story with one picture or video at a time on the whole screen; the only words are the Thai and English subtitles. Each has a cover designed for it alone. Clips dated before 2026-12-28 are frozen; their history is in git.
+A clip tells its story with one large picture or video at a time and a motion graphic under it; the words are the Thai and English subtitles. Each has a cover drawn for it alone, with the story's name. Clips dated before 2026-12-28 are frozen; their history is in git.
 
 Steps: `docs/clip-workflow.md`. Style: `docs/clip-style.md`.
 
@@ -69,7 +69,7 @@ python pipeline/make_clip.py mandarin <id>                     # mandarin.mp3 ag
 
 Rendering needs Playwright's Chromium, `ffmpeg` and `uv` (for edge-tts, and for the local model that times the Thai words).
 
-The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill doesn't use them unless the owner supplies one.
+The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill uses them only on the cover, unless the owner supplies one.
 
 A clip can also show the owner's 2D drawings of people in the news. The library stays on the owner's computer (`D:/ai-2d-clips/alpha`, or `CHARACTER_LIBRARY`); only the poses a clip uses are copied into `clips/<id>/img/`. `check` refuses a person the story doesn't name, a pose with no words behind it, and a quote that isn't exact.
 

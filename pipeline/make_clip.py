@@ -120,10 +120,12 @@ YT_CHANNELS = {
 YT_STANDARD = "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11)."
 YT_CC = ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/legalcode")
 # A clip is a hook, the story line by line, three recap lines and a takeaway, each over its own picture. Sources go in comment.txt.
-# Graphics that show their point without a word, the fields that would write one, and the most letters on a cover.
+# Graphics on the picture itself, without a word, and the fields that would write one. Every other kind is a drawing with short
+# labels on the panel under the picture, except the lists of sentences. Then the letters a cover's story name may take.
 WORDLESS = ("character", "ai", "versus", "solo")
 WORDS = ("label", "items", "text", "note", "cues")
-COVER_WORDS = 12
+SENTENCES = ("checklist", "quote", "chat", "stamp", "claim", "icons", "page")
+COVER_WORDS = (8, 40)
 LIMITS = {"hook": 40, "takeaway": 60, "card_head": 20, "card_text": 70, "beat": 45, "title": 70, "quote": 90}
 # Every clip before this date is published and frozen: check only loads it, and render, english, mandarin and fit
 # refuse it. The rules below are those of clips from this date on.
@@ -793,11 +795,12 @@ def image_width(path: Path) -> int:
     return int(out.stdout.strip().splitlines()[0])
 
 
-def is_landscape(path: Path) -> bool:
+def landscape(path: Path) -> float:
+    """Width over height of a picture wider than tall, which is shown whole; 0 for any other."""
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                           "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
     w, h = (int(x) for x in out.stdout.strip().splitlines()[0].split(",")[:2])
-    return w > h
+    return round(w / h, 4) if w > h else 0
 
 
 def _store(clip_id: str, data: bytes, ext: str, prefix: str, entry: dict, specs: Path, out: Path) -> Path:
@@ -1038,13 +1041,21 @@ def stills(spec: dict) -> list[dict]:
 
 
 def wordless_problems(spec: dict, name: str) -> list[str]:
-    """The only words on screen are the subtitles (owner, 2026-12-28): nothing a graphic, a drawn place or an effect writes."""
+    """The subtitles carry the words (owner, 2026-12-28). A motion graphic keeps the short labels it can't be read without, in English."""
     out = []
     for part in ("graphics", "scenes", "effects"):
         for slot, g in (spec.get(part) or {}).items():
             g = g if isinstance(g, dict) else {}
             if part == "graphics" and g.get("type") not in WORDLESS:
-                out.append(f"{name} graphic {slot}: {g.get('type')} is made of words; use {', '.join(WORDLESS)}, or a picture")
+                if g.get("type") in SENTENCES or g.get("type") == "prop" and g.get("items"):
+                    out.append(f"{name} graphic {slot}: {g['type']} is made of sentences; use a kind that draws the fact")
+                if THAI_RE.search(json.dumps({k: v for k, v in g.items() if k not in ("cues", "because")}, ensure_ascii=False)):
+                    out.append(f"{name} graphic {slot}: its labels have Thai in them; they are English")
+                nodes = [n for n in g.get("nodes") or [] if isinstance(n, dict)]
+                most = int((640 / len(nodes) - 14) / (0.6 * 18)) if nodes else 0   # a label shrinks to fit; under 18 px it can't be read
+                out += [f"{name} graphic {slot}: {n['label']!r} is too long for {len(nodes)} nodes, {most} characters at most"
+                        for n in nodes if len(str(n.get("label", ""))) > most]
+                continue
             sides = [s for s in (g.get("a"), g.get("b")) if isinstance(s, dict)]
             out += [f"{name} {part} {slot}: {k} would put words on screen; only the subtitles do" for d in [g] + sides for k in WORDS if d.get(k)]
     return out
@@ -1054,7 +1065,8 @@ def picture_problems(spec: dict, name: str) -> list[str]:
     """The picture is the whole screen, so every beat and recap line has one of its own."""
     shown = {im.get("on") for im in spec.get("images") or [] if isinstance(im, dict)} | set(spec.get("scenes") or {})
     shown |= {slot for slot, g in (spec.get("graphics") or {}).items() if isinstance(g, dict) and g.get("type") == "solo"}
-    return [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook", "close"}]
+    out = [f"{name}: {k} has no picture; set an image's `on`, a drawn place or a solo" for k in slot_keys(spec) if k not in shown | {"hook", "close"}]
+    return out + [f"{name}: beat{i} has no motion graphic in `graphics`" for i in range(len(spec.get("beats") or [])) if f"beat{i}" not in (spec.get("graphics") or {})]
 
 
 def figure_problems(spec: dict, name: str, said: str) -> list[str]:
@@ -1070,13 +1082,18 @@ def figure_problems(spec: dict, name: str, said: str) -> list[str]:
 
 
 def cover_problems(spec: dict, name: str, root: Path) -> list[str]:
-    """Each clip's cover is its own design, cover.html (owner, 2026-12-28): pictures the clip credits, almost no words, no copy of an older one."""
+    """Each clip's cover is its own design, cover.html (owner, 2026-12-28): a picture Gemini drew for it, the story's name, and only
+    files the clip credits."""
     page = root / str(spec.get("id")) / "cover.html"
     if not page.is_file() or not page.with_name("cover.jpg").is_file():
         return [f"{name}: no cover yet; design clips/{spec.get('id')}/cover.html, then `make_clip.py cover {spec.get('id')}`"]
     source = page.read_text(encoding="utf-8")
     words = " ".join(html.unescape(re.sub(r"<(style|script|title)\b.*?</\1>|<!--.*?-->|<[^>]+>", " ", source, flags=re.S | re.I)).split())
-    out = [f"{name}: the cover says {words!r}, {len(words)} characters; {COVER_WORDS} at most, the picture tells the story"] if len(words) > COVER_WORDS else []
+    least, most = COVER_WORDS
+    out = [] if least <= len(words) <= most and THAI_RE.search(words) else [f"{name}: the cover says {words!r}; it names the story in Thai, {least} to {most} characters"]
+    made = [im for im in spec.get("images") or [] if isinstance(im, dict) and im.get("on") == "cover" and im.get("kind") == "gemini"]
+    if not any(str(im.get("file")) in source for im in made):
+        out.append(f"{name}: the cover has no picture drawn for it; have Gemini make one, then add-image with `on` \"cover\"")
     files = {im.get("file") for im in spec.get("images") or [] if isinstance(im, dict)}
     files |= {f for im in spec.get("images") or [] if isinstance(im, dict) for f in im.get("review_frames") or []}
     files |= {character_file(g) for g in characters(spec).values()}
@@ -1380,7 +1397,7 @@ def render(spec: dict) -> Path:
             browser = p.chromium.launch()
             page = browser.new_page(viewport={"width": 720, "height": 1280})
             # A landscape source is shown whole (owner's rule), so the template needs to know which ones are.
-            wide = [{**im, "wide": is_landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
+            wide = [{**im, "wide": landscape(OUT / spec["id"] / im["file"])} for im in spec["images"]]
             page.add_init_script("window.CLIP=" + json.dumps({**template_spec(spec, t), "images": wide}, ensure_ascii=False))
             page.goto(page_file.as_uri())
             page.wait_for_load_state("networkidle")

@@ -35,6 +35,7 @@ GOOD = {
                              {"head": "ทำไมต้องสนใจ", "text": "แต่งภาพเองง่ายขึ้น"}],
                    "takeaway": "ดูให้ดีก่อนเชื่อ"},
     "images": NEWS + AI,
+    "graphics": {f"beat{i}": {"type": "flow", "join": "arrow", "nodes": [{"icon": "camera", "label": "Picture"}, {"icon": "eye", "label": "Layers"}]} for i in range(4)},
 }
 
 
@@ -678,7 +679,7 @@ def test_a_drawn_picture_is_marked_on_screen_and_in_the_caption():
     import motion_kit
     notice = "Made with AI"
     page = (CODE / "pipeline" / "clip.html").read_text(encoding="utf-8")
-    assert notice in page and 'drawn = !!g || !!place || !!e && e.name === "peek"' in page and "drawn ||= AI.has(" in page
+    assert notice in page and 'panel.includes("pipeline/kit/")' in page and "drawn ||= AI.has(" in page
     plain = copy.deepcopy(GOOD)
     plain["images"] = [{**im, "kind": "official"} for im in plain["images"]]
     plain.pop("graphics", None)
@@ -696,7 +697,7 @@ def _drawn(tmp_path, **graphic):
                                "Sam Altman wrote: \u201cThis is an urgent moment for AI.\u201d He said OpenAI slowed down."}]
     g = {"type": "character", "person": "Sam Altman", "pose": "p29_phone_typing",
          "because": "posted on X, calling", **graphic}
-    spec["graphics"] = {"beat0": g}
+    spec["graphics"]["beat0"] = g
     (root / spec["id"] / make_clip.character_file(g)).write_bytes(b"RIFF")
     return spec, root
 
@@ -726,7 +727,7 @@ def test_a_quote_card_holds_only_words_a_page_puts_in_quotation_marks(tmp_path):
     del spec["graphics"]["beat0"]["because"]
     said = spec["story"]["facts"][0]["text"]
     assert make_clip.character_problems(spec, "clip", said, root) == []
-    assert "is made of words" in " ".join(problems(spec, "clip", root))   # so a clip can't use one now
+    assert "is made of sentences" in " ".join(problems(spec, "clip", root))   # so a clip can't use one now
     for quote in ("OpenAI slowed down", "This is an urgent moment", "This is an urgent moment for OpenAI"):   # a paraphrase, a cut, a change
         spec["graphics"]["beat0"]["quote"] = quote
         assert "these exact words in quotation marks" in " ".join(problems(spec, "clip", root)), quote
@@ -827,11 +828,15 @@ def test_a_clip_before_the_current_rules_is_only_loaded_and_never_rendered(tmp_p
 
 
 def test_only_the_subtitles_put_words_on_screen():
-    """Owner, 2026-12-28: fewer letters, the picture tells it."""
+    """Owner, 2026-12-28: fewer letters; a motion graphic stays, with the short labels it can't be read without."""
     wrong = lambda **parts: " ".join(make_clip.wordless_problems(parts, "clip"))  # noqa: E731
     assert wrong(graphics={"beat0": {"type": "ai", "who": "Claude", "pose": "hello"}, "beat1": {"type": "solo", "prop": "vault"}},
                  scenes={"beat2": "stage", "beat3": {"name": "desk"}}, effects={"beat2": "spark"}) == ""
-    assert "bars is made of words" in wrong(graphics={"beat0": {"type": "bars", **KIT["bars"]}})
+    assert wrong(graphics={"beat0": {"type": "bars", **KIT["bars"]}, "beat1": {"type": "path", **KIT["path"]}}) == ""
+    assert "claim is made of sentences" in wrong(graphics={"beat0": {"type": "claim", **KIT["claim"]}})
+    assert "prop is made of sentences" in wrong(graphics={"beat0": {"type": "prop", **KIT["prop"]}})
+    assert "have Thai" in wrong(graphics={"beat0": {"type": "path", "stops": [{"icon": "gavel", "label": "ศาล"}]}})
+    assert "too long for 4 nodes" in wrong(graphics={"beat0": {"type": "flow", "nodes": [{"label": "Semiconductor plant"}] * 4}})
     assert "label would put words" in wrong(graphics={"beat0": {"type": "ai", **KIT["ai"]}})
     assert "label would put words" in wrong(graphics={"beat0": {"type": "versus", **KIT["versus"]}})
     assert "scenes beat0: text" in wrong(scenes={"beat0": {"name": "stage", "text": "Opus"}})
@@ -845,16 +850,25 @@ def test_every_line_has_a_picture_of_its_own():
     bare = {**GOOD, "images": [im for im in GOOD["images"] if im.get("on") not in ("beat1", "card2")]}
     assert ["beat1 has" in p or "card2 has" in p for p in make_clip.picture_problems(bare, "clip")] == [True, True]
     assert len(make_clip.picture_problems({**bare, "scenes": {"beat1": "soc"}}, "clip")) == 1
+    assert "beat0 has no motion graphic" in make_clip.picture_problems({**GOOD, "graphics": {}}, "clip")[0]
 
 
-def test_a_rendered_clip_needs_a_cover_of_its_own_with_almost_no_words(tmp_path):
+def test_a_landscape_picture_keeps_its_own_shape(tmp_path):
+    for name, size in (("wide", "64x48"), ("tall", "48x64")):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=red:s={size}", "-frames:v", "1", str(tmp_path / f"{name}.png")], check=True)
+    assert make_clip.landscape(tmp_path / "wide.png") == 1.3333 and make_clip.landscape(tmp_path / "tall.png") == 0
+
+
+def test_a_rendered_clip_needs_a_cover_drawn_for_it_that_names_the_story(tmp_path):
     root = setup(tmp_path)
     folder = root / GOOD["id"]
-    cover = lambda html: (folder / "cover.html").write_text(html, encoding="utf-8") and " ".join(make_clip.cover_problems(GOOD, "clip", root))  # noqa: E731
+    spec = {**GOOD, "images": GOOD["images"] + [{"file": "img/gemini-9.png", "kind": "gemini", "on": "cover"}]}
+    cover = lambda html: (folder / "cover.html").write_text(html, encoding="utf-8") and " ".join(make_clip.cover_problems(spec, "clip", root))  # noqa: E731
     assert "no cover yet" in cover("<p>")
     (folder / "cover.jpg").write_bytes(b"jpg")
-    assert cover('<style>b{color:red}</style><!-- the robot starts work --><img src="img/1-1.png"><b>Ps</b>') == ""
-    assert "at most, the picture tells the story" in cover("<h1>Robots start work today</h1>")
+    assert cover('<style>b{color:red}</style><!-- the robot starts work --><img src="img/gemini-9.png"><b>หุ่นยนต์เริ่มงาน</b>') == ""
+    assert "names the story in Thai" in cover('<img src="img/gemini-9.png">') and "names the story in Thai" in cover("<h1>Robots start work today</h1>")
+    assert "no picture drawn for it" in cover('<img src="img/1-1.png"><b>หุ่นยนต์เริ่มงาน</b>')
     assert "nothing credits it" in cover('<div style="background:url(img/other.jpg)">')
 
 
