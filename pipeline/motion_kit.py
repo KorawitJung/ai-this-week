@@ -18,7 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 KIT_JS, SCENES_JS, EFFECTS_JS = HERE / "kit.js", HERE / "scenes.js", HERE / "effects.js"
 PICTURES = HERE / "kit"
-LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))   # the drawn people's folder; the kit is beside them
+LIBRARY = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-this-week/ai-2d-clips/alpha"))   # the drawn people's folder; the kit is beside them
 
 # As in make_clip.GRAPHICS: the fields each kind needs, and how long its words may be.
 GRAPHICS = {"bars": (("rows",), 16), "share": (("value", "label"), 26), "stages": (("stages",), 16), "map": (("places",), 16),

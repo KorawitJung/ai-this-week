@@ -94,7 +94,7 @@ GRAPHICS.update(motion_kit.GRAPHICS)
 CUED.update(motion_kit.CUED)
 # The owner's drawn people (2026-12-26), one folder of transparent PNGs each. About 115 MB a person, too big for this public
 # repository, so `characters` copies only the poses a clip uses into the clip's own folder.
-CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-2d-clips/alpha"))
+CHARACTERS = Path(os.environ.get("CHARACTER_LIBRARY", "D:/ai-this-week/ai-2d-clips/alpha"))
 NEUTRAL_POSES = ("p01", "ref01", "ref02", "ref03")
 WRONG_POSES = {("Donald Trump", "p04"), ("Mark Zuckerberg", "p04")}   # "point three" drawn with more than three fingers
 # A Gemini video prompt must say it is not realistic; check refuses one that doesn't.
