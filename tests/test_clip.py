@@ -740,7 +740,20 @@ def test_drawn_people_are_never_in_a_loss_and_always_disclosed(tmp_path):
     assert "Made with AI" in make_clip.caption({**spec, "images": NEWS})
     assert "Made with AI" not in make_clip.caption({**spec, "images": NEWS, "graphics": {}})
     assert "gentle clip shows no drawn person" in " ".join(problems({**spec, "tone": "gentle"}, "clip", root))
-    spec["graphics"] = {k: spec["graphics"]["beat0"] for k in spec["graphics"]}
+    first = spec["graphics"]["beat0"]
+    spec["graphics"] = {k: {**first, "pose": f"p{20 + i}_other"} for i, k in enumerate(spec["graphics"])}
+    for g in spec["graphics"].values():
+        (root / spec["id"] / make_clip.character_file(g)).write_bytes(b"RIFF")
+    assert problems(spec, "clip", root) == []   # no maximum
+
+
+def test_a_person_never_stands_in_the_same_pose_on_two_lines(tmp_path):
+    spec, root = _drawn(tmp_path)
+    first = spec["graphics"]["beat0"]
+    spec["graphics"]["beat1"] = {**first}
+    assert "already stands in p29_phone_typing on beat0" in " ".join(problems(spec, "clip", root))
+    spec["graphics"]["beat1"]["pose"] = "p30_phone_show_screen"
+    (root / spec["id"] / make_clip.character_file(spec["graphics"]["beat1"])).write_bytes(b"RIFF")
     assert problems(spec, "clip", root) == []
 
 

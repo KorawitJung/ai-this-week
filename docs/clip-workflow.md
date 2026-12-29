@@ -19,8 +19,8 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Landscape sources | Shown whole on the cream ground | `landscape()`, `clip.html` |
 | Beside them | Logo, and a small `Made with AI` while something drawn or AI-made shows | `clip.html` |
 | Cover | A new Gemini drawing for every clip, a short Thai title, the channel's colours, minimal like the Fastwork website, logo top left; also the clip's first screen (owner, 2026-12-28) | `clips/<id>/cover.html`, `shoot_cover()`, `cover_problems()` |
-| How many drawn things | No minimum or maximum, only where one fits the line (owner, 2026-12-28); none in a gentle clip | Judgment |
-| Drawn people | The owner's library only, only people the story names; poses rest on its words | `character` graphic, `character_problems()` |
+| How many drawn things | No minimum or maximum, only where one fits the line (owner, 2026-12-28), but people in the library are required; none in a gentle clip | Judgment |
+| Drawn people | Everyone the clip mentions who is in the owner's library, and only people the story names; a new pose on each line, resting on the story's words (owner, 2026-12-29) | `character` graphic, `character_problems()`; that nobody is left out is judgment |
 | Graphics | On a beat only when it helps, always on the close, never on a recap line; it draws the fact, with short English labels, never sentences | `SENTENCES`, `WORDLESS`, `graphics.js`, `kit.js` |
 | AI mascots and fighters | Only AIs the story names; a result, a fighter or a contest rests on its words; never in a gentle clip | `ai`, `versus` graphics, `ai_problems()`, `cast_problems()` |
 | Drawn places | Only on beats with no true picture; never in a gentle clip; marked "Made with AI" | `scenes.js`, `spec.scenes`, `scene_problems()` |
