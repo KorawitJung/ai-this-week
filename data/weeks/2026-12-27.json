@@ -520,7 +520,7 @@
  ],
  "thai_trends": {
   "days_with_data": 3,
-  "searches": 52,
+  "searches": 50,
   "ai_touched": [],
   "top": [
    {
@@ -559,11 +559,6 @@
     "traffic": 2000
    },
    {
-    "date": "2026-12-29",
-    "term": "รายการโหนกระแส",
-    "traffic": 2000
-   },
-   {
     "date": "2026-12-27",
     "term": "บัตรสวัสดิการแห่งรัฐ",
     "traffic": 2000
@@ -571,6 +566,11 @@
    {
     "date": "2026-12-27",
     "term": "newcastle vs man city",
+    "traffic": 2000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
     "traffic": 2000
    }
   ]
