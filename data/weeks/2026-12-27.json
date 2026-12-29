@@ -2,7 +2,7 @@
  "week_start": "2026-12-27",
  "week_end": "2027-01-02",
  "complete": false,
- "computed": "2026-12-29",
+ "computed": "2026-12-30",
  "days_with_headlines": 3,
  "total": 283,
  "total_last": 1000,
@@ -519,8 +519,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 3,
-  "searches": 50,
+  "days_with_data": 4,
+  "searches": 60,
   "ai_touched": [],
   "top": [
    {
@@ -544,6 +544,11 @@
     "traffic": 10000
    },
    {
+    "date": "2026-12-30",
+    "term": "ชลรัศมี งาทวีสุข",
+    "traffic": 5000
+   },
+   {
     "date": "2026-12-29",
     "term": "ชลรัศมี งาทวีสุข",
     "traffic": 5000
@@ -554,6 +559,11 @@
     "traffic": 5000
    },
    {
+    "date": "2026-12-30",
+    "term": "รายการโหนกระแส",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-29",
     "term": "โปร์ตู พบ นาซิอองนาล",
     "traffic": 2000
@@ -561,16 +571,6 @@
    {
     "date": "2026-12-27",
     "term": "บัตรสวัสดิการแห่งรัฐ",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "newcastle vs man city",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
     "traffic": 2000
    }
   ]
