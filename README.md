@@ -71,7 +71,7 @@ Rendering needs Playwright's Chromium, `ffmpeg` and `uv` (for edge-tts, and for 
 
 The script also accepts pictures, diagrams and abstract video made with Gemini (`prompts`, `add-image`, `add-infographic`, `add-video`). The clip labels them as made with AI. The skill uses them only on the cover, unless the owner supplies one.
 
-A clip can also show the owner's 2D drawings of people in the news. The library stays on the owner's computer (`D:/ai-2d-clips/alpha`, or `CHARACTER_LIBRARY`); only the poses a clip uses are copied into `clips/<id>/img/`. `check` refuses a person the story doesn't name, a pose with no words behind it, and a quote that isn't exact.
+A clip also shows the owner's 2D drawing of each person it mentions who is in the library, except in a gentle clip. The library stays on the owner's computer (`D:/ai-2d-clips/alpha`, or `CHARACTER_LIBRARY`); only the poses a clip uses are copied into `clips/<id>/img/`. `check` refuses a person the story doesn't name, a pose with no words behind it, one pose used twice for the same person, and a quote that isn't exact.
 
 ## What keeps it honest
 

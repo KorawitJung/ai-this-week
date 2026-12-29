@@ -111,7 +111,7 @@ Icons, for `nodes` and `icon_a`/`icon_b`; `check` refuses any other name:
 | `versus` | two AIs, left and right | `a` and `b` {who, pose}, `because`, `lead` ("a" or "b", only when the story puts one ahead) |
 | `solo` | one drawn thing on the whole screen | `prop`; `hands` true passes it from one hand to the other and needs `because` |
 
-Pick a drawn person's pose by what the line says:
+Everyone the clip mentions who is in the library is drawn, except in a gentle clip (owner, 2026-12-29). Pick the pose by what the line says, and never use one pose twice for the same person in a clip:
 
 | The line | Pose |
 |---|---|

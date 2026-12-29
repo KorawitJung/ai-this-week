@@ -1152,8 +1152,9 @@ def effect_cue_problems(spec: dict, name: str) -> list[str]:
 
 def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str]:
     """A drawing of a real person must not say more than the news: the story names them, a pose that shows an act or a
-    feeling rests on the story's own words, and a quote card holds only words a cited page puts in quotation marks."""
-    out, drawn = [], characters(spec)
+    feeling rests on the story's own words, a quote card holds only words a cited page puts in quotation marks, and
+    nobody stands in the same pose on two lines."""
+    out, drawn, seen = [], characters(spec), {}
     if drawn and spec.get("tone") == "gentle":
         out.append(f"{name}: a gentle clip shows no drawn person")
     plain = lambda s: re.sub(r"\s+", " ", re.sub("[\"\u2018\u2019\u201c\u201d]", "'", str(s))).strip()  # noqa: E731
@@ -1168,6 +1169,9 @@ def character_problems(spec: dict, name: str, said: str, root: Path) -> list[str
             out.append(f"{where}: pose must be a p or ref picture from the library, such as p01_neutral_idle")
         elif (person, pose[:3]) in WRONG_POSES:
             out.append(f"{where}: {person}'s {pose} is drawn wrong; use another pose")
+        first = seen.setdefault((person, pose), slot)
+        if first != slot:
+            out.append(f"{where}: {person} already stands in {pose} on {first}; pick a pose for what this line says")
         neutral = pose.startswith(NEUTRAL_POSES)
         if g["type"] == "quote":
             words = plain(_text(out, f"{where} quote", g.get("quote"), LIMITS["quote"])).rstrip(".,!?")
