@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 from datetime import timedelta
 
 from common import (SourceError, bkk_date, compile_words, fetch_bytes, fetch_json, find_words,
-                    read_json, today_bkk, write_json)
+                    read_json, today_bkk, utf8_output, write_json)
 from config import (AI_WORDS, ARCHIVE_API, BLOCKED_WORDS, CATEGORIES, DATA, HEADLINE_DAYS,
                     TREND_DAYS, TRENDS_DIR, TRENDS_HISTORY_CSV, TRENDS_RSS)
 
@@ -181,4 +181,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main())

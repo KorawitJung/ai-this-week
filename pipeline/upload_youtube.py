@@ -32,6 +32,7 @@ import webbrowser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import utf8_output  # noqa: E402
 from make_clip import OUT, ROOT, SPECS, load_dotenv  # noqa: E402
 
 AUTH = "https://accounts.google.com/o/oauth2/v2/auth"
@@ -282,4 +283,5 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main(sys.argv[1:]))

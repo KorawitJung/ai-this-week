@@ -1,22 +1,7 @@
 """Make a 9:16 news clip, a picture or video on the whole screen under a Thai voice with subtitles, from one story on the AI news dashboard.
 
-    python pipeline/make_clip.py stories                list today's dashboard articles not clipped before
-    python pipeline/make_clip.py draft --url URL [--also URL]   write content/clips/<id>.json and fetch its images
-    python pipeline/make_clip.py check [files...]     refuse a clip whose text or images break the rules
-    python pipeline/make_clip.py render [files...]    clips/<id>/clip.mp4, sources.json and caption.txt
-    python pipeline/make_clip.py english <id ...>                 clips/<id>/english.mp3 again, from say_en (render makes it too)
-    python pipeline/make_clip.py fit <spec.json ...>              seconds, English words and Mandarin characters that fit each slot
-    python pipeline/make_clip.py mandarin <id ...>                clips/<id>/mandarin.mp3 again, from say_zh (render makes it too)
-    python pipeline/make_clip.py prompts <id>                     Gemini prompts for the images still missing
-    python pipeline/make_clip.py add-image <id> <image> --prompt "..."
-    python pipeline/make_clip.py commons <id> "File:Name.jpg"     a Commons file under CC0, PD, CC BY or CC BY-SA
-    python pipeline/make_clip.py add-infographic <id> <png> --about "..."
-    python pipeline/make_clip.py add-youtube <id> <url> --start 216 --end 221 --about "..."   (CC BY only)
-    python pipeline/make_clip.py add-x <id> <post url> [--n 1] [--start 0 --end 8] --about "..."   (owner's exception only)
-    python pipeline/make_clip.py cover <id>                       clips/<id>/cover.jpg from the cover.html designed for that clip (render makes it too)
-    python pipeline/make_clip.py characters [id]                  copy the poses the clip's character and quote graphics name; no id lists them
-    python pipeline/make_clip.py outliers [channel ...]           recent YouTube videos that beat their own channel's median
-    python pipeline/make_clip.py add-video <id> <mp4> --prompt "abstract ..."   add a picture you drew in the Gemini app
+    python pipeline/make_clip.py --help              every command
+    python pipeline/make_clip.py <command> --help    what one command needs
 
 The story text comes from the dashboard's checked Thai brief, never written here. A clip reaches
 the public only through a merged pull request, like a Top 5. Images come from two sources:
@@ -48,7 +33,7 @@ from pathlib import Path
 import motion_kit
 import reading
 import thai_accent
-from common import compile_words, fetch_json, find_words, read_json, write_json
+from common import compile_words, fetch_json, find_words, read_json, utf8_output, write_json
 from config import BKK, BLOCKED_WORDS, MONEY_WORDS, ROOT, USER_AGENT
 
 DASHBOARD_BRIEF = "https://raw.githubusercontent.com/KorawitJung/ai-news-dashboard/main/brief/summary.json"
@@ -359,9 +344,7 @@ def speak(spec: dict, folder: Path, tts=edge_tts) -> list[tuple[str, Path, float
         if not dest.is_file():
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={speed_of(spec)}" + ("" if lufeng else f",{LEVEL}"),   # a reading is levelled whole
                             "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
-        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                str(dest)], capture_output=True, text=True, check=True)
-        out.append((key, dest, float(probe.stdout.strip())))
+        out.append((key, dest, seconds_of(dest)))
     return out
 
 
@@ -409,11 +392,6 @@ def voice_starts(spec: dict, t: dict[str, float]) -> dict[str, float]:
     for i, d in enumerate(t["card_each"]):
         starts[f"card{i}"], at = round(at, 2), at + d
     return starts
-
-
-def effects_on(spec: dict) -> bool:
-    """The automatic effects of clip.html: on, unless the spec says "fx": false or the clip is a gentle one."""
-    return spec.get("fx") is not False and spec.get("tone") != "gentle"
 
 
 def sound_effects(spec: dict, t: dict) -> list[tuple[str, float]]:
@@ -1454,164 +1432,183 @@ def shoot_cover(folder: Path) -> Path:
     return folder / "cover.jpg"
 
 
-def main(argv: list[str]) -> int:
-    if argv[:1] == ["prompts"]:
-        spec_path = SPECS / f"{argv[1]}.json"
-        spec = read_json(spec_path)
-        spec["image_prompts"] = gemini_prompts(spec)
-        write_json(spec_path, spec)
-        print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
-        for i, prompt in enumerate(spec["image_prompts"], 1):
-            print(f"\n{i}. {prompt}")
-        return 0
-    if argv[:1] == ["add-youtube"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py add-youtube")
-        ap.add_argument("clip_id")
-        ap.add_argument("url")
-        ap.add_argument("--start", type=float, required=True)
-        ap.add_argument("--end", type=float, required=True)
-        ap.add_argument("--about", required=True, help="what the footage shows")
-        a = ap.parse_args(argv[1:])
-        print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
-        return 0
-    if argv[:1] == ["cover"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py cover")
-        ap.add_argument("clip_id")
-        print(shoot_cover(OUT / ap.parse_args(argv[1:]).clip_id))
-        return 0
-    if argv[:1] == ["characters"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py characters")
-        ap.add_argument("clip_id", nargs="?", help="leave out to list the library")
-        a = ap.parse_args(argv[1:])
-        if a.clip_id:
-            print(*add_characters(a.clip_id), sep="\n")
-        else:
-            for person in sorted(p for p in CHARACTERS.glob("*") if any(p.glob("p01_*.png"))):   # the kit's folders hold no people
-                print(f"{person.name.replace('_', ' ')}: {', '.join(f.stem for f in sorted(person.glob('*.png')) if f.stem[0] != 'e')}")
-        return 0
-    if argv[:1] == ["outliers"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py outliers")
-        ap.add_argument("channels", nargs="*", default=list(YT_CHANNELS), help="@handle, channel id or link; default YT_CHANNELS")
-        ap.add_argument("--tab", choices=("videos", "shorts"), default="videos")
-        ap.add_argument("--min", type=float, default=2.0, help="times the channel's own median")
-        ap.add_argument("--match", default="", help="regular expression the title must match, after the median is taken")
-        a = ap.parse_args(argv[1:])
-        rows = []
-        for c in a.channels:
-            videos = channel_videos(c, a.tab, 30)
-            if sum(1 for v in videos if v.get("view_count")) < 4:
-                print(f"skipped {YT_CHANNELS.get(c, c)}: fewer than 4 videos with a view count", file=sys.stderr)
-            rows += [(x, YT_CHANNELS.get(c, c), v) for x, v in outliers(videos, a.min) if re.search(a.match, v.get("title") or "", re.I)]
-        for x, c, v in sorted(rows, key=lambda r: -r[0]):
-            print(f"{x:5.1f}x  {v['view_count']:>11,}  {c}  {v.get('title')}  https://www.youtube.com/watch?v={v['id']}")
-        return 0
-    if argv[:1] == ["add-x"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py add-x")
-        ap.add_argument("clip_id")
-        ap.add_argument("url", help="https://x.com/<name>/status/<id>")
-        ap.add_argument("--n", type=int, default=1, help="which picture of the post")
-        ap.add_argument("--start", type=float)
-        ap.add_argument("--end", type=float)
-        ap.add_argument("--about", required=True, help="what the picture shows")
-        a = ap.parse_args(argv[1:])
-        print(add_x(a.clip_id, a.url, a.n, a.start, a.end, a.about))
-        return 0
-    if argv[:1] in (["add-infographic"], ["add-video"], ["commons"]):
-        ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")
-        ap.add_argument("clip_id")
-        ap.add_argument("source", help="the file, or for commons the File: title")
-        ap.add_argument("--about", default="", help="add-infographic: the fact the diagram shows")
-        ap.add_argument("--prompt", default="", help="add-video: what you asked Gemini for")
-        a = ap.parse_args(argv[1:])
-        if argv[0] == "commons":
-            print(add_commons(a.clip_id, a.source))
-        elif argv[0] == "add-video":
-            print(add_video(a.clip_id, Path(a.source), a.prompt))
-        else:
-            print(add_infographic(a.clip_id, Path(a.source), a.about))
-        return 0
-    if argv[:1] == ["add-image"]:
-        ap = argparse.ArgumentParser(prog="make_clip.py add-image")
-        ap.add_argument("clip_id")
-        ap.add_argument("image", type=Path)
-        ap.add_argument("--prompt", required=True, help="what you asked Gemini to draw")
-        a = ap.parse_args(argv[1:])
-        print(add_image(a.clip_id, a.image, a.prompt))
-        return 0
-    if argv[:1] in (["script"], ["voice"]):
-        ap = argparse.ArgumentParser(prog=f"make_clip.py {argv[0]}")
-        ap.add_argument("clip_id")
-        if argv[0] == "voice":
-            ap.add_argument("reading", type=Path, help="the mp3 /qwen-voice made")
-        ap.add_argument("--only", nargs="+", help="some lines, such as beat3 close, after a change")
-        a = ap.parse_args(argv[1:])
-        spec = read_json(SPECS / f"{a.clip_id}.json")
-        if spec.get("voice") != "lufeng":
-            raise SystemExit(f"{a.clip_id}: its voice is not lufeng")
-        if argv[0] == "voice":
-            take_reading(spec, a.reading, a.only)
-        else:
-            print(reading.sheet(script_lines(spec, a.only), feels(spec)))
-        return 0
-    ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=("stories", "draft", "check", "render", "english", "mandarin", "fit"))
-    ap.add_argument("files", nargs="*", type=Path)
-    ap.add_argument("--url", help="draft: the dashboard article to clip, from `stories`")
-    ap.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
-    a = ap.parse_args(argv)
-    if a.command == "stories":
-        for n, art in enumerate(stories(), 1):
-            print(f"{n:2}. [{art.get('coverage', 1)} outlets] {art['title']} ({art['source']})\n    {art['url']}")
-        print(f"Pick {CLIPS_PER_DAY}; stories already clipped are left out.")
-        return 0
-    if a.command == "draft":
-        if not a.url:
-            ap.error("draft needs --url, one article from `make_clip.py stories`")
-        load_dotenv()
-        print(draft(a.url, a.also))
-        return 0
-    if a.command in ("english", "mandarin"):   # clip ids, or spec files
-        if not a.files:
-            ap.error("english needs at least one clip id")
-        a.files = [p if p.suffix == ".json" else SPECS / f"{p}.json" for p in a.files]
-    paths = a.files or sorted(SPECS.glob("*.json"))
+def commands() -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(prog="make_clip.py", description="Make a 9:16 news clip from one story on the AI news dashboard.")
+    sub = ap.add_subparsers(dest="command", required=True, metavar="command")
+
+    def add(name: str, says: str, clip: bool = True) -> argparse.ArgumentParser:
+        p = sub.add_parser(name, help=says, description=says)
+        if clip:
+            p.add_argument("clip_id")
+        return p
+    add("stories", "list today's dashboard articles not clipped before", clip=False)
+    p = add("draft", "write content/clips/<id>.json and fetch its images", clip=False)
+    p.add_argument("--url", required=True, help="the dashboard article to clip, from `stories`")
+    p.add_argument("--also", action="append", default=[], help="another outlet's page on the same story, for its image")
+    for name, says in (("check", "refuse a clip whose text or images break the rules"),
+                       ("render", "clips/<id>/clip.mp4, both tracks, cover, caption, comment and sources"),
+                       ("fit", "seconds, English words and Mandarin characters that fit each slot")):
+        add(name, says, clip=False).add_argument("files", nargs="*", type=Path, help="spec files; none means every clip")
+    for name, says in (("english", "english.mp3 again, from say_en (render makes it too)"),
+                       ("mandarin", "mandarin.mp3 again, from say_zh (render makes it too)")):
+        add(name, says, clip=False).add_argument("files", nargs="+", type=Path, help="clip ids or spec files")
+    add("script", "the text to read in chat with /qwen-voice").add_argument("--only", nargs="+", help="some lines, such as beat3 close, after a change")
+    p = add("voice", "cut the reading made in chat into the clip's lines")
+    p.add_argument("reading", type=Path, help="the mp3 /qwen-voice made")
+    p.add_argument("--only", nargs="+", help="some lines, such as beat3 close, after a change")
+    add("cover", "cover.jpg from the cover.html designed for that clip (render makes it too)")
+    add("characters", "copy the poses the clip's character and quote graphics name", clip=False).add_argument(
+        "clip_id", nargs="?", help="leave out to list the library")
+    add("prompts", "Gemini prompts for the images still missing")
+    p = add("add-image", "add a picture drawn in the Gemini app")
+    p.add_argument("image", type=Path)
+    p.add_argument("--prompt", required=True, help="what you asked Gemini to draw")
+    p = add("add-video", "add an abstract video made in the Gemini app")
+    p.add_argument("video", type=Path)
+    p.add_argument("--prompt", default="", help="what you asked Gemini for")
+    p = add("add-infographic", "add a diagram Claude drew from the clip's facts")
+    p.add_argument("image", type=Path)
+    p.add_argument("--about", default="", help="the fact the diagram shows")
+    add("commons", "add a Commons file under CC0, PD, CC BY or CC BY-SA").add_argument("title", help='"File:Name.jpg"')
+    p = add("add-youtube", "add a cut of a YouTube video (CC BY only)")
+    p.add_argument("url")
+    p.add_argument("--start", type=float, required=True)
+    p.add_argument("--end", type=float, required=True)
+    p.add_argument("--about", required=True, help="what the footage shows")
+    p = add("add-x", "add a picture or cut from an X post (owner's exception only)")
+    p.add_argument("url", help="https://x.com/<name>/status/<id>")
+    p.add_argument("--n", type=int, default=1, help="which picture of the post")
+    p.add_argument("--start", type=float)
+    p.add_argument("--end", type=float)
+    p.add_argument("--about", required=True, help="what the picture shows")
+    p = add("outliers", "recent YouTube videos that beat their own channel's median", clip=False)
+    p.add_argument("channels", nargs="*", default=list(YT_CHANNELS), help="@handle, channel id or link; default YT_CHANNELS")
+    p.add_argument("--tab", choices=("videos", "shorts"), default="videos")
+    p.add_argument("--min", type=float, default=2.0, help="times the channel's own median")
+    p.add_argument("--match", default="", help="regular expression the title must match, after the median is taken")
+    return ap
+
+
+def show_stories() -> None:
+    for n, art in enumerate(stories(), 1):
+        print(f"{n:2}. [{art.get('coverage', 1)} outlets] {art['title']} ({art['source']})\n    {art['url']}")
+    print(f"Pick {CLIPS_PER_DAY}; stories already clipped are left out.")
+
+
+def show_prompts(clip_id: str) -> None:
+    spec_path = SPECS / f"{clip_id}.json"
+    spec = read_json(spec_path)
+    spec["image_prompts"] = gemini_prompts(spec)
+    write_json(spec_path, spec)
+    print(f"{len(spec['images'])} images, {len(spec['image_prompts'])} more needed. Draw each in the Gemini app:")
+    for i, prompt in enumerate(spec["image_prompts"], 1):
+        print(f"\n{i}. {prompt}")
+
+
+def show_library() -> None:
+    for person in sorted(p for p in CHARACTERS.glob("*") if any(p.glob("p01_*.png"))):   # the kit's folders hold no people
+        print(f"{person.name.replace('_', ' ')}: {', '.join(f.stem for f in sorted(person.glob('*.png')) if f.stem[0] != 'e')}")
+
+
+def show_outliers(channels: list[str], tab: str, least: float, match: str) -> None:
+    rows = []
+    for c in channels:
+        videos = channel_videos(c, tab, 30)
+        if sum(1 for v in videos if v.get("view_count")) < 4:
+            print(f"skipped {YT_CHANNELS.get(c, c)}: fewer than 4 videos with a view count", file=sys.stderr)
+        rows += [(x, YT_CHANNELS.get(c, c), v) for x, v in outliers(videos, least) if re.search(match, v.get("title") or "", re.I)]
+    for x, c, v in sorted(rows, key=lambda r: -r[0]):
+        print(f"{x:5.1f}x  {v['view_count']:>11,}  {c}  {v.get('title')}  https://www.youtube.com/watch?v={v['id']}")
+
+
+def lufeng_spec(clip_id: str) -> dict:
+    spec = read_json(SPECS / f"{clip_id}.json")
+    if spec.get("voice") != "lufeng":
+        raise SystemExit(f"{clip_id}: its voice is not lufeng")
+    return spec
+
+
+def on_specs(command: str, files: list[Path]) -> int:
+    """check, render, fit, english and mandarin: the rules first, then the work. Returns 1 when a clip breaks a rule."""
+    if command in ("english", "mandarin"):   # clip ids, or spec files
+        files = [p if p.suffix == ".json" else SPECS / f"{p}.json" for p in files]
+    paths = files or sorted(SPECS.glob("*.json"))
     specs = {p: read_json(p) for p in paths}   # every file must at least load
     old = [p for p, s in specs.items() if frozen(s)]
-    if old and a.command != "check":
+    if old and command != "check":
         raise SystemExit(f"{', '.join(map(str, old))}: made before {CURRENT_FROM}, published and frozen; "
-                         f"{a.command} works only on clips from {CURRENT_FROM} on")
+                         f"{command} works only on clips from {CURRENT_FROM} on")
     found = []
     for p, s in specs.items():
         if not frozen(s):
-            found += problems(s, str(p), rendered=a.command not in ("render", "fit"))
+            found += problems(s, str(p), rendered=command not in ("render", "fit"))
     for msg in found:
         print(f"::error::{msg}")
     if found:
         return 1
-    if a.command == "render":
-        for p in paths:
-            print(render(specs[p]))
-    elif a.command == "fit":
-        for p in paths:
-            rows = fit_table(specs[p])
+    if command == "check":
+        print(f"OK: {len(paths) - len(old)} clip file(s) pass")
+        if old:
+            print(f"{len(old)} published clip(s) before {CURRENT_FROM} are frozen: loaded, not checked")
+        return 0
+    for spec in specs.values():
+        if command == "render":
+            print(render(spec))
+        elif command == "fit":
+            rows = fit_table(spec)
             print(json.dumps(rows, ensure_ascii=False, indent=1))
-            warning = fit_warning(specs[p]["id"], rows)
+            warning = fit_warning(spec["id"], rows)
             if warning:
                 print(warning, file=sys.stderr)
-    elif a.command in ("english", "mandarin"):
-        lang = "en" if a.command == "english" else "zh"
-        for p in paths:
-            spec = specs[p]
+        else:
+            lang = "en" if command == "english" else "zh"
             if not spec.get(TRACKS[lang][0]):
                 raise SystemExit(f"{spec['id']}: has no {TRACKS[lang][0]}")
             folder = OUT / spec["id"]
             print(dub_track(spec, folder, timing(spec, {k: d for k, _, d in speak(spec, folder)}), lang))
-    else:
-        print(f"OK: {len(paths) - len(old)} clip file(s) pass")
-        if old:
-            print(f"{len(old)} published clip(s) before {CURRENT_FROM} are frozen: loaded, not checked")
+    return 0
+
+
+def main(argv: list[str]) -> int:
+    a = commands().parse_args(argv)
+    match a.command:
+        case "stories":
+            show_stories()
+        case "draft":
+            load_dotenv()
+            print(draft(a.url, a.also))
+        case "script":
+            spec = lufeng_spec(a.clip_id)
+            print(reading.sheet(script_lines(spec, a.only), feels(spec)))
+        case "voice":
+            take_reading(lufeng_spec(a.clip_id), a.reading, a.only)
+        case "cover":
+            print(shoot_cover(OUT / a.clip_id))
+        case "characters" if a.clip_id:
+            print(*add_characters(a.clip_id), sep="\n")
+        case "characters":
+            show_library()
+        case "prompts":
+            show_prompts(a.clip_id)
+        case "add-image":
+            print(add_image(a.clip_id, a.image, a.prompt))
+        case "add-video":
+            print(add_video(a.clip_id, a.video, a.prompt))
+        case "add-infographic":
+            print(add_infographic(a.clip_id, a.image, a.about))
+        case "commons":
+            print(add_commons(a.clip_id, a.title))
+        case "add-youtube":
+            print(add_youtube(a.clip_id, a.url, a.start, a.end, a.about))
+        case "add-x":
+            print(add_x(a.clip_id, a.url, a.n, a.start, a.end, a.about))
+        case "outliers":
+            show_outliers(a.channels, a.tab, a.min, a.match)
+        case _:
+            return on_specs(a.command, a.files)
     return 0
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main(sys.argv[1:]))

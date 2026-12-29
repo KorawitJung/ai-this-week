@@ -18,7 +18,7 @@ import shutil
 import sys
 
 from check_top5 import shape_problems
-from common import read_json, today_bkk, week_start, write_json
+from common import read_json, today_bkk, utf8_output, week_start, write_json
 from config import CONTENT, DATA, ROOT, SITE, WEB, WEEKS_DIR
 
 
@@ -80,4 +80,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main())

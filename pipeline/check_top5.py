@@ -17,7 +17,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from common import compile_words, find_words, read_json, week_days
+from common import compile_words, find_words, read_json, week_days, utf8_output
 from config import BLOCKED_WORDS, CONTENT, DATA, MONEY_WORDS
 
 BLOCKED_RE = compile_words(BLOCKED_WORDS)
@@ -146,4 +146,5 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main(sys.argv[1:]))

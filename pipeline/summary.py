@@ -5,7 +5,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from common import read_json
+from common import read_json, utf8_output
 
 
 def render(top: dict) -> str:
@@ -26,5 +26,6 @@ def render(top: dict) -> str:
 
 
 if __name__ == "__main__":
+    utf8_output()
     for arg in sys.argv[1:]:
         print(render(read_json(Path(arg))))

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import urllib.request
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -15,6 +16,12 @@ from config import BKK, USER_AGENT
 
 class SourceError(RuntimeError):
     """A source could not be read. The step stops and writes nothing."""
+
+
+def utf8_output() -> None:
+    """Print Thai on any console. Windows gives a script cp1252 when its output goes to a file or a pipe."""
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8")
 
 
 def fetch_bytes(url: str) -> bytes:
