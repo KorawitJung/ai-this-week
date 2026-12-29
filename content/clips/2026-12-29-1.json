@@ -1,0 +1,462 @@
+{
+ "id": "2026-12-29-1",
+ "story": {
+  "title_th": "ทรัมป์ไม่ลงนามร่างกฎหมายคุมส่งออกชิป AI แต่จะปล่อยให้มีผลบังคับใช้",
+  "summary_th": "ประธานาธิบดีทรัมป์ประกาศว่าจะไม่ลงนามร่างกฎหมายจำกัดการเข้าถึงชิป AI ขั้นสูงของจีน แต่จะปล่อยให้มีผลเป็นกฎหมาย โดยบอกว่าจะทำลายความสัมพันธ์กับจีนอย่างร้ายแรง",
+  "title_en": "Trump refuses to sign tougher AI export control bill but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "source": "The Verge",
+  "pages": [
+   "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html",
+   "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+   "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+   "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+  ],
+  "facts": [
+   {
+    "text": "Donald Trump wrote on Truth Social on Sunday, December 27, 2026 that he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law. He called it 'misguided' and said it will do 'serious damage to our relationship with China'.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "Trump's statement reverses what he told NBC News last week, that he would sign the bill even though it 'can cause lots of problems'.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "A bill that reaches the president and gets no signature becomes law automatically after 10 days while Congress is in session.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "The bill bans the sale of Nvidia's most advanced Blackwell chips to China. The administration must tell Congress when it allows AI companies to sell certain chips to China.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "Companies must add a security mechanism that verifies the location of their AI chips before exporting them. The bill pushes allies to adopt similar export controls and raises penalties for violations.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "Trump says the bill will decrease China's reliance on the US for AI chips and will 'greatly accelerate' China's own chipmaking.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "text": "The law takes effect on January 1, 2027. The House passed the bill 331-0 on December 21, a day after the Senate approved it.",
+    "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+   },
+   {
+    "text": "Congress moved quickly after Nvidia CEO Jensen Huang acknowledged under oath that AI chips had been diverted to China.",
+    "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+   },
+   {
+    "text": "Beijing has warned it would take 'resolute countermeasures' if the bill became law. Reuters reported that China was considering broader rare-earth export restrictions, including a possible outright ban. China controls more than 90% of all rare earth refining.",
+    "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html"
+   },
+   {
+    "text": "On December 23, Beijing and Washington agreed to extend their trade truce through July 10.",
+    "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html"
+   },
+   {
+    "text": "The MATCH Act, part of the package, would bar the sale of advanced chipmaking equipment to Chinese firms. ASML supplies the lithography machines needed to make advanced AI chips.",
+    "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-29T06:42:12+07:00",
+ "beats": [
+  "Trump reverses and will not sign",
+  "No signature in 10 days makes it law",
+  "Blackwell chips barred from China",
+  "Chips need location checks before export",
+  "Trump: China will build its own faster",
+  "Beijing warned of countermeasures"
+ ],
+ "images": [
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "author": "Daniel Schwen",
+   "source_page": "https://commons.wikimedia.org/wiki/File:White_House_lawn_(long_tightly_cropped).jpg",
+   "commons_title": "File:White House lawn (long tightly cropped).jpg",
+   "credit": "ภาพ: Daniel Schwen / Wikimedia Commons (CC BY-SA 3.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=nKFieNLsCSU",
+   "source_page": "https://www.youtube.com/watch?v=nKFieNLsCSU",
+   "title": "A new rare earth crisis is brewing as yttrium shortages spread | REUTERS",
+   "cut": [
+    27.8,
+    31.6
+   ],
+   "about": "Tiananmen Gate in Beijing, from a Reuters report on rare earth shortages (November 2025, file footage)",
+   "seconds": 3.8,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "source_page": "https://www.youtube.com/watch?v=d1qkgz1QRug",
+   "title": "House passes a bill to tighten AI export controls after the Nvidia hearings",
+   "cut": [
+    31.8,
+    37.0
+   ],
+   "about": "The House chamber right after it passed the AI chip export bill 331-0 on December 21, 2026",
+   "seconds": 5.21,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "author": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J.",
+   "source_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "commons_title": "File:United States Capitol west front edit2.jpg",
+   "credit": "ภาพ: United_States_Capitol_-_west_front.jpg:  / Wikimedia Commons (Public domain)",
+   "file": "img/commons-7.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "4300streetcar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ASML_air_freight_containers_in_Tainan_May_2025_1.jpg",
+   "commons_title": "File:ASML air freight containers in Tainan May 2025 1.jpg",
+   "credit": "ภาพ: 4300streetcar / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: CNBC Television",
+   "author": "CNBC Television",
+   "license_url": "https://www.youtube.com/watch?v=vwa5lEbtRA4",
+   "source_page": "https://www.youtube.com/watch?v=vwa5lEbtRA4",
+   "title": "AI chip export controls targeting China gain bipartisan momentum after Nvidia scandal",
+   "cut": [
+    64.7,
+    70.2
+   ],
+   "about": "Nvidia AI chip modules, shown by CNBC while explaining the Chip Security Act",
+   "seconds": 5.51,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-5.jpg",
+   "credit": "ภาพ: nbcnews.com",
+   "source_page": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+   "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261118-nvidia-mn-1140-1dbc8c.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Lhzss8",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SMIC%EF%BC%8CShenzhen_Factory.jpg",
+   "commons_title": "File:SMIC，Shenzhen Factory.jpg",
+   "credit": "ภาพ: Lhzss8 / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Windmemories",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20251026_Great_Hall_of_the_People.jpg",
+   "commons_title": "File:20251026 Great Hall of the People.jpg",
+   "credit": "ภาพ: Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Rareearthoxides.jpg",
+   "author": "Peggy Greb, US department of agriculture",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rareearthoxides.jpg",
+   "commons_title": "File:Rareearthoxides.jpg",
+   "credit": "ภาพ: Peggy Greb, US department of agriculture / Wikimedia Commons (Public domain)",
+   "file": "img/commons-8.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=XA14IA9REkk",
+   "source_page": "https://www.youtube.com/watch?v=XA14IA9REkk",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "cut": [
+    2.5,
+    8.0
+   ],
+   "about": "President Trump walks out of the White House, from Reuters' own report that he will not sign the chip bill (file footage, not the moment of the announcement)",
+   "seconds": 5.52,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=LjW0WJYkAOw",
+   "source_page": "https://www.youtube.com/watch?v=LjW0WJYkAOw",
+   "title": "Trump says he will sign chip-export bill into law",
+   "cut": [
+    13.5,
+    18.5
+   ],
+   "about": "Trump speaks in Palm Beach on December 24, 2026, from Reuters' report that he said he would sign the bill",
+   "seconds": 5.0,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Javils00",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+   "commons_title": "File:Grafica Nvidia B200.jpg",
+   "credit": "ภาพ: Javils00 / Wikimedia Commons (CC0)",
+   "file": "img/commons-1.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Windmemories",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20251026_Great_Hall_of_the_People.jpg",
+   "commons_title": "File:20251026 Great Hall of the People.jpg",
+   "credit": "ภาพ: Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-9.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: The Verge",
+   "source_page": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "close"
+  },
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "A large white paper document with a folded corner strides away to the right on two little ink black legs, by itself. In the middle of the page one big lime green computer chip, near the bottom one empty signature line. Behind it at the left a big ink black fountain pen lies flat and still with its coral cap on, unused. Top 42 percent and bottom 20 percent empty. Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black #121417, white, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border.",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "cover"
+  }
+ ],
+ "skipped": {
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-29T17:32:09+07:00",
+ "title": "Trump won't sign the chip export bill, but it becomes law anyway",
+ "caption_th": {
+  "hook": "ทรัมป์ไม่เซ็น กฎหมายชิปก็เดินต่อ",
+  "cards": [
+   {
+    "head": "ไม่เซ็น",
+    "text": "ทรัมป์ไม่ลงนาม แต่ปล่อยให้ร่างเป็นกฎหมาย มีผล 1 ม.ค. 2027"
+   },
+   {
+    "head": "ห้ามอะไร",
+    "text": "ห้ามขายชิป Blackwell รุ่นสูงสุดของ Nvidia ให้จีน"
+   },
+   {
+    "head": "จีนว่าไง",
+    "text": "ปักกิ่งเตือนว่าจะตอบโต้อย่างเด็ดขาด"
+   }
+  ],
+  "takeaway": "ปากกาไม่ขยับ แต่กฎหมายเดินต่อเอง"
+ },
+ "voice": "lufeng",
+ "graphics": {
+  "beat1": {
+   "type": "stages",
+   "stages": [
+    {
+     "label": "Not signed",
+     "state": "done"
+    },
+    {
+     "label": "10 days",
+     "state": "now"
+    },
+    {
+     "label": "In effect",
+     "state": "next"
+    }
+   ],
+   "cues": [
+    "ปากกา",
+    "10",
+    "มีผล"
+   ]
+  },
+  "beat3": {
+   "type": "prop",
+   "prop": "magnifier",
+   "label": "Location check"
+  },
+  "beat5": {
+   "type": "share",
+   "value": "90%",
+   "label": "Rare earths: over 90%"
+  },
+  "close": {
+   "type": "date",
+   "dates": [
+    {
+     "top": "JAN",
+     "big": "1",
+     "label": "Takes effect",
+     "note": "2027"
+    }
+   ]
+  },
+  "beat0": {
+   "type": "character",
+   "person": "Donald Trump",
+   "pose": "p16_cross_x_reject",
+   "because": "will not sign"
+  },
+  "beat4": {
+   "type": "character",
+   "person": "Donald Trump",
+   "pose": "p02_open_palm_explain",
+   "because": "Trump says the bill will decrease"
+  },
+  "beat2": {
+   "type": "character",
+   "person": "Jensen Huang",
+   "pose": "p39_hold_ai_chip",
+   "because": "Nvidia's most advanced Blackwell chips"
+  }
+ },
+ "say": {
+  "hook": "ทรัมป์ไม่เซ็น กฎหมายชิปก็เดินต่อ!",
+  "beat0": "สัปดาห์ก่อนทรัมป์บอกจะเซ็น ตอนนี้กลับคำ บอกว่ากฎหมายนี้จะทำลายความสัมพันธ์กับจีนอย่างร้ายแรง",
+  "beat1": "ปากกาไม่ขยับ แต่ถ้าสภาคองเกรสยังประชุม ครบ 10 วันก็เป็นกฎหมายเอง มีผล 1 มกราคม 2027",
+  "beat2": "ห้ามขายชิป Blackwell ตัวท็อปของ Nvidia ให้จีน และ MATCH Act ในชุดนี้ จะห้ามขายเครื่องผลิตชิปขั้นสูง",
+  "beat3": "ยังไม่จบแค่นี้! ก่อนส่งออก บริษัทต้องใส่ระบบยืนยันว่าชิป AI อยู่ที่ไหน",
+  "beat4": "แต่... ทรัมป์มองว่า แบบนี้จะยิ่งเร่งให้จีนผลิตชิปเอง",
+  "beat5": "ปักกิ่งเตือนว่าจะตอบโต้เด็ดขาด มีรายงานว่าอาจคุมแร่หายากเพิ่ม ซึ่งจีนครองการกลั่นกว่า 90%",
+  "card0": "สรุปประเด็น! หนึ่ง ทรัมป์ไม่เซ็น แต่กฎหมายเดินต่อ",
+  "card1": "สอง ห้ามขาย Blackwell ให้จีน",
+  "card2": "สาม ปักกิ่งเตือนจะตอบโต้",
+  "close": "ปากกาไม่ขยับ กฎหมายก็ยังเดินไปเอง"
+ },
+ "say_en": {
+  "hook": "Trump won't sign, but the chip law moves on!",
+  "beat0": "He said he'd sign. Now he won't, saying it seriously damages ties with China.",
+  "beat1": "No pen needed. With Congress in session, it becomes law after 10 days, effective January 1, 2027.",
+  "beat2": "It bans Nvidia's top Blackwell chips to China. The package's MATCH Act would also block advanced chipmaking tools.",
+  "beat3": "There's more! Firms must add location checks to AI chips before export.",
+  "beat4": "But Trump argues this will speed up China's own chipmaking.",
+  "beat5": "Beijing warned of resolute countermeasures. It is reportedly weighing rare-earth limits. China refines over 90% of them.",
+  "card0": "Recap! One: Trump won't sign, the law moves on.",
+  "card1": "Two: no Blackwell chips for China.",
+  "card2": "Three: Beijing warns of a response.",
+  "close": "The pen never moved. The law walks on by itself."
+ },
+ "say_zh": {
+  "hook": "特朗普不签，芯片法案照样走！",
+  "beat0": "上周他说会签，现在改口了。特朗普称这项法案会严重损害对华关系",
+  "beat1": "笔不用动：国会开会期间，满10天自动成为法律，2027年1月1日生效",
+  "beat2": "禁对华出售 Nvidia 顶级 Blackwell 芯片；MATCH Act 还将禁售造芯设备",
+  "beat3": "还没完！出口前，企业必须给 AI 芯片加上位置验证机制",
+  "beat4": "但是，特朗普认为这只会让中国更快自己造芯片",
+  "beat5": "北京曾警告将坚决反制。据报道中国考虑收紧稀土出口，全球九成以上稀土精炼在中国",
+  "card0": "总结一下！第一，特朗普不签，法案照走",
+  "card1": "第二，禁Blackwell",
+  "card2": "第三，北京警告要反制",
+  "close": "笔没有动，法律自己往前走"
+ },
+ "feel": {
+  "beat5": "serious"
+ }
+}

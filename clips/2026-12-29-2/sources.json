@@ -1,0 +1,325 @@
+{
+ "story": {
+  "title_th": "จีนเริ่มพิจารณาร่างกฎหมาย AI ฉบับแรกของประเทศ",
+  "summary_th": "ร่างกฎหมายปัญญาประดิษฐ์ของจีนเข้าสู่การพิจารณาวาระแรกของสภานิติบัญญัติสูงสุดเมื่อวันที่ 28 ธันวาคม 2026 มี 6 หมวด 81 มาตรา",
+  "title_en": "China Reviews First Draft Law on Artificial Intelligence",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lETW1uaHZkWEcwTVdIMVZDb2RjQWVodjJXU1NzTDVVQXRuU1Uybm9NZXBoby0wc0lSUnI3Q2thZU1jMnhsTTRXbUNPSDhMd0wydU5CZmpaUndKUUR1Mk1VeTVMRWRQQWNQUFM2QTZnVXpPVlZBa0FCRHVadjlINWEwalVadHMydHIzUzVhYjA0MGM?oc=5",
+  "source": "Tempo.co English",
+  "pages": [
+   "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+   "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+   "https://www.china.org.cn/2026-12/28/content_118830026.shtml"
+  ],
+  "facts": [
+   {
+    "text": "China's draft Artificial Intelligence Law was submitted to its top legislature for a first reading on Monday, December 28, 2026, at the 26th session of the 14th National People's Congress Standing Committee, which runs to December 31.",
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+   },
+   {
+    "text": "The draft has six chapters and 81 articles. It is designed as a foundational and comprehensive piece of legislation on AI development, governance and international cooperation.",
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+   },
+   {
+    "text": "The draft sets up a tiered and categorized governance mechanism, principles for AI ethics and safety, and specific rules for key AI technologies.",
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+   },
+   {
+    "text": "The draft calls for a system to prevent and address safety risks throughout the entire life cycle of AI, and a national coordination mechanism for the sector.",
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+   },
+   {
+    "text": "The draft calls for assessing AI's social impact and responding proactively, while promoting research and wider application.",
+    "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+   },
+   {
+    "text": "The draft sets legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.",
+    "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+   },
+   {
+    "text": "Xinhua did not publish the draft text. It did not say which systems count as critical AI, what the tiers are or what penalties apply.",
+    "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+   },
+   {
+    "text": "Monday's step was a first reading, not a vote, and Xinhua gave no timetable for passage.",
+    "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+   },
+   {
+    "text": "Until now China relied on targeted rules, including 2023 interim measures for generative AI services and 2025 labeling rules for AI-generated content.",
+    "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-29T06:42:47+07:00",
+ "images": [
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=Xw-UHZlcG5A",
+   "source_page": "https://www.youtube.com/watch?v=Xw-UHZlcG5A",
+   "title": "China passes law to cut homework pressure on students",
+   "cut": [
+    44.2,
+    50.2
+   ],
+   "about": "The national emblem and the front of the Great Hall of the People in Beijing, where China's legislature meets. File footage from a 2021 Reuters report on another law, used only for the building.",
+   "seconds": 6.01,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_People%27s_Congress_Building_(20200904130106).jpg",
+   "commons_title": "File:National People's Congress Building (20200904130106).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=CBSD4s9UdkM",
+   "source_page": "https://www.youtube.com/watch?v=CBSD4s9UdkM",
+   "title": "Generation AI: China unleashes the chatbots",
+   "cut": [
+    10.4,
+    16.2
+   ],
+   "about": "Hands typing to a Chinese AI chatbot on a laptop, from a September 2023 Reuters report on China letting its chatbots open to the public.",
+   "seconds": 5.81,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "中国新闻社",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E5%9B%9B%E5%B1%8A%E4%BA%8C%E6%AC%A1%E4%BC%9A%E8%AE%AE_2024.jpg",
+   "commons_title": "File:十四届二次会议 2024.jpg",
+   "credit": "ภาพ: 中国新闻社 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "S5A-0043",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Apollo_Go_Apollo_RT6_Temporary-%E7%B2%A4B55Z6%E8%AF%95_2026-12-11.jpg",
+   "commons_title": "File:(CHN-Guangdong) Apollo Go Apollo RT6 Temporary-粤B55Z6试 2026-12-11.jpg",
+   "credit": "ภาพ: S5A-0043 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=1HR7DzSnRUM",
+   "source_page": "https://www.youtube.com/watch?v=1HR7DzSnRUM",
+   "title": "Humanoid robots perform tasks at the 2026 World Robot Conference in China",
+   "cut": [
+    34.4,
+    39.9
+   ],
+   "about": "A robot arm stacking crates on a stand at the 2026 World Robot Conference in Beijing, August 2026.",
+   "seconds": 5.5,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=q4l3rzDOL-I",
+   "source_page": "https://www.youtube.com/watch?v=q4l3rzDOL-I",
+   "title": "China humanoid makers face challenge of putting robots to work",
+   "cut": [
+    59.4,
+    65.5
+   ],
+   "about": "A Unitree robot dog climbing steps at a robot show in China, from an August 2026 Reuters report.",
+   "seconds": 6.11,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg",
+   "commons_title": "File:Great Hall of the People (20200825114146).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=QuVVkg4cfdQ",
+   "source_page": "https://www.youtube.com/watch?v=QuVVkg4cfdQ",
+   "title": "World AI Conference: Humanoid robots play table tennis, do laundry in China",
+   "cut": [
+    13.3,
+    18.0
+   ],
+   "about": "A humanoid robot moving on a stand at the World AI Conference in Shanghai, July 2026.",
+   "seconds": 4.7,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=1HR7DzSnRUM",
+   "source_page": "https://www.youtube.com/watch?v=1HR7DzSnRUM",
+   "title": "Humanoid robots perform tasks at the 2026 World Robot Conference in China",
+   "cut": [
+    49.4,
+    52.3
+   ],
+   "about": "A robot and a woman passing a bag between them in a mock living room at the 2026 World Robot Conference in Beijing, August 2026.",
+   "seconds": 2.9,
+   "file": "img/video-6.mp4",
+   "review_frames": [
+    "img/video-6-review-1.jpg",
+    "img/video-6-review-2.jpg",
+    "img/video-6-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-4.jpg",
+   "credit": "ภาพ: mlq.ai",
+   "source_page": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+   "image_url": "https://mlq.ai/media/news_images/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg",
+   "commons_title": "File:Great Hall of the People (20200825114146).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_People%27s_Congress_Building_(20200904130106).jpg",
+   "commons_title": "File:National People's Congress Building (20200904130106).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "S5A-0043",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Apollo_Go_Apollo_RT6_Temporary-%E7%B2%A4B55Z6%E8%AF%95_2026-12-11.jpg",
+   "commons_title": "File:(CHN-Guangdong) Apollo Go Apollo RT6 Temporary-粤B55Z6试 2026-12-11.jpg",
+   "credit": "ภาพ: S5A-0043 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/5-4.jpg",
+   "credit": "ภาพ: mlq.ai",
+   "source_page": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+   "image_url": "https://mlq.ai/media/news_images/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "N509FZ",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg",
+   "commons_title": "File:Great Hall of the People (20200825114146).jpg",
+   "credit": "ภาพ: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "close"
+  },
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "A giant closed book stands upright like a building, seen straight from the front: one very wide plain white blank cover, lime green spine strip on the left edge, dark cream page strip on the right edge, a small coral bookmark ribbon sticking out at the bottom left. In front of its lower right corner stands one tiny cute robot, one seventh of the book's height, seen from behind, head tilted back, looking up at the book. Simple solid flat shapes: ink black round head and rounded body, white arms, a lime antenna light. No ground line. Everything above and below the book stays empty. Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black #121417, white, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border.",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "cover"
+  }
+ ]
+}
