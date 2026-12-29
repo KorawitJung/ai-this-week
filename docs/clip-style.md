@@ -34,7 +34,7 @@ Start from the story's one surprising fact and ask what it would look like as an
 
 For stories about China, security or defence, and for AI companies that compete or clash directly (owner, 2026-12-28). Inside the clip only, never on a cover.
 
-**Look in the kit first.** The owner's 20 pictures in `D:\ai-2d-clips\AI Characters` are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
+**Look in the kit first.** The owner's 20 pictures in `D:\ai-this-week\ai-2d-clips\AI Characters` are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
 
 **Have Gemini draw one** only for a pose the kit lacks, or for someone who has no fighter yet:
 
@@ -130,7 +130,7 @@ Everyone the clip mentions who is in the library is drawn, except in a gentle cl
 
 `pipeline/kit/` holds 305 pictures the owner made with Gemini or supplied (2026-12-26 and 27): `scene_` a place, `fg_` what stands in front of one, `prop_` a thing, `fx_` an effect, `ai_` an AI, `logo_` its brand's logo. Every clip shares them, so nothing is copied into a clip's folder. A drawn place, an AI, a `prop` and a drawn icon each say `Made with AI` on screen, and the closing note and the caption explain it.
 
-To change or add one, put it in `D:/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-2d-clips/cut_kit.mjs` (`cut_fighters.mjs` for the fighters), then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
+To change or add one, put it in `D:/ai-this-week/ai-2d-clips` under the names in its `prompts/Kit_*.md`, run `node D:/ai-this-week/ai-2d-clips/cut_kit.mjs` (`cut_fighters.mjs` for the fighters), then `python pipeline/motion_kit.py`. The file's name is its name in a spec.
 
 ## The AIs
 
