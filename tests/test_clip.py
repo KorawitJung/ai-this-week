@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import subprocess
 
 import pytest
@@ -1133,3 +1134,22 @@ def test_a_story_already_clipped_is_refused_and_left_out_of_stories(tmp_path, mo
 def test_a_spec_can_set_its_own_speed_and_the_rest_keep_the_default():
     assert make_clip.speed_of({}) == make_clip.VOICE_SPEED
     assert make_clip.speed_of({"speed": 1.5}) == 1.5
+
+
+COMMANDS = {"stories", "draft", "check", "render", "english", "mandarin", "fit", "prompts", "cover", "characters", "outliers", "script", "voice",
+            "add-image", "add-video", "add-infographic", "add-youtube", "add-x", "commons"}
+
+
+def test_help_lists_every_command(capsys):
+    with pytest.raises(SystemExit) as stop:
+        make_clip.main(["--help"])
+    assert stop.value.code == 0
+    shown = capsys.readouterr().out
+    assert {c for c in COMMANDS if re.search(rf"^    {c}\b", shown, re.M)} == COMMANDS
+
+
+@pytest.mark.parametrize("argv", [["prompts"], ["draft"], ["english"], ["add-image", "c1", "a.png"], ["no-such-command"], []])
+def test_a_command_without_what_it_needs_says_so(argv, capsys):
+    with pytest.raises(SystemExit) as stop:
+        make_clip.main(argv)
+    assert stop.value.code == 2 and "usage:" in capsys.readouterr().err

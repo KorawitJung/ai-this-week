@@ -13,7 +13,7 @@ import sys
 from collections import Counter
 from datetime import date, timedelta
 
-from common import compile_words, read_json, today_bkk, week_days, week_start, write_json
+from common import compile_words, read_json, today_bkk, utf8_output, week_days, week_start, write_json
 from config import CATEGORIES, DATA, HEADLINE_DAYS, PLAYERS, WEEKS_DIR
 
 PLAYER_RES = {name: compile_words(words) for name, words in PLAYERS.items()}
@@ -143,4 +143,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main())

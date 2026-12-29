@@ -71,12 +71,12 @@ def env(tmp_path):
     (root / "content" / "top5").mkdir(parents=True)
     e = {**os.environ, "AITW_ROOT": str(root), "AITW_TODAY": TODAY, "AITW_ARCHIVE_API": str(api),
          "AITW_TRENDS_RSS": str(tmp_path / "rss.xml"), "AITW_TRENDS_CSV": str(tmp_path / "hist.csv"),
-         "PYTHONIOENCODING": "utf-8"}
+         "PYTHONIOENCODING": "cp1252"}   # a Windows console: each step must print Thai anyway
     return root, e, tmp_path
 
 
 def run(step, e, *args):
-    return subprocess.run([sys.executable, str(PIPE / step), *args], env=e, capture_output=True, text=True)
+    return subprocess.run([sys.executable, str(PIPE / step), *args], env=e, capture_output=True, text=True, encoding="utf-8")
 
 
 def good_top5():
@@ -99,12 +99,12 @@ def test_collect_writes_clean_headlines_and_tags_trends(env):
     root, e, _ = env
     r = run("collect.py", e)
     assert r.returncode == 0, r.stdout + r.stderr
-    h = json.loads((root / "data" / "headlines.json").read_text())
+    h = json.loads((root / "data" / "headlines.json").read_text(encoding="utf-8"))
     urls = [x["url"] for x in h["headlines"]]
     assert len(urls) == len(set(urls)), "a link seen on two days must appear once"
     ipo = next(x for x in h["headlines"] if x["url"] == "https://e.com/2")
     assert ipo["coverage"] == 7 and ipo["date"] == "2026-11-30" and ipo["brief"]["title_th"]
-    t = json.loads((root / "data" / "thai-trends.json").read_text())["trends"]
+    t = json.loads((root / "data" / "thai-trends.json").read_text(encoding="utf-8"))["trends"]
     by_term = {x["term"]: x for x in t}
     assert by_term["chatgpt"]["ai_words"] and by_term["nvidia"]["ai_words"]
     assert by_term["เลือกตั้ง"]["blocked"] is True
@@ -126,7 +126,7 @@ def test_a_failing_trends_feed_only_warns_and_invents_nothing(env):
     r = run("collect.py", e)
     assert r.returncode == 0 and "::warning::" in r.stdout
     assert not (root / "data" / "trends").exists() or not list((root / "data" / "trends").glob("*.json"))
-    terms = {x["term"] for x in json.loads((root / "data" / "thai-trends.json").read_text())["trends"]}
+    terms = {x["term"] for x in json.loads((root / "data" / "thai-trends.json").read_text(encoding="utf-8"))["trends"]}
     assert "chatgpt" not in terms and "nvidia" in terms
 
 
@@ -134,7 +134,7 @@ def test_weekly_counts_match_the_headlines(env):
     root, e, _ = env
     run("collect.py", e)
     assert run("weekly.py", e).returncode == 0
-    w = json.loads((root / "data" / "weeks" / f"{WEEK}.json").read_text())
+    w = json.loads((root / "data" / "weeks" / f"{WEEK}.json").read_text(encoding="utf-8"))
     assert w["total"] == 6 and w["complete"] is True
     assert sum(d["total"] for d in w["by_day"]) == w["total"]
     assert w["total_last"] == 1
@@ -142,22 +142,22 @@ def test_weekly_counts_match_the_headlines(env):
     assert names["Anthropic"]["this"] == 1 and names["Google"]["this"] == 1
     assert [x["term"] for x in w["thai_trends"]["ai_touched"]] == ["nvidia"]
     assert w["top_stories"][0]["url"] == "https://e.com/2"
-    current = json.loads((root / "data" / "weeks" / "2026-12-06.json").read_text())
+    current = json.loads((root / "data" / "weeks" / "2026-12-06.json").read_text(encoding="utf-8"))
     assert current["complete"] is False
 
 
 def test_good_top5_passes_and_reaches_the_site(env):
     root, e, _ = env
-    (root / "content" / "top5" / f"{WEEK}.json").write_text(json.dumps(good_top5(), ensure_ascii=False))
+    (root / "content" / "top5" / f"{WEEK}.json").write_text(json.dumps(good_top5(), ensure_ascii=False), encoding="utf-8")
     full_run(root, e)
     r = run("check_top5.py", e)
     assert r.returncode == 0, r.stdout
     site = root / "site"
-    week = json.loads((site / "data" / "weeks" / f"{WEEK}.json").read_text())
+    week = json.loads((site / "data" / "weeks" / f"{WEEK}.json").read_text(encoding="utf-8"))
     assert week["top5"]["cover_en"] == "Cover"
-    index = json.loads((site / "data" / "index.json").read_text())
+    index = json.loads((site / "data" / "index.json").read_text(encoding="utf-8"))
     assert index["default_week"] == WEEK and index["current_week"] == "2026-12-06"
-    public = json.loads((site / "data" / "thai-trends.json").read_text())["trends"]
+    public = json.loads((site / "data" / "thai-trends.json").read_text(encoding="utf-8"))["trends"]
     assert all("เลือกตั้ง" != t["term"] for t in public), "blocked topics never reach the site"
     assert (site / "index.html").exists() and (site / "carousel.html").exists()
 
@@ -179,7 +179,7 @@ def test_bad_top5_is_refused(env, change, expect):
     top = copy.deepcopy(good_top5())
     change(top)
     path = root / "content" / "top5" / f"{WEEK}.json"
-    path.write_text(json.dumps(top, ensure_ascii=False))
+    path.write_text(json.dumps(top, ensure_ascii=False), encoding="utf-8")
     r = run("check_top5.py", e, str(path))
     assert r.returncode == 1 and expect in r.stdout, r.stdout
 
@@ -190,7 +190,7 @@ def test_money_story_with_the_flag_passes(env):
     top = good_top5()
     top["items"][3].update(what_en="Its stock jumped 10%", money=True)
     path = root / "content" / "top5" / f"{WEEK}.json"
-    path.write_text(json.dumps(top, ensure_ascii=False))
+    path.write_text(json.dumps(top, ensure_ascii=False), encoding="utf-8")
     assert run("check_top5.py", e, str(path)).returncode == 0
 
 

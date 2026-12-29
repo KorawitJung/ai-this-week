@@ -25,6 +25,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import utf8_output  # noqa: E402
 from make_clip import OUT, ROOT, SPECS, load_dotenv  # noqa: E402
 from upload_youtube import IN_COMMENT, require_merged  # noqa: E402
 
@@ -196,8 +197,6 @@ def post(clip_id: str, api=call, dry_run: bool = False, sources: bool = True) ->
 
 
 def main(argv: list[str]) -> int:
-    for stream in (sys.stdout, sys.stderr):   # a Windows console may not be UTF-8
-        stream.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check")
@@ -219,4 +218,5 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main(sys.argv[1:]))
