@@ -6,7 +6,7 @@ This repository makes two things:
 - **A website** in Thai and English that counts how much AI was in the news each week, who made it, and whether AI turned up in what Thailand searched on Google.
 
 **Site:** https://korawitjung.github.io/ai-this-week/
-**Studio (carousel slides and captions of past Top 5s, not linked from the site):** https://korawitjung.github.io/ai-this-week/studio.html
+**Studio (empty since 2026-12-29: the Top 5 stopped, so its carousel slides were removed):** https://korawitjung.github.io/ai-this-week/studio.html
 
 GitHub Actions does the daily work, so there is no server. Clips are made in Claude Code on the owner's computer, with the voice Long An Lu Feng (Qwen, read in chat) in Thai and the free Andrew voice (edge-tts) on the extra tracks.
 
@@ -102,7 +102,6 @@ A clip also shows the owner's 2D drawing of each person it mentions who is in th
 pip install -r requirements.txt
 python -m playwright install chromium
 python pipeline/collect.py && python pipeline/weekly.py && python pipeline/build_site.py
-python pipeline/render_carousel.py
 python -m http.server -d site 8000
 pytest -q tests
 ```

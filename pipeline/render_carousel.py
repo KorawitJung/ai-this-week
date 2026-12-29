@@ -5,8 +5,8 @@
 Needs the built site/ and Playwright with Chromium. Writes, per week and language:
   carousel/<week>/<lang>-01.png ... -07.png   1080x1350 slides (cover, five stories, follow)
   carousel/<week>/caption-<lang>.txt          a ready-to-paste caption with hashtags
-and carousel/index.json, which the studio page reads. carousel/ is committed, so a week is
-rendered once and again only if its Top 5 changes. The whole folder is then copied into site/.
+and carousel/index.json, which the studio page reads. The daily job stopped running this
+on 2026-12-29 and carousel/ left the repository, because the weekly Top 5 stopped. The folder is copied into site/.
 """
 
 from __future__ import annotations
