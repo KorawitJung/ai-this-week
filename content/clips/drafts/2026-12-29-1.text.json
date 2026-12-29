@@ -1,0 +1,135 @@
+{
+ "title": "Trump won't sign the chip export bill, but it becomes law anyway",
+ "beats": [
+  "Trump reverses and will not sign",
+  "No signature in 10 days makes it law",
+  "Blackwell chips barred from China",
+  "Chips need location checks before export",
+  "Trump: China will build its own faster",
+  "Beijing warned of countermeasures"
+ ],
+ "graphics": {
+  "beat1": {
+   "type": "stages",
+   "stages": [
+    {
+     "label": "Not signed",
+     "state": "done"
+    },
+    {
+     "label": "10 days",
+     "state": "now"
+    },
+    {
+     "label": "In effect",
+     "state": "next"
+    }
+   ],
+   "cues": [
+    "ปากกา",
+    "10",
+    "มีผล"
+   ]
+  },
+  "beat3": {
+   "type": "prop",
+   "prop": "magnifier",
+   "label": "Location check"
+  },
+  "beat5": {
+   "type": "share",
+   "value": "90%",
+   "label": "Rare earths: over 90%"
+  },
+  "close": {
+   "type": "date",
+   "dates": [
+    {
+     "top": "JAN",
+     "big": "1",
+     "label": "Takes effect",
+     "note": "2027"
+    }
+   ]
+  },
+  "beat0": {
+   "type": "character",
+   "person": "Donald Trump",
+   "pose": "p16_cross_x_reject",
+   "because": "will not sign"
+  },
+  "beat4": {
+   "type": "character",
+   "person": "Donald Trump",
+   "pose": "p02_open_palm_explain",
+   "because": "Trump says the bill will decrease"
+  },
+  "beat2": {
+   "type": "character",
+   "person": "Jensen Huang",
+   "pose": "p39_hold_ai_chip",
+   "because": "Nvidia's most advanced Blackwell chips"
+  }
+ },
+ "caption_th": {
+  "hook": "ทรัมป์ไม่เซ็น กฎหมายชิปก็เดินต่อ",
+  "cards": [
+   {
+    "head": "ไม่เซ็น",
+    "text": "ทรัมป์ไม่ลงนาม แต่ปล่อยให้ร่างเป็นกฎหมาย มีผล 1 ม.ค. 2027"
+   },
+   {
+    "head": "ห้ามอะไร",
+    "text": "ห้ามขายชิป Blackwell รุ่นสูงสุดของ Nvidia ให้จีน"
+   },
+   {
+    "head": "จีนว่าไง",
+    "text": "ปักกิ่งเตือนว่าจะตอบโต้อย่างเด็ดขาด"
+   }
+  ],
+  "takeaway": "ปากกาไม่ขยับ แต่กฎหมายเดินต่อเอง"
+ },
+ "say": {
+  "hook": "ทรัมป์ไม่เซ็น กฎหมายชิปก็เดินต่อ!",
+  "beat0": "สัปดาห์ก่อนทรัมป์บอกจะเซ็น ตอนนี้กลับคำ บอกว่ากฎหมายนี้จะทำลายความสัมพันธ์กับจีนอย่างร้ายแรง",
+  "beat1": "ปากกาไม่ขยับ แต่ถ้าสภาคองเกรสยังประชุม ครบ 10 วันก็เป็นกฎหมายเอง มีผล 1 มกราคม 2027",
+  "beat2": "ห้ามขายชิป Blackwell ตัวท็อปของ Nvidia ให้จีน และ MATCH Act ในชุดนี้ จะห้ามขายเครื่องผลิตชิปขั้นสูง",
+  "beat3": "ยังไม่จบแค่นี้! ก่อนส่งออก บริษัทต้องใส่ระบบยืนยันว่าชิป AI อยู่ที่ไหน",
+  "beat4": "แต่... ทรัมป์มองว่า แบบนี้จะยิ่งเร่งให้จีนผลิตชิปเอง",
+  "beat5": "ปักกิ่งเตือนว่าจะตอบโต้เด็ดขาด มีรายงานว่าอาจคุมแร่หายากเพิ่ม ซึ่งจีนครองการกลั่นกว่า 90%",
+  "card0": "สรุปประเด็น! หนึ่ง ทรัมป์ไม่เซ็น แต่กฎหมายเดินต่อ",
+  "card1": "สอง ห้ามขาย Blackwell ให้จีน",
+  "card2": "สาม ปักกิ่งเตือนจะตอบโต้",
+  "close": "ปากกาไม่ขยับ กฎหมายก็ยังเดินไปเอง"
+ },
+ "say_en": {
+  "hook": "Trump won't sign, but the chip law moves on!",
+  "beat0": "He said he'd sign. Now he won't, saying it seriously damages ties with China.",
+  "beat1": "No pen needed. With Congress in session, it becomes law after 10 days, effective January 1, 2027.",
+  "beat2": "It bans Nvidia's top Blackwell chips to China. The package's MATCH Act would also block advanced chipmaking tools.",
+  "beat3": "There's more! Firms must add location checks to AI chips before export.",
+  "beat4": "But Trump argues this will speed up China's own chipmaking.",
+  "beat5": "Beijing warned of resolute countermeasures. It is reportedly weighing rare-earth limits. China refines over 90% of them.",
+  "card0": "Recap! One: Trump won't sign, the law moves on.",
+  "card1": "Two: no Blackwell chips for China.",
+  "card2": "Three: Beijing warns of a response.",
+  "close": "The pen never moved. The law walks on by itself."
+ },
+ "say_zh": {
+  "hook": "特朗普不签，芯片法案照样走！",
+  "beat0": "上周他说会签，现在改口了。特朗普称这项法案会严重损害对华关系",
+  "beat1": "笔不用动：国会开会期间，满10天自动成为法律，2027年1月1日生效",
+  "beat2": "禁对华出售 Nvidia 顶级 Blackwell 芯片；MATCH Act 还将禁售造芯设备",
+  "beat3": "还没完！出口前，企业必须给 AI 芯片加上位置验证机制",
+  "beat4": "但是，特朗普认为这只会让中国更快自己造芯片",
+  "beat5": "北京曾警告将坚决反制。据报道中国考虑收紧稀土出口，全球九成以上稀土精炼在中国",
+  "card0": "总结一下！第一，特朗普不签，法案照走",
+  "card1": "第二，禁Blackwell",
+  "card2": "第三，北京警告要反制",
+  "close": "笔没有动，法律自己往前走"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "beat5": "serious"
+ }
+}

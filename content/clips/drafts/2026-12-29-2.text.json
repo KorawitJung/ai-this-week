@@ -1,0 +1,119 @@
+{
+ "title": "China starts reviewing its first draft AI law, 81 articles",
+ "beats": [
+  "First reading: six chapters, 81 articles",
+  "From separate rules to one broad draft",
+  "Tiered control, with rules for key AI",
+  "Liability for failing safety duties",
+  "Safety across AI's whole life cycle",
+  "Not law yet: first reading only"
+ ],
+ "graphics": {
+  "beat1": {
+   "type": "timeline",
+   "points": [
+    {
+     "date": "2023",
+     "label": "Gen AI rules"
+    },
+    {
+     "date": "2025",
+     "label": "AI labels"
+    },
+    {
+     "date": "2026",
+     "label": "AI law draft"
+    }
+   ],
+   "at": 2
+  },
+  "beat5": {
+   "type": "stages",
+   "stages": [
+    {
+     "label": "First reading",
+     "state": "now"
+    },
+    {
+     "label": "Vote",
+     "state": "next"
+    },
+    {
+     "label": "Law",
+     "state": "next"
+    }
+   ],
+   "cues": [
+    "วาระแรก",
+    "โหวต",
+    "กำหนด"
+   ]
+  },
+  "close": {
+   "type": "prop",
+   "prop": "bill",
+   "label": "Draft AI law"
+  }
+ },
+ "caption_th": {
+  "hook": "จีนร่างกฎหมาย AI ฉบับแรก 81 มาตรา",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "สภานิติบัญญัติสูงสุดของจีนพิจารณาวาระแรก 6 หมวด 81 มาตรา"
+   },
+   {
+    "head": "คุมยังไง",
+    "text": "คุมตามระดับและประเภท ผู้ละเลยความปลอดภัยต้องรับผิด"
+   },
+   {
+    "head": "สถานะ",
+    "text": "ยังไม่เป็นกฎหมาย ยังไม่โหวต และไม่มีกำหนดเวลา"
+   }
+  ],
+  "takeaway": "จากกติกาแยกเรื่อง สู่ร่างกฎหมายเล่มเดียว"
+ },
+ "say": {
+  "hook": "จีนร่างกฎหมาย AI ฉบับแรกแล้ว! มี 81 มาตรา",
+  "beat0": "28 ธันวาคม สภานิติบัญญัติสูงสุดของจีนพิจารณาวาระแรก ร่างนี้มี 6 หมวด",
+  "beat1": "เดิมกติกาเหมือนป้ายคนละจุด ทั้งกฎ generative AI ปี 2023 และกฎติดฉลากปี 2025 คราวนี้ร่างเดียวคุมภาพรวม",
+  "beat2": "AI จะถูกคุมตามระดับและประเภท พร้อมกฎเฉพาะสำหรับเทคโนโลยี AI ตัวสำคัญ",
+  "beat3": "ยังไม่จบแค่นี้! ใครไม่ทำหน้าที่ด้านความปลอดภัย ต้องรับผิดตามกฎหมาย",
+  "beat4": "ความปลอดภัยต้องดูแลตลอดอายุของ AI พร้อมส่งเสริมให้ใช้กว้างขึ้น",
+  "beat5": "แต่... นี่แค่วาระแรก ยังไม่โหวต สื่อทางการจีนไม่ได้เผยแพร่ตัวร่าง บทลงโทษหรือกำหนดผ่าน",
+  "card0": "สรุปประเด็น! หนึ่ง ร่างกฎหมาย AI จีนมี 81 มาตรา",
+  "card1": "สอง คุม AI ตามระดับ",
+  "card2": "สาม ยังเป็นแค่ร่าง ไม่ใช่กฎหมาย",
+  "close": "จากป้ายคนละจุด จีนกำลังเขียนกติกาเป็นเล่มเดียว"
+ },
+ "say_en": {
+  "hook": "China has its first draft AI law! 81 articles.",
+  "beat0": "On December 28, China's top legislature began its first reading. It has six chapters.",
+  "beat1": "Until now, rules were scattered signs: generative AI in 2023, labels in 2025. Now comes one broad draft.",
+  "beat2": "The plan: control by tier and category, with specific rules for key AI.",
+  "beat3": "There's more! Whoever fails safety duties would face legal liability.",
+  "beat4": "Safety covers AI's whole life cycle, while wider use is still promoted.",
+  "beat5": "But it isn't law: first reading, no vote. State media gave no full text, penalties or timetable.",
+  "card0": "Recap! One: China's draft AI law has 81 articles.",
+  "card1": "Two: AI controlled by tier.",
+  "card2": "Three: a draft, not a law.",
+  "close": "From scattered signs, China is writing a single rulebook."
+ },
+ "say_zh": {
+  "hook": "中国首部人工智能法草案来了！共81条",
+  "beat0": "12月28日，中国最高立法机关对草案进行一审，全文共6章",
+  "beat1": "以前规则像分散的路牌：2023年管生成式 AI，2025年管内容标识。现在有了一部综合性草案",
+  "beat2": "思路是分级分类治理，并对关键 AI 技术作专门规定",
+  "beat3": "还没完！不履行安全义务的，草案规定要承担法律责任",
+  "beat4": "安全要覆盖 AI 全生命周期，同时推动更广泛的应用",
+  "beat5": "但是，它还不是法律：只是一审，没有表决。官方媒体未公布全文，也未说明处罚和时间表",
+  "card0": "总结一下！第一，中国 AI 法草案共81条",
+  "card1": "第二，AI 分级治理",
+  "card2": "第三，仍是草案，不是法律",
+  "close": "从分散的路牌，到中国正在写的一本规则书"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "beat3": "serious"
+ }
+}
