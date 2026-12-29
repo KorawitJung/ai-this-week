@@ -34,7 +34,7 @@ Start from the story's one surprising fact and ask what it would look like as an
 
 For stories about China, security or defence, and for AI companies that compete or clash directly (owner, 2026-12-28). Inside the clip only, never on a cover.
 
-**Look in the kit first.** The owner's 20 pictures in `D:\ai-this-week\ai-2d-clips\AI Characters` are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
+**Look in the kit first.** The owner's 20 pictures, `D:\ai-this-week\ai-2d-clips\raw\Fighter_*.jpg`, are already cut out there: poses and names are under The AIs, below. Claude is orange, ChatGPT green, Gemini blue, Grok black.
 
 **Have Gemini draw one** only for a pose the kit lacks, or for someone who has no fighter yet:
 
