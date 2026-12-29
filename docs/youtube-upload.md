@@ -53,7 +53,7 @@ The first command shows the title and description and sends nothing. The second 
 .venv\Scripts\python pipeline\upload_youtube.py thumbnail 2026-12-13-3
 ```
 
-The first command puts `cover.jpg` on every uploaded clip that has no `"thumbnail": true` in its `youtube.json`; the second does one clip. Only a cover identical to the one on `main` is sent. To send a changed cover, delete that line from `youtube.json` and run it again. The cover's headline is large English with the Thai headline small below it (owner, 2026-12-22).
+The first command puts `cover.jpg` on every uploaded clip that has no `"thumbnail": true` in its `youtube.json`; the second does one clip. Only a cover identical to the one on `main` is sent. To send a changed cover, delete that line from `youtube.json` and run it again. The cover carries one short Thai title and no second line (owner, 2026-12-28); its rules are in `.claude/skills/ai-news-clips/SKILL.md`, The cover.
 
 ## What it does
 
