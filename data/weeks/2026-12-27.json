@@ -3,10 +3,10 @@
  "week_end": "2027-01-02",
  "complete": false,
  "computed": "2026-12-29",
- "days_with_headlines": 2,
- "total": 131,
+ "days_with_headlines": 3,
+ "total": 283,
  "total_last": 1000,
- "sources": 90,
+ "sources": 177,
  "by_day": [
   {
    "date": "2026-12-27",
@@ -24,30 +24,30 @@
   },
   {
    "date": "2026-12-28",
-   "total": 19,
+   "total": 141,
    "counts": {
-    "Business": 1,
-    "Models & Research": 1,
-    "Policy & Society": 4,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 1,
-    "Thailand": 8,
-    "General": 4
+    "Business": 6,
+    "Models & Research": 3,
+    "Policy & Society": 23,
+    "Products": 6,
+    "Health & Science": 6,
+    "Chips & Hardware": 13,
+    "Thailand": 35,
+    "General": 49
    }
   },
   {
    "date": "2026-12-29",
-   "total": 0,
+   "total": 30,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
-    "Health & Science": 0,
+    "Business": 6,
+    "Models & Research": 3,
+    "Policy & Society": 6,
+    "Products": 2,
+    "Health & Science": 2,
     "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Thailand": 4,
+    "General": 7
    }
   },
   {
@@ -110,46 +110,59 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 9,
+   "this": 20,
    "last": 72
   },
   {
    "name": "Models & Research",
-   "this": 8,
+   "this": 13,
    "last": 88
   },
   {
    "name": "Policy & Society",
-   "this": 8,
+   "this": 33,
    "last": 105
   },
   {
    "name": "Products",
-   "this": 7,
+   "this": 15,
    "last": 77
   },
   {
    "name": "Health & Science",
-   "this": 2,
+   "this": 10,
    "last": 26
   },
   {
    "name": "Chips & Hardware",
-   "this": 9,
+   "this": 21,
    "last": 61
   },
   {
    "name": "Thailand",
-   "this": 54,
+   "this": 85,
    "last": 281
   },
   {
    "name": "General",
-   "this": 34,
+   "this": 86,
    "last": 290
   }
  ],
  "players": [
+  {
+   "name": "Anthropic",
+   "this": 3,
+   "last": 31,
+   "top": {
+    "date": "2026-12-28",
+    "title": "'Am I Doing The Right Thing Here?' Anthropic CEO Asks His Own AI",
+    "source": "NDTV",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9kSVpIVzJ1MFVlaHRGbUxnSFVPMUxpSTUyZWxTbGt2bTFfSXYyT2pKN1B6enBKQXhWaDE0NDAtNVNUb0VWZXBwTzdTaTBHRXFXQmtTQ1lWTDBsRWZxalhFMU1QMVFZTmdmMk9HSWN0aUIyLVduUkJtd3doWS1xRzktOHBMSmFQdjhJN0VvclZNamxIci1sTnU3YkhfQXl4Mlpjb0pRTll6TlhXT1FTQTZ3VVVyUdIBvgFBVV95cUxOd2VHb2tlS0hlcmlFby05c2RQODVmQjBpNTVMUlEyQ01ucGdHUnBNZmZHZEFmakNLRE1sQ193TFg1UWo0dkN3emJwMjZQMHhvT3dfWUxIMnh0RUdxRW1iRHZGTHdyNk1yWXUwV1gwNURqU2xBclBzTzJBc0FQenlJN2djVXVIZXNMWjRTOWtKSHM3TWpnSFFSWnhGMW9NQmZrNTlrNmhIRkFvbUpYMHpFOHZ1VmVUVDJta3ZkQTJR?oc=5"
+   }
+  },
   {
    "name": "DeepSeek",
    "this": 3,
@@ -177,16 +190,16 @@
    }
   },
   {
-   "name": "Anthropic",
-   "this": 2,
-   "last": 31,
+   "name": "OpenAI",
+   "this": 3,
+   "last": 44,
    "top": {
-    "date": "2026-12-27",
-    "title": "เจ้าของ Alipay เปิดตัว AI ใหม่ ห้าม Anthropic ใช้ คาดเอาคืนที่จำกัดจีนใช้ Claude",
-    "source": "Siam Blockchain",
-    "category": "Thailand",
+    "date": "2026-12-29",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "source": "TechCrunch",
+    "category": "Business",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1ZuOS04WndGY2pHcWlKbThDTXFhY2paSVlTZWZWQllpZHBZLWdDNGdZY2hVbjEzYzZhNEYyZy1jZTl4cEJHUzdfdkJpdnByNWxYd2s3bVltUHN5MUdLa0VkdElHYUswd0pfUV85YjVPLTVPbi16MzRhZlNPNEYzalFR?oc=5"
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
    }
   },
   {
@@ -217,6 +230,45 @@
    }
   },
   {
+   "name": "Microsoft",
+   "this": 2,
+   "last": 10,
+   "top": {
+    "date": "2026-12-28",
+    "title": "ลองใช้ AI แล้ว แต่ทีมยังทำงานเหมือนเดิม ต้องเปลี่ยนอะไร? | Ingram Micro × Microsoft Cloud",
+    "source": "Techsauce",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ldjRTenVQSmhXeXB4aEJMTDVxdWxRajl3UU03N0NkeUVZeGJIeE8za1JLMjFSUGZwdU14R0hZQ2VhLXM5WlBTbHdUbW9WaU1wX3dsV0c1bm4taGRPdVJLWWVzOG9YZkpxUjU0Nl9kMW9TY3FW?oc=5"
+   }
+  },
+  {
+   "name": "Alibaba / Qwen",
+   "this": 1,
+   "last": 2,
+   "top": {
+    "date": "2026-12-28",
+    "title": "Baidu, Tencent, Alibaba and ByteDance Pull Back Standalone AI Agent Platforms",
+    "source": "Pandaily",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 1,
+   "last": 11,
+   "top": {
+    "date": "2026-12-29",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "source": "Amazon Web Services",
+    "category": "Products",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5"
+   }
+  },
+  {
    "name": "Huawei",
    "this": 1,
    "last": 7,
@@ -228,48 +280,29 @@
     "coverage": 1,
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5"
    }
-  },
-  {
-   "name": "Mistral",
-   "this": 1,
-   "last": 1,
-   "top": {
-    "date": "2026-12-27",
-    "title": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users",
-    "source": "French Breaches",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5"
-   }
-  },
-  {
-   "name": "OpenAI",
-   "this": 1,
-   "last": 44,
-   "top": {
-    "date": "2026-12-27",
-    "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-    "source": "The New York Times",
-    "category": "General",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5"
-   }
-  },
-  {
-   "name": "Samsung",
-   "this": 1,
-   "last": 2,
-   "top": {
-    "date": "2026-12-27",
-    "title": "SK hynix เร่งผลิตชิป HBM4E ชิงตลาด AI ก่อน Samsung",
-    "source": "วารสารการเงินธนาคาร",
-    "category": "Thailand",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15RHJwY0MzZE5KVzN1cGdCTWVWZ0M4c3FDLVdHb3pOdmZDUUxHd3p3VU9Hc0N3Q285VmpRVmVZNlBDR1dNNXdtaThZdHByWTRpVTVQOQ?oc=5"
-   }
   }
  ],
  "rising_words": [
+  {
+   "word": "draft",
+   "this": 5,
+   "last": 1
+  },
+  {
+   "word": "management",
+   "this": 4,
+   "last": 0
+  },
+  {
+   "word": "news1",
+   "this": 6,
+   "last": 2
+  },
+  {
+   "word": "units",
+   "this": 4,
+   "last": 0
+  },
   {
    "word": "output",
    "this": 4,
@@ -277,6 +310,38 @@
   }
  ],
  "top_stories": [
+  {
+   "date": "2026-12-28",
+   "title": "China's first draft AI law seeks to balance development and safety",
+   "source": "MLex",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzV3eVdQbF9DalJsMVJubTl4dzZZY3RfRlRYX09oSDE0bFluQnh1a3paRWVnWkZ3WkhIRHRXTjc2MnlRaS0xYXRheUpRZVlRRlIxX2ZkTDZ5X05HOHJRalBpZFc3aWxfVktacnZsWUpSdXVuZUJvTUlacHByVHdkUTdKOWRKUlVJcnh3cTJmRmpiX2RYeThfekxhcVhvdmROLVY5dDBObEpTYUwtbUtmQXAyQmMxX2I3VHpEbXBnU1RMZ19ycFpfcWJOaXMwb1HSAVpBVV95cUxOSXRZRHZORlhuWUxNcGRlNkU5YVF1amNCOTlfSm01Y3Nlc2MzWE5vSkRqSjI3SjNqeW1rT19BdFJ4UXhGcFYzOHd0dHFmNDJDLUZGcVFKUE5fOHc?oc=5"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "China unveils landmark draft law on artificial intelligence",
+   "source": "Anadolu Ajansı",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1lYdFlzNE9iRE5HN0Y1cXoyWkxFZUZJZzRCN3dBYWgzUWE0Mkszb2p4ZHZnOHhOcVU5cXF5UzVvYTZDZWRfcU5WbTdxN0VzMVNzdTB6Z3ZPSlYtQ0JIUVpPMlJHa0JNa19UVmczWnUyTWJBLXFQaVlfbkMybE05Zk03VjRFY0N0ZlBKb2JqSXZRMjl4dTdKU0JrZTA?oc=5"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "China reviews draft AI law to balance innovation and security",
+   "source": "سانا",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uMkEyVzlXd2JLREpQR253YWlwakZ4bzBhY1RYcGVHTXp2Tk9kd0ZsVkpDbVY2dEVhbEFpRjdOaktzZVRmWjBQdnJlSEdlb0RyUGhn?oc=5"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "China Reviews First Draft Law on Artificial Intelligence",
+   "source": "Tempo.co English",
+   "category": "Policy & Society",
+   "coverage": 4,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lETW1uaHZkWEcwTVdIMVZDb2RjQWVodjJXU1NzTDVVQXRuU1Uybm9NZXBoby0wc0lSUnI3Q2thZU1jMnhsTTRXbUNPSDhMd0wydU5CZmpaUndKUUR1Mk1VeTVMRWRQQWNQUFM2QTZnVXpPVlZBa0FCRHVadjlINWEwalVadHMydHIzUzVhYjA0MGM?oc=5"
+  },
   {
    "date": "2026-12-27",
    "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
@@ -310,6 +375,14 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NHpaRENMTDliaEZiNjRmVDAzZEJGcGV6a2V1TGVCbG9uZ1puOTV3NzRBVGtWQ3p4aUpjOWQ0bEZpeWZRY1g2ekcwcnBPOEhnTzRNa3NIbkQ2VzhBWXhsSmcwYlBkbkJMaGpmSlI4T2NsQ3AzLVplZ1Jn?oc=5"
   },
   {
+   "date": "2026-12-28",
+   "title": "Beijing leads China in humanoid robot shipments in 2026",
+   "source": "International Web Portal of Beijing",
+   "category": "Chips & Hardware",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWVlYzJ5UVlJbGYyTlpFSm4xVmkwZThlRWdIcUpNeVZsTVFwZGNPRlpDSzU5cjZSeVRTeDdzRERyRE1mOGIwSkNDZVJpc0xaZ1hzRXExRFpfU3E1MHhCb3c5TjloUHNvNmZrU2YxdGJpRkJtX1VPVGxnSnlRT1hXSXFUVnlSZ0FxY3NtalFKOWV6cjg?oc=5"
+  },
+  {
    "date": "2026-12-27",
    "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
    "source": "Security Affairs",
@@ -333,55 +406,28 @@
    "category": "General",
    "coverage": 2,
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "source": "TechCrunch",
-   "category": "Products",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "title_th": "งานวิจัยพบแชตบอต AI ทิ้งคำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "source": "TechCrunch",
-   "category": "Business",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "title_th": "แฮกเกอร์เกาหลีเหนือใช้ AI และวิศวกรรมสังคมโจมตีคริปโต"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-   "source": "SCMP Tech",
-   "category": "Business",
-   "coverage": 1,
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-   "title_th": "แฮกเกอร์ใช้ AI เจาะระบบเชื่อมต่อการชำระเงินองค์กรของจีน บริษัทหนึ่งเสียหายหลายล้านหยวน"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "ส่งออกไทยทำสถิติโต 29.7% สูงสุดรอบ 65 เดือน รับกระแสลงทุน AI ดันอิเล็กทรอนิก | The Better",
-   "source": "LINE TODAY",
-   "category": "Thailand",
-   "coverage": 1,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdjNoemFZSnppcVRjcDJHZEw0ZlJLRmxnY2NnYmJ5MmUyMnNtYk9aR3laQjA4RGlYc0NnRV9mNjh5bVNNQW81Smx0OEh3M2RFRjJYMnpn?oc=5",
-   "title_th": "ส่งออกไทยโตสูงสุดรอบ 65 เดือน ที่ 29.7% ได้อานิสงส์การลงทุน AI ดันอิเล็กทรอนิกส์"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "source": "TechCrunch",
-   "category": "Policy & Society",
-   "coverage": 1,
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "title_th": "ทรัมป์เตือนพรรครีพับลิกัน ร่างกฎหมายคุมส่งออกชิปอาจทำให้จีนโจมตีไต้หวันได้"
   }
  ],
  "briefed": [
   {
+   "date": "2026-12-29",
+   "title": "Can a word-guessing game keep AI under control?",
+   "source": "TechCrunch",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "title_th": "Perplexity เสนอวิธีวัดขีดความสามารถของโมเดล AI ระดับแนวหน้า แต่นักวิจัยเห็นจุดบอด"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "title_th": "AI ยังไม่ทำให้ตลาดงานล่มสลาย แต่กดดันโปรแกรมเมอร์รุ่นจูเนียร์ และอาจเพิ่มความต้องการด้านความปลอดภัยไซเบอร์"
+  },
+  {
    "date": "2026-12-28",
    "title": "ส่งออกไทยทำสถิติโต 29.7% สูงสุดรอบ 65 เดือน รับกระแสลงทุน AI ดันอิเล็กทรอนิก | The Better",
    "source": "LINE TODAY",
@@ -398,6 +444,24 @@
    "coverage": 1,
    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "title_th": "ทรัมป์เตือนพรรครีพับลิกัน ร่างกฎหมายคุมส่งออกชิปอาจทำให้จีนโจมตีไต้หวันได้"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "source": "The Verge",
+   "category": "Policy & Society",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "title_th": "ทรัมป์ไม่ลงนามร่างกฎหมายคุมส่งออกชิป AI แต่จะปล่อยให้มีผลบังคับใช้"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
+   "title_th": "Tencent ซื้อชิปและบริการจาก Enflame 322 ล้านดอลลาร์ และคาดสั่งเพิ่มถึงปี 2028"
   },
   {
    "date": "2026-12-28",
@@ -407,6 +471,15 @@
    "coverage": 1,
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
    "title_th": "Google เพิ่มระบบป้องกันไม่ให้ Gemini ช่วยทำให้การเข้ารหัสอ่อนแอลง"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+   "source": "Pandaily",
+   "category": "Chips & Hardware",
+   "coverage": 1,
+   "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+   "title_th": "Dexmal เปิดโอเพนซอร์ส DM1-Flash โมเดลพื้นฐานสำหรับหุ่นยนต์ขนาด 5 พันล้านพารามิเตอร์"
   },
   {
    "date": "2026-12-27",
@@ -447,7 +520,7 @@
  ],
  "thai_trends": {
   "days_with_data": 3,
-  "searches": 37,
+  "searches": 51,
   "ai_touched": [],
   "top": [
    {
@@ -486,6 +559,11 @@
     "traffic": 5000
    },
    {
+    "date": "2026-12-29",
+    "term": "โปร์ตู พบ นาซิอองนาล",
+    "traffic": 2000
+   },
+   {
     "date": "2026-12-27",
     "term": "บัตรสวัสดิการแห่งรัฐ",
     "traffic": 2000
@@ -493,11 +571,6 @@
    {
     "date": "2026-12-27",
     "term": "newcastle vs man city",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "อัล นาสร์ ริยาด พบ อัลวัศล์",
     "traffic": 2000
    }
   ]
