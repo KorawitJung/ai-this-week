@@ -1,0 +1,165 @@
+{
+ "title": "Anthropic turns off a Claude test that collected device details",
+ "beats": [
+  "Test ran in Claude desktop, Dec 15-27",
+  "A developer found the Umber Finch module",
+  "It collected hashed IDs and device details",
+  "Anthropic admits the code was too broad",
+  "It says it did not read chats or files",
+  "Test off, collected data being deleted",
+  "Mobile apps had similar code"
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "date",
+   "dates": [
+    {
+     "top": "DEC",
+     "big": "15",
+     "label": "Start"
+    },
+    {
+     "top": "DEC",
+     "big": "27",
+     "label": "End"
+    }
+   ]
+  },
+  "beat1": {
+   "type": "prop",
+   "prop": "magnifier",
+   "label": "Umber Finch"
+  },
+  "beat2": {
+   "type": "cards",
+   "cards": [
+    {
+     "icon": "key",
+     "label": "Hashed IDs"
+    },
+    {
+     "icon": "chip",
+     "label": "Hardware"
+    },
+    {
+     "icon": "shield",
+     "label": "Antivirus"
+    },
+    {
+     "icon": "globe",
+     "label": "VPN"
+    },
+    {
+     "icon": "clock",
+     "label": "Time zone"
+    }
+   ]
+  },
+  "beat4": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Bulk accounts"
+    },
+    {
+     "icon": "box",
+     "label": "Resold"
+    }
+   ],
+   "join": "arrow"
+  },
+  "beat5": {
+   "type": "switch",
+   "label": "Test",
+   "to": "off",
+   "items": [
+    "Collection"
+   ]
+  },
+  "beat6": {
+   "type": "apps",
+   "cards": [
+    {
+     "icon": "phone",
+     "label": "iOS"
+    },
+    {
+     "icon": "phone",
+     "label": "Android"
+    }
+   ]
+  },
+  "close": {
+   "type": "click",
+   "label": "Update app",
+   "then": "Code removed"
+  }
+ },
+ "scenes": {},
+ "effects": {},
+ "caption_th": {
+  "hook": "แอป Claude เก็บข้อมูลเครื่อง ปิดแล้ว",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "การทดสอบกันฉ้อโกงในแอปเดสก์ท็อป เก็บข้อมูลเครื่องผู้ใช้บางส่วน"
+   },
+   {
+    "head": "บริษัทว่าไง",
+    "text": "บอกว่าไม่ได้อ่านแชตหรือเอกสาร และยอมรับว่าโค้ดกว้างเกินจำเป็น"
+   },
+   {
+    "head": "ตอนนี้",
+    "text": "ปิดแล้ว กำลังลบข้อมูล แอปมือถือจะลบโค้ดในอัปเดตหน้า"
+   }
+  ],
+  "takeaway": "มีคนมองรอบเครื่องคุณโดยไม่บอกชัด อัปเดตแอปไว้"
+ },
+ "say": {
+  "hook": "แอป Claude ส่องเครื่องบางคนโดยไม่บอกชัด ปิดแล้ว!",
+  "beat0": "Anthropic ลองกันโกงใน Claude บนคอม 15 ถึง 27 ธันวาคม โดนไม่ถึง 10% ของบัญชี Free ถึง Ultra ที่ใช้แอป",
+  "beat1": "นักพัฒนา Wild Variable เจอโมดูล Umber Finch ตอนรันแอป Windows ออฟไลน์",
+  "beat2": "โมดูลเก็บรหัสเครื่องแบบแฮช สเปก แอนติไวรัส VPN และประเทศ",
+  "beat3": "ยังไม่จบแค่นี้! Anthropic ยอมรับว่าโค้ดกว้างเกินจำเป็น อาจเปิดทางถึงข้อมูลที่ไม่ได้เก็บ",
+  "beat4": "แต่... บริษัทบอกว่าไม่ได้อ่านแชตหรือเอกสาร เป้าคือจับบัญชีที่สร้างเป็นชุดมาขาย",
+  "beat5": "ปิดกับทุกคนแล้ว กำลังลบข้อมูล เว้นที่กฎหมายให้เก็บ",
+  "beat6": "แอป iOS กับ Android มีโค้ดคล้ายกัน ปิดแล้ว จะลบในอัปเดตหน้า",
+  "card0": "สรุปประเด็น! หนึ่ง เก็บข้อมูลเครื่อง",
+  "card1": "สอง บริษัทว่าไม่อ่านแชต",
+  "card2": "สาม ปิดแล้ว",
+  "close": "ส่องเครื่องเรา ต้องบอกให้ชัด อัปเดตแอปด้วย"
+ },
+ "say_en": {
+  "hook": "Claude checked some computers without saying clearly. It's off!",
+  "beat0": "Anthropic's anti-fraud test ran in Claude desktop, December 15 to 27, reaching under 10% of Free to Ultra accounts using it.",
+  "beat1": "A developer called Wild Variable found the Umber Finch module in an offline Windows test.",
+  "beat2": "It collected hashed machine IDs, specs, antivirus status, VPN use and country.",
+  "beat3": "There's more! Anthropic admits the code was too broad and could have reached uncollected data.",
+  "beat4": "But it says it read no chats or documents. The goal: catching bulk accounts being resold.",
+  "beat5": "It's off for everyone. Data is being deleted, unless law requires keeping it.",
+  "beat6": "iOS and Android had similar code. It's off, and updates will remove it.",
+  "card0": "Recap! One: device data was collected.",
+  "card1": "Two: it says chats weren't read.",
+  "card2": "Three: it's off.",
+  "close": "Look at our computers? Say so clearly. Update your app."
+ },
+ "say_zh": {
+  "hook": "Claude 应用悄悄看了部分用户电脑，已关！",
+  "beat0": "Anthropic 12月15至27日在 Claude 桌面版测试反欺诈，波及不到10%账户",
+  "beat1": "Wild Variable 离线发现 Umber Finch",
+  "beat2": "它收集哈希机器标识、配置、杀毒状态、VPN 和国家",
+  "beat3": "还没完！Anthropic 承认代码过宽，本可能触及未收集的数据",
+  "beat4": "但是，公司称没读聊天和文档，目的是抓批量注册转卖的账号",
+  "beat5": "现已对所有人关闭，正在删除数据，法定保留除外",
+  "beat6": "iOS 和 Android 有类似代码，已关，更新后移除",
+  "card0": "总结一下！第一，确实收集了设备信息",
+  "card1": "第二，称没读聊天",
+  "card2": "第三，已关",
+  "close": "查看电脑要说清楚，记得更新应用"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "beat3": "serious"
+ }
+}

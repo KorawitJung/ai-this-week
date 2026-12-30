@@ -1,0 +1,143 @@
+{
+ "title": "PlayStation's policy says Sony may train AI on your data",
+ "beats": [
+  "New policy live since September",
+  "Sony may use your data to train AI",
+  "Data includes gameplay, messages, voice",
+  "No AI training switch in the choices",
+  "Training not confirmed, models unknown",
+  "The Verge asked about opting out"
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "date",
+   "dates": [
+    {
+     "top": "2026",
+     "big": "SEP",
+     "label": "Policy live"
+    }
+   ]
+  },
+  "beat2": {
+   "type": "cards",
+   "cards": [
+    {
+     "icon": "play",
+     "label": "Gameplay"
+    },
+    {
+     "icon": "mail",
+     "label": "Messages"
+    },
+    {
+     "icon": "mic",
+     "label": "Voice chat"
+    }
+   ]
+  },
+  "beat3": {
+   "type": "cards",
+   "cards": [
+    {
+     "icon": "eye",
+     "label": "Ads"
+    },
+    {
+     "icon": "heart",
+     "label": "Suggestions"
+    },
+    {
+     "icon": "box",
+     "label": "Device data"
+    },
+    {
+     "icon": "mic",
+     "label": "Voice data"
+    }
+   ]
+  },
+  "beat5": {
+   "type": "prop",
+   "prop": "press_mic",
+   "label": "No reply yet"
+  },
+  "close": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "play",
+     "label": "Your play"
+    },
+    {
+     "icon": "robot",
+     "label": "AI lesson?"
+    }
+   ],
+   "join": "arrow"
+  }
+ },
+ "scenes": {},
+ "effects": {},
+ "caption_th": {
+  "hook": "PlayStation อาจเอาข้อมูลคุณไปฝึก AI",
+  "cards": [
+   {
+    "head": "นโยบายใหม่",
+    "text": "Sony อาจใช้ข้อมูลส่วนบุคคลพัฒนาและฝึกโมเดล AI"
+   },
+   {
+    "head": "มีอะไรบ้าง",
+    "text": "นิยามข้อมูลรวมคลิปเกมเพลย์ ข้อความ และแชตเสียง"
+   },
+   {
+    "head": "ยังไม่ชัด",
+    "text": "ไม่มียืนยันว่าฝึกแล้ว และไม่มีสวิตช์ปิดการฝึก AI ในรายการ"
+   }
+  ],
+  "takeaway": "ข้อมูลการเล่นของคุณ อาจเป็นบทเรียนของ AI"
+ },
+ "say": {
+  "hook": "ข้อมูลใน PlayStation ของคุณ อาจกลายเป็นบทเรียนให้ AI!",
+  "beat0": "นโยบายใหม่มีผลตั้งแต่กันยายน อีเมลช่วงคริสต์มาสบอกว่า ไม่ต้องทำอะไรก็มีผล",
+  "beat1": "ในนั้นเขียนว่า Sony อาจใช้ข้อมูลส่วนบุคคล เพื่อพัฒนาและฝึกโมเดล AI",
+  "beat2": "ข้อมูลนี้รวมคลิปหน้าจอตอนเล่น ข้อความ และแชตเสียง แต่ไม่ระบุว่าอันไหนใช้ฝึก",
+  "beat3": "ยังไม่จบแค่นี้! รายการตัวเลือกไม่มีสวิตช์ปิดการฝึก AI และ Sony ไม่ได้บอกว่าจำกัดข้อมูลเครื่องแล้วจะกันได้",
+  "beat4": "แต่... ยังไม่มีอะไรยืนยันว่า Sony เอาข้อมูลไปฝึกแล้ว หรือฝึกโมเดลแบบไหน",
+  "beat5": "The Verge ถามว่าปฏิเสธได้ไหม ถึง 29 ธันวาคม Sony ยังไม่ตอบ",
+  "card0": "สรุปประเด็น! หนึ่ง นโยบายเปิดทางให้ฝึก AI",
+  "card1": "สอง ไม่มีสวิตช์ปิดในรายการ",
+  "card2": "สาม ยังไม่ยืนยันว่าฝึกแล้ว",
+  "close": "เกมที่คุณเล่น อาจกลายเป็นบทเรียนของ AI อ่านนโยบายไว้ก็ดี"
+ },
+ "say_en": {
+  "hook": "Your PlayStation data may become an AI's lesson!",
+  "beat0": "The new policy has applied since September. Christmas emails said no action is needed.",
+  "beat1": "It says Sony may use personal information to develop and train AI models.",
+  "beat2": "That information covers gameplay recordings, messages and voice chat. It doesn't say which feeds AI.",
+  "beat3": "There's more! No AI-training switch is listed, and Sony doesn't say limiting device data helps.",
+  "beat4": "But nothing confirms Sony has trained on it, or which models.",
+  "beat5": "The Verge asked about opting out. No reply by December 29.",
+  "card0": "Recap! One: the policy allows AI training.",
+  "card1": "Two: no off switch is listed.",
+  "card2": "Three: training isn't confirmed.",
+  "close": "Your play could become AI's lesson. Worth reading the policy."
+ },
+ "say_zh": {
+  "hook": "PlayStation 数据可能变成 AI 教材！",
+  "beat0": "新版隐私政策九月起生效。圣诞前后的邮件说，用户无需任何操作即可生效",
+  "beat1": "政策写明，Sony 可能使用个人信息来开发和训练 AI 模型",
+  "beat2": "个人信息包括游戏画面录像、收发的消息和语音聊天，但没说哪些用于训练",
+  "beat3": "还没完！选项清单里没有关闭 AI 训练的开关，Sony 也没说限制设备数据能否挡住",
+  "beat4": "但是，尚无证实 Sony 已拿来训练，也不知是什么模型",
+  "beat5": "The Verge 问能否退出，到12月29日仍无回复",
+  "card0": "总结一下！第一，政策允许训练 AI",
+  "card1": "第二，清单里没有关闭开关",
+  "card2": "第三，尚未证实已经训练",
+  "close": "你的游戏记录可能成为 AI 的教材，政策值得看一看"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "beat4": "serious"
+ }
+}

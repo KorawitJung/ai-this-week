@@ -1,0 +1,13 @@
+ที่มา
+- https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/
+- https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+- https://muzer.ai/news/claude-desktop-umber-finch-device-scan-removed-fraud-test
+- https://www.youtube.com/watch?v=zrcCS9oHjtI
+- https://www.youtube.com/watch?v=gXy0tRJcVBY
+- https://commons.wikimedia.org/wiki/File:Bottom_view_of_a_Dell_Latitude_D830_showing_regulatory_labels_and_service_tags.jpg (Siarhei Besarab, CC BY-SA 4.0)
+- https://commons.wikimedia.org/wiki/File:Framework_Laptop_13_-_2023_AMD_Ryzen_-_Internal_motherboard_and_component_view.jpg (Ogidya, CC BY 4.0)
+- https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg (Mk2010, CC BY 4.0)
+- https://www.youtube.com/watch?v=aG1rffBhjRo
+- https://www.youtube.com/watch?v=N-HfphystRE
+- https://commons.wikimedia.org/wiki/File:Anthropic_Supported_Regions_Policy.svg (The Account 2, CC BY-SA 4.0)
+- https://www.youtube.com/watch?v=_T-8fcJO9K8
