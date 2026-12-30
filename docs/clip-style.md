@@ -48,7 +48,7 @@ A one-off fighter that is no company, such as a guard at a gate, goes into the c
 
 ## Graphics
 
-`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`. A beat has one only when it makes the line easier to grasp; the close always has one. The hook and the recap lines have none. Two families.
+`spec.graphics`, keyed `beat0`, `beat1` and so on, `close`. Give a beat one wherever it draws what the line says, a different kind each time (owner, 2026-12-30); the close always has one. The hook and the recap lines have none. Two families.
 
 **On the panel under the picture**, a motion graphic that draws the fact. Reach for `flow` last: in the 54 clips up to 2026-12-25, `flow` and `checklist` were 73% of all graphics, so the clips looked alike.
 

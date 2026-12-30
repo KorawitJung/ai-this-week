@@ -14,7 +14,7 @@ The steps the `/ai-news-clips` skill follows. The rules are in `.claude/skills/a
 | Extra tracks | `say_en` -> `english.mp3`, `say_zh` -> `mandarin.mp3`, in the Thai slots | `english_track()`, `mandarin_track()` |
 | Names and figures | Names read in Latin letters, except those in `SAID_AS` (Anthropic, Claude), which the voice is given in Thai; figures spelled out in Thai. Clips before 2026-12-27 (Andrew) say names the Thai way | `reading.out_loud()`, `reading.sheet()`, `thai_accent.py` |
 | Pace and length | 1x throughout (`"speed"` in a spec overrides it for one clip); 45 to 70 s; `fit` warns over 67 s | `VOICE_SPEED`, `MIN_SECONDS`, `MAX_SECONDS` |
-| Screen | One large picture or video, wide ones whole, a motion graphic under it where one helps, Thai and English subtitles (owner, 2026-12-28); Thai caption and YouTube title | `clip.html`, `wordless_problems()`, `picture_problems()` |
+| Screen | One large picture or video, wide ones whole, a motion graphic under it wherever one draws the line (owner, 2026-12-30), Thai and English subtitles (owner, 2026-12-28); Thai caption and YouTube title | `clip.html`, `wordless_problems()`, `picture_problems()` |
 | Scene order | Hook over the cover (owner, 2026-12-28), story, recap lines, close on the takeaway | `clip.html`, `voice_starts` |
 | Landscape sources | Shown whole on the cream ground | `landscape()`, `clip.html` |
 | Beside them | Logo, and a small `Made with AI` while something drawn or AI-made shows | `clip.html` |
