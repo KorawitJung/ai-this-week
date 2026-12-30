@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "term": "แมนยู พบ ซันเดอร์แลนด์",
+   "traffic": 20000,
+   "news_title": "แมนยู ฟังไว้ กุนซือซันเดอร์แลนด์ สาดวาทะเด็ดถึง ผีแดง ก่อนดวลคืนนี้",
+   "news_url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2981118",
+   "rank": 1
+  },
+  {
+   "term": "วันส่งท้ายปีเก่า",
+   "traffic": 20000,
+   "news_title": "สภาพอากาศวันนี้ \"เหนือ-อีสาน-กลาง-กทม.\" อุณหภูมิสูงขึ้น 1-2 องศาฯ",
+   "news_url": "https://www.thaipbs.or.th/news/content/574962",
+   "rank": 2
+  },
+  {
+   "term": "ฟูลัม พบ อาร์เซนอล",
+   "traffic": 5000,
+   "news_title": "วิเคราะห์บอล ฟูแล่ม พบ อาร์เซน่อล 30 ธ.ค. 69 ปืนหวังสลัดฝืดบุกถิ่นเจ้าสัวน้อย",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113857/",
+   "rank": 3
+  },
+  {
+   "term": "แอสตันวิลลา พบ ลิเวอร์พูล",
+   "traffic": 2000,
+   "news_title": "แอสตัน วิลล่า พบ ลิเวอร์พูล : ปรับ 4 ตำแหน่ง, วางใจ อิซัค ล่าตาข่าย! คาดไลน์อัพหงส์เยือนสิงห์ผงาด",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113852/",
+   "rank": 4
+  },
+  {
+   "term": "man utd vs sunderland",
+   "traffic": 2000,
+   "news_title": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+   "rank": 5
+  },
+  {
+   "term": "โคเวนทรี พบ เบรนต์ฟอร์ด",
+   "traffic": 1000,
+   "news_title": "Man Utd vs. Sunderland (Dec 30, 2026) Team Stats",
+   "news_url": "https://www.espn.com/soccer/team-stats/_/gameId/401879188/league/eng.1",
+   "rank": 6
+  },
+  {
+   "term": "นิวคาสเซิล พบ ฟอเรสต์",
+   "traffic": 1000,
+   "news_title": "Newcastle United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cm4gg284p3qjt",
+   "rank": 7
+  },
+  {
+   "term": "อิปสวิช พบ เชลซี",
+   "traffic": 500,
+   "news_title": "วิเคราะห์บอล อิปสวิช พบ เชลซี 30 ธ.ค. 69 สิงห์บลูส์ระวังบ๊วยติดคอ",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113854/",
+   "rank": 8
+  },
+  {
+   "term": "fulham vs arsenal",
+   "traffic": 500,
+   "news_title": "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
+   "news_url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "rank": 9
+  },
+  {
+   "term": "chizaram ezenwata",
+   "traffic": 200,
+   "news_title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
+   "rank": 10
+  }
+ ]
+}

@@ -2,11 +2,11 @@
  "week_start": "2026-12-27",
  "week_end": "2027-01-02",
  "complete": false,
- "computed": "2026-12-30",
- "days_with_headlines": 3,
- "total": 283,
+ "computed": "2026-12-31",
+ "days_with_headlines": 4,
+ "total": 422,
  "total_last": 1000,
- "sources": 177,
+ "sources": 237,
  "by_day": [
   {
    "date": "2026-12-27",
@@ -38,30 +38,30 @@
   },
   {
    "date": "2026-12-29",
-   "total": 30,
+   "total": 141,
    "counts": {
-    "Business": 6,
-    "Models & Research": 3,
-    "Policy & Society": 6,
-    "Products": 2,
-    "Health & Science": 2,
-    "Chips & Hardware": 0,
-    "Thailand": 4,
-    "General": 7
+    "Business": 22,
+    "Models & Research": 11,
+    "Policy & Society": 14,
+    "Products": 12,
+    "Health & Science": 5,
+    "Chips & Hardware": 10,
+    "Thailand": 36,
+    "General": 31
    }
   },
   {
    "date": "2026-12-30",
-   "total": 0,
+   "total": 28,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
+    "Business": 5,
+    "Models & Research": 2,
+    "Policy & Society": 5,
     "Products": 0,
     "Health & Science": 0,
     "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Thailand": 6,
+    "General": 10
    }
   },
   {
@@ -110,57 +110,111 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 20,
+   "this": 41,
    "last": 72
   },
   {
    "name": "Models & Research",
-   "this": 13,
+   "this": 23,
    "last": 88
   },
   {
    "name": "Policy & Society",
-   "this": 33,
+   "this": 46,
    "last": 105
   },
   {
    "name": "Products",
-   "this": 15,
+   "this": 25,
    "last": 77
   },
   {
    "name": "Health & Science",
-   "this": 10,
+   "this": 13,
    "last": 26
   },
   {
    "name": "Chips & Hardware",
-   "this": 21,
+   "this": 31,
    "last": 61
   },
   {
    "name": "Thailand",
-   "this": 85,
+   "this": 123,
    "last": 281
   },
   {
    "name": "General",
-   "this": 86,
+   "this": 120,
    "last": 290
   }
  ],
  "players": [
   {
    "name": "Anthropic",
-   "this": 3,
+   "this": 8,
    "last": 31,
    "top": {
+    "date": "2026-12-29",
+    "title": "Singularity คืออะไร? เมื่อผู้ร่วมก่อตั้ง Anthropic ชี้มนุษย์อาจตาม AI ไม่ทัน",
+    "source": "iT24Hrs by ปานระพี",
+    "category": "Thailand",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXTlhMVmtCUVlpUXEyMWFkemU0eldVSFktVW9QWHprUWtJQjNoeHFNSFVJU0xoWFJWTlRqNEJaOWxCejU5TmcwV0hBWWctQ3BweWhRbDBJT3drd01EUkJfUEpYLTJhUjNkalE?oc=5"
+   }
+  },
+  {
+   "name": "Google",
+   "this": 4,
+   "last": 18,
+   "top": {
     "date": "2026-12-28",
-    "title": "'Am I Doing The Right Thing Here?' Anthropic CEO Asks His Own AI",
-    "source": "NDTV",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "source": "TechCrunch",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "title_th": "Google เพิ่มระบบป้องกันไม่ให้ Gemini ช่วยทำให้การเข้ารหัสอ่อนแอลง"
+   }
+  },
+  {
+   "name": "Meta",
+   "this": 4,
+   "last": 9,
+   "top": {
+    "date": "2026-12-30",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "source": "The Verge",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "title_th": "หัวหน้า AI ของ Meta ชี้ AI จะเหนือกว่ามนุษย์ และสังคมหลัง AI อาจไม่ต้องทำงาน"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "this": 4,
+   "last": 16,
+   "top": {
+    "date": "2026-12-29",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch",
     "category": "Business",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9kSVpIVzJ1MFVlaHRGbUxnSFVPMUxpSTUyZWxTbGt2bTFfSXYyT2pKN1B6enBKQXhWaDE0NDAtNVNUb0VWZXBwTzdTaTBHRXFXQmtTQ1lWTDBsRWZxalhFMU1QMVFZTmdmMk9HSWN0aUIyLVduUkJtd3doWS1xRzktOHBMSmFQdjhJN0VvclZNamxIci1sTnU3YkhfQXl4Mlpjb0pRTll6TlhXT1FTQTZ3VVVyUdIBvgFBVV95cUxOd2VHb2tlS0hlcmlFby05c2RQODVmQjBpNTVMUlEyQ01ucGdHUnBNZmZHZEFmakNLRE1sQ193TFg1UWo0dkN3emJwMjZQMHhvT3dfWUxIMnh0RUdxRW1iRHZGTHdyNk1yWXUwV1gwNURqU2xBclBzTzJBc0FQenlJN2djVXVIZXNMWjRTOWtKSHM3TWpnSFFSWnhGMW9NQmZrNTlrNmhIRkFvbUpYMHpFOHZ1VmVUVDJta3ZkQTJR?oc=5"
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "this": 4,
+   "last": 44,
+   "top": {
+    "date": "2026-12-29",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "source": "TechCrunch",
+    "category": "Business",
+    "coverage": 1,
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
    }
   },
   {
@@ -177,69 +231,29 @@
    }
   },
   {
-   "name": "Nvidia",
-   "this": 3,
-   "last": 16,
-   "top": {
-    "date": "2026-12-27",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "source": "Hacker News",
-    "category": "Chips & Hardware",
-    "coverage": 1,
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-   }
-  },
-  {
-   "name": "OpenAI",
-   "this": 3,
-   "last": 44,
-   "top": {
-    "date": "2026-12-29",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "source": "TechCrunch",
-    "category": "Business",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-   }
-  },
-  {
-   "name": "Google",
-   "this": 2,
-   "last": 18,
-   "top": {
-    "date": "2026-12-28",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "source": "TechCrunch",
-    "category": "Models & Research",
-    "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "title_th": "Google เพิ่มระบบป้องกันไม่ให้ Gemini ช่วยทำให้การเข้ารหัสอ่อนแอลง"
-   }
-  },
-  {
-   "name": "Meta",
-   "this": 2,
-   "last": 9,
-   "top": {
-    "date": "2026-12-27",
-    "title": "โลกเริ่มเบรก \"แว่นตา AI\" หลังเนเธอร์แลนด์สั่ง Meta หยุดขาย หลายประเทศขยับคุมเข้ม Smart Glasses",
-    "source": "ผู้จัดการออนไลน์",
-    "category": "Thailand",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GaVoyaGFZcmk3YVVSZGFaSE0xdUxBV0VhVzY1cnNsckFULWVLY2ZmNEhRQU5OZERhZUlZNEFZWm0tRkJDRE56N1F5aHIydTJRRE5SOVhFaFdfanJ3MVZFMA?oc=5"
-   }
-  },
-  {
    "name": "Microsoft",
-   "this": 2,
+   "this": 3,
    "last": 10,
    "top": {
-    "date": "2026-12-28",
-    "title": "ลองใช้ AI แล้ว แต่ทีมยังทำงานเหมือนเดิม ต้องเปลี่ยนอะไร? | Ingram Micro × Microsoft Cloud",
-    "source": "Techsauce",
-    "category": "Thailand",
+    "date": "2026-12-29",
+    "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
+    "source": "Nasdaq",
+    "category": "Business",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ldjRTenVQSmhXeXB4aEJMTDVxdWxRajl3UU03N0NkeUVZeGJIeE8za1JLMjFSUGZwdU14R0hZQ2VhLXM5WlBTbHdUbW9WaU1wX3dsV0c1bm4taGRPdVJLWWVzOG9YZkpxUjU0Nl9kMW9TY3FW?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGpneXZSOHpFSll3Z3drSE9XMlQyOXl5LWl3a1BrdDlUZ251NEVSbXM0dGVlS1cxdEUwa0NxM3BrRVdzbGdUajZsb1QtNzlBYnA0cWpndDJoeE11aUVFMnR6b0xsU0dxMjlramRDTkRKSTQ0N295U1NwelRLNVM2dXFCTXlEc3NCdkhzQ3FoWV96WF9reWdnQjlVTkhzR1EzNUE3QUFkQmd0WlNiNDVWNnpLRGhFZkZQZmZF?oc=5"
+   }
+  },
+  {
+   "name": "xAI / Grok",
+   "this": 2,
+   "last": 5,
+   "top": {
+    "date": "2026-12-30",
+    "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year",
+    "source": "The National Desk",
+    "category": "General",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOUhGcUc2azRXQlVyWWpOLWRzdXlNaEJ1b3BjUElwQWZvMW8yQWkzX2NvVXRGSC1sWkF2S3lGdmx6SVB4dGh4U2dpaW5COHlYLXdBRjVkZFZ6djJMbEhndWota041Zks5R19admc3aHljWjh5TTR1RnpMMjg4NU1oWTBXS3F2SWNpVnJ5Mi1oa3BSMExTeklBYXNxODdFd2FkU0hhYk1LcjFRV2M5WEIyV3lwNEpISTd0N2NuOUx4eDVKRlFxRWYzcTFaaW1SbTAwamhBWnZ5U2xzaTFLZ0R5M09PTmowRl9TLW93SXJ1NXZ4TE1aTENSYVRQSG93SnAyRDRzYjZn?oc=5"
    }
   },
   {
@@ -267,36 +281,33 @@
     "coverage": 1,
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5"
    }
-  },
-  {
-   "name": "Huawei",
-   "this": 1,
-   "last": 7,
-   "top": {
-    "date": "2026-12-27",
-    "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-    "source": "Nikkei Asia",
-    "category": "Chips & Hardware",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5"
-   }
   }
  ],
  "rising_words": [
   {
    "word": "draft",
-   "this": 5,
+   "this": 7,
    "last": 1
   },
   {
    "word": "management",
-   "this": 4,
+   "this": 5,
    "last": 0
   },
   {
    "word": "news1",
-   "this": 6,
+   "this": 7,
    "last": 2
+  },
+  {
+   "word": "supply",
+   "this": 5,
+   "last": 0
+  },
+  {
+   "word": "testify",
+   "this": 4,
+   "last": 0
   },
   {
    "word": "units",
@@ -305,6 +316,11 @@
   },
   {
    "word": "output",
+   "this": 4,
+   "last": 1
+  },
+  {
+   "word": "technologies",
    "this": 4,
    "last": 1
   }
@@ -409,6 +425,51 @@
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-30",
+   "title": "ม.มหิดล พัฒนา AI ช่วยแพทย์คัดกรอง ‘อัลไซเมอร์’ ความหวังใหม่ลดค่าตรวจ - เพิ่มโอกาสเข้าถึงยา",
+   "source": "แนวหน้า",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTFRlTDkzY0JEVGJveUg5eWdobmVoZ1k1S2pQdzhWLUVuN0R0Y2ozUUgzeG1zOEpzWWRzSkJUQWZoQmNwZXRMbGVZemJld1JheU01M3l0M3ZNLWRnLU9pSg?oc=5",
+   "title_th": "ม.มหิดลพัฒนา AI ช่วยแพทย์คัดกรองอัลไซเมอร์"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "source": "TechCrunch",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "title_th": "ซีอีโอ XPeng คาดหุ่นยนต์ฮิวมานอยด์จะทำกำไรได้มากกว่ารถยนต์"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "source": "The Verge",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "title_th": "หัวหน้า AI ของ Meta ชี้ AI จะเหนือกว่ามนุษย์ และสังคมหลัง AI อาจไม่ต้องทำงาน"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "5 leaders in AI to testify before congressional committee Feb. 9",
+   "source": "upi",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGVmMmlRY19naUpNVzRTMmQ1TUZxdW9PUzB1VW1qd2F2Rm9FejVISlpZelJUSXd2TTJvSE4zRUhnM0pQRk84YzQ3eTVTbllpQmpqWk5DOGFZUkN5OFhFamVOY1ZoWHp5X3pFMVJnbzNnQUVkZGNFREhaTWNBVmhqcGZiQjIxZ2drd2x4bzBWRlLSAZYBQVVfeXFMTUtNWGRlR3QwUmFrVjhlOHBhekg1TndCU21uTktjVlFyeE9kX2dreDVEYk9PN054X1BQQUJQVzZPSXBiekl3bXdPVkhKVENmNEQ5ckZNOFYwRy1oNFhIYlN5TE8yM2swendTRVBwT2U2cnc5cy10UXJDcWtpZDJMMGloX0hMcFZ6TTJlcVUxS1lSaXpRLTBR?oc=5",
+   "title_th": "ผู้นำบริษัท AI 5 คนจะขึ้นให้การต่อสภาคองเกรสสหรัฐฯ วันที่ 9 ก.พ."
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+   "source": "Pandaily",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+   "title_th": "Tencent Hunyuan เปิดตัว Hypa ให้ coding agent สั่งงานหุ่นยนต์ได้"
+  },
   {
    "date": "2026-12-29",
    "title": "Can a word-guessing game keep AI under control?",
@@ -519,8 +580,8 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 4,
-  "searches": 67,
+  "days_with_data": 5,
+  "searches": 84,
   "ai_touched": [
    {
     "date": "2026-12-30",
@@ -534,6 +595,16 @@
    }
   ],
   "top": [
+   {
+    "date": "2026-12-31",
+    "term": "แมนยู พบ ซันเดอร์แลนด์",
+    "traffic": 20000
+   },
+   {
+    "date": "2026-12-31",
+    "term": "วันส่งท้ายปีเก่า",
+    "traffic": 20000
+   },
    {
     "date": "2026-12-27",
     "term": "นิวคาสเซิล พบ แมนซิตี",
@@ -560,29 +631,19 @@
     "traffic": 10000
    },
    {
+    "date": "2026-12-31",
+    "term": "ฟูลัม พบ อาร์เซนอล",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-30",
+    "term": "บุรีรัมย์ พบ บีจีพียู",
+    "traffic": 5000
+   },
+   {
     "date": "2026-12-29",
     "term": "ชลรัศมี งาทวีสุข",
     "traffic": 5000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "man utd vs nottm forest",
-    "traffic": 5000
-   },
-   {
-    "date": "2026-12-29",
-    "term": "โปร์ตู พบ นาซิอองนาล",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "บัตรสวัสดิการแห่งรัฐ",
-    "traffic": 2000
-   },
-   {
-    "date": "2026-12-27",
-    "term": "newcastle vs man city",
-    "traffic": 2000
    }
   ]
  }
