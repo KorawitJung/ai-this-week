@@ -16,7 +16,38 @@
      "top": "2026",
      "big": "SEP",
      "label": "Policy live"
+    },
+    {
+     "top": "2026",
+     "big": "DEC",
+     "label": "Emails sent"
     }
+   ],
+   "cues": [
+    "กันยายน",
+    "อีเมล"
+   ]
+  },
+  "beat1": {
+   "type": "path",
+   "stops": [
+    {
+     "icon": "building",
+     "label": "Sony"
+    },
+    {
+     "icon": "person",
+     "label": "Your data"
+    },
+    {
+     "icon": "robot",
+     "label": "AI model?"
+    }
+   ],
+   "cues": [
+    "Sony",
+    "ข้อมูล",
+    "โมเดล"
    ]
   },
   "beat2": {
@@ -34,51 +65,69 @@
      "icon": "mic",
      "label": "Voice chat"
     }
+   ],
+   "cues": [
+    "คลิป",
+    "ข้อความ",
+    "แชต"
    ]
   },
   "beat3": {
-   "type": "cards",
-   "cards": [
-    {
-     "icon": "eye",
-     "label": "Ads"
-    },
-    {
-     "icon": "heart",
-     "label": "Suggestions"
-    },
-    {
-     "icon": "box",
-     "label": "Device data"
-    },
-    {
-     "icon": "mic",
-     "label": "Voice data"
-    }
-   ]
+   "type": "prop",
+   "prop": "magnifier",
+   "label": "No AI off switch"
+  },
+  "beat4": {
+   "type": "prop",
+   "prop": "dossier",
+   "label": "Not confirmed"
   },
   "beat5": {
-   "type": "prop",
-   "prop": "press_mic",
-   "label": "No reply yet"
-  },
-  "close": {
-   "type": "flow",
-   "nodes": [
+   "type": "stages",
+   "stages": [
     {
-     "icon": "play",
-     "label": "Your play"
+     "label": "Verge asks",
+     "state": "done"
     },
     {
-     "icon": "robot",
-     "label": "AI lesson?"
+     "label": "Sony reply?",
+     "state": "now"
     }
    ],
-   "join": "arrow"
+   "cues": [
+    "ถาม",
+    "Sony"
+   ]
+  },
+  "close": {
+   "type": "prop",
+   "prop": "grad_cap",
+   "label": "AI's next lesson?"
   }
  },
- "scenes": {},
- "effects": {},
+ "scenes": {
+  "beat4": "library"
+ },
+ "effects": {
+  "beat1": {
+   "name": "tokens",
+   "cue": "ฝึก"
+  },
+  "beat3": {
+   "name": "focus",
+   "cue": "สวิตช์"
+  },
+  "beat5": {
+   "name": "send",
+   "cue": "ถาม"
+  },
+  "beat2": {
+   "name": "peek",
+   "prop": "voice",
+   "side": "left",
+   "cue": "แชต"
+  }
+ },
  "caption_th": {
   "hook": "PlayStation อาจเอาข้อมูลคุณไปฝึก AI",
   "cards": [
@@ -125,7 +174,7 @@
  },
  "say_zh": {
   "hook": "PlayStation 数据可能变成 AI 教材！",
-  "beat0": "新版隐私政策九月起生效。圣诞前后的邮件说，用户无需任何操作即可生效",
+  "beat0": "新政策九月起生效。圣诞前后的邮件说，无需操作即生效",
   "beat1": "政策写明，Sony 可能使用个人信息来开发和训练 AI 模型",
   "beat2": "个人信息包括游戏画面录像、收发的消息和语音聊天，但没说哪些用于训练",
   "beat3": "还没完！选项清单里没有关闭 AI 训练的开关，Sony 也没说限制设备数据能否挡住",

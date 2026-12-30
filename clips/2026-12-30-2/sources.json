@@ -195,31 +195,6 @@
    "on": "beat3"
   },
   {
-   "kind": "og_image",
-   "file": "img/3-5.jpg",
-   "credit": "ภาพ: dexerto.com",
-   "source_page": "https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877/",
-   "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/PlayStation-announces-policy-change-to-train-AI-with-your-personal-info.jpg",
-   "label": "ภาพจากแหล่งข่าว",
-   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
-   "needs": [
-    "source_page"
-   ],
-   "on": "beat4"
-  },
-  {
-   "kind": "commons",
-   "label": "ภาพจาก Wikimedia Commons",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Akonnchiroll",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Sony_headquaters_1.jpg",
-   "commons_title": "File:Sony headquaters 1.jpg",
-   "credit": "ภาพ: Akonnchiroll / Wikimedia Commons (CC BY-SA 4.0)",
-   "file": "img/commons-6.jpg",
-   "on": "beat4"
-  },
-  {
    "kind": "youtube",
    "label": "คลิปจาก YouTube",
    "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
