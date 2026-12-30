@@ -1,0 +1,314 @@
+{
+ "story": {
+  "title_th": "นโยบายใหม่ของ PlayStation เปิดทางให้ Sony ใช้ข้อมูลส่วนตัวฝึก AI",
+  "summary_th": "นโยบายความเป็นส่วนตัวของ PlayStation ระบุว่า Sony อาจใช้ข้อมูลส่วนบุคคลเพื่อพัฒนาและฝึกโมเดล AI มีผลตั้งแต่เดือนกันยายน และส่งอีเมลแจ้งช่วงคริสต์มาส ยังไม่มีการยืนยันว่าฝึกไปแล้ว",
+  "title_en": "PlayStation has been training AI on your personal data for months",
+  "url": "https://techbytes.app/posts/playstation-has-been-training-ai-on-your-personal-data-for/",
+  "source": "Tech Bytes",
+  "pages": [
+   "https://www.playstation.com/en-us/legal/privacy-policy/",
+   "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/",
+   "https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877/",
+   "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342"
+  ],
+  "facts": [
+   {
+    "text": "PlayStation's privacy policy says: we may use PI (personal information) to develop and optimise user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models.",
+    "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+   },
+   {
+    "text": "The updated policy went live in September 2026. Sony emailed users about it around Christmas 2026.",
+    "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/"
+   },
+   {
+    "text": "The policy's definition of personal information covers account details, device data, recordings of on-screen gameplay, messages users send and receive including their content, and voice and text chat. The policy does not say which of these feed AI training.",
+    "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+   },
+   {
+    "text": "The policy's list of choices includes personalised ads, purchase recommendations, limited or full device data collection and voice data collection. It lists no switch for AI training.",
+    "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+   },
+   {
+    "text": "Sony does not say whether setting a console to limited device data keeps the information out of its AI models.",
+    "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/"
+   },
+   {
+    "text": "Sony's email said: No action is needed from you for these changes to take effect. It described developing new technologies, such as AI-powered tools and capabilities.",
+    "url": "https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877/"
+   },
+   {
+    "text": "The wording does not confirm that Sony is already training AI on this data, or say which data would be involved.",
+    "url": "https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877/"
+   },
+   {
+    "text": "It remains unclear whether Sony collected player data for AI training before the latest policy update, and what kinds of AI models PlayStation is training. Gizmodo asked Sony for clarification.",
+    "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342"
+   },
+   {
+    "text": "The Verge asked Sony whether users can opt out; as of December 29, 2026 Sony had not replied.",
+    "url": "https://techbytes.app/posts/playstation-has-been-training-ai-on-your-personal-data-for/"
+   }
+  ]
+ },
+ "from": "owner named in chat, 2026-12-30",
+ "images": [
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=n78fsPc0a34",
+   "source_page": "https://www.youtube.com/watch?v=n78fsPc0a34",
+   "title": "Sony hikes PlayStation 5 prices in US as tariff uncertainty weighs | REUTERS",
+   "cut": [
+    5.0,
+    11.5
+   ],
+   "about": "A white PlayStation 5 console standing on a plain ground, turning slowly",
+   "seconds": 6.51,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "page_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: Tech Bytes",
+   "source_page": "https://techbytes.app/posts/playstation-has-been-training-ai-on-your-personal-data-for/",
+   "image_url": "https://techbytes.app/images/posts/playstation-has-been-training-ai-on-your-personal-data-for-inline.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=J79B8uLXVUk",
+   "source_page": "https://www.youtube.com/watch?v=J79B8uLXVUk",
+   "title": "Why PlayStation Store got Sony sued for billions",
+   "cut": [
+    14.5,
+    20.0
+   ],
+   "about": "A PS5 display in a shop for about a second, then the Sony Interactive Entertainment logo on a wall; the Sony company that runs PlayStation",
+   "seconds": 5.51,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sony_Interactive_Entertainment_San_Mateo.jpg",
+   "commons_title": "File:Sony Interactive Entertainment San Mateo.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "source_page": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "title": "What's it like to play PS5 Pro? The grass is more lush, for one!",
+   "cut": [
+    31.5,
+    38.5
+   ],
+   "about": "Hands on a DualSense controller, playing games on PlayStation 5 consoles at a PS5 Pro preview",
+   "seconds": 7.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/4-9.jpg",
+   "credit": "ภาพ: gizmodo.com",
+   "source_page": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+   "image_url": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-09-1200x675.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "source_page": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "title": "What's it like to play PS5 Pro? The grass is more lush, for one!",
+   "cut": [
+    0.3,
+    6.0
+   ],
+   "about": "PlayStation 5 and PlayStation 5 Pro consoles on a table at a PS5 Pro preview, with a short view of hands playing on one",
+   "seconds": 5.7,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Chris Woodrich",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Playstation_5_DualSense_controller_in_Midnight_Black,_2026-02-07_(front).jpg",
+   "commons_title": "File:Playstation 5 DualSense controller in Midnight Black, 2026-02-07 (front).jpg",
+   "credit": "ภาพ: Chris Woodrich / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-4.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=J79B8uLXVUk",
+   "source_page": "https://www.youtube.com/watch?v=J79B8uLXVUk",
+   "title": "Why PlayStation Store got Sony sued for billions",
+   "cut": [
+    32.0,
+    41.0
+   ],
+   "about": "The Sony name on the roof edge and entrance sign of Sony's headquarters in Tokyo",
+   "seconds": 9.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SIE_headquarters_with_event_lighting.jpg",
+   "commons_title": "File:SIE headquarters with event lighting.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-5.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Osh33m",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_(2).jpg",
+   "commons_title": "File:PlayStation 5 and DualSense (2).jpg",
+   "credit": "ภาพ: Osh33m / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "InclusiveGameLab",
+   "source_page": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-with-PS5-Controller_04_CC-BY-SA.jpg",
+   "commons_title": "File:InclusiveGameLab Person-with-PS5-Controller 04 CC-BY-SA.jpg",
+   "credit": "ภาพ: InclusiveGameLab / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Coolcaesar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sony_Interactive_Entertainment_San_Mateo.jpg",
+   "commons_title": "File:Sony Interactive Entertainment San Mateo.jpg",
+   "credit": "ภาพ: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: The Verge",
+   "author": "The Verge",
+   "license_url": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "source_page": "https://www.youtube.com/watch?v=f1ur7vcXZV8",
+   "title": "What's it like to play PS5 Pro? The grass is more lush, for one!",
+   "cut": [
+    31.5,
+    38.5
+   ],
+   "about": "Hands on a DualSense controller, playing games on PlayStation 5 consoles at a PS5 Pro preview",
+   "seconds": 7.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "close"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "InclusiveGameLab",
+   "source_page": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-with-PS5-Controller_04_CC-BY-SA.jpg",
+   "commons_title": "File:InclusiveGameLab Person-with-PS5-Controller 04 CC-BY-SA.jpg",
+   "credit": "ภาพ: InclusiveGameLab / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "close"
+  },
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Vertical 9:16. One large generic white video game controller; its single thick black cable drops, loops and folds back on itself to draw the outline of a human brain, ending in a small coral plug; one lime circle behind the brain; bottom empty for a title. Flat 2D vector, ink, white, cream, lime, one coral accent, no text, no logos, no people.",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "cover"
+  }
+ ]
+}

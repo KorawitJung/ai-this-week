@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Space Grotesk";src:url("../../pipeline/brand/space-grotesk-latin-700-normal.woff2");font-weight:500 900}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#f5f1e8;color:#121417}
+img{position:absolute;left:148px;top:-10px;width:784px;height:1394px;filter:url(#paper);-webkit-mask:linear-gradient(#0000 9%,#000 13%,#000 73%,#0000 76%),linear-gradient(90deg,#0000 3%,#000 14%,#000 86%,#0000 97%);-webkit-mask-composite:source-in;mask-composite:intersect}
+h1{position:absolute;left:0;top:1002px;width:1080px;text-align:center;font:700 108px/1.33 "Space Grotesk","IBM Plex Sans Thai",sans-serif;letter-spacing:-.01em;white-space:nowrap}
+h1 b{font-weight:700;background:linear-gradient(#c6f432,#c6f432) 0 42%/100% 79% no-repeat;padding:0 18px;letter-spacing:.01em}
+</style>
+<svg width="0" height="0" style="position:absolute"><filter id="paper" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="table"/><feFuncG type="table"/><feFuncB type="table"/></feComponentTransfer></filter></svg>
+<script>
+// The drawing's paper is uneven; set it to the page's own cream so no box shows round it.
+[["R",231,251,245],["G",225,249,241],["B",211,246,232]].forEach(([c,a,b,to])=>document.querySelector("feFunc"+c)
+  .setAttribute("tableValues",Array.from({length:256},(_,i)=>(i>=a&&i<=b?to:i)/255).join(" ")))
+</script>
+<img src="img/gemini-1.jpg" alt="">
+<h1>PlayStation<br>อาจใช้ข้อมูลคุณ<br><b>ฝึก AI</b></h1>
+</html>

@@ -1,0 +1,526 @@
+{
+ "id": "2026-12-30-3",
+ "story": {
+  "title_th": "Anthropic ถอดโค้ดในแอป Claude ที่เก็บข้อมูลอุปกรณ์โดยไม่แจ้งชัด",
+  "summary_th": "Anthropic ปิดการทดสอบป้องกันการฉ้อโกงในแอป Claude ที่เก็บข้อมูลเครื่องของผู้ใช้บางส่วน บอกว่าไม่ได้อ่านแชตหรือเอกสาร และกำลังลบข้อมูล",
+  "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+  "source": "Engadget",
+  "pages": [
+   "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "https://muzer.ai/news/claude-desktop-umber-finch-device-scan-removed-fraud-test",
+   "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+  ],
+  "facts": [
+   {
+    "text": "Anthropic ran a fraud prevention test in the Claude desktop app from December 15 to 27, 2026. It reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It was not run on Team, Enterprise or API accounts, or Claude Code in the terminal.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "A developer known as Wild Variable found the module, called Umber Finch, in an offline test of the Windows app. In that offline run it made 153 system queries and could produce 136 data fields.",
+    "url": "https://muzer.ai/news/claude-desktop-umber-finch-device-scan-removed-fraud-test"
+   },
+   {
+    "text": "Anthropic says it collected, with details varying by device: machine IDs and hardware serial numbers (hashed before sending), processor, memory, graphics card and disk model, OS version, disk encryption and antivirus status, whether a VPN or proxy was in use, time zone, language and country, and whether the computer was accessed remotely or managed.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "Anthropic says: The test did not read your chats, documents, or anything you typed. It says it saw a spike in account abuse, with accounts created in bulk and resold to people who are banned or in unsupported regions.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "Anthropic admits the code was broader than the test required, and could have allowed for access to data that it did not collect.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "Anthropic says the test has been turned off for all users and it is deleting the information collected, except in limited circumstances where it is legally required to keep it.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "The iOS and Android apps also included code for a similar test. It is turned off and no longer collects data; upcoming app updates will remove the code. Anthropic says it will find ways to be more transparent with users about similar tests.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "text": "Addy Osmani of the Claude Code team said users have every right to be upset.",
+    "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+   },
+   {
+    "text": "A third-party developer analysis (LiteLoaderCC, unofficial) says Claude Desktop carried an encrypted file, resources/umber-finch.bin, holding the device check, unlocked with a key from the server.",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+   },
+   {
+    "text": "Anthropic says of a file named Umber Finch: Having this file on your computer does not mean that the device check ran or that any data was collected. Updating the desktop app removes the inactive code.",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   }
+  ]
+ },
+ "from": "owner named in chat, 2026-12-30",
+ "beats": [
+  "Test ran on some desktop users, Dec 15-27",
+  "Developers found umber-finch.bin",
+  "It collected IDs and device details",
+  "Anthropic admits it was too broad",
+  "It says it read no chats or files",
+  "The file alone proves nothing",
+  "Off for everyone, data being deleted"
+ ],
+ "images": [
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+   "source_page": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+   "title": "Claude Code on desktop",
+   "cut": [
+    0.0,
+    4.0
+   ],
+   "about": "The Claude desktop app's window, from Anthropic's own video about Claude Code on desktop",
+   "seconds": 4.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    12.3,
+    19.6
+   ],
+   "about": "Claude open in a browser on a laptop, AP footage of December 2026",
+   "seconds": 7.31,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Siarhei Besarab",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bottom_view_of_a_Dell_Latitude_D830_showing_regulatory_labels_and_service_tags.jpg",
+   "commons_title": "File:Bottom view of a Dell Latitude D830 showing regulatory labels and service tags.jpg",
+   "credit": "ภาพ: Siarhei Besarab / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Ogidya",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Framework_Laptop_13_-_2023_AMD_Ryzen_-_Internal_motherboard_and_component_view.jpg",
+   "commons_title": "File:Framework Laptop 13 - 2023 AMD Ryzen - Internal motherboard and component view.jpg",
+   "credit": "ภาพ: Ogidya / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "source_page": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "title": "Trump asks AI firms to submit models for cyber tests",
+   "cut": [
+    12.2,
+    17.0
+   ],
+   "about": "Anthropic logo on a phone, Reuters footage",
+   "seconds": 4.8,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: Engadget",
+   "source_page": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "image_url": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    104.0,
+    111.0
+   ],
+   "about": "Typing a question to Claude in a browser, Reuters footage",
+   "seconds": 7.01,
+   "file": "img/video-7.mp4",
+   "review_frames": [
+    "img/video-7-review-1.jpg",
+    "img/video-7-review-2.jpg",
+    "img/video-7-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Norbert Levajsics levajsics",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg",
+   "commons_title": "File:Laptop on a neat desk (Unsplash).jpg",
+   "credit": "ภาพ: Norbert Levajsics levajsics / Wikimedia Commons (CC0)",
+   "file": "img/commons-8.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Anthropic",
+   "author": "Anthropic",
+   "license_url": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+   "source_page": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+   "title": "Claude Code on desktop",
+   "cut": [
+    0.0,
+    4.0
+   ],
+   "about": "The Claude desktop app's window, from Anthropic's own video about Claude Code on desktop",
+   "seconds": 4.0,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "source_page": "https://www.youtube.com/watch?v=N-HfphystRE",
+   "title": "Why AI leaders are suddenly talking about slowing down",
+   "cut": [
+    30.3,
+    34.5
+   ],
+   "about": "Anthropic's website on a laptop, Reuters footage",
+   "seconds": 4.2,
+   "file": "img/video-8.mp4",
+   "review_frames": [
+    "img/video-8-review-1.jpg",
+    "img/video-8-review-2.jpg",
+    "img/video-8-review-3.jpg"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Mk2010",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg",
+   "commons_title": "File:Hard disk drive platter, Samsung MP0402H.jpg",
+   "credit": "ภาพ: Mk2010 / Wikimedia Commons (CC BY 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    12.3,
+    19.6
+   ],
+   "about": "Claude open in a browser on a laptop, AP footage of December 2026",
+   "seconds": 7.31,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "source_page": "https://www.youtube.com/watch?v=aG1rffBhjRo",
+   "title": "Trump asks AI firms to submit models for cyber tests",
+   "cut": [
+    12.2,
+    17.0
+   ],
+   "about": "Anthropic logo on a phone, Reuters footage",
+   "seconds": 4.8,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    4.5,
+    11.5
+   ],
+   "about": "The Claude app opened on a phone, AP footage of December 2026",
+   "seconds": 7.01,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "card2"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/1-1.jpg",
+   "credit": "ภาพ: Engadget",
+   "source_page": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "image_url": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "close"
+  },
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Vertical 9:16 illustration. One idea: the tool that was looking inside a computer has been switched off. An open laptop with a plain blank white screen, a very large ink-black magnifying glass with a lime green lens leaning against it, and from its handle a short electric cable ending in a coral-red plug lying unplugged beside a wall socket. All objects in the upper half; the lower half empty for a title. Flat 2D vector illustration in the style of a clean modern tech website, no outlines, no texture, no 3D, ink black, white, cream, lime green and one small coral accent on a plain cream background. No blue, no text, no letters, no numbers, no logos, no real people, no border.",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "cover"
+  }
+ ],
+ "skipped": {
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "no usable image on the page",
+  "gemini": "GEMINI_API_KEY is not set"
+ },
+ "written_by": "make_clip.py draft",
+ "written_at": "2026-12-30T11:17:37+07:00",
+ "title": "Anthropic turns off a Claude test that checked computers",
+ "caption_th": {
+  "hook": "Claude ตรวจเครื่องผู้ใช้บางคนเงียบๆ",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "การทดสอบกันโกงในแอปเดสก์ท็อป เก็บข้อมูลเครื่องผู้ใช้บางส่วน"
+   },
+   {
+    "head": "umber-finch.bin",
+    "text": "ไฟล์ชุดตรวจเครื่องที่นักพัฒนาพบ มีไฟล์ไม่ได้แปลว่าถูกเก็บข้อมูล"
+   },
+   {
+    "head": "ตอนนี้",
+    "text": "ปิดแล้ว กำลังลบข้อมูล ควรอัปเดตแอป"
+   }
+  ],
+  "takeaway": "แอปที่ไว้ใจ ควรบอกก่อนตรวจเครื่องเรา"
+ },
+ "graphics": {
+  "beat0": {
+   "type": "ai",
+   "who": "Claude",
+   "pose": "think"
+  },
+  "beat1": {
+   "type": "prop",
+   "prop": "folder_open",
+   "label": "umber-finch.bin"
+  },
+  "beat2": {
+   "type": "cards",
+   "cards": [
+    {
+     "icon": "key",
+     "label": "Hashed IDs"
+    },
+    {
+     "icon": "chip",
+     "label": "Hardware"
+    },
+    {
+     "icon": "shield",
+     "label": "Antivirus"
+    },
+    {
+     "icon": "globe",
+     "label": "VPN"
+    }
+   ],
+   "cues": [
+    "รหัส",
+    "สเปก",
+    "แอนติ",
+    "VPN"
+   ]
+  },
+  "beat3": {
+   "type": "ai",
+   "who": "Claude",
+   "pose": "worried",
+   "because": "admits the code was broader than the test required"
+  },
+  "beat4": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "users",
+     "label": "Bulk accounts"
+    },
+    {
+     "icon": "box",
+     "label": "Resold"
+    }
+   ],
+   "join": "arrow",
+   "cues": [
+    "บัญชี",
+    "ขาย"
+   ]
+  },
+  "beat6": {
+   "type": "switch",
+   "label": "Test",
+   "to": "off",
+   "items": [
+    "Collection"
+   ]
+  },
+  "close": {
+   "type": "click",
+   "label": "Update app",
+   "then": "Code removed"
+  },
+  "beat5": {
+   "type": "ai",
+   "who": "Claude",
+   "pose": "explain"
+  }
+ },
+ "say": {
+  "hook": "แอป Claude ตรวจเครื่องผู้ใช้เงียบๆ จนต้องสั่งปิด",
+  "beat0": "15 ถึง 27 ธันวาคม Anthropic ทดสอบระบบกันโกง กับบัญชีไม่ถึง 10% ที่ใช้แอปบนคอม",
+  "beat1": "นักพัฒนาพบไฟล์เข้ารหัสในแอป ชื่อ umber-finch.bin ข้างในคือชุดตรวจเครื่อง",
+  "beat2": "ข้อมูลที่ถูกเก็บ มีทั้งรหัสเครื่อง สเปก แอนติไวรัส และการใช้ VPN",
+  "beat3": "ที่น่ากังวลกว่านั้น Anthropic ยอมรับว่า ระบบกว้างเกินจำเป็น อาจเข้าถึงข้อมูลอื่นได้อีก",
+  "beat4": "แต่... บริษัทบอกว่า ไม่ได้อ่านแชตหรือเอกสาร แค่ต้องการจับบัญชีที่สร้างมาขาย",
+  "beat5": "ถ้าเจอไฟล์นี้ในเครื่อง ไม่ได้แปลว่าถูกเก็บข้อมูล แต่ควรอัปเดตแอป",
+  "beat6": "ตอนนี้ปิดกับทุกคนแล้ว รวมถึงมือถือ และกำลังลบข้อมูล",
+  "card0": "สรุปประเด็น หนึ่ง แอปตรวจเครื่องไม่บอกชัด",
+  "card1": "สอง บริษัทรับว่ากว้างเกินไป",
+  "card2": "สาม ปิดแล้ว ควรอัปเดต",
+  "close": "แอปที่ไว้ใจ ควรบอกก่อนตรวจเครื่องเรา"
+ },
+ "say_en": {
+  "hook": "Claude's app quietly checked users' computers, until it was shut off.",
+  "beat0": "From December 15 to 27, Anthropic tested an anti-fraud check on under 10% of accounts using the desktop app.",
+  "beat1": "Developers found an encrypted file in the app, umber-finch.bin, holding the device check.",
+  "beat2": "It collected machine IDs, specs, antivirus status and VPN use.",
+  "beat3": "More worrying, Anthropic admits the check was broader than needed, and could have reached other data.",
+  "beat4": "But it says no chats or documents were read. The target was accounts made to be resold.",
+  "beat5": "Finding the file doesn't mean your data was collected. Still, update the app now.",
+  "beat6": "It's now off for everyone, phones included, and the data is being deleted.",
+  "card0": "Recap. One: the app checked computers without saying so clearly.",
+  "card1": "Two: the company admits it went too broad.",
+  "card2": "Three: it's off. Update the app.",
+  "close": "An app we trust should ask before checking our computers."
+ },
+ "say_zh": {
+  "hook": "Claude 应用悄悄检查用户电脑，被叫停",
+  "beat0": "12月15至27日，Anthropic 在桌面版测试反欺诈系统，涉及不到10%的账户",
+  "beat1": "开发者在应用里发现加密文件 umber-finch.bin，里面就是设备检查程序",
+  "beat2": "收集的内容包括机器标识、配置、杀毒状态和 VPN 使用情况",
+  "beat3": "更令人担忧的是，Anthropic 承认检查范围过宽，本可能触及其他数据",
+  "beat4": "但是，公司称没有读取聊天和文档，目标是抓批量转卖的账号",
+  "beat5": "有这个文件，不代表数据已被收集，但请更新",
+  "beat6": "现在已对所有人关闭，包括手机，收集的数据正在删除",
+  "card0": "总结：一，应用检查电脑没说清",
+  "card1": "二，公司承认过宽",
+  "card2": "第三，已关闭，请更新",
+  "close": "我们信任的应用，检查电脑前应该先说明"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "hook": "serious",
+  "close": "serious",
+  "card0": "serious",
+  "card1": "serious",
+  "card2": "serious",
+  "beat0": "serious",
+  "beat1": "serious",
+  "beat2": "serious",
+  "beat3": "serious",
+  "beat4": "serious",
+  "beat5": "serious",
+  "beat6": "serious"
+ },
+ "scenes": {
+  "beat1": "coder_room"
+ }
+}
