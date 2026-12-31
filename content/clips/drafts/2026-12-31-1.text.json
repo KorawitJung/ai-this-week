@@ -1,0 +1,184 @@
+{
+ "title": "Gemini 4 code copied from a Google test cloud",
+ "beats": [
+  "Attacker copied Gemini 4 code on Dec 24-25",
+  "Carbon is Google's most powerful model",
+  "FT reports an FBI investigation",
+  "Google hasn't said if the weights leaked",
+  "Rebuilding from the code alone is hard",
+  "Ex-FBI official points to China or Russia"
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "guard",
+   "by": "Attacker",
+   "what": "Test cloud",
+   "held": false,
+   "icon_a": "person",
+   "icon_b": "cloud",
+   "note": "Code copied"
+  },
+  "beat1": {
+   "type": "ai",
+   "who": "Gemini",
+   "pose": "worried",
+   "because": "restrict public access over safety concerns"
+  },
+  "beat2": {
+   "type": "flow",
+   "nodes": [
+    {
+     "icon": "doc",
+     "label": "FT report"
+    },
+    {
+     "icon": "search",
+     "label": "FBI won't say"
+    }
+   ],
+   "join": "line",
+   "cues": [
+    "Financial",
+    "ยืนยัน"
+   ]
+  },
+  "beat3": {
+   "type": "path",
+   "stops": [
+    {
+     "icon": "chip",
+     "label": "Weights?"
+    },
+    {
+     "icon": "server",
+     "label": "Own copy"
+    },
+    {
+     "icon": "unlock",
+     "label": "No limits"
+    }
+   ],
+   "cues": [
+    "สมอง",
+    "คนอื่น",
+    "ข้อจำกัด"
+   ]
+  },
+  "beat4": {
+   "type": "cards",
+   "cards": [
+    {
+     "icon": "doc",
+     "label": "Blueprint"
+    },
+    {
+     "icon": "gear",
+     "label": "Hard rebuild"
+    },
+    {
+     "icon": "users",
+     "label": "No leak seen"
+    }
+   ],
+   "cues": [
+    "พิมพ์เขียว",
+    "ยาก",
+    "ลูกค้า"
+   ]
+  },
+  "beat5": {
+   "type": "map",
+   "places": [
+    "China",
+    "Russia"
+   ],
+   "cues": [
+    "จีน",
+    "รัสเซีย"
+   ]
+  },
+  "close": {
+   "type": "prop",
+   "prop": "net",
+   "label": "No answer yet"
+  }
+ },
+ "scenes": {
+  "beat3": "soc"
+ },
+ "effects": {
+  "beat0": "alarm",
+  "beat1": "gemini"
+ },
+ "caption_th": {
+  "hook": "โค้ด Gemini ถูกขโมยช่วงคริสต์มาส",
+  "cards": [
+   {
+    "head": "เกิดอะไรขึ้น",
+    "text": "มีคนบุกระบบทดสอบ คัดลอกโค้ด Gemini 4 สองรุ่น เมื่อ 24-25 ธันวาคม"
+   },
+   {
+    "head": "ยังไม่รู้",
+    "text": "Google ยังไม่บอกว่าสมองของโมเดล (weights) หลุดไปด้วยหรือไม่"
+   },
+   {
+    "head": "ตอนนี้",
+    "text": "FT รายงานว่า FBI กำลังสอบสวน ส่วน FBI ไม่ยืนยันและไม่ปฏิเสธ"
+   }
+  ],
+  "takeaway": "พิมพ์เขียวหลุดไปแล้ว ส่วนสมอง Google ยังไม่ตอบ"
+ },
+ "say": {
+  "hook": "โปรแกรมของ Gemini ถูกขโมย เหมือนโดนฉกพิมพ์เขียว",
+  "beat0": "Google ยืนยันว่า วันที่ 24 และ 25 ธันวาคม มีคนบุกเข้าระบบทดสอบ คัดลอกโปรแกรมไปสองรุ่น",
+  "beat1": "คือ Gemini 4 Hydrogen กับ Carbon รุ่นเก่งสุด ที่ Google จำกัดคนใช้ เพราะห่วงความปลอดภัย",
+  "beat2": "FBI กำลังสอบสวน ตามรายงานของ Financial Times แต่ FBI ไม่ยืนยัน ไม่ปฏิเสธ",
+  "beat3": "ที่น่ากังวลกว่านั้น Google ยังไม่บอกว่าสมองของโมเดลหลุดไหม ถ้าหลุด คนอื่นอาจใช้ได้ไร้ข้อจำกัด",
+  "beat4": "แต่... แหล่งข่าวบอกว่า มีแค่พิมพ์เขียว สร้างใหม่ได้ยาก Google ก็ไม่พบว่าข้อมูลลูกค้ารั่ว",
+  "beat5": "อดีตผู้บริหารไซเบอร์ FBI คาดว่า ปลายทางคือจีนหรือรัสเซีย แต่ยังไม่เปิดเผยว่าใครทำ",
+  "card0": "สรุปประเด็น หนึ่ง โปรแกรม Gemini ถูกขโมย",
+  "card1": "สอง ไม่รู้ว่าสมองหลุดไหม",
+  "card2": "สาม ยังไม่รู้ว่าใครทำ",
+  "close": "พิมพ์เขียวหลุดแล้ว ส่วนสมอง Google ยังไม่ตอบ"
+ },
+ "say_en": {
+  "hook": "Gemini's code was stolen, like a blueprint snatched.",
+  "beat0": "Google confirms someone broke into a test system on December 24 and 25, and copied two models' code.",
+  "beat1": "They are Gemini 4 Hydrogen and Carbon, its strongest, which Google restricted over safety concerns.",
+  "beat2": "The FBI is investigating, the Financial Times reports. The FBI won't confirm or deny it.",
+  "beat3": "More worrying, Google hasn't said if the model's brain, its weights, got out too. If so, others might run it without limits.",
+  "beat4": "But a source says rebuilding from the blueprint alone is hard, and Google sees no customer data leak.",
+  "beat5": "A former FBI cyber official expects it to end up in China or Russia. No culprit has been named.",
+  "card0": "Recap. One: Gemini's code was stolen.",
+  "card1": "Two: the brain's fate is unknown.",
+  "card2": "Three: no culprit named yet.",
+  "close": "The blueprint is gone. On the brain, Google hasn't answered."
+ },
+ "say_zh": {
+  "hook": "Gemini 的代码被盗，就像蓝图被偷走",
+  "beat0": "Google 证实，12月24和25日，有人闯入测试系统，复制了两款模型的代码",
+  "beat1": "就是 Gemini 4 Hydrogen 和最强的 Carbon，后者因安全顾虑被限制使用",
+  "beat2": "据《金融时报》报道，FBI 正在调查，但 FBI 既不证实也不否认",
+  "beat3": "更令人担忧的是，Google 没说模型的大脑，也就是权重，是否外泄。若外泄，别人可能不受限制地使用",
+  "beat4": "但是，知情人士说，只凭蓝图很难重建，Google 也没发现客户数据泄露",
+  "beat5": "一位前 FBI 网络部门高官估计，代码很可能流向中国或俄罗斯，但尚未公布是谁干的",
+  "card0": "总结一下。第一，Gemini 代码被盗",
+  "card1": "第二，大脑是否外泄未知",
+  "card2": "第三，还不知道是谁",
+  "close": "蓝图已经丢了，至于大脑，Google 还没回答"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "hook": "serious",
+  "beat0": "serious",
+  "beat1": "serious",
+  "beat2": "serious",
+  "beat3": "serious",
+  "beat4": "serious",
+  "beat5": "serious",
+  "card0": "serious",
+  "card1": "serious",
+  "card2": "serious",
+  "close": "serious"
+ }
+}

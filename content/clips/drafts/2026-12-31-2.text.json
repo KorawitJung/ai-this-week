@@ -1,0 +1,150 @@
+{
+ "title": "NYT: SpaceX used Claude's answers to train Grok",
+ "beats": [
+  "SpaceX fed Grok Claude's answers, NYT says",
+  "Aimed for 1M coding examples, got 100,000",
+  "Anthropic's terms ban this use",
+  "Anthropic complained and access ended",
+  "Elon Musk disputes the report",
+  "SpaceX also rents computing to Anthropic",
+  "No court has found a breach"
+ ],
+ "graphics": {
+  "beat0": {
+   "type": "versus",
+   "a": {
+    "who": "Claude",
+    "pose": "explain"
+   },
+   "b": {
+    "who": "Grok",
+    "pose": "think"
+   },
+   "because": "compared Grok's responses with Claude's"
+  },
+  "beat1": {
+   "type": "bars",
+   "rows": [
+    {
+     "label": "Goal",
+     "value": "1 million"
+    },
+    {
+     "label": "Collected",
+     "value": "100,000"
+    }
+   ],
+   "cues": [
+    "ล้าน",
+    "100,000"
+   ]
+  },
+  "beat2": {
+   "type": "ai",
+   "who": "Claude",
+   "pose": "think"
+  },
+  "beat3": {
+   "type": "switch",
+   "label": "Claude access",
+   "to": "off"
+  },
+  "beat4": {
+   "type": "character",
+   "person": "Elon Musk",
+   "pose": "p16_cross_x_reject",
+   "because": "Musk disputed the report"
+  },
+  "beat5": {
+   "type": "prop",
+   "prop": "server_rack",
+   "label": "$3B a month"
+  },
+  "beat6": {
+   "type": "date",
+   "dates": [
+    {
+     "top": "FEB",
+     "big": "9",
+     "label": "House hearing",
+     "note": "2027"
+    }
+   ]
+  },
+  "close": {
+   "type": "prop",
+   "prop": "magnifier",
+   "label": "Still disputed"
+  }
+ },
+ "scenes": {
+  "beat1": "coder_room"
+ },
+ "effects": {
+  "beat5": "spark"
+ },
+ "caption_th": {
+  "hook": "NYT เผย Grok แอบเรียนจาก Claude",
+  "cards": [
+   {
+    "head": "NYT รายงาน",
+    "text": "วิศวกร SpaceX แอบใช้คำตอบของ Claude ช่วยฝึก Grok นานกว่าหนึ่งปี"
+   },
+   {
+    "head": "Musk โต้",
+    "text": "บอกว่าเป็นฝ่ายตัดเอง และตัวอย่างจาก Anthropic มีน้อยมาก"
+   },
+   {
+    "head": "สถานะตอนนี้",
+    "text": "ยังไม่มีศาลหรือผู้คุมกฎชี้ว่า SpaceX ผิดข้อตกลง"
+   }
+  ],
+  "takeaway": "แอบดูคำตอบเพื่อนแค่ไหน สองฝ่ายยังพูดไม่ตรงกัน"
+ },
+ "say": {
+  "hook": "NYT เผย Grok แอบเรียนจากคำตอบของ Claude",
+  "beat0": "รายงานบอกว่า วิศวกร SpaceX เทียบคำตอบสองฝั่ง บางครั้งเอาคำตอบ Claude ไปสอน Grok นานกว่าปี",
+  "beat1": "โครงการหนึ่งหวังเก็บตัวอย่างโปรแกรม 1 ล้านชุด แต่หยุดที่ราว 100,000",
+  "beat2": "Anthropic ห้ามเอาคำตอบ Claude ไปฝึกโมเดลคู่แข่ง ถ้าไม่ได้รับอนุญาต",
+  "beat3": "Anthropic ร้องเรียนเมื่อเดือนก่อน SpaceX จึงบอกวิศวกรว่า หมดสิทธิ์ใช้",
+  "beat4": "แต่... Elon Musk โต้ว่า เขาตัดสิทธิ์เอง และตัวอย่างนั้นน้อยมาก เทียบข้อมูล 130 ล้านล้านโทเคน",
+  "beat5": "ยังไม่จบแค่นี้! SpaceX ยังให้ Anthropic เช่าเครื่อง เดือนละราว 3 พันล้านดอลลาร์",
+  "beat6": "ตอนนี้ยังไม่มีศาลชี้ว่าผิด Musk มีนัดกับสภา 9 กุมภาพันธ์",
+  "card0": "สรุปประเด็น! หนึ่ง NYT ว่า Grok แอบเรียน",
+  "card1": "สอง Musk บอกว่าน้อยมาก",
+  "card2": "สาม ยังไม่มีศาลตัดสิน",
+  "close": "แอบดูคำตอบเพื่อนแค่ไหน สองฝ่ายยังพูดไม่ตรงกัน"
+ },
+ "say_en": {
+  "hook": "Grok secretly learned from Claude's answers, the New York Times reports.",
+  "beat0": "SpaceX engineers reportedly compared both AIs' answers, and sometimes fed Claude's into Grok, for more than a year.",
+  "beat1": "One project aimed for one million coding examples, but stopped at about 100,000.",
+  "beat2": "Anthropic bans using Claude's answers to train rival models without approval.",
+  "beat3": "Anthropic complained last month. SpaceX then told engineers their access was over.",
+  "beat4": "But Elon Musk says he cut it off himself, and the examples were microscopic next to 130 trillion training tokens.",
+  "beat5": "And there's more! SpaceX also rents Anthropic computers, for about 3 billion dollars a month.",
+  "beat6": "No court has found a breach. Musk is due before a House committee on February 9.",
+  "card0": "Recap! One: the Times says Grok learned secretly.",
+  "card1": "Two: Musk says it was tiny.",
+  "card2": "Three: no court has ruled.",
+  "close": "How much was copied from a classmate? The two sides still disagree."
+ },
+ "say_zh": {
+  "hook": "《纽约时报》：Grok 偷学 Claude",
+  "beat0": "据报道，SpaceX 工程师对比两边答案，有时把 Claude 的答案喂给 Grok，超过一年",
+  "beat1": "其中一个项目想收集100万个编程示例，但在约10万个时停了",
+  "beat2": "Anthropic 禁止擅自用 Claude 的答案训练竞品",
+  "beat3": "Anthropic 上个月投诉，随后 SpaceX 通知工程师，不能再用了",
+  "beat4": "但是，Elon Musk 反驳说，是他自己切断的，而且比起130万亿训练 token，那些示例微乎其微",
+  "beat5": "还没完！SpaceX 还把算力租给 Anthropic，每月约30亿美元",
+  "beat6": "尚无法院认定违约，Musk 2月9日将赴众议院",
+  "card0": "总结一下！第一，报道称 Grok 偷学",
+  "card1": "第二，Musk 说极少",
+  "card2": "第三，法院还没裁定",
+  "close": "到底看了同学多少答案，双方说法仍不一致"
+ },
+ "voice": "lufeng",
+ "feel": {
+  "beat4": "serious"
+ }
+}

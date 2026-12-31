@@ -1,0 +1,486 @@
+{
+  "id": "2026-12-31-1",
+  "story": {
+    "title_th": "มีรายงานว่า FBI สอบสวนเหตุขโมยโค้ด Gemini ของ Google",
+    "summary_th": "Google ยืนยันว่าผู้บุกรุกเข้าสภาพแวดล้อมทดสอบบนคลาวด์เมื่อ 24 และ 25 ธันวาคม 2026 และคัดลอกโค้ดของ Gemini 4 Hydrogen กับ Gemini 4 Carbon ไป Financial Times รายงานว่า FBI กำลังสอบสวน ส่วน FBI ไม่ยืนยันและไม่ปฏิเสธ",
+    "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source": "The Verge",
+    "facts": [
+      {
+        "text": "Google confirmed that an attacker broke into a separate cloud environment used to test Gemini models on December 24 and 25, 2026, through a vulnerability involving an employee credential, and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon before security blocked the attacker.",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+      },
+      {
+        "text": "The Financial Times reports the FBI is investigating. The FBI neither confirms nor denies the existence of an investigation. Google says it is working with law enforcement to identify the attacker.",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+      },
+      {
+        "text": "Google says there are no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data, and no indication the attacker accessed unreleased models. Its products operate normally.",
+        "url": "https://www.lbc.co.uk/article/fbi-investigating-theft-of-google-ai-tools-5Hjdq2y_2/"
+      },
+      {
+        "text": "Google has not said whether the attacker also got the model weights, which encode what the model learned. With the weights and enough computing power, someone could run their own copy outside Google, free of its restrictions.",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+      },
+      {
+        "text": "Neither Google's blog post nor its filing to the US markets regulator mentions the weights. A person familiar with the investigation told the FT that rebuilding either model from the stolen code would be hard.",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      },
+      {
+        "text": "Gemini 4 Carbon is Google's most powerful AI system. Its advanced cybersecurity capabilities prompted Google to restrict public access over safety concerns.",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+      },
+      {
+        "text": "Gemini 4 Hydrogen handles Search and everyday tasks.",
+        "url": "https://www.androidheadlines.com/2026/12/fbi-investigating-google-gemini-4-code-breach.html"
+      },
+      {
+        "text": "Alphabet disclosed the breach to the SEC as a material cybersecurity incident. It gave no dollar figure.",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+      },
+      {
+        "text": "Cynthia Kaiser, a former senior official in the FBI's cyber division, told the FT the code would most likely end up with China or Russia. Nobody has publicly said who was behind it.",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      },
+      {
+        "text": "Isaac Evans, who runs security firm Semgrep, told Reuters that no other leading AI company is publicly known to have lost code this way, and that Google may simply be better at spotting leaks.",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      },
+      {
+        "text": "This autumn Congressman Ro Khanna asked five AI companies, including Google, how they protect their model weights.",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      }
+    ]
+  },
+  "from": "ai-news-dashboard brief/summary.json item 1, generated 2026-12-31T06:41:59+07:00",
+  "beats": [
+    "Attacker copied Gemini 4 code on Dec 24-25",
+    "Carbon is Google's most powerful model",
+    "FT reports an FBI investigation",
+    "Google hasn't said if the weights leaked",
+    "Rebuilding from the code alone is hard",
+    "Ex-FBI official points to China or Russia"
+  ],
+  "images": [
+    {
+      "kind": "youtube",
+      "label": "คลิปจาก YouTube",
+      "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+      "credit": "คลิป: BBC News",
+      "author": "BBC News",
+      "license_url": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "source_page": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "title": "Google’s secret AI code was just stolen. What now? | BBC News",
+      "cut": [
+        344.3,
+        351.2
+      ],
+      "about": "Google's headquarters campus in Mountain View, with the Google sign, in the BBC's report on the theft of the Gemini code",
+      "seconds": 6.9,
+      "file": "img/video-1.mp4",
+      "review_frames": [
+        "img/video-1-review-1.jpg",
+        "img/video-1-review-2.jpg",
+        "img/video-1-review-3.jpg"
+      ],
+      "on": "beat0"
+    },
+    {
+      "kind": "og_image",
+      "file": "img/2-2.jpg",
+      "credit": "ภาพ: thenextweb.com",
+      "source_page": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+      "image_url": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.jpg",
+      "label": "ภาพจากแหล่งข่าว",
+      "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+      "needs": [
+        "source_page"
+      ],
+      "on": "beat0"
+    },
+    {
+      "kind": "youtube",
+      "label": "คลิปจาก YouTube",
+      "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+      "credit": "คลิป: BBC News",
+      "author": "BBC News",
+      "license_url": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "source_page": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "title": "Google’s secret AI code was just stolen. What now? | BBC News",
+      "cut": [
+        6.8,
+        10.8
+      ],
+      "about": "Google's own artwork for Gemini 4 Carbon and Gemini 4 Hydrogen, the two models whose code was copied, in the BBC's report",
+      "seconds": 4.0,
+      "file": "img/video-2.mp4",
+      "review_frames": [
+        "img/video-2-review-1.jpg",
+        "img/video-2-review-2.jpg",
+        "img/video-2-review-3.jpg"
+      ],
+      "on": "beat1"
+    },
+    {
+      "kind": "page_image",
+      "file": "img/1-1.jpg",
+      "credit": "ภาพ: The Verge",
+      "source_page": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+      "label": "ภาพจากแหล่งข่าว",
+      "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+      "needs": [
+        "source_page"
+      ],
+      "on": "card0"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Tony Webster",
+      "source_page": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_FBI_Building_in_Washington_DC.jpg",
+      "commons_title": "File:J. Edgar Hoover FBI Building in Washington DC.jpg",
+      "credit": "ภาพ: Tony Webster / Wikimedia Commons (CC BY 2.0)",
+      "file": "img/commons-1.jpg",
+      "on": "beat2"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "G. Edward Johnson",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Building_diagonal_Washington_DC_2026-01-11_13-34-52.jpg",
+      "commons_title": "File:FBI Building diagonal Washington DC 2026-01-11 13-34-52.jpg",
+      "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+      "file": "img/commons-2.jpg",
+      "on": "beat2"
+    },
+    {
+      "kind": "og_image",
+      "file": "img/3-3.png",
+      "credit": "ภาพ: decrypt.co",
+      "source_page": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+      "image_url": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+      "label": "ภาพจากแหล่งข่าว",
+      "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+      "needs": [
+        "source_page"
+      ],
+      "on": "beat4"
+    },
+    {
+      "kind": "youtube",
+      "label": "คลิปจาก YouTube",
+      "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+      "credit": "คลิป: BBC News",
+      "author": "BBC News",
+      "license_url": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "source_page": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+      "title": "Google’s secret AI code was just stolen. What now? | BBC News",
+      "cut": [
+        351.8,
+        356.5
+      ],
+      "about": "The Google sign on its headquarters building, in the BBC's report on the theft of the Gemini code",
+      "seconds": 4.7,
+      "file": "img/video-4.mp4",
+      "review_frames": [
+        "img/video-4-review-1.jpg",
+        "img/video-4-review-2.jpg",
+        "img/video-4-review-3.jpg"
+      ],
+      "on": "beat4"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "dconvertini",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters,_Washington.jpg",
+      "commons_title": "File:FBI Headquarters, Washington.jpg",
+      "credit": "ภาพ: dconvertini / Wikimedia Commons (CC BY-SA 2.0)",
+      "file": "img/commons-3.jpg",
+      "on": "beat5"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "G. Edward Johnson",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Building_diagonal_Washington_DC_2026-01-11_13-34-52.jpg",
+      "commons_title": "File:FBI Building diagonal Washington DC 2026-01-11 13-34-52.jpg",
+      "credit": "ภาพ: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+      "file": "img/commons-2.jpg",
+      "on": "beat5"
+    },
+    {
+      "kind": "youtube",
+      "label": "คลิปจาก YouTube",
+      "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+      "credit": "คลิป: Google",
+      "author": "Google",
+      "license_url": "https://www.youtube.com/watch?v=avP5d16wEp0",
+      "source_page": "https://www.youtube.com/watch?v=avP5d16wEp0",
+      "title": "Explore a Google data center with Street View",
+      "cut": [
+        45.2,
+        50.2
+      ],
+      "about": "Server aisles inside Google's own data center in Lenoir, North Carolina, filmed by Google",
+      "seconds": 5.0,
+      "file": "img/video-3.mp4",
+      "review_frames": [
+        "img/video-3-review-1.jpg",
+        "img/video-3-review-2.jpg",
+        "img/video-3-review-3.jpg"
+      ],
+      "on": "card1"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Lambtron",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Google_data_center.jpg",
+      "commons_title": "File:Google data center.jpg",
+      "credit": "ภาพ: Lambtron / Wikimedia Commons (CC BY-SA 4.0)",
+      "file": "img/commons-5.jpg",
+      "on": "card1"
+    },
+    {
+      "kind": "commons",
+      "label": "ภาพจาก Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Tony Webster",
+      "source_page": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_FBI_Building_in_Washington_DC.jpg",
+      "commons_title": "File:J. Edgar Hoover FBI Building in Washington DC.jpg",
+      "credit": "ภาพ: Tony Webster / Wikimedia Commons (CC BY 2.0)",
+      "file": "img/commons-1.jpg",
+      "on": "card2"
+    },
+    {
+      "kind": "og_image",
+      "file": "img/2-2.jpg",
+      "credit": "ภาพ: thenextweb.com",
+      "source_page": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+      "image_url": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.jpg",
+      "label": "ภาพจากแหล่งข่าว",
+      "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+      "needs": [
+        "source_page"
+      ],
+      "on": "close"
+    },
+    {
+      "kind": "gemini",
+      "label": "ภาพสร้างด้วย AI",
+      "license": "Generated with Gemini for this clip. Not a photo of the event.",
+      "credit": "สร้างด้วย Gemini",
+      "prompt": "Vertical 9:16 picture. Scene: one large open Christmas gift box in lime green with a cream ribbon, its lid tipped aside. A black-gloved hand on a long black sleeve reaches in from the right edge and pulls a big rolled architect's blueprint up out of the box. The blueprint paper is white, partly unrolled, and shows a simple plan of connected round nodes drawn in thick ink black lines. One small coral bow on the box. The whole scene sits in the middle band of the picture. The top 38 percent is completely empty plain background for a title, and the bottom 20 percent is completely empty too. Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black #121417, white, warm cream #F5F1E8, darker cream #DDD6C8, lime green #C6F432, one small coral accent #FF5A36. Plain flat #F5F1E8 background. No blue. Minimal, airy, one focus. No text, no letters, no numbers, no logos, no real people, no border.",
+      "made_in": "Gemini app, added by hand",
+      "file": "img/gemini-1.jpg",
+      "on": "cover"
+    },
+    {
+      "kind": "og_image",
+      "file": "img/3-3.png",
+      "credit": "ภาพ: decrypt.co",
+      "source_page": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+      "image_url": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+      "label": "ภาพจากแหล่งข่าว",
+      "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+      "needs": [
+        "source_page"
+      ],
+      "on": "beat1"
+    }
+  ],
+  "skipped": {
+    "https://www.androidheadlines.com/2026/12/fbi-investigating-google-gemini-4-code-breach.html": "HTTP Error 403: Forbidden",
+    "gemini": "GEMINI_API_KEY is not set"
+  },
+  "written_by": "make_clip.py draft",
+  "written_at": "2026-12-31T10:59:10+07:00",
+  "title": "Gemini 4 code copied from a Google test cloud",
+  "caption_th": {
+    "hook": "โค้ด Gemini ถูกขโมยช่วงคริสต์มาส",
+    "cards": [
+      {
+        "head": "เกิดอะไรขึ้น",
+        "text": "มีคนบุกระบบทดสอบ คัดลอกโค้ด Gemini 4 สองรุ่น เมื่อ 24-25 ธันวาคม"
+      },
+      {
+        "head": "ยังไม่รู้",
+        "text": "Google ยังไม่บอกว่าสมองของโมเดล (weights) หลุดไปด้วยหรือไม่"
+      },
+      {
+        "head": "ตอนนี้",
+        "text": "FT รายงานว่า FBI กำลังสอบสวน ส่วน FBI ไม่ยืนยันและไม่ปฏิเสธ"
+      }
+    ],
+    "takeaway": "พิมพ์เขียวหลุดไปแล้ว ส่วนสมอง Google ยังไม่ตอบ"
+  },
+  "graphics": {
+    "beat0": {
+      "type": "guard",
+      "by": "Attacker",
+      "what": "Test cloud",
+      "held": false,
+      "icon_a": "person",
+      "icon_b": "cloud",
+      "note": "Code copied"
+    },
+    "beat1": {
+      "type": "ai",
+      "who": "Gemini",
+      "pose": "worried",
+      "because": "restrict public access over safety concerns"
+    },
+    "beat2": {
+      "type": "flow",
+      "nodes": [
+        {
+          "icon": "doc",
+          "label": "FT report"
+        },
+        {
+          "icon": "search",
+          "label": "FBI won't say"
+        }
+      ],
+      "join": "line",
+      "cues": [
+        "Financial",
+        "ยืนยัน"
+      ]
+    },
+    "beat3": {
+      "type": "path",
+      "stops": [
+        {
+          "icon": "chip",
+          "label": "Weights?"
+        },
+        {
+          "icon": "server",
+          "label": "Own copy"
+        },
+        {
+          "icon": "unlock",
+          "label": "No limits"
+        }
+      ],
+      "cues": [
+        "สมอง",
+        "คนอื่น",
+        "ข้อจำกัด"
+      ]
+    },
+    "beat4": {
+      "type": "cards",
+      "cards": [
+        {
+          "icon": "doc",
+          "label": "Blueprint"
+        },
+        {
+          "icon": "gear",
+          "label": "Hard rebuild"
+        },
+        {
+          "icon": "users",
+          "label": "No leak seen"
+        }
+      ],
+      "cues": [
+        "พิมพ์เขียว",
+        "ยาก",
+        "ลูกค้า"
+      ]
+    },
+    "beat5": {
+      "type": "map",
+      "places": [
+        "China",
+        "Russia"
+      ],
+      "cues": [
+        "จีน",
+        "รัสเซีย"
+      ]
+    },
+    "close": {
+      "type": "prop",
+      "prop": "net",
+      "label": "No answer yet"
+    }
+  },
+  "scenes": {
+    "beat3": "soc"
+  },
+  "effects": {
+    "beat0": "alarm",
+    "beat1": "gemini"
+  },
+  "say": {
+    "hook": "โปรแกรมของ Gemini ถูกขโมย เหมือนโดนฉกพิมพ์เขียว",
+    "beat0": "Google ยืนยันว่า วันที่ 24 และ 25 ธันวาคม มีคนบุกเข้าระบบทดสอบ คัดลอกโปรแกรมไปสองรุ่น",
+    "beat1": "คือ Gemini 4 Hydrogen กับ Carbon รุ่นเก่งสุด ที่ Google จำกัดคนใช้ เพราะห่วงความปลอดภัย",
+    "beat2": "FBI กำลังสอบสวน ตามรายงานของ Financial Times แต่ FBI ไม่ยืนยัน ไม่ปฏิเสธ",
+    "beat3": "ที่น่ากังวลกว่านั้น Google ยังไม่บอกว่าสมองของโมเดลหลุดไหม ถ้าหลุด คนอื่นอาจใช้ได้ไร้ข้อจำกัด",
+    "beat4": "แต่... แหล่งข่าวบอกว่า มีแค่พิมพ์เขียว สร้างใหม่ได้ยาก Google ก็ไม่พบว่าข้อมูลลูกค้ารั่ว",
+    "beat5": "อดีตผู้บริหารไซเบอร์ FBI คาดว่า ปลายทางคือจีนหรือรัสเซีย แต่ยังไม่เปิดเผยว่าใครทำ",
+    "card0": "สรุปประเด็น หนึ่ง โปรแกรม Gemini ถูกขโมย",
+    "card1": "สอง ไม่รู้ว่าสมองหลุดไหม",
+    "card2": "สาม ยังไม่รู้ว่าใครทำ",
+    "close": "พิมพ์เขียวหลุดแล้ว ส่วนสมอง Google ยังไม่ตอบ"
+  },
+  "say_en": {
+    "hook": "Gemini's code was stolen, like a blueprint snatched.",
+    "beat0": "Google confirms someone broke into a test system on December 24 and 25, and copied two models' code.",
+    "beat1": "They are Gemini 4 Hydrogen and Carbon, its strongest, which Google restricted over safety concerns.",
+    "beat2": "The FBI is investigating, the Financial Times reports. The FBI won't confirm or deny it.",
+    "beat3": "More worrying, Google hasn't said if the model's brain, its weights, got out too. If so, others might run it without limits.",
+    "beat4": "But a source says rebuilding from the blueprint alone is hard, and Google sees no customer data leak.",
+    "beat5": "A former FBI cyber official expects it to end up in China or Russia. No culprit has been named.",
+    "card0": "Recap. One: Gemini's code was stolen.",
+    "card1": "Two: the brain's fate is unknown.",
+    "card2": "Three: no culprit named yet.",
+    "close": "The blueprint is gone. On the brain, Google hasn't answered."
+  },
+  "say_zh": {
+    "hook": "Gemini 的代码被盗，就像蓝图被偷走",
+    "beat0": "Google 证实，12月24和25日，有人闯入测试系统，复制了两款模型的代码",
+    "beat1": "就是 Gemini 4 Hydrogen 和最强的 Carbon，后者因安全顾虑被限制使用",
+    "beat2": "据《金融时报》报道，FBI 正在调查，但 FBI 既不证实也不否认",
+    "beat3": "更令人担忧的是，Google 没说模型的大脑，也就是权重，是否外泄。若外泄，别人可能不受限制地使用",
+    "beat4": "但是，知情人士说，只凭蓝图很难重建，Google 也没发现客户数据泄露",
+    "beat5": "一位前 FBI 网络部门高官估计，代码很可能流向中国或俄罗斯，但尚未公布是谁干的",
+    "card0": "总结一下。第一，Gemini 代码被盗",
+    "card1": "第二，大脑是否外泄未知",
+    "card2": "第三，还不知道是谁",
+    "close": "蓝图已经丢了，至于大脑，Google 还没回答"
+  },
+  "voice": "lufeng",
+  "feel": {
+    "hook": "serious",
+    "beat0": "serious",
+    "beat1": "serious",
+    "beat2": "serious",
+    "beat3": "serious",
+    "beat4": "serious",
+    "beat5": "serious",
+    "card0": "serious",
+    "card1": "serious",
+    "card2": "serious",
+    "close": "serious"
+  }
+}
