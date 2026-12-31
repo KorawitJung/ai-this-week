@@ -1,0 +1,397 @@
+{
+ "story": {
+  "title_th": "NYT รายงานว่าวิศวกร SpaceX แอบใช้ Claude ของ Anthropic ฝึก Grok ส่วน Musk โต้แย้ง",
+  "summary_th": "The New York Times รายงานเมื่อ 30 ธันวาคม 2026 โดยอ้างพนักงานปัจจุบันและอดีตพนักงาน ว่าวิศวกร SpaceX แอบใช้ Claude ของ Anthropic ช่วยฝึก Grok นานกว่าหนึ่งปี Elon Musk โต้แย้งและบอกว่าจำนวนนั้นน้อยมาก",
+  "title_en": "SpaceX used Anthropic AI to train Grok",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source": "Hacker News",
+  "facts": [
+   {
+    "text": "The New York Times reported on December 30, 2026 that SpaceX engineers secretly used Anthropic's Claude to improve Grok for more than a year.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "The report rests on interviews with more than a dozen current and former employees, none named. SpaceX and Tesla did not respond to the Times; Anthropic declined to comment.",
+    "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+   },
+   {
+    "text": "Engineers compared Grok's responses with Claude's and sometimes fed Claude's answers into Grok as training material.",
+    "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+   },
+   {
+    "text": "One project reportedly aimed to collect one million (1 million) step-by-step coding examples from Claude, but stopped at about 100,000.",
+    "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+   },
+   {
+    "text": "Training one model on another's answers is called distillation. It is common, but most AI companies forbid it. Anthropic's terms bar training competing models without approval.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "After Anthropic complained last month, SpaceX told engineers their access was over. Those training Grok are cut off for good, the Times reports. Anthropic won the right to check how SpaceX uses its models, according to one person.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "Musk disputed the report on X: 'To be clear, they did not cut us off, I cut them off.' He did not deny that SpaceX used Claude's answers.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "Musk wrote: 'Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant.' He called the relationship with Anthropic very positive.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "SpaceX rents computing power to Anthropic. The bill is about $3 billion a month.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "SpaceX's own business terms forbid customers to train AI on Grok's answers without permission.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "In April Musk testified that his company partly used distillation on OpenAI models.",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   },
+   {
+    "text": "Neither a court nor a regulator has established that SpaceX breached Anthropic's terms.",
+    "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+   },
+   {
+    "text": "Musk and Anthropic CEO Dario Amodei are due before a House committee on February 9, 2027.",
+    "url": "https://casrai.org/news/spacex-grok-trained-on-anthropic-claude-access-cut-off-2026"
+   }
+  ]
+ },
+ "from": "ai-news-dashboard brief/articles.json, generated 2026-12-31T06:42:56+07:00",
+ "images": [
+  {
+   "kind": "gemini",
+   "label": "ภาพสร้างด้วย AI",
+   "license": "Generated with Gemini for this clip. Not a photo of the event.",
+   "credit": "สร้างด้วย Gemini",
+   "prompt": "Two students at two exam desks. The left one's very long lime green neck arches over and hangs his head above the classmate, one eye on her answer sheet; she keeps writing with a small coral pencil and has not noticed. Flat 2D vector illustration in the style of a clean modern tech website. Flat shapes, no outlines, no texture, no 3D. Colours only: ink black, white, warm cream, darker cream, lime green, one small coral accent. Plain cream background. Top 42% empty. No text, no letters, no numbers, no logos, no real people, no border.",
+   "made_in": "Gemini app, added by hand",
+   "file": "img/gemini-1.jpg",
+   "on": "cover"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Steve Jurvetson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+   "commons_title": "File:The SpaceX Factory.jpg",
+   "credit": "ภาพ: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    3.8,
+    10.2
+   ],
+   "about": "Claude's app open on a phone, from the Associated Press, 2026",
+   "seconds": 6.41,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "image_url": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat0"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "source_page": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "title": "Anthropic hits $380 billion valuation in new funding round",
+   "cut": [
+    16.0,
+    21.2
+   ],
+   "about": "Anthropic's logo behind a figure in silhouette, from Reuters, 2026",
+   "seconds": 5.21,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    3.8,
+    10.2
+   ],
+   "about": "Claude's app open on a phone, from the Associated Press, 2026",
+   "seconds": 6.41,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "beat2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "source_page": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "title": "Anthropic hits $380 billion valuation in new funding round",
+   "cut": [
+    29.2,
+    35.4
+   ],
+   "about": "Anthropic's logo on a phone, from Reuters, 2026",
+   "seconds": 6.21,
+   "file": "img/video-4.mp4",
+   "review_frames": [
+    "img/video-4-review-1.jpg",
+    "img/video-4-review-2.jpg",
+    "img/video-4-review-3.jpg"
+   ],
+   "on": "beat3"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "SpaceX",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg",
+   "commons_title": "File:SpaceX Headquarters, Hawthorne, CA.jpg",
+   "credit": "ภาพ: SpaceX / Wikimedia Commons (CC0)",
+   "file": "img/commons-6.jpg",
+   "on": "beat3"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=n6ppqQBPNBQ",
+   "source_page": "https://www.youtube.com/watch?v=n6ppqQBPNBQ",
+   "title": "Elon Musk's SpaceX acquires xAI in record-setting deal",
+   "cut": [
+    29.6,
+    39.5
+   ],
+   "about": "SpaceX's headquarters at Starbase, Texas, from Reuters, 2026",
+   "seconds": 9.91,
+   "file": "img/video-3.mp4",
+   "review_frames": [
+    "img/video-3-review-1.jpg",
+    "img/video-3-review-2.jpg",
+    "img/video-3-review-3.jpg"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "image_url": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat4"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Jenny Hautmann",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Starbase.jpg",
+   "commons_title": "File:Starbase.jpg",
+   "credit": "ภาพ: Jenny Hautmann / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-2.jpg",
+   "on": "beat5"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "source_page": "https://www.youtube.com/watch?v=oUeCnY_QyYI",
+   "title": "Anthropic hits $380 billion valuation in new funding round",
+   "cut": [
+    16.0,
+    21.2
+   ],
+   "about": "Anthropic's logo behind a figure in silhouette, from Reuters, 2026",
+   "seconds": 5.21,
+   "file": "img/video-5.mp4",
+   "review_frames": [
+    "img/video-5-review-1.jpg",
+    "img/video-5-review-2.jpg",
+    "img/video-5-review-3.jpg"
+   ],
+   "on": "beat5"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-2.jpg",
+   "credit": "ภาพ: forbes.com.au",
+   "source_page": "https://www.forbes.com.au/news/innovation/spacex-grok-trained-on-anthropic-claude/",
+   "image_url": "https://www.forbes.com.au/wp-content/uploads/2026/12/spacex-grok-anthropic-claude.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Alvesgaspar",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-2.jpg",
+   "commons_title": "File:Capitol Washington October 2016-2.jpg",
+   "credit": "ภาพ: Alvesgaspar / Wikimedia Commons (CC BY-SA 4.0)",
+   "file": "img/commons-3.jpg",
+   "on": "beat6"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Ajay Suresh from New York, NY, USA",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_-_New_York_Times_Logo_(48193455772).jpg",
+   "commons_title": "File:New York Times Building - New York Times Logo (48193455772).jpg",
+   "credit": "ภาพ: Ajay Suresh from New York, NY, USA / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-7.jpg",
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/2-1.jpg",
+   "credit": "ภาพ: thenextweb.com",
+   "source_page": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "image_url": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card0"
+  },
+  {
+   "kind": "og_image",
+   "file": "img/3-2.jpg",
+   "credit": "ภาพ: forbes.com.au",
+   "source_page": "https://www.forbes.com.au/news/innovation/spacex-grok-trained-on-anthropic-claude/",
+   "image_url": "https://www.forbes.com.au/wp-content/uploads/2026/12/spacex-grok-anthropic-claude.jpg",
+   "label": "ภาพจากแหล่งข่าว",
+   "license": "Copyright of the rights holder. Shown small with credit; the owner decides on merge.",
+   "needs": [
+    "source_page"
+   ],
+   "on": "card1"
+  },
+  {
+   "kind": "commons",
+   "label": "ภาพจาก Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Steve Jurvetson",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+   "commons_title": "File:The SpaceX Factory.jpg",
+   "credit": "ภาพ: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
+   "file": "img/commons-1.jpg",
+   "on": "card2"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Reuters",
+   "author": "Reuters",
+   "license_url": "https://www.youtube.com/watch?v=n6ppqQBPNBQ",
+   "source_page": "https://www.youtube.com/watch?v=n6ppqQBPNBQ",
+   "title": "Elon Musk's SpaceX acquires xAI in record-setting deal",
+   "cut": [
+    13.9,
+    15.7
+   ],
+   "about": "A person typing to Grok on a laptop, from Reuters' report on SpaceX buying xAI, 2026",
+   "seconds": 1.8,
+   "file": "img/video-1.mp4",
+   "review_frames": [
+    "img/video-1-review-1.jpg",
+    "img/video-1-review-2.jpg",
+    "img/video-1-review-3.jpg"
+   ],
+   "on": "close"
+  },
+  {
+   "kind": "youtube",
+   "label": "คลิปจาก YouTube",
+   "license": "Standard YouTube licence. Short cut from an official channel; the owner accepted the takedown risk (2026-12-11).",
+   "credit": "คลิป: Associated Press",
+   "author": "Associated Press",
+   "license_url": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "source_page": "https://www.youtube.com/watch?v=gXy0tRJcVBY",
+   "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+   "cut": [
+    3.8,
+    10.2
+   ],
+   "about": "Claude's app open on a phone, from the Associated Press, 2026",
+   "seconds": 6.41,
+   "file": "img/video-2.mp4",
+   "review_frames": [
+    "img/video-2-review-1.jpg",
+    "img/video-2-review-2.jpg",
+    "img/video-2-review-3.jpg"
+   ],
+   "on": "close"
+  }
+ ]
+}
