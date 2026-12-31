@@ -3,10 +3,10 @@
  "week_end": "2027-01-02",
  "complete": false,
  "computed": "2026-12-31",
- "days_with_headlines": 4,
- "total": 422,
+ "days_with_headlines": 5,
+ "total": 566,
  "total_last": 1000,
- "sources": 237,
+ "sources": 289,
  "by_day": [
   {
    "date": "2026-12-27",
@@ -52,30 +52,30 @@
   },
   {
    "date": "2026-12-30",
-   "total": 28,
+   "total": 144,
    "counts": {
-    "Business": 5,
-    "Models & Research": 2,
-    "Policy & Society": 5,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 6,
-    "General": 10
+    "Business": 18,
+    "Models & Research": 9,
+    "Policy & Society": 18,
+    "Products": 10,
+    "Health & Science": 1,
+    "Chips & Hardware": 11,
+    "Thailand": 43,
+    "General": 34
    }
   },
   {
    "date": "2026-12-31",
-   "total": 0,
+   "total": 28,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
+    "Business": 4,
+    "Models & Research": 1,
+    "Policy & Society": 4,
     "Products": 0,
     "Health & Science": 0,
     "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Thailand": 5,
+    "General": 14
    }
   },
   {
@@ -110,76 +110,89 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 41,
+   "this": 58,
    "last": 72
   },
   {
    "name": "Models & Research",
-   "this": 23,
+   "this": 31,
    "last": 88
   },
   {
    "name": "Policy & Society",
-   "this": 46,
+   "this": 63,
    "last": 105
   },
   {
    "name": "Products",
-   "this": 25,
+   "this": 35,
    "last": 77
   },
   {
    "name": "Health & Science",
-   "this": 13,
+   "this": 14,
    "last": 26
   },
   {
    "name": "Chips & Hardware",
-   "this": 31,
+   "this": 42,
    "last": 61
   },
   {
    "name": "Thailand",
-   "this": 123,
+   "this": 165,
    "last": 281
   },
   {
    "name": "General",
-   "this": 120,
+   "this": 158,
    "last": 290
   }
  ],
  "players": [
   {
-   "name": "Anthropic",
-   "this": 8,
-   "last": 31,
+   "name": "Google",
+   "this": 11,
+   "last": 18,
    "top": {
-    "date": "2026-12-29",
-    "title": "Singularity คืออะไร? เมื่อผู้ร่วมก่อตั้ง Anthropic ชี้มนุษย์อาจตาม AI ไม่ทัน",
-    "source": "iT24Hrs by ปานระพี",
+    "date": "2026-12-31",
+    "title": "คุรุสภา จับมือ Google เปิดอบรม AI ฟรี ปั้นครูยุคใหม่ เรียนออนไลน์ถึง 30 เม.ย. 70 สอบผ่านรับเกียรติบัตร",
+    "source": "เดลินิวส์",
     "category": "Thailand",
     "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXTlhMVmtCUVlpUXEyMWFkemU0eldVSFktVW9QWHprUWtJQjNoeHFNSFVJU0xoWFJWTlRqNEJaOWxCejU5TmcwV0hBWWctQ3BweWhRbDBJT3drd01EUkJfUEpYLTJhUjNkalE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5",
+    "title_th": "คุรุสภาจับมือ Google เปิดอบรม AI ฟรีให้ครู"
    }
   },
   {
-   "name": "Google",
-   "this": 4,
-   "last": 18,
+   "name": "Anthropic",
+   "this": 10,
+   "last": 31,
    "top": {
-    "date": "2026-12-28",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "source": "TechCrunch",
+    "date": "2026-12-31",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "source": "Hacker News",
     "category": "Models & Research",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "title_th": "Google เพิ่มระบบป้องกันไม่ให้ Gemini ช่วยทำให้การเข้ารหัสอ่อนแอลง"
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "this": 9,
+   "last": 16,
+   "top": {
+    "date": "2026-12-31",
+    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
+    "source": "The Motley Fool",
+    "category": "Business",
+    "coverage": 2,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E?oc=5"
    }
   },
   {
    "name": "Meta",
-   "this": 4,
+   "this": 7,
    "last": 9,
    "top": {
     "date": "2026-12-30",
@@ -192,16 +205,17 @@
    }
   },
   {
-   "name": "Nvidia",
+   "name": "Huawei",
    "this": 4,
-   "last": 16,
+   "last": 7,
    "top": {
-    "date": "2026-12-29",
-    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-    "source": "TechCrunch",
+    "date": "2026-12-30",
+    "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+    "source": "SCMP Tech",
     "category": "Business",
     "coverage": 1,
-    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+    "title_th": "Huawei ประกาศลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI ในปีหน้า"
    }
   },
   {
@@ -215,6 +229,32 @@
     "category": "Business",
     "coverage": 1,
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+   }
+  },
+  {
+   "name": "xAI / Grok",
+   "this": 4,
+   "last": 5,
+   "top": {
+    "date": "2026-12-31",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "source": "Hacker News",
+    "category": "Models & Research",
+    "coverage": 1,
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+   }
+  },
+  {
+   "name": "Amazon",
+   "this": 3,
+   "last": 11,
+   "top": {
+    "date": "2026-12-30",
+    "title": "Think Amazon Is an AI Company? Not So Fast.",
+    "source": "The Motley Fool",
+    "category": "General",
+    "coverage": 1,
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2hkay14MGlYLVVZZVE3ai1DUHN4Y1FVUUIxMFlITndoeW9mUklyTHc2SWx5Q0JPR2o2OE9SaU9RZU95Sk8wamtBSmhNQnZtWEZkTnBHbXNTa0FlUEUxQmVHamlRRkJMcXd6UGFFd2EwZC1NbW1tSFAxSktYZkd6eFIycmYwU2RQUWRTWg?oc=5"
    }
   },
   {
@@ -242,52 +282,33 @@
     "coverage": 1,
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGpneXZSOHpFSll3Z3drSE9XMlQyOXl5LWl3a1BrdDlUZ251NEVSbXM0dGVlS1cxdEUwa0NxM3BrRVdzbGdUajZsb1QtNzlBYnA0cWpndDJoeE11aUVFMnR6b0xsU0dxMjlramRDTkRKSTQ0N295U1NwelRLNVM2dXFCTXlEc3NCdkhzQ3FoWV96WF9reWdnQjlVTkhzR1EzNUE3QUFkQmd0WlNiNDVWNnpLRGhFZkZQZmZF?oc=5"
    }
-  },
-  {
-   "name": "xAI / Grok",
-   "this": 2,
-   "last": 5,
-   "top": {
-    "date": "2026-12-30",
-    "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year",
-    "source": "The National Desk",
-    "category": "General",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOUhGcUc2azRXQlVyWWpOLWRzdXlNaEJ1b3BjUElwQWZvMW8yQWkzX2NvVXRGSC1sWkF2S3lGdmx6SVB4dGh4U2dpaW5COHlYLXdBRjVkZFZ6djJMbEhndWota041Zks5R19admc3aHljWjh5TTR1RnpMMjg4NU1oWTBXS3F2SWNpVnJ5Mi1oa3BSMExTeklBYXNxODdFd2FkU0hhYk1LcjFRV2M5WEIyV3lwNEpISTd0N2NuOUx4eDVKRlFxRWYzcTFaaW1SbTAwamhBWnZ5U2xzaTFLZ0R5M09PTmowRl9TLW93SXJ1NXZ4TE1aTENSYVRQSG93SnAyRDRzYjZn?oc=5"
-   }
-  },
-  {
-   "name": "Alibaba / Qwen",
-   "this": 1,
-   "last": 2,
-   "top": {
-    "date": "2026-12-28",
-    "title": "Baidu, Tencent, Alibaba and ByteDance Pull Back Standalone AI Agent Platforms",
-    "source": "Pandaily",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
-   }
-  },
-  {
-   "name": "Amazon",
-   "this": 1,
-   "last": 11,
-   "top": {
-    "date": "2026-12-29",
-    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-    "source": "Amazon Web Services",
-    "category": "Products",
-    "coverage": 1,
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5"
-   }
   }
  ],
  "rising_words": [
   {
+   "word": "hong",
+   "this": 13,
+   "last": 4
+  },
+  {
+   "word": "kong",
+   "this": 13,
+   "last": 4
+  },
+  {
    "word": "draft",
    "this": 7,
    "last": 1
+  },
+  {
+   "word": "south",
+   "this": 6,
+   "last": 0
+  },
+  {
+   "word": "testify",
+   "this": 6,
+   "last": 0
   },
   {
    "word": "management",
@@ -300,29 +321,19 @@
    "last": 2
   },
   {
+   "word": "robotics",
+   "this": 8,
+   "last": 3
+  },
+  {
    "word": "supply",
    "this": 5,
    "last": 0
   },
   {
-   "word": "testify",
-   "this": 4,
-   "last": 0
-  },
-  {
    "word": "units",
-   "this": 4,
+   "this": 5,
    "last": 0
-  },
-  {
-   "word": "output",
-   "this": 4,
-   "last": 1
-  },
-  {
-   "word": "technologies",
-   "this": 4,
-   "last": 1
   }
  ],
  "top_stories": [
@@ -357,6 +368,15 @@
    "category": "Policy & Society",
    "coverage": 4,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lETW1uaHZkWEcwTVdIMVZDb2RjQWVodjJXU1NzTDVVQXRuU1Uybm9NZXBoby0wc0lSUnI3Q2thZU1jMnhsTTRXbUNPSDhMd0wydU5CZmpaUndKUUR1Mk1VeTVMRWRQQWNQUFM2QTZnVXpPVlZBa0FCRHVadjlINWEwalVadHMydHIzUzVhYjA0MGM?oc=5"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 3,
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "title_th": "บริษัทชิปจีน CVA และ XTX ราคาพุ่งกว่า 100% ในวันแรกที่ซื้อขายในฮ่องกง"
   },
   {
    "date": "2026-12-27",
@@ -399,32 +419,41 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWVlYzJ5UVlJbGYyTlpFSm4xVmkwZThlRWdIcUpNeVZsTVFwZGNPRlpDSzU5cjZSeVRTeDdzRERyRE1mOGIwSkNDZVJpc0xaZ1hzRXExRFpfU3E1MHhCb3c5TjloUHNvNmZrU2YxdGJpRkJtX1VPVGxnSnlRT1hXSXFUVnlSZ0FxY3NtalFKOWV6cjg?oc=5"
   },
   {
-   "date": "2026-12-27",
-   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
-   "source": "Security Affairs",
-   "category": "Health & Science",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5",
-   "title_th": "Orlando Health ยืนยันการโจมตีทางไซเบอร์ผ่านระบบ Artex AI ทำให้ไอทีโรงพยาบาลขัดข้อง"
+   "date": "2026-12-30",
+   "title": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
+   "source": "TradingView",
+   "category": "Chips & Hardware",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcW1CMFJzb0o2WVhCRjRla1J3bjRKSHpjeEktOWstaTRubkV0Rnk4RV8wQTJ5dnh3UWp5N3IybzU1dFNGbERHUEgyLVVfQk1rd3NlTXFUTzNMdHRod3hGY0NhTF9RWktqR1ZMcUNHLTRJTnJhd0NuODBYQjJOSUp6bTVQTWJrM2VNRnZhSnJZbTlaaGhqRVMzUHJLLU1RYklfLU1jYnRMLURBaDRfS1NoS0IwNzVuNXBQTDhPa2lua3ZzWXc2aUxXaDdLN2Y2eGc1Qmp0VEtqOEtPR3c2cktobG9LRXVHc0tMVUVB?oc=5"
   },
   {
-   "date": "2026-12-27",
-   "title": "อธิบายการโจมตีทางไซเบอร์ต่อกรอบงาน AI ARTEX ของ Orlando Health",
-   "source": "OrcaRouter",
-   "category": "Thailand",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0RQRTJQdmdoVTA5Q0hPZGNmYnRLNjNBVkhmbGx1cWpCQlVaNUJjY29lZzNlaXBIOHpxRURuR1VPcUNhR1liSE5jNkxIWjdpR3hkTU9aVFlIdHVhZHA2OVFmam5SUDdaa2FmLTV5cjJkc3hFMVQteDE0U2tvYU5ZeTZBNE1vTnRVQnVhNFo2RGJSbHdpQUVSTnI3YnFBeXd6aEhTLWF6UQ?oc=5"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon",
-   "source": "Fox News",
-   "category": "General",
-   "coverage": 2,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5"
+   "date": "2026-12-30",
+   "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+   "source": "WHTC",
+   "category": "Chips & Hardware",
+   "coverage": 3,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2NiTnNPdWs2ajNXQklsN3BKLVY4RzVJVGVpR0ZPRllyaFNNS1g5VEpkRGExTzhyX3hydUh1YU4tRjdXSnJrU0w3dnFFeTV6TFZVMkcwVGFtRk5MRXB3bjlTRHUtWXlpU3dqOGRRd28wTzZMaFNBdkh1Sk05RVZ2bW5QVnAyVkVlLUxfVFFWMW4zMWFYQjRidFd2R3Rad0pRR1Z4REQ1bG5Pejg?oc=5"
   }
  ],
  "briefed": [
+  {
+   "date": "2026-12-31",
+   "title": "คุรุสภา จับมือ Google เปิดอบรม AI ฟรี ปั้นครูยุคใหม่ เรียนออนไลน์ถึง 30 เม.ย. 70 สอบผ่านรับเกียรติบัตร",
+   "source": "เดลินิวส์",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5",
+   "title_th": "คุรุสภาจับมือ Google เปิดอบรม AI ฟรีให้ครู"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
+   "source": "6abc Philadelphia",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
+   "title_th": "ผู้ว่าการรัฐสหรัฐฯ 5 คนเรียกร้องให้มีกฎเกณฑ์ AI ที่ประสานกัน"
+  },
   {
    "date": "2026-12-30",
    "title": "ม.มหิดล พัฒนา AI ช่วยแพทย์คัดกรอง ‘อัลไซเมอร์’ ความหวังใหม่ลดค่าตรวจ - เพิ่มโอกาสเข้าถึงยา",
@@ -451,6 +480,33 @@
    "coverage": 1,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
    "title_th": "หัวหน้า AI ของ Meta ชี้ AI จะเหนือกว่ามนุษย์ และสังคมหลัง AI อาจไม่ต้องทำงาน"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 3,
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "title_th": "บริษัทชิปจีน CVA และ XTX ราคาพุ่งกว่า 100% ในวันแรกที่ซื้อขายในฮ่องกง"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+   "source": "SCMP Tech",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+   "title_th": "Huawei ประกาศลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI ในปีหน้า"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "source": "The Verge",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title_th": "FBI สอบสวนเหตุแฮกโค้ดโมเดล Gemini ของ Google"
   },
   {
    "date": "2026-12-30",
@@ -581,7 +637,7 @@
  ],
  "thai_trends": {
   "days_with_data": 5,
-  "searches": 93,
+  "searches": 89,
   "ai_touched": [
    {
     "date": "2026-12-30",
@@ -595,16 +651,6 @@
    }
   ],
   "top": [
-   {
-    "date": "2026-12-31",
-    "term": "แมนยู พบ ซันเดอร์แลนด์",
-    "traffic": 20000
-   },
-   {
-    "date": "2026-12-31",
-    "term": "วันส่งท้ายปีเก่า",
-    "traffic": 20000
-   },
    {
     "date": "2026-12-27",
     "term": "นิวคาสเซิล พบ แมนซิตี",
@@ -632,11 +678,6 @@
    },
    {
     "date": "2026-12-31",
-    "term": "ฟูลัม พบ อาร์เซนอล",
-    "traffic": 5000
-   },
-   {
-    "date": "2026-12-31",
     "term": "ส่งท้ายปีเก่า",
     "traffic": 5000
    },
@@ -644,6 +685,21 @@
     "date": "2026-12-30",
     "term": "บุรีรัมย์ พบ บีจีพียู",
     "traffic": 5000
+   },
+   {
+    "date": "2026-12-29",
+    "term": "ชลรัศมี งาทวีสุข",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-27",
+    "term": "man utd vs nottm forest",
+    "traffic": 5000
+   },
+   {
+    "date": "2026-12-30",
+    "term": "ผลสลากออมสินพิเศษ",
+    "traffic": 2000
    }
   ]
  }
