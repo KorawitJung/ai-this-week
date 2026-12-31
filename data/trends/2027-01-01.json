@@ -1,0 +1,75 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "term": "gemini",
+   "traffic": 5000,
+   "news_title": "Google says the Gemini hack was material. It hasn’t said why",
+   "news_url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "rank": 1
+  },
+  {
+   "term": "new year's day",
+   "traffic": 5000,
+   "news_title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day?",
+   "news_url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
+   "rank": 2
+  },
+  {
+   "term": "วันนี้",
+   "traffic": 2000,
+   "news_title": "หวยลาววันนี้ 31 ธันวาคม 2569 ตรวจผลหวยลาว หวยลาววันนี้ออกอะไร?",
+   "news_url": "https://www.sanook.com/news/9954622/",
+   "rank": 3
+  },
+  {
+   "term": "ai",
+   "traffic": 500,
+   "news_title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
+   "news_url": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/",
+   "rank": 4
+  },
+  {
+   "term": "ดูดวง",
+   "traffic": 200,
+   "news_title": "ดูดวงรายวัน 1 มกราคม 2570 ตามวันเกิด หมอไก่ พ.พาทินี",
+   "news_url": "https://www.thairath.co.th/horoscope/daily/2981285",
+   "rank": 5
+  },
+  {
+   "term": "ปีนี้",
+   "traffic": 200,
+   "news_title": "เปิด 10 อันดับซีรีส์เกาหลีเรตติ้งสูงสุดปี 2569 ทัพดราม่า-แอ็กชันโกยเรตติ้ง | The Bangkok Insight",
+   "news_url": "https://today.line.me/th/v3/article/1Dz6N73",
+   "rank": 6
+  },
+  {
+   "term": "อัล อิติตฮัด (ซาอุฯ) พบ อัล ทาวอน",
+   "traffic": 200,
+   "news_title": "Video: Al-Taawoun snatch dramatic late draw at Al-Ittihad on Hamdallah's historic night",
+   "news_url": "https://www.goal.com/en/news/video-al-taawoun-snatch-dramatic-late-draw-at-al-ittihad-on-hamdallah-s-historic-night/blt16a79ab06843afa7",
+   "rank": 7
+  },
+  {
+   "term": "สรรพากร",
+   "traffic": 100,
+   "news_title": "โจทย์ใหญ่ไทยเข้า OECD! สงครามล่า \"ทุนสีเทา-อาชญากรรมภาษี\" เมื่อเงินรัฐรั่วไหลออกนอกประเทศ",
+   "news_url": "https://www.nationtv.tv/news/foreign/378988364",
+   "rank": 8
+  },
+  {
+   "term": "hornets vs spurs",
+   "traffic": 100,
+   "news_title": "+@[[FREE!STREAMS]San Antonio Spurs vs Charlotte Hornets ＬＩＶＥ Ｓｔｒｅａｍｓ…",
+   "news_url": "https://steady.page/en/nbablust/posts/c6107069-9c64-4981-9230-8f23717154ee",
+   "rank": 9
+  },
+  {
+   "term": "สคส",
+   "traffic": 100,
+   "news_title": "ปีติ เจ้าฟ้าสิริวัณณวรีฯ พระราชทาน ส.ค.ส. เนื่องในโอกาสวันขึ้นปีใหม่ 2570 แด่ ‘มติชน’",
+   "news_url": "https://www.matichon.co.th/royal/news_6026705",
+   "rank": 10
+  }
+ ]
+}

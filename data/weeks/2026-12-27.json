@@ -2,7 +2,7 @@
  "week_start": "2026-12-27",
  "week_end": "2027-01-02",
  "complete": false,
- "computed": "2026-12-31",
+ "computed": "2027-01-01",
  "days_with_headlines": 5,
  "total": 566,
  "total_last": 1000,
@@ -636,9 +636,29 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 5,
-  "searches": 89,
+  "days_with_data": 6,
+  "searches": 101,
   "ai_touched": [
+   {
+    "date": "2027-01-01",
+    "term": "gemini",
+    "traffic": 5000,
+    "news_title": "Google says the Gemini hack was material. It hasn’t said why",
+    "news_url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+    "ai_words": [
+     "gemini"
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "term": "ai",
+    "traffic": 500,
+    "news_title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
+    "news_url": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/",
+    "ai_words": [
+     "ai"
+    ]
+   },
    {
     "date": "2026-12-30",
     "term": "kailum graves",
@@ -677,8 +697,13 @@
     "traffic": 10000
    },
    {
-    "date": "2026-12-31",
-    "term": "ส่งท้ายปีเก่า",
+    "date": "2027-01-01",
+    "term": "gemini",
+    "traffic": 5000
+   },
+   {
+    "date": "2027-01-01",
+    "term": "new year's day",
     "traffic": 5000
    },
    {
@@ -695,11 +720,6 @@
     "date": "2026-12-27",
     "term": "man utd vs nottm forest",
     "traffic": 5000
-   },
-   {
-    "date": "2026-12-30",
-    "term": "ผลสลากออมสินพิเศษ",
-    "traffic": 2000
    }
   ]
  }
