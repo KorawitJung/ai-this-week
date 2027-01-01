@@ -1,0 +1,75 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "term": "อัล นาสร์ ริยาด พบ อัล ฮิลาล",
+   "traffic": 5000,
+   "news_title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+   "rank": 1
+  },
+  {
+   "term": "ลีดส์ พบ เอฟเวอร์ตัน",
+   "traffic": 2000,
+   "news_title": "วิเคราะห์บอล ลีดส์ พบ เอฟเวอร์ตัน 1 ม.ค. 70 ยูงทองเปิดปีคั่วอันดับท็อปโฟร์",
+   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113926/",
+   "rank": 2
+  },
+  {
+   "term": "เบิร์นลีย์ พบ เชฟฯ ยูไนเต็ด",
+   "traffic": 500,
+   "news_title": "Burnley 4-2 Sheffield United: Clarets win after stunning comeback",
+   "news_url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+   "rank": 3
+  },
+  {
+   "term": "ซาอุ โปรลีก",
+   "traffic": 500,
+   "news_title": "ซาอุดี โปรลีก: อัล นาสเซอร์ไม่ชนะในบ้านพบอัล ฮิลาล 6 ปี โรนัลโดไม่ยิงได้ใน 4 นัดเหย้า",
+   "news_url": "https://m.dongqiudi.com/th/article/100114995",
+   "rank": 4
+  },
+  {
+   "term": "เบิร์นลี่ย์",
+   "traffic": 500,
+   "news_title": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in",
+   "news_url": "https://sports.yahoo.com/articles/only-relegated-once-final-burnley-130000916.html",
+   "rank": 5
+  },
+  {
+   "term": "นอริช",
+   "traffic": 500,
+   "news_title": "Norwich City v Lincoln City: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cqwyypxrw8r3t",
+   "rank": 6
+  },
+  {
+   "term": "leeds vs everton",
+   "traffic": 200,
+   "news_title": "Premier League predictions & Jones Knows' best bets: Leeds vs Everton live on Friday Night Football",
+   "news_url": "https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+   "rank": 7
+  },
+  {
+   "term": "grok",
+   "traffic": 200,
+   "news_title": "Introducing Grok 5 | SpaceX Super Intelligence",
+   "news_url": "https://spacexsi.com/news/grok-5",
+   "rank": 8
+  },
+  {
+   "term": "สวอนซี",
+   "traffic": 200,
+   "news_title": "Swansea City 3-1 Charlton Athletic: Freyr Alexandersson claims first Swans home win",
+   "news_url": "https://www.bbc.com/sport/football/live/cm4gg348r84lt",
+   "rank": 9
+  },
+  {
+   "term": "ดาร์บี พบ แบล็กเบิร์น",
+   "traffic": 200,
+   "news_title": "Derby County v Blackburn Rovers: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/ckzddlgvqv6rt",
+   "rank": 10
+  }
+ ]
+}

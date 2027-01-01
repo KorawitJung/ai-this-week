@@ -2,7 +2,7 @@
  "week_start": "2026-12-27",
  "week_end": "2027-01-02",
  "complete": false,
- "computed": "2027-01-01",
+ "computed": "2027-01-02",
  "days_with_headlines": 6,
  "total": 697,
  "total_last": 1000,
@@ -681,27 +681,17 @@
   }
  ],
  "thai_trends": {
-  "days_with_data": 6,
-  "searches": 114,
+  "days_with_data": 7,
+  "searches": 116,
   "ai_touched": [
    {
-    "date": "2027-01-01",
-    "term": "gemini",
-    "traffic": 5000,
-    "news_title": "Google says the Gemini hack was material. It hasn’t said why",
-    "news_url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+    "date": "2027-01-02",
+    "term": "grok",
+    "traffic": 200,
+    "news_title": "Introducing Grok 5 | SpaceX Super Intelligence",
+    "news_url": "https://spacexsi.com/news/grok-5",
     "ai_words": [
-     "gemini"
-    ]
-   },
-   {
-    "date": "2027-01-01",
-    "term": "ai",
-    "traffic": 500,
-    "news_title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
-    "news_url": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/",
-    "ai_words": [
-     "ai"
+     "grok"
     ]
    },
    {
@@ -742,13 +732,8 @@
     "traffic": 10000
    },
    {
-    "date": "2027-01-01",
-    "term": "gemini",
-    "traffic": 5000
-   },
-   {
-    "date": "2027-01-01",
-    "term": "new year's day",
+    "date": "2027-01-02",
+    "term": "อัล นาสร์ ริยาด พบ อัล ฮิลาล",
     "traffic": 5000
    },
    {
@@ -765,6 +750,11 @@
     "date": "2026-12-27",
     "term": "man utd vs nottm forest",
     "traffic": 5000
+   },
+   {
+    "date": "2027-01-02",
+    "term": "ลีดส์ พบ เอฟเวอร์ตัน",
+    "traffic": 2000
    }
   ]
  }
