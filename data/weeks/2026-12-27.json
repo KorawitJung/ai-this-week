@@ -3,10 +3,10 @@
  "week_end": "2027-01-02",
  "complete": false,
  "computed": "2027-01-01",
- "days_with_headlines": 5,
- "total": 566,
+ "days_with_headlines": 6,
+ "total": 697,
  "total_last": 1000,
- "sources": 289,
+ "sources": 346,
  "by_day": [
   {
    "date": "2026-12-27",
@@ -66,30 +66,30 @@
   },
   {
    "date": "2026-12-31",
-   "total": 28,
+   "total": 134,
    "counts": {
-    "Business": 4,
-    "Models & Research": 1,
-    "Policy & Society": 4,
-    "Products": 0,
-    "Health & Science": 0,
-    "Chips & Hardware": 0,
-    "Thailand": 5,
-    "General": 14
+    "Business": 12,
+    "Models & Research": 15,
+    "Policy & Society": 9,
+    "Products": 11,
+    "Health & Science": 4,
+    "Chips & Hardware": 7,
+    "Thailand": 35,
+    "General": 41
    }
   },
   {
    "date": "2027-01-01",
-   "total": 0,
+   "total": 25,
    "counts": {
-    "Business": 0,
-    "Models & Research": 0,
-    "Policy & Society": 0,
-    "Products": 0,
+    "Business": 2,
+    "Models & Research": 1,
+    "Policy & Society": 1,
+    "Products": 3,
     "Health & Science": 0,
     "Chips & Hardware": 0,
-    "Thailand": 0,
-    "General": 0
+    "Thailand": 5,
+    "General": 13
    }
   },
   {
@@ -110,49 +110,49 @@
  "by_category": [
   {
    "name": "Business",
-   "this": 58,
+   "this": 68,
    "last": 72
   },
   {
    "name": "Models & Research",
-   "this": 31,
+   "this": 46,
    "last": 88
   },
   {
    "name": "Policy & Society",
-   "this": 63,
+   "this": 69,
    "last": 105
   },
   {
    "name": "Products",
-   "this": 35,
+   "this": 49,
    "last": 77
   },
   {
    "name": "Health & Science",
-   "this": 14,
+   "this": 18,
    "last": 26
   },
   {
    "name": "Chips & Hardware",
-   "this": 42,
+   "this": 49,
    "last": 61
   },
   {
    "name": "Thailand",
-   "this": 165,
+   "this": 200,
    "last": 281
   },
   {
    "name": "General",
-   "this": 158,
+   "this": 198,
    "last": 290
   }
  ],
  "players": [
   {
    "name": "Google",
-   "this": 11,
+   "this": 15,
    "last": 18,
    "top": {
     "date": "2026-12-31",
@@ -166,20 +166,20 @@
   },
   {
    "name": "Anthropic",
-   "this": 10,
+   "this": 13,
    "last": 31,
    "top": {
-    "date": "2026-12-31",
-    "title": "SpaceX used Anthropic AI to train Grok",
-    "source": "Hacker News",
-    "category": "Models & Research",
+    "date": "2027-01-01",
+    "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+    "source": "Security Affairs",
+    "category": "General",
     "coverage": 1,
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5"
    }
   },
   {
    "name": "Nvidia",
-   "this": 9,
+   "this": 10,
    "last": 16,
    "top": {
     "date": "2026-12-31",
@@ -192,7 +192,7 @@
   },
   {
    "name": "Meta",
-   "this": 7,
+   "this": 8,
    "last": 9,
    "top": {
     "date": "2026-12-30",
@@ -206,7 +206,7 @@
   },
   {
    "name": "Huawei",
-   "this": 4,
+   "this": 5,
    "last": 7,
    "top": {
     "date": "2026-12-30",
@@ -287,12 +287,17 @@
  "rising_words": [
   {
    "word": "hong",
-   "this": 13,
+   "this": 14,
    "last": 4
   },
   {
    "word": "kong",
-   "this": 13,
+   "this": 14,
+   "last": 4
+  },
+  {
+   "word": "companies",
+   "this": 10,
    "last": 4
   },
   {
@@ -301,7 +306,17 @@
    "last": 1
   },
   {
+   "word": "robotics",
+   "this": 9,
+   "last": 3
+  },
+  {
    "word": "south",
+   "this": 6,
+   "last": 0
+  },
+  {
+   "word": "supply",
    "this": 6,
    "last": 0
   },
@@ -311,27 +326,12 @@
    "last": 0
   },
   {
+   "word": "california",
+   "this": 6,
+   "last": 1
+  },
+  {
    "word": "management",
-   "this": 5,
-   "last": 0
-  },
-  {
-   "word": "news1",
-   "this": 7,
-   "last": 2
-  },
-  {
-   "word": "robotics",
-   "this": 8,
-   "last": 3
-  },
-  {
-   "word": "supply",
-   "this": 5,
-   "last": 0
-  },
-  {
-   "word": "units",
    "this": 5,
    "last": 0
   }
@@ -436,6 +436,51 @@
   }
  ],
  "briefed": [
+  {
+   "date": "2027-01-01",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch",
+   "category": "Products",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "title_th": "รวมโปรเจกต์และสตาร์ทอัป AI ที่ล้มเหลวหรือไม่ได้ตามคาด"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "source": "Reuters",
+   "category": "Business",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+   "title_th": "FAA ปิดดีลถือหุ้นราว 10% ในสตาร์ทอัป AI Air Space Intelligence"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "AI is coming up with math that even experts find strange",
+   "source": "TechCrunch",
+   "category": "General",
+   "coverage": 1,
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "title_th": "AI คิดค้นคณิตศาสตร์รูปแบบแปลกใหม่ที่แม้ผู้เชี่ยวชาญยังงุนงง"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+   "source": "SCMP Tech",
+   "category": "Models & Research",
+   "coverage": 1,
+   "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+   "title_th": "จีนเผยชิปในประเทศคืบหน้า แม้สหรัฐคุมส่งออกเข้มขึ้น"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "เกาหลีใต้วางแผนผลักดัน AI ทางกายภาพและพัฒนา AI แนวหน้า",
+   "source": "Unite.AI",
+   "category": "Thailand",
+   "coverage": 1,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnFMRnFFNDFnZDdhcGZPd0J5T2hVN0V5dl9oZkRhWkdfY29uUElLSnhRUUdRNHhfQUVqUXVCTW4tX19BeDc3d0pHSTB5dlJLNnV3eVFrVVExR3dDN2lGNXI4YVF5T2RVWnNrT091S3FXM0RsMF84NnpybDQwT0VjM0RTRUJYalNjUEZfRTkxSWY?oc=5",
+   "title_th": "เกาหลีใต้วางแผนผลักดัน AI เชิงกายภาพและพัฒนา AI ระดับแนวหน้า"
+  },
   {
    "date": "2026-12-31",
    "title": "คุรุสภา จับมือ Google เปิดอบรม AI ฟรี ปั้นครูยุคใหม่ เรียนออนไลน์ถึง 30 เม.ย. 70 สอบผ่านรับเกียรติบัตร",
@@ -637,7 +682,7 @@
  ],
  "thai_trends": {
   "days_with_data": 6,
-  "searches": 101,
+  "searches": 114,
   "ai_touched": [
    {
     "date": "2027-01-01",
