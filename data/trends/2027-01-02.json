@@ -2,73 +2,73 @@
  "date": "2027-01-02",
  "items": [
   {
-   "term": "อัล นาสร์ ริยาด พบ อัล ฮิลาล",
-   "traffic": 5000,
-   "news_title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
-   "news_url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+   "term": "เลขเด็ดงวดนี้",
+   "traffic": 20000,
+   "news_title": "หวย AI ส่องเลขเด็ด หวยงวดนี้ 2/1/70 วิเคราะห์สถิติหวยออกวันเสาร์ ย้อนหลัง 10 ปี",
+   "news_url": "https://www.sanook.com/news/9917070/",
    "rank": 1
   },
   {
-   "term": "ลีดส์ พบ เอฟเวอร์ตัน",
-   "traffic": 2000,
-   "news_title": "วิเคราะห์บอล ลีดส์ พบ เอฟเวอร์ตัน 1 ม.ค. 70 ยูงทองเปิดปีคั่วอันดับท็อปโฟร์",
-   "news_url": "https://www.siamsport.co.th/football-international/premierleague/113926/",
+   "term": "หวยออกวันเสาร์",
+   "traffic": 1000,
+   "news_title": "สีเสื้อมงคล 2 มกราคม 2570 เช็กสีเสื้อวันหวยออก เสริมเฮงปังรับปีใหม่",
+   "news_url": "https://www.sanook.com/horoscope/341266/",
    "rank": 2
   },
   {
-   "term": "เบิร์นลีย์ พบ เชฟฯ ยูไนเต็ด",
-   "traffic": 500,
-   "news_title": "Burnley 4-2 Sheffield United: Clarets win after stunning comeback",
-   "news_url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+   "term": "ทองคำ",
+   "traffic": 1000,
+   "news_title": "ราคา \"ทองคำ\"ไม่เปลี่ยนแปลง \"ทองแท่ง\" ขายออก 57,800 บาท",
+   "news_url": "https://www.thaipbs.or.th/news/content/575097",
    "rank": 3
   },
   {
-   "term": "ซาอุ โปรลีก",
+   "term": "ไหว้ศาลหลักเมือง",
    "traffic": 500,
-   "news_title": "ซาอุดี โปรลีก: อัล นาสเซอร์ไม่ชนะในบ้านพบอัล ฮิลาล 6 ปี โรนัลโดไม่ยิงได้ใน 4 นัดเหย้า",
-   "news_url": "https://m.dongqiudi.com/th/article/100114995",
+   "news_title": "ปชช.แห่สักการะศาลหลักเมือง-พระแก้วมรกตรับปีใหม่ ทั่วไทยคึกคักทำบุญ ไหว้พระขอพร",
+   "news_url": "https://www.thaipbs.or.th/news/content/575070",
    "rank": 4
   },
   {
-   "term": "เบิร์นลี่ย์",
-   "traffic": 500,
-   "news_title": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in",
-   "news_url": "https://sports.yahoo.com/articles/only-relegated-once-final-burnley-130000916.html",
+   "term": "หวยไทย",
+   "traffic": 200,
+   "news_title": "เปิด 10 ประเทศที่ \"ลอตเตอรี่\" ให้เงินรางวัลมหาศาล เทียบกับหวยไทยต่างกันแค่ไหน?",
+   "news_url": "https://www.sanook.com/news/10002066/",
    "rank": 5
   },
   {
-   "term": "นอริช",
-   "traffic": 500,
-   "news_title": "Norwich City v Lincoln City: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.com/sport/football/live/cqwyypxrw8r3t",
+   "term": "bbc news",
+   "traffic": 200,
+   "news_title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "news_url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
    "rank": 6
   },
   {
-   "term": "leeds vs everton",
-   "traffic": 200,
-   "news_title": "Premier League predictions & Jones Knows' best bets: Leeds vs Everton live on Friday Night Football",
-   "news_url": "https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+   "term": "dubai",
+   "traffic": 100,
+   "news_title": "Watch: Burj Khalifa lit up in Dubai new year celebrations",
+   "news_url": "https://www.bbc.com/news/videos/cw622g18271do",
    "rank": 7
   },
   {
-   "term": "grok",
-   "traffic": 200,
-   "news_title": "Introducing Grok 5 | SpaceX Super Intelligence",
-   "news_url": "https://spacexsi.com/news/grok-5",
+   "term": "สีมงคล 2570",
+   "traffic": 100,
+   "news_title": "สีมงคลประจำเดือนมกราคม 2570 เช็กสีเสื้อมงคลประจำวัน เรียกทรัพย์รับความเฮง",
+   "news_url": "https://www.thairath.co.th/horoscope/belief/2981223",
    "rank": 8
   },
   {
-   "term": "สวอนซี",
-   "traffic": 200,
-   "news_title": "Swansea City 3-1 Charlton Athletic: Freyr Alexandersson claims first Swans home win",
-   "news_url": "https://www.bbc.com/sport/football/live/cm4gg348r84lt",
+   "term": "lotto",
+   "traffic": 100,
+   "news_title": "Pennsylvania Lottery Winning Numbers Jan 1: Cash 5 6-15-21-23-32",
+   "news_url": "https://www.mcgoo.com.au/pennsylvania-lottery-winning-numbers-jan-1-cash-5-6-15-21-23-32/",
    "rank": 9
   },
   {
-   "term": "ดาร์บี พบ แบล็กเบิร์น",
-   "traffic": 200,
-   "news_title": "Derby County v Blackburn Rovers: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.com/sport/football/live/ckzddlgvqv6rt",
+   "term": "จุดพลุระเบิดภูเก็ต",
+   "traffic": 100,
+   "news_title": "ฉลองปีใหม่สยอง พลุระเบิดหน้าหาดกะรน คร่าชีวิตชายวัย 35 หัวขาดกระจาย อีกคนสาหัส",
+   "news_url": "https://www.thairath.co.th/news/local/south/2981369",
    "rank": 10
   }
  ]
